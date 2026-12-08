@@ -119,10 +119,45 @@ def espn_events(sp, days):
     return evs
 
 
+WEEKLY = {"nfl", "ncaaf"}   # football shows the whole current week, not just today and tomorrow
+SB_WEEK = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?limit=500{q}{w}"
+
+
+def iso(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def week_events(sp, now):
+    """This week's games: the first calendar week (or postseason block) that hasn't ended; if every game in it is
+    already final, the next one. Long blocks like bowl season are cut to the next 7 days."""
+    label, path, q, mk = ESPN[sp]
+    try:
+        cal = (get(SB_WEEK.format(path=path, q=q, w="")).get("leagues") or [{}])[0].get("calendar") or []
+    except Exception as e:
+        print(sp, "calendar fetch failed:", e)
+        return []
+    weeks = [(st.get("value"), en.get("value"), iso(en["startDate"]), iso(en["endDate"]))
+             for st in cal if isinstance(st, dict) for en in st.get("entries") or [] if en.get("startDate") and en.get("endDate")]
+    weeks = sorted([w for w in weeks if w[3] > now and str(w[1]) != "999"], key=lambda w: w[2])
+    for stype, wk, ws, we in weeks[:2]:
+        try:
+            evs = get(SB_WEEK.format(path=path, q=q, w=f"&seasontype={stype}&week={wk}")).get("events") or []
+        except Exception as e:
+            print(sp, "week fetch failed:", e)
+            continue
+        cut = max(ws, now) + timedelta(days=7)
+        evs = [ev for ev in evs if iso(ev["date"]) <= cut]
+        live = [ev for ev in evs if not dget(ev, "status", "type", "completed")]
+        if live:
+            return evs
+    return []
+
+
 def espn_games(sp, d0, d1):
     mk = ESPN[sp][3]
     out = []
-    for ev in espn_events(sp, [d0, d1]):
+    evs = week_events(sp, datetime.now(ET)) if sp in WEEKLY else espn_events(sp, [d0, d1])
+    for ev in evs:
         comp = (ev.get("competitions") or [{}])[0]
         cs = comp.get("competitors") or []
         H = next((c for c in cs if c.get("homeAway") == "home"), None)
@@ -167,7 +202,8 @@ def main():
     keep = {d0.isoformat(), d1.isoformat()}
     sports = {}
     for sp in ESPN:
-        sports[sp] = [g for g in espn_games(sp, d0, d1) if g["start"][:10] in keep]
+        gs = espn_games(sp, d0, d1)
+        sports[sp] = gs if sp in WEEKLY else [g for g in gs if g["start"][:10] in keep]
     for sp in TENNIS:
         sports[sp] = [g for g in tennis_games(sp, now) if g["start"][:10] in keep]
     labels = {**{k: v[0] for k, v in ESPN.items()}, **TENNIS}
