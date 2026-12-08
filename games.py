@@ -196,27 +196,33 @@ def tennis_games(sp, now):
     return out
 
 
-CUKEY_DATA = "https://raw.githubusercontent.com/michaelmoshier1-rgb/cukey/main/docs/data.json"
+CUKEY_ELO = "https://raw.githubusercontent.com/michaelmoshier1-rgb/cukey/main/docs/elo.json"     # every team / player
+CUKEY_DATA = "https://raw.githubusercontent.com/michaelmoshier1-rgb/cukey/main/docs/data.json"   # fallback: top 400 only
 
 
 def elo_tables():
-    """Each sport's Elo table, straight from Cukey's ratings (win/loss Elo with a margin-of-victory multiplier, 1500 =
-    average). Drops all-star / exhibition sides and defunct teams (too few games). MLB isn't tracked by Cukey."""
+    """Each sport's Elo, straight from Cukey's ratings (win/loss Elo with a margin-of-victory multiplier, 1500 = average):
+    rows [abbr, name, logo, elo, games], best first. All-star / exhibition sides and defunct pro teams are dropped; the
+    page hides low-sample college teams and players from the Elo tab but still shows their number on matchup rows.
+    MLB isn't tracked by Cukey."""
     try:
-        teams = get(CUKEY_DATA).get("teams") or {}
-    except Exception as e:
-        print("elo fetch failed:", e)
-        return None
+        full = get(CUKEY_ELO)
+    except Exception:
+        full = None
+    if not full:
+        try:
+            full = {sp: [[x.get("abbr") or "", x.get("name") or "", x.get("logo") or "", int(x["elo"]), x.get("games") or 0]
+                         for x in rows if x.get("elo") is not None] for sp, rows in (get(CUKEY_DATA).get("teams") or {}).items()}
+        except Exception as e:
+            print("elo fetch failed:", e)
+            return None
     out = {}
     for sp in list(ESPN) + list(TENNIS):
-        t = [x for x in teams.get(sp) or [] if x.get("elo") is not None]
-        if not t:
-            out[sp] = []
-            continue
-        top = max(x.get("games") or 0 for x in t)
-        floor = 5 if sp in ("ncaaf", "ncaab") else (10 if sp in TENNIS else 0.4 * top)
-        t = sorted([x for x in t if (x.get("games") or 0) >= floor], key=lambda x: -x["elo"])
-        out[sp] = [[x.get("abbr") or "", x.get("name") or "", x.get("logo") or "", int(x["elo"]), x.get("games") or 0] for x in t]
+        t = full.get(sp) or []
+        if t and sp in ("nfl", "nba", "nhl", "mlb"):
+            top = max(r[4] for r in t)
+            t = [r for r in t if r[4] >= 0.4 * top]
+        out[sp] = sorted(t, key=lambda r: -r[3])
     return out
 
 
