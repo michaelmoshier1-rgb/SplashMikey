@@ -123,7 +123,7 @@ function eloOf(sp, t) {   // the team's (or player's) Elo from the Elo tab's tab
 }
 function teamBlock(g, t) {
   const e = eloOf(g.sport, t);
-  return `<div class="tb">${t.logo ? img(t.logo) : '<span></span>'}<span class="ab">${ab(t)}</span><span></span><em>${e ?? '—'}</em></div>`;
+  return `<div class="tb">${t.logo ? img(t.logo) : '<span></span>'}<span class="ab">${ab(t)}</span><span></span><em>${[t.rec, e ?? '—'].filter(Boolean).join(' · ')}</em></div>`;   // record · Elo
 }
 function matchup(g) {
   const st = g.state === 'live' ? `<span class="live lv">${g.detail || 'Live'}</span>` : g.state === 'final' ? '<span class="fin lv">Final</span>' : '';
@@ -136,8 +136,9 @@ function select(g) {
   return `<select data-id="${g.id}" class="${cur != null ? 'set' : ''}" ${g.state !== 'pre' ? 'disabled' : ''}>
     <option value="">${g.market === 'spread' ? 'Your line' : 'Your ML'}</option>${opts.map(v => `<option value="${v}" ${cur === v ? 'selected' : ''}>${lab(v)}</option>`).join('')}</select>`;
 }
-/* Value rules. A play shows only when your line beats the book's by enough to be +EV, but not by so much that the book
-   probably knows something you don't (injury, lineup news).
+/* Play rules (FADE mode). A game qualifies when your line is off the book's by enough that one side would be +3% EV by
+   your numbers, but not so far that the book probably knows something you don't (injury, lineup news). The play is the
+   OTHER side: the one your line says is bad value, at the book's line and price.
    Spreads: cover chance = normal curve on (your edge in points / the sport's game-to-game spread of margins), priced at the
    book's actual juice. Moneylines: your line's win chance vs the book's no-vig chance. */
 const MIN_EV = 0.03;                                            // at least +3% expected value at the book's price
@@ -156,7 +157,9 @@ function value(g) {   // the side the current line gives value on, against your 
     const ev = Phi(Math.abs(v) / (SD[g.sport] || 12)) * dec(price) - 1;
     if (Math.abs(v) > (MAX_PTS[g.sport] || 5)) return {none: `${Math.abs(v).toFixed(1)} pts off: too far, check news`, far: true};
     if (Math.abs(v) < 0.01 || ev < MIN_EV) return {none: 'Not enough value'};
-    return {bet: `${ab(t)} ${ln(line)}`, price, text: `${nm(t)} ${ln(line)} (${am(price)})`, sub: `+${(ev * 100).toFixed(1)}% EV · ${Math.abs(v).toFixed(1)} pts`, mine: `Yours: ${g.home.abbr || nm(g.home)} ${ln(p)}`, ev};
+    // FADE: bet the side your line says is the bad side (the other side of the value bet), at the book's line and price
+    const fh = !home, ft = fh ? g.home : g.away, fl = fh ? s[0] : -s[0], fp = (fh ? s[1] : s[2]) ?? -110;
+    return {bet: `${ab(ft)} ${ln(fl)}`, price: fp, text: `${nm(ft)} ${ln(fl)} (${am(fp)})`, gap: Math.abs(v), ev};
   }
   const m = L.ml; if (!m || m[0] == null || m[1] == null) return {none: 'No line yet'};
   const qh = imp(p), mh = imp(m[0]) / (imp(m[0]) + imp(m[1]));
@@ -164,7 +167,8 @@ function value(g) {   // the side the current line gives value on, against your 
   const home = evh >= eva, t = home ? g.home : g.away, ev = home ? evh : eva;
   if (Math.abs(qh - mh) > MAX_PROB) return {none: `${(Math.abs(qh - mh) * 100).toFixed(0)}% off: too far, check news`, far: true};
   if (ev < MIN_EV) return {none: 'Not enough value'};
-  return {bet: `${ab(t)} ML`, price: home ? m[0] : m[1], text: `${nm(t)} (${am(home ? m[0] : m[1])})`, sub: `+${(ev * 100).toFixed(1)}% EV`, mine: `Yours: ${g.home.abbr || nm(g.home)} ${am(p)}`, ev};
+  const ft = home ? g.away : g.home, fp = home ? m[1] : m[0];   // FADE: the other side
+  return {bet: `${ab(ft)} ML`, price: fp, text: `${nm(ft)} (${am(fp)})`, ev};
 }
 const isPlay = g => { const v = value(g); return !!(v && !v.none); };
 function playCell(g) {
