@@ -13,7 +13,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 body{padding-bottom:40px}
-header{padding:18px 16px 10px;display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:900px;margin:0 auto}
+header{padding:12px 16px 2px;display:flex;justify-content:flex-end;align-items:center;gap:12px;max-width:900px;margin:0 auto}
 .logo{font-size:28px;font-weight:900;letter-spacing:-.5px;line-height:1}.logo .a{color:var(--aqua);text-shadow:0 0 10px rgba(64,224,208,.5)}
 .meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.6}.meta b{color:var(--text);font-weight:600}
 nav{display:flex;gap:8px;max-width:900px;margin:10px auto 0;padding:0 12px 6px}
@@ -42,7 +42,13 @@ details.sp.hasv{border-color:var(--gold);box-shadow:0 0 0 1px rgba(255,214,10,.3
 details.sp .dayh+.vrow{border-top:0}
 .row .mu{flex:1 1 auto;min-width:118px}
 .mt{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden}
-.mt img{width:16px;height:16px;object-fit:contain;flex:0 0 16px}
+.mt{align-items:flex-start}
+.tb{display:grid;grid-template-columns:auto auto;column-gap:5px;align-items:center;min-width:0}
+.tb img{width:16px;height:16px;object-fit:contain}
+.tb .ab{overflow:hidden;text-overflow:ellipsis}
+.tb em{font-style:normal;color:var(--muted);font-size:10.5px;font-weight:500;line-height:1.2}
+.mt .at{align-self:flex-start;margin-top:1px}
+.mt .neu,.mt .lv{align-self:flex-start;margin-top:2px;font-size:10px}
 .mt .at{color:var(--muted);font-weight:600;font-size:12px}
 .sub{color:var(--muted);font-size:10.5px;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pit{color:var(--muted);font-size:10px;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -67,7 +73,7 @@ select:disabled{opacity:.45}
 </style>
 </head>
 <body>
-<header><div class="logo"><span class="a">Splash</span>Mikey</div><div class="meta" id="meta">Loading…</div></header>
+<header><div class="meta" id="meta">Loading…</div></header>
 <nav id="tabs"><button data-t="pred">Predictions</button><button data-t="val">Value</button><button data-t="elo">Elo</button></nav>
 <main id="main"></main>
 <script>
@@ -109,12 +115,20 @@ function nextTxt(sp) {
   return `Next ${d === today ? '' : d === tw ? 'tmrw ' : new Date(n.start).toLocaleDateString([], {weekday: 'short'}) + ' '}${tm(n.start)}`;
 }
 const ab = t => t.abbr || nm(t);
+let ELOMAP = null;
+function eloOf(sp, t) {   // the team's (or player's) Elo from the Elo tab's table
+  if (!ELOMAP) { ELOMAP = {}; for (const [k, rows] of Object.entries(D.elo || {})) { const m = ELOMAP[k] = {}; for (const r of rows) { if (r[0] && !(r[0] in m)) m[r[0]] = r[3]; if (r[1] && !(r[1] in m)) m[r[1]] = r[3]; } } }
+  const m = ELOMAP[sp] || {};
+  return m[t.abbr] ?? m[t.name] ?? null;
+}
+function teamBlock(g, t) {
+  const e = eloOf(g.sport, t);
+  return `<div class="tb">${t.logo ? img(t.logo) : '<span></span>'}<span class="ab">${ab(t)}</span><span></span><em>${e ?? '—'}</em></div>`;
+}
 function matchup(g) {
-  const L = LABEL[g.sport], day = new Date(g.start).toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'});
-  const st = g.state === 'live' ? ` · <span class="live">${g.detail || 'Live'}</span>` : g.state === 'final' ? ' · Final' : '';
+  const st = g.state === 'live' ? `<span class="live lv">${g.detail || 'Live'}</span>` : g.state === 'final' ? '<span class="fin lv">Final</span>' : '';
   const pit = g.sport === 'mlb' && (g.away.sp || g.home.sp) ? `<div class="pit">${[g.away, g.home].map(t => t.sp ? `${ab(t)}: ${t.sp.name}${t.sp.era ? ` (${t.sp.era})` : ''}` : `${ab(t)}: TBD`).join(' · ')}</div>` : '';
-  return `<div class="mt">${g.away.logo ? img(g.away.logo) : ''}<span>${ab(g.away)}</span><span class="at">@</span>${g.home.logo ? img(g.home.logo) : ''}<span>${ab(g.home)}</span>${g.neutral ? '<span class="neu">Neutral</span>' : ''}</div>
-    <div class="sub">${L} · ${day} · ${tm(g.start)}${st}</div>${pit}`;
+  return `<div class="mt">${teamBlock(g, g.away)}<span class="at">@</span>${teamBlock(g, g.home)}${g.neutral ? '<span class="neu">Neutral</span>' : ''}${st}</div>${pit}`;
 }
 function select(g) {
   const cur = PRED[g.id], opts = g.market === 'spread' ? SPREADS : MLS, h = g.home.abbr || nm(g.home);
@@ -181,7 +195,8 @@ function menus(filter, cell, countTxt) {
 function eloMenus() {   // Elo tab: every team (or player) in each sport, best first. 1500 = average.
   const E = D.elo || {};
   return sportsOrdered().map(sp => {
-    const t = E[sp] || [], tennis = sp === 'atp' || sp === 'wta';
+    const tennis = sp === 'atp' || sp === 'wta', floor = tennis ? 10 : sp === 'ncaab' ? 14 : sp === 'ncaaf' ? 8 : 0;   // ~D1 / FBS
+    const t = (E[sp] || []).filter(r => r[4] >= floor);   // low-sample teams/players stay off the list
     const body = t.length ? `<table class="elo"><colgroup><col style="width:38px"><col><col style="width:56px"><col style="width:44px"></colgroup>
       <tr><th>#</th><th>${tennis ? 'Player' : 'Team'}</th><th>Elo</th><th>GP</th></tr>` +
       t.map((r, i) => `<tr><td class="rk">${i + 1}</td><td class="tn">${r[2] ? img(r[2]) : ''}<span>${tennis ? r[1] : r[0]}</span>${tennis ? '' : `<small>${r[1]}</small>`}</td>
@@ -189,7 +204,7 @@ function eloMenus() {   // Elo tab: every team (or player) in each sport, best f
       : `<div class="emptymsg">${sp === 'mlb' ? "MLB isn't tracked yet. Ratings start once Cukey records MLB games." : 'No ratings yet.'}</div>`;
     return `<details class="sp${t.length ? '' : ' empty'}" data-sp="${sp}" ${OPEN[TAB + sp] ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
       <span class="n">${t.length} ${tennis ? 'players' : 'teams'}</span><span class="chev">›</span></summary>${body}</details>`;
-  }).join('') + `<div class="legend">Elo from Cukey's ratings: win/loss Elo with a margin-of-victory bump, carried across seasons with regression to the mean. 1500 is average; green above, red below. GP = games in Cukey's history. Updates every 15 minutes.</div>`;
+  }).join('');
 }
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
@@ -198,12 +213,9 @@ function render() {
   if (TAB === 'elo') {
     m.innerHTML = eloMenus();
   } else if (TAB === 'val') {
-    const picked = Object.values(D.sports || {}).flat().filter(g => PRED[g.id] != null), hid = picked.filter(g => !isPlay(g));
-    m.innerHTML = menus(isPlay, playCell, gs => `${gs.length} ${gs.length === 1 ? 'play' : 'plays'}`) +
-      `<div class="legend">Plays are games where the book's current line (DraftKings via ESPN; tennis from Kalshi) is at least +3% EV against your line, but not so far off that it's likely news you don't have: spreads within 4 pts NFL, 5 NBA, 6 NCAAB, 7 NCAAF; moneylines within 10 win-%. Lines refresh every 15 minutes.${hid.length ? `<br>${hid.length} picked ${hid.length === 1 ? 'game' : 'games'} hidden: ${hid.map(g => `${ab(g.away)} @ ${ab(g.home)} (${value(g).none.toLowerCase()})`).join(', ')}.` : ''}</div>`;
+    m.innerHTML = menus(isPlay, playCell, gs => `${gs.length} ${gs.length === 1 ? 'play' : 'plays'}`);
   } else {
-    m.innerHTML = menus(() => true, select, gs => `${gs.filter(g => PRED[g.id] != null).length}/${gs.length}`) +
-      `<div class="legend">NFL and NCAAF list the whole week; other sports list today and tomorrow. Pick the line you expect. Spreads are always for the home team (+4.5 = home team +4.5). NHL, MLB and tennis use the home side's moneyline. Picks save on this device.</div>`;
+    m.innerHTML = menus(() => true, select, gs => `${gs.filter(g => PRED[g.id] != null).length}/${gs.length}`);
     m.querySelectorAll('select').forEach(s => s.onchange = () => {
       if (s.value === '') delete PRED[s.dataset.id]; else PRED[s.dataset.id] = Number(s.value);
       keep('sm_pred', PRED); s.classList.toggle('set', s.value !== '');
@@ -221,7 +233,7 @@ function render() {
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; keep('sm_tab', TAB); render(); window.scrollTo(0, 0); });
 
 async function load() {
-  try { const x = await fetch('games.json?t=' + Math.floor(Date.now() / 6e4)).then(r => r.ok ? r.json() : null); if (x) D = x; } catch (e) {}
+  try { const x = await fetch('games.json?t=' + Math.floor(Date.now() / 6e4)).then(r => r.ok ? r.json() : null); if (x) { D = x; ELOMAP = null; } } catch (e) {}
   if (!D) { document.getElementById('meta').textContent = 'No games yet'; D = {sports: {}}; }
   else document.getElementById('meta').innerHTML = `Lines updated <b>${tm(D.updated)}</b>`;
   const keepIds = new Set(Object.values(D.sports || {}).flat().map(g => g.id));   // forget picks for games no longer listed
