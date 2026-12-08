@@ -196,6 +196,30 @@ def tennis_games(sp, now):
     return out
 
 
+CUKEY_DATA = "https://raw.githubusercontent.com/michaelmoshier1-rgb/cukey/main/docs/data.json"
+
+
+def elo_tables():
+    """Each sport's Elo table, straight from Cukey's ratings (win/loss Elo with a margin-of-victory multiplier, 1500 =
+    average). Drops all-star / exhibition sides and defunct teams (too few games). MLB isn't tracked by Cukey."""
+    try:
+        teams = get(CUKEY_DATA).get("teams") or {}
+    except Exception as e:
+        print("elo fetch failed:", e)
+        return None
+    out = {}
+    for sp in list(ESPN) + list(TENNIS):
+        t = [x for x in teams.get(sp) or [] if x.get("elo") is not None]
+        if not t:
+            out[sp] = []
+            continue
+        top = max(x.get("games") or 0 for x in t)
+        floor = 5 if sp in ("ncaaf", "ncaab") else (10 if sp in TENNIS else 0.4 * top)
+        t = sorted([x for x in t if (x.get("games") or 0) >= floor], key=lambda x: -x["elo"])
+        out[sp] = [[x.get("abbr") or "", x.get("name") or "", x.get("logo") or "", int(x["elo"]), x.get("games") or 0] for x in t]
+    return out
+
+
 def main():
     now = datetime.now(ET)
     d0, d1 = now.date(), now.date() + timedelta(days=1)
@@ -209,8 +233,14 @@ def main():
     labels = {**{k: v[0] for k, v in ESPN.items()}, **TENNIS}
     for sp in sports:
         sports[sp].sort(key=lambda g: g["start"])
+    elo = elo_tables()
+    if elo is None and os.path.exists(OUT):          # keep the last good table if Cukey couldn't be read this run
+        try:
+            elo = json.load(open(OUT)).get("elo")
+        except Exception:
+            elo = None
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    json.dump(dict(updated=now.isoformat(timespec="minutes"), labels=labels, sports=sports), open(OUT, "w"), separators=(",", ":"))
+    json.dump(dict(updated=now.isoformat(timespec="minutes"), labels=labels, sports=sports, elo=elo or {}), open(OUT, "w"), separators=(",", ":"))
     print({sp: len(v) for sp, v in sports.items()})
 
 
