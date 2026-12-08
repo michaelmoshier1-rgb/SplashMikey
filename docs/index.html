@@ -54,12 +54,21 @@ select:disabled{opacity:.45}
 .play{text-align:right;white-space:nowrap;flex:0 0 auto}.play .b{color:var(--gold);font-weight:800;font-size:14px}.play .s{color:var(--muted);font-size:10.5px;margin-top:3px}
 .play .no{color:var(--muted);font-size:12.5px;font-weight:600}
 .emptymsg{color:var(--muted);font-size:13px;padding:12px 14px;border-top:1px solid var(--line)}
+.elo{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12.5px}
+.elo th{color:var(--muted);font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;text-align:left;padding:7px 6px;border-top:1px solid var(--line)}
+.elo th:nth-child(3),.elo th:nth-child(4){text-align:right}
+.elo td{padding:5px 6px;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.elo .rk{color:var(--muted);text-align:center}.elo th:first-child{text-align:center}
+.elo .tn{font-weight:700}.elo .tn img{width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:6px}
+.elo .tn small{color:var(--muted);font-weight:500;font-size:11px;margin-left:6px}
+.elo .ev{text-align:right;font-weight:800}.elo .ev.up{color:var(--green)}.elo .ev.dn{color:var(--red)}
+.elo .gp{text-align:right;color:var(--muted)}
 .legend{color:var(--muted);font-size:12px;line-height:1.5;margin:10px 4px 0}
 </style>
 </head>
 <body>
 <header><div class="logo"><span class="a">Splash</span>Mikey</div><div class="meta" id="meta">Loading…</div></header>
-<nav id="tabs"><button data-t="pred">Predictions</button><button data-t="val">Value</button></nav>
+<nav id="tabs"><button data-t="pred">Predictions</button><button data-t="val">Value</button><button data-t="elo">Elo</button></nav>
 <main id="main"></main>
 <script>
 /* SplashMikey. Games and sportsbook lines come from docs/games.json (a GitHub workflow refreshes it every 15 minutes).
@@ -169,11 +178,26 @@ function menus(filter, cell, countTxt) {
       <span class="nx">${nextTxt(sp)}</span><span class="n">${countTxt(gs)}</span><span class="chev">›</span></summary>${body}</details>`;
   }).join('');
 }
+function eloMenus() {   // Elo tab: every team (or player) in each sport, best first. 1500 = average.
+  const E = D.elo || {};
+  return sportsOrdered().map(sp => {
+    const t = E[sp] || [], tennis = sp === 'atp' || sp === 'wta';
+    const body = t.length ? `<table class="elo"><colgroup><col style="width:38px"><col><col style="width:56px"><col style="width:44px"></colgroup>
+      <tr><th>#</th><th>${tennis ? 'Player' : 'Team'}</th><th>Elo</th><th>GP</th></tr>` +
+      t.map((r, i) => `<tr><td class="rk">${i + 1}</td><td class="tn">${r[2] ? img(r[2]) : ''}<span>${tennis ? r[1] : r[0]}</span>${tennis ? '' : `<small>${r[1]}</small>`}</td>
+        <td class="ev ${r[3] >= 1500 ? 'up' : 'dn'}">${r[3]}</td><td class="gp">${r[4]}</td></tr>`).join('') + '</table>'
+      : `<div class="emptymsg">${sp === 'mlb' ? "MLB isn't tracked yet. Ratings start once Cukey records MLB games." : 'No ratings yet.'}</div>`;
+    return `<details class="sp${t.length ? '' : ' empty'}" data-sp="${sp}" ${OPEN[TAB + sp] ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
+      <span class="n">${t.length} ${tennis ? 'players' : 'teams'}</span><span class="chev">›</span></summary>${body}</details>`;
+  }).join('') + `<div class="legend">Elo from Cukey's ratings: win/loss Elo with a margin-of-victory bump, carried across seasons with regression to the mean. 1500 is average; green above, red below. GP = games in Cukey's history. Updates every 15 minutes.</div>`;
+}
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="emptymsg">Loading…</div>'; return; }
-  if (TAB === 'val') {
+  if (TAB === 'elo') {
+    m.innerHTML = eloMenus();
+  } else if (TAB === 'val') {
     const picked = Object.values(D.sports || {}).flat().filter(g => PRED[g.id] != null), hid = picked.filter(g => !isPlay(g));
     m.innerHTML = menus(isPlay, playCell, gs => `${gs.length} ${gs.length === 1 ? 'play' : 'plays'}`) +
       `<div class="legend">Plays are games where the book's current line (DraftKings via ESPN; tennis from Kalshi) is at least +3% EV against your line, but not so far off that it's likely news you don't have: spreads within 4 pts NFL, 5 NBA, 6 NCAAB, 7 NCAAF; moneylines within 10 win-%. Lines refresh every 15 minutes.${hid.length ? `<br>${hid.length} picked ${hid.length === 1 ? 'game' : 'games'} hidden: ${hid.map(g => `${ab(g.away)} @ ${ab(g.home)} (${value(g).none.toLowerCase()})`).join(', ')}.` : ''}</div>`;
