@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "games.json")
-SB = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={d0}-{d1}&limit=1000{q}"
+SB = "https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={d}&limit=500{q}"   # one day per call: ESPN rejects date ranges
 ESPN = {   # key: (label, path, extra query, market)
     "nfl":   ("NFL",   "football/nfl", "", "spread"),
     "nba":   ("NBA",   "basketball/nba", "", "spread"),
@@ -104,15 +104,25 @@ def odds(comp, home_ab):
     return out
 
 
-def espn_games(sp, d0, d1):
+def espn_events(sp, days):
     label, path, q, mk = ESPN[sp]
-    try:
-        data = get(SB.format(path=path, d0=d0.strftime("%Y%m%d"), d1=d1.strftime("%Y%m%d"), q=q))
-    except Exception as e:
-        print(sp, "fetch failed:", e)
-        return []
+    evs, seen = [], set()
+    for d in days:
+        try:
+            data = get(SB.format(path=path, d=d.strftime("%Y%m%d"), q=q))
+        except Exception as e:
+            print(sp, d, "fetch failed:", e)
+            continue
+        for ev in data.get("events") or []:
+            if ev.get("id") not in seen:
+                seen.add(ev.get("id")); evs.append(ev)
+    return evs
+
+
+def espn_games(sp, d0, d1):
+    mk = ESPN[sp][3]
     out = []
-    for ev in data.get("events") or []:
+    for ev in espn_events(sp, [d0, d1]):
         comp = (ev.get("competitions") or [{}])[0]
         cs = comp.get("competitors") or []
         H = next((c for c in cs if c.get("homeAway") == "home"), None)
