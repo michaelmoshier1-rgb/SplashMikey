@@ -56,8 +56,10 @@ def dget(d, *ks):
 
 def team(c):
     t = c.get("team") or {}
+    rec = next((r.get("summary") for r in c.get("records") or [] if r.get("type") == "total" or r.get("name") == "overall"), None)
     return dict(abbr=(t.get("abbreviation") or "").upper(), name=t.get("displayName") or "",
-                short=t.get("shortDisplayName") or t.get("location") or t.get("displayName") or "", logo=t.get("logo") or "")
+                short=t.get("shortDisplayName") or t.get("location") or t.get("displayName") or "", logo=t.get("logo") or "",
+                rec=rec)   # season record, e.g. "14-8" (NHL "W-L-OTL")
 
 
 def pitcher(c):
