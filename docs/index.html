@@ -96,7 +96,8 @@ function nextTxt(sp) {
   const n = (D.sports[sp] || []).filter(g => g.state === 'pre' && new Date(g.start) > new Date()).sort((a, b) => a.start.localeCompare(b.start))[0];
   if (!n) return (D.sports[sp] || []).some(g => g.state === 'live') ? '<span class="live">Live</span>' : '';
   const today = ymd(new Date()), d = n.start.slice(0, 10);
-  return `Next ${d === today ? '' : 'tmrw '}${tm(n.start)}`;
+  const tw = ymd(new Date(Date.now() + 864e5));
+  return `Next ${d === today ? '' : d === tw ? 'tmrw ' : new Date(n.start).toLocaleDateString([], {weekday: 'short'}) + ' '}${tm(n.start)}`;
 }
 const ab = t => t.abbr || nm(t);
 function matchup(g) {
@@ -159,10 +160,11 @@ function menus(filter, cell, countTxt) {
   return sportsOrdered().map((sp, i) => {
     const gs = (D.sports[sp] || []).filter(filter);
     const isOpen = !!OPEN[TAB + sp];   // closed until you tap it
-    const byDay = [today, tmrw].map(d => [d, gs.filter(g => g.start.slice(0, 10) === d)]).filter(([, v]) => v.length);
-    const body = byDay.length ? byDay.map(([d, v]) => `<div class="dayh">${d === today ? 'Today' : 'Tomorrow'} · ${new Date(d + 'T12:00').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'})}</div>` +
+    const days = [...new Set(gs.map(g => g.start.slice(0, 10)))].sort();
+    const byDay = days.map(d => [d, gs.filter(g => g.start.slice(0, 10) === d)]);
+    const body = byDay.length ? byDay.map(([d, v]) => `<div class="dayh">${d === today ? 'Today · ' : d === tmrw ? 'Tomorrow · ' : ''}${new Date(d + 'T12:00').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'})}</div>` +
       v.map(g => TAB === 'val' ? valRow(g) : `<div class="row"><div class="mu">${matchup(g)}</div>${cell(g)}</div>`).join('')).join('')
-      : `<div class="emptymsg">${TAB === 'val' ? 'No value plays right now.' : 'No games today or tomorrow.'}</div>`;
+      : `<div class="emptymsg">${TAB === 'val' ? 'No value plays right now.' : (sp === 'nfl' || sp === 'ncaaf' ? 'No games this week.' : 'No games today or tomorrow.')}</div>`;
     return `<details class="sp${gs.length ? '' : ' empty'}${TAB === 'val' && gs.length ? ' hasv' : ''}" data-sp="${sp}" ${isOpen ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
       <span class="nx">${nextTxt(sp)}</span><span class="n">${countTxt(gs)}</span><span class="chev">›</span></summary>${body}</details>`;
   }).join('');
@@ -177,7 +179,7 @@ function render() {
       `<div class="legend">Plays are games where the book's current line (DraftKings via ESPN; tennis from Kalshi) is at least +3% EV against your line, but not so far off that it's likely news you don't have: spreads within 4 pts NFL, 5 NBA, 6 NCAAB, 7 NCAAF; moneylines within 10 win-%. Lines refresh every 15 minutes.${hid.length ? `<br>${hid.length} picked ${hid.length === 1 ? 'game' : 'games'} hidden: ${hid.map(g => `${ab(g.away)} @ ${ab(g.home)} (${value(g).none.toLowerCase()})`).join(', ')}.` : ''}</div>`;
   } else {
     m.innerHTML = menus(() => true, select, gs => `${gs.filter(g => PRED[g.id] != null).length}/${gs.length}`) +
-      `<div class="legend">Pick the line you expect. Spreads are always for the home team (+4.5 = home team +4.5). NHL, MLB and tennis use the home side's moneyline. Picks save on this device.</div>`;
+      `<div class="legend">NFL and NCAAF list the whole week; other sports list today and tomorrow. Pick the line you expect. Spreads are always for the home team (+4.5 = home team +4.5). NHL, MLB and tennis use the home side's moneyline. Picks save on this device.</div>`;
     m.querySelectorAll('select').forEach(s => s.onchange = () => {
       if (s.value === '') delete PRED[s.dataset.id]; else PRED[s.dataset.id] = Number(s.value);
       keep('sm_pred', PRED); s.classList.toggle('set', s.value !== '');
