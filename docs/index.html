@@ -30,16 +30,25 @@ details.sp .chev{color:var(--muted);font-size:18px;transition:transform .15s}det
 details.sp.empty{opacity:.55}
 .dayh{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:10px 14px 7px}
 details.sp>summary+.dayh{border-top:1px solid var(--line)}
-.row{display:flex;align-items:center;gap:10px;margin:0 10px 8px;padding:11px 12px;background:#1c1c1f;border-radius:12px}
+.row{display:flex;align-items:center;gap:10px;margin:0 10px 6px;padding:7px 11px;background:#1c1c1f;border-radius:12px}
+.vrow{display:flex;align-items:center;gap:10px;padding:6px 12px;background:rgba(255,214,10,.10);border-top:2px solid var(--card)}
+.vrow .vt{width:70px;flex:0 0 70px;font-size:12.5px;font-weight:500;line-height:1.25}.vrow .vt span{display:block;color:var(--muted);font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vrow .vb{flex:1;min-width:0;color:var(--gold);font-size:13.5px;font-weight:700;line-height:1.25;white-space:nowrap}.vrow .vb span{display:block;color:var(--muted);font-size:10.5px;font-weight:500;overflow:hidden;text-overflow:ellipsis}
+.vrow .vp{font-size:13.5px;font-weight:500;flex:0 0 auto}
+.vrow.tk{background:rgba(0,200,5,.16)}
+.ck{flex:0 0 24px;width:24px;height:24px;border-radius:50%;border:2px solid #6a6a6e;background:transparent;color:#000;font:900 13px/1 inherit;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.ck.on{background:var(--green);border-color:var(--green)}
+details.sp.hasv{border-color:var(--gold);box-shadow:0 0 0 1px rgba(255,214,10,.35)}
+details.sp .dayh+.vrow{border-top:0}
 .row .mu{flex:1 1 auto;min-width:118px}
-.mt{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden}
-.mt img{width:20px;height:20px;object-fit:contain;flex:0 0 20px}
-.mt .at{color:var(--muted);font-weight:600;font-size:14px}
-.sub{color:var(--muted);font-size:12px;font-weight:500;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pit{color:var(--muted);font-size:11px;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mt{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden}
+.mt img{width:16px;height:16px;object-fit:contain;flex:0 0 16px}
+.mt .at{color:var(--muted);font-weight:600;font-size:12px}
+.sub{color:var(--muted);font-size:10.5px;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pit{color:var(--muted);font-size:10px;font-weight:500;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .neu{display:inline-block;background:var(--orange);color:#000;font-size:9.5px;font-weight:800;border-radius:999px;padding:1px 7px;margin-left:2px;letter-spacing:.2px}
 .live{color:var(--red);font-weight:700}.fin{color:var(--muted)}
-select{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 6px;font:700 13px inherit;font-family:inherit;max-width:118px;min-width:104px}
+select{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:4px 5px;font:700 12px inherit;font-family:inherit;font-size:11.5px;font-weight:700;max-width:100px;min-width:88px}
 select.set{border-color:var(--aqua);color:var(--aqua)}
 select:disabled{opacity:.45}
 .play{text-align:right;white-space:nowrap;flex:0 0 auto}.play .b{color:var(--gold);font-weight:800;font-size:14px}.play .s{color:var(--muted);font-size:10.5px;margin-top:3px}
@@ -61,7 +70,7 @@ const ORDER = ['nfl', 'nba', 'nhl', 'mlb', 'ncaaf', 'ncaab', 'atp', 'wta'];
 const LABEL = {nfl: 'NFL', nba: 'NBA', nhl: 'NHL', mlb: 'MLB', ncaaf: 'NCAAF', ncaab: 'NCAAB', atp: 'ATP', wta: 'WTA'};
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-let TAB = kept('sm_tab', 'pred'), PRED = kept('sm_pred', {}), OPEN = kept('sm_open', {}), D = null;
+let TAB = kept('sm_tab', 'pred'), PRED = kept('sm_pred', {}), OPEN = {}, D = null, TAKEN = kept('sm_taken', {});
 
 const SPREADS = []; for (let v = 20.5; v >= -20.5001; v -= 0.5) SPREADS.push(Math.round(v * 10) / 10);
 const MLS = []; for (let v = 500; v >= 100; v -= 10) MLS.push(v); for (let v = -110; v >= -500; v -= 10) MLS.push(v);
@@ -103,37 +112,58 @@ function select(g) {
   return `<select data-id="${g.id}" class="${cur != null ? 'set' : ''}" ${g.state !== 'pre' ? 'disabled' : ''}>
     <option value="">${g.market === 'spread' ? 'Your line' : 'Your ML'}</option>${opts.map(v => `<option value="${v}" ${cur === v ? 'selected' : ''}>${lab(v)}</option>`).join('')}</select>`;
 }
+/* Value rules. A play shows only when your line beats the book's by enough to be +EV, but not by so much that the book
+   probably knows something you don't (injury, lineup news).
+   Spreads: cover chance = normal curve on (your edge in points / the sport's game-to-game spread of margins), priced at the
+   book's actual juice. Moneylines: your line's win chance vs the book's no-vig chance. */
+const MIN_EV = 0.03;                                            // at least +3% expected value at the book's price
+const SD = {nfl: 13.5, ncaaf: 16, nba: 12, ncaab: 10.5};       // how much final margins swing around the line
+const MAX_PTS = {nfl: 4, ncaaf: 7, nba: 5, ncaab: 6};          // more than this off the book = likely news you don't have
+const MAX_PROB = 0.10;                                          // moneylines: more than 10 win-% off the book = likely news
+const Phi = x => { const t = 1 / (1 + 0.2316419 * Math.abs(x)), d = 0.3989423 * Math.exp(-x * x / 2);
+  const q = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - q : q; };
 function value(g) {   // the side the current line gives value on, against your line
   const p = PRED[g.id], L = g.lines || {};
   if (p == null) return null;
   if (g.market === 'spread') {
     const s = L.spread; if (!s || s[0] == null) return {none: 'No line yet'};
     const v = s[0] - p;                                     // + = the book gives the home team more than your line
-    if (Math.abs(v) < 0.01) return {none: 'Line matches yours'};
     const home = v > 0, t = home ? g.home : g.away, line = home ? s[0] : -s[0], price = (home ? s[1] : s[2]) ?? -110;
-    return {text: `${nm(t)} ${ln(line)} (${am(price)})`, sub: `${Math.abs(v).toFixed(1)} pts vs your ${g.home.abbr || nm(g.home)} ${ln(p)}`, size: Math.abs(v)};
+    const ev = Phi(Math.abs(v) / (SD[g.sport] || 12)) * dec(price) - 1;
+    if (Math.abs(v) > (MAX_PTS[g.sport] || 5)) return {none: `${Math.abs(v).toFixed(1)} pts off: too far, check news`, far: true};
+    if (Math.abs(v) < 0.01 || ev < MIN_EV) return {none: 'Not enough value'};
+    return {bet: `${ab(t)} ${ln(line)}`, price, text: `${nm(t)} ${ln(line)} (${am(price)})`, sub: `+${(ev * 100).toFixed(1)}% EV · ${Math.abs(v).toFixed(1)} pts`, mine: `Yours: ${g.home.abbr || nm(g.home)} ${ln(p)}`, ev};
   }
   const m = L.ml; if (!m || m[0] == null || m[1] == null) return {none: 'No line yet'};
-  const qh = imp(p), evh = qh * dec(m[0]) - 1, eva = (1 - qh) * dec(m[1]) - 1;
-  if (evh <= 0 && eva <= 0) return {none: 'No value at this price'};
+  const qh = imp(p), mh = imp(m[0]) / (imp(m[0]) + imp(m[1]));
+  const evh = qh * dec(m[0]) - 1, eva = (1 - qh) * dec(m[1]) - 1;
   const home = evh >= eva, t = home ? g.home : g.away, ev = home ? evh : eva;
-  return {text: `${nm(t)} (${am(home ? m[0] : m[1])})`, sub: `+${(ev * 100).toFixed(1)}% EV vs your ${g.home.abbr || nm(g.home)} ${am(p)}`, size: ev * 100};
+  if (Math.abs(qh - mh) > MAX_PROB) return {none: `${(Math.abs(qh - mh) * 100).toFixed(0)}% off: too far, check news`, far: true};
+  if (ev < MIN_EV) return {none: 'Not enough value'};
+  return {bet: `${ab(t)} ML`, price: home ? m[0] : m[1], text: `${nm(t)} (${am(home ? m[0] : m[1])})`, sub: `+${(ev * 100).toFixed(1)}% EV`, mine: `Yours: ${g.home.abbr || nm(g.home)} ${am(p)}`, ev};
 }
+const isPlay = g => { const v = value(g); return !!(v && !v.none); };
 function playCell(g) {
   const v = value(g);
   if (!v) return '';
-  return v.none ? `<div class="play"><div class="no">${v.none}</div></div>` : `<div class="play"><div class="b">${v.text}</div><div class="s">${v.sub}</div></div>`;
+  return v.none ? `<div class="play"><div class="no">${v.none}</div></div>` : `<div class="play"><div class="b">${v.text}</div><div class="s">${v.sub}</div><div class="s">${v.mine}</div></div>`;
+}
+function valRow(g) {   // Bet Log layout: time / TV · bet / sport · price
+  const v = value(g);
+  const tk = !!TAKEN[g.id];
+  return `<div class="vrow${tk ? ' tk' : ''}" data-id="${g.id}"><div class="vt">${tm(g.start)}<span>${g.state === 'live' ? `<b class="live">Live</b>` : (g.tv || '&nbsp;')}</span></div>
+    <div class="vb">${v.bet}<span>${LABEL[g.sport]} · ${ab(g.away)} @ ${ab(g.home)}</span></div><div class="vp">${am(v.price)}</div><button class="ck${tk ? ' on' : ''}" aria-label="Placed">${tk ? '✓' : ''}</button></div>`;
 }
 function menus(filter, cell, countTxt) {
   const today = ymd(new Date()), tmrw = ymd(new Date(Date.now() + 864e5));
   return sportsOrdered().map((sp, i) => {
     const gs = (D.sports[sp] || []).filter(filter);
-    const isOpen = OPEN[TAB + sp] ?? (i === 0 && gs.length > 0);   // the next sport up starts open
+    const isOpen = !!OPEN[TAB + sp];   // closed until you tap it
     const byDay = [today, tmrw].map(d => [d, gs.filter(g => g.start.slice(0, 10) === d)]).filter(([, v]) => v.length);
     const body = byDay.length ? byDay.map(([d, v]) => `<div class="dayh">${d === today ? 'Today' : 'Tomorrow'} · ${new Date(d + 'T12:00').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'})}</div>` +
-      v.map(g => `<div class="row"><div class="mu">${matchup(g)}</div>${cell(g)}</div>`).join('')).join('')
-      : `<div class="emptymsg">${TAB === 'val' ? 'No lines picked for this sport.' : 'No games today or tomorrow.'}</div>`;
-    return `<details class="sp${gs.length ? '' : ' empty'}" data-sp="${sp}" ${isOpen ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
+      v.map(g => TAB === 'val' ? valRow(g) : `<div class="row"><div class="mu">${matchup(g)}</div>${cell(g)}</div>`).join('')).join('')
+      : `<div class="emptymsg">${TAB === 'val' ? 'No value plays right now.' : 'No games today or tomorrow.'}</div>`;
+    return `<details class="sp${gs.length ? '' : ' empty'}${TAB === 'val' && gs.length ? ' hasv' : ''}" data-sp="${sp}" ${isOpen ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
       <span class="nx">${nextTxt(sp)}</span><span class="n">${countTxt(gs)}</span><span class="chev">›</span></summary>${body}</details>`;
   }).join('');
 }
@@ -142,8 +172,9 @@ function render() {
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="emptymsg">Loading…</div>'; return; }
   if (TAB === 'val') {
-    m.innerHTML = menus(g => PRED[g.id] != null, playCell, gs => `${gs.filter(g => { const v = value(g); return v && !v.none; }).length} value`) +
-      `<div class="legend">Each game you picked a line for. The play is the side the current sportsbook line gives value on against your line, at the book's price (DraftKings via ESPN; tennis from Kalshi). Lines refresh every 15 minutes.</div>`;
+    const picked = Object.values(D.sports || {}).flat().filter(g => PRED[g.id] != null), hid = picked.filter(g => !isPlay(g));
+    m.innerHTML = menus(isPlay, playCell, gs => `${gs.length} ${gs.length === 1 ? 'play' : 'plays'}`) +
+      `<div class="legend">Plays are games where the book's current line (DraftKings via ESPN; tennis from Kalshi) is at least +3% EV against your line, but not so far off that it's likely news you don't have: spreads within 4 pts NFL, 5 NBA, 6 NCAAB, 7 NCAAF; moneylines within 10 win-%. Lines refresh every 15 minutes.${hid.length ? `<br>${hid.length} picked ${hid.length === 1 ? 'game' : 'games'} hidden: ${hid.map(g => `${ab(g.away)} @ ${ab(g.home)} (${value(g).none.toLowerCase()})`).join(', ')}.` : ''}</div>`;
   } else {
     m.innerHTML = menus(() => true, select, gs => `${gs.filter(g => PRED[g.id] != null).length}/${gs.length}`) +
       `<div class="legend">Pick the line you expect. Spreads are always for the home team (+4.5 = home team +4.5). NHL, MLB and tennis use the home side's moneyline. Picks save on this device.</div>`;
@@ -154,7 +185,12 @@ function render() {
       s.closest('details').querySelector('.n').textContent = `${gs.filter(g => PRED[g.id] != null).length}/${gs.length}`;
     });
   }
-  m.querySelectorAll('details.sp').forEach(d => d.addEventListener('toggle', () => { OPEN[TAB + d.dataset.sp] = d.open; keep('sm_open', OPEN); }));
+  m.querySelectorAll('.vrow .ck').forEach(b => b.onclick = e => {
+    e.preventDefault(); const r = b.closest('.vrow'), id = r.dataset.id;
+    if (TAKEN[id]) delete TAKEN[id]; else TAKEN[id] = 1; keep('sm_taken', TAKEN);
+    r.classList.toggle('tk', !!TAKEN[id]); b.classList.toggle('on', !!TAKEN[id]); b.textContent = TAKEN[id] ? '✓' : '';
+  });
+  m.querySelectorAll('details.sp').forEach(d => d.addEventListener('toggle', () => { OPEN[TAB + d.dataset.sp] = d.open; }));
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; keep('sm_tab', TAB); render(); window.scrollTo(0, 0); });
 
@@ -164,7 +200,8 @@ async function load() {
   else document.getElementById('meta').innerHTML = `Lines updated <b>${tm(D.updated)}</b>`;
   const keepIds = new Set(Object.values(D.sports || {}).flat().map(g => g.id));   // forget picks for games no longer listed
   let changed = false; for (const k of Object.keys(PRED)) if (!keepIds.has(k) && Object.keys(D.sports || {}).length) { delete PRED[k]; changed = true; }
-  if (changed) keep('sm_pred', PRED);
+  for (const k of Object.keys(TAKEN)) if (!keepIds.has(k) && Object.keys(D.sports || {}).length) { delete TAKEN[k]; changed = true; }
+  if (changed) { keep('sm_pred', PRED); keep('sm_taken', TAKEN); }
   if (!document.querySelector('select:focus')) render();
 }
 render(); load(); setInterval(load, 5 * 60 * 1000);
