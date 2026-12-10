@@ -39,6 +39,7 @@ details.sp>summary+.dayh{border-top:1px solid var(--line)}
 .ck{flex:0 0 24px;width:24px;height:24px;border-radius:50%;border:2px solid #6a6a6e;background:transparent;color:#000;font:900 13px/1 inherit;font-family:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .ck.on{background:var(--green);border-color:var(--green)}
 details.sp.hasv{border-color:var(--gold);box-shadow:0 0 0 1px rgba(255,214,10,.35)}
+details.sp.hasv.allv{border-color:var(--green);box-shadow:0 0 0 1px rgba(0,200,5,.35)}
 details.sp .dayh+.vrow{border-top:0}
 .row .mu{flex:1 1 auto;min-width:118px}
 .mt{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden}
@@ -192,7 +193,7 @@ function menus(filter, cell, countTxt) {
     const body = byDay.length ? byDay.map(([d, v]) => `<div class="dayh">${d === today ? 'Today · ' : d === tmrw ? 'Tomorrow · ' : ''}${new Date(d + 'T12:00').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'})}</div>` +
       v.map(g => TAB === 'val' ? valRow(g) : `<div class="row"><div class="mu">${matchup(g)}</div>${cell(g)}</div>`).join('')).join('')
       : `<div class="emptymsg">${TAB === 'val' ? 'No value plays right now.' : (sp === 'nfl' || sp === 'ncaaf' ? 'No games this week.' : 'No games today or tomorrow.')}</div>`;
-    return `<details class="sp${gs.length ? '' : ' empty'}${TAB === 'val' && gs.length ? ' hasv' : ''}" data-sp="${sp}" ${isOpen ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
+    return `<details class="sp${gs.length ? '' : ' empty'}${TAB === 'val' && gs.length ? ' hasv' + (gs.every(g => TAKEN[g.id]) ? ' allv' : '') : ''}" data-sp="${sp}" ${isOpen ? 'open' : ''}><summary><span class="t">${LABEL[sp]}</span>
       <span class="nx">${nextTxt(sp)}</span><span class="n">${countTxt(gs)}</span><span class="chev">›</span></summary>${body}</details>`;
   }).join('');
 }
@@ -231,6 +232,8 @@ function render() {
     e.preventDefault(); const r = b.closest('.vrow'), id = r.dataset.id;
     if (TAKEN[id]) delete TAKEN[id]; else TAKEN[id] = 1; keep('sm_taken', TAKEN);
     r.classList.toggle('tk', !!TAKEN[id]); b.classList.toggle('on', !!TAKEN[id]); b.textContent = TAKEN[id] ? '✓' : '';
+    const dd = r.closest('details.sp');   // green outline once every play in this sport is checked off
+    if (dd) dd.classList.toggle('allv', [...dd.querySelectorAll('.vrow')].every(x => TAKEN[x.dataset.id]));
   });
   m.querySelectorAll('details.sp').forEach(d => d.addEventListener('toggle', () => { OPEN[TAB + d.dataset.sp] = d.open; }));
 }
