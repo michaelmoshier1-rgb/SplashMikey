@@ -304,7 +304,8 @@ def fb_valid_from(g, games, R):
         if p["state"] != "final":
             return None
         fin = (R.get(p["id"]) or {}).get("fin")
-        t = max(t, datetime.fromisoformat(fin) if fin else datetime.fromisoformat(p["start"]) + timedelta(hours=3, minutes=30))
+        est = datetime.fromisoformat(p["start"]) + timedelta(hours=3, minutes=30)
+        t = max(t, min(datetime.fromisoformat(fin), est + timedelta(hours=1, minutes=30)) if fin else est)
     return t
 
 
