@@ -174,8 +174,9 @@ def week_events(sp, now):
         return []
     weeks = [(st.get("value"), en.get("value"), iso(en["startDate"]), iso(en["endDate"]))
              for st in cal if isinstance(st, dict) for en in st.get("entries") or [] if en.get("startDate") and en.get("endDate")]
-    weeks = sorted([w for w in weeks if w[3] > now and str(w[1]) != "999"], key=lambda w: w[2])
-    for stype, wk, ws, we in weeks[:2]:
+    weeks = sorted([w for w in weeks if w[3] > now - timedelta(days=3) and str(w[1]) != "999"], key=lambda w: w[2])
+    out, first = [], None                              # last week (for finals), this week and next week
+    for stype, wk, ws, we in weeks[:4]:
         try:
             evs = get(SB_WEEK.format(path=path, q=q, w=f"&seasontype={stype}&week={wk}")).get("events") or []
         except Exception as e:
@@ -184,9 +185,17 @@ def week_events(sp, now):
         cut = max(ws, now) + timedelta(days=7)
         evs = [ev for ev in evs if iso(ev["date"]) <= cut]
         live = [ev for ev in evs if not dget(ev, "status", "type", "completed")]
-        if live:
-            return evs
-    return []
+        if first is None and live:
+            first = len(out)
+        for ev in evs:
+            ev["_st"] = int(stype or 0)
+        out.append(evs)
+    if first is None:
+        return []
+    for i, evs in enumerate(out):
+        for ev in evs:
+            ev["_show"] = i in (first, first + 1)        # this week and next week on the Openers page
+    return [ev for evs in out for ev in evs]
 
 
 def espn_games(sp, days):
@@ -212,6 +221,8 @@ def espn_games(sp, days):
         g = dict(id=f"{sp}-{ev['id']}", sport=sp, market=mk, start=start.isoformat(timespec="minutes"), state=state,
                  detail=st.get("shortDetail") or "", neutral=bool(comp.get("neutralSite")), tv=tv, home=h, away=a,
                  open=op, cur=cu, score=sc)
+        if sp in WEEKLY:
+            g["stype"], g["show"] = ev.get("_st", 0), ev.get("_show", True)
         if sp == "mlb":
             g["home"]["sp"], g["away"]["sp"] = pitcher(H), pitcher(A)
         out.append(g)
@@ -273,6 +284,30 @@ KEEP_DAYS = 10          # games stay in recent.json this long after they start (
 SNAP_DAYS = 1           # every line move is kept until a day after the game starts (today's CLV chart)
 
 
+FB_FLOOR = {"nfl": 19, "ncaaf": 11}   # football lines reopen Sunday evening (NFL) / Sunday late morning (CFB), ET
+
+
+def fb_valid_from(g, games, R):
+    """Regular-season football: when the real opener can first appear. Lines posted earlier are look-ahead lines.
+    It is the later of (a) the Sunday before the game at the reopen hour and (b) both teams' previous game going final.
+    Returns None while either team's previous game hasn't finished."""
+    st = datetime.fromisoformat(g["start"])
+    back = (st.weekday() + 1) % 7 or 7
+    t = (st - timedelta(days=back)).replace(hour=FB_FLOOR[g["sport"]], minute=0, second=0, microsecond=0)
+    for side in ("home", "away"):
+        ab = g[side]["abbr"]
+        prev = [x for x in games if x["sport"] == g["sport"] and x["start"] < g["start"] and x["id"] != g["id"]
+                and ab in (x["home"]["abbr"], x["away"]["abbr"])]
+        if not prev:
+            continue                                     # bye week / first game: only the Sunday floor applies
+        p = max(prev, key=lambda x: x["start"])
+        if p["state"] != "final":
+            return None
+        fin = (R.get(p["id"]) or {}).get("fin")
+        t = max(t, datetime.fromisoformat(fin) if fin else datetime.fromisoformat(p["start"]) + timedelta(hours=3, minutes=30))
+    return t
+
+
 def update_recent(all_games, now):
     """open / cur / close lines, every move, scores and finals for each game we've seen recently."""
     try:
@@ -280,12 +315,27 @@ def update_recent(all_games, now):
     except Exception:
         R = {}
     stamp = now.isoformat(timespec="minutes")
-    for g in all_games:
+    for g in sorted(all_games, key=lambda x: x["start"]):
         r = R.get(g["id"]) or dict(sport=g["sport"], start=g["start"],
                                    away=dict(abbr=g["away"]["abbr"], logo=g["away"].get("logo") or ""),
                                    home=dict(abbr=g["home"]["abbr"], logo=g["home"].get("logo") or ""), snaps=[])
         r["start"], r["state"], r["detail"] = g["start"], g["state"], g.get("detail") or ""
-        if g.get("open"):
+        if g["state"] == "final" and "fin" not in r:
+            r["fin"] = stamp
+        if g["sport"] in WEEKLY and g.get("stype") == 2:
+            # regular-season football: ESPN's "open" can be a look-ahead line, so the opener is the first line we
+            # see once the market has reopened for that game (after both teams' previous game and the Sunday reopen)
+            if r.get("open") and "open_at" not in r:
+                r.pop("open")                            # drop a look-ahead "open" stored before this rule existed
+            vf = fb_valid_from(g, all_games, R)
+            if g["state"] == "pre" and g.get("cur") and vf is not None and now >= vf:
+                for k, v in g["cur"].items():
+                    if k not in r.get("open", {}):
+                        r.setdefault("open", {})[k] = v
+                        r.setdefault("open_at", stamp)
+                        if now - vf > timedelta(hours=12):
+                            r["late"] = True             # we started tracking after the reopen: not the true opener
+        elif g.get("open"):
             for k, v in g["open"].items():
                 r.setdefault("open", {}).setdefault(k, v)             # the first opener we see is kept
         if g["state"] == "pre" and g.get("cur"):
@@ -306,7 +356,7 @@ def update_recent(all_games, now):
         elif R[k]["start"] < scut:
             R[k]["snaps"] = []
     json.dump(dict(updated=stamp, games=R), open(RECENT, "w"), separators=(",", ":"))
-    return len(R)
+    return R
 
 
 def main():
@@ -323,10 +373,21 @@ def main():
         tg = tennis_games(sp, now)
         seen += [g for g in tg if g["start"][:10] in wide]
         sports[sp] = [g for g in tg if g["start"][:10] in keep]
-    n_recent = update_recent(seen, now)
-    for sp in sports:                                    # the Openers page shows opening lines only
+    R = update_recent(seen, now)
+    n_recent = len(R)
+    for sp in sports:                                    # the Openers page shows opening lines only: the stored opener
+        keep_g = []
         for g in sports[sp]:
+            g["open"] = (R.get(g["id"]) or {}).get("open") or ({} if sp in WEEKLY else g.get("open") or {})
+            if (R.get(g["id"]) or {}).get("late"):
+                g["late"] = True
             g.pop("cur", None); g.pop("score", None)
+            if sp in WEEKLY:
+                show = g.pop("show", True); g.pop("stype", None)
+                if not show or (not g["open"] and g["state"] == "pre" and g["start"][:10] > d1.isoformat()):
+                    continue                             # next week's games appear once their real opener is out
+            keep_g.append(g)
+        sports[sp] = keep_g
     labels = {**{k: v[0] for k, v in ESPN.items()}, **TENNIS}
     for sp in sports:
         sports[sp].sort(key=lambda g: g["start"])

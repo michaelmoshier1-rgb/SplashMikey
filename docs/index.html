@@ -233,7 +233,7 @@ function teamBlock(g, t) {
 function matchup(g) {
   const st = g.state === 'live' ? `<span class="live lv">Live</span>` : g.state === 'final' ? '<span class="fin lv">Final</span>' : `<span class="at" style="margin-left:4px">${tm(g.start)}</span>`;
   const pit = g.sport === 'mlb' && (g.away.sp || g.home.sp) ? `<div class="pit">${[g.away, g.home].map(t => t.sp ? `${ab(t)}: ${t.sp.name}${t.sp.era ? ` (${t.sp.era})` : ''}` : `${ab(t)}: TBD`).join(' · ')}</div>` : '';
-  return `<div class="mt">${teamBlock(g, g.away)}<span class="at">@</span>${teamBlock(g, g.home)}${g.neutral ? '<span class="neu">N</span>' : ''}</div><div class="sub">${st}${g.tv ? ' · ' + g.tv : ''}</div>${pit}`;
+  return `<div class="mt">${teamBlock(g, g.away)}<span class="at">@</span>${teamBlock(g, g.home)}${g.neutral ? '<span class="neu">N</span>' : ''}</div><div class="sub">${st}${g.tv ? ' · ' + g.tv : ''}${g.late ? ' · <span style="color:var(--muted)">first line tracked, not the opener</span>' : ''}</div>${pit}`;
 }
 function btn(g, mk, side, top, price) {
   const k = pkey(g.id, mk, side), on = !!PICKS[k], dis = g.state !== 'pre' || new Date(g.start) <= new Date();
