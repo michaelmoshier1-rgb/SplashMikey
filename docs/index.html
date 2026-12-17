@@ -317,10 +317,10 @@ function todayChart(ps) {
   const pts = [], ev = [];
   for (const t of T) {
     const act = ps.filter(p => new Date(p.at).getTime() <= t); if (!act.length) continue;
-    const cs = act.map(p => { const r = (R.games || {})[p.gid] || {}; return p.done && t >= new Date(p.start).getTime() ? p.done.clv : clvOf(p, lineAt(r, p.mkt, t)); }).filter(c => c != null);
+    const cs = act.map(p => { const r = (R.games || {})[p.gid] || {}; return t === now ? live(p).clv : p.done && t >= new Date(p.start).getTime() ? p.done.clv : clvOf(p, lineAt(r, p.mkt, t)); }).filter(c => c != null);
     if (!cs.length) continue;
     pts.push([t, cs.reduce((a, c) => a + c, 0) / cs.length * 100]);
-    ev.push([t, act.reduce((a, p, i) => { const r = (R.games || {})[p.gid] || {}; const c = clvOf(p, lineAt(r, p.mkt, t)); return a + (evOf(c, p.price) || 0); }, 0)]);
+    ev.push([t, act.reduce((a, p, i) => { const r = (R.games || {})[p.gid] || {}; const c = t === now ? live(p).clv : clvOf(p, lineAt(r, p.mkt, t)); return a + (evOf(c, p.price) || 0); }, 0)]);
   }
   if (!pts.length) return '';
   const last = pts[pts.length - 1][1], lev = ev[ev.length - 1][1], col = last >= 0 ? 'var(--green)' : 'var(--red)';
