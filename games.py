@@ -1,8 +1,12 @@
-"""SplashMikey: today's and tomorrow's games with the current sportsbook lines, every 15 minutes (GitHub Actions).
+"""SplashMikey: every game's OPENING line (spread, total, moneyline), refreshed every 15 minutes (GitHub Actions).
 
-NFL, NBA, NHL, MLB, NCAAF, NCAAB: ESPN's free scoreboard (DraftKings lines, team logos, neutral sites, MLB probable
-pitchers with ERA). ATP and WTA: Cukey's recorded Kalshi match prices (read from the cukey repo, never written to).
-Writes docs/games.json. Your predictions live in your browser; this file only carries games and lines."""
+NFL, NBA, NHL, MLB, NCAAF, NCAAB: ESPN's free scoreboard (DraftKings open and current lines, team logos, neutral sites,
+MLB probable pitchers with ERA). ATP and WTA: Cukey's recorded Kalshi match prices (first reading = the opener).
+Writes
+  docs/games.json   today's and tomorrow's games (football: this week) with their opening lines only (the Openers tab)
+  docs/recent.json  the last 10 days and the next few: open, current and closing lines, every line move today (for the
+                    live CLV chart), scores and finals. The page grades your picks from it.
+Your picks live in your browser; these files only carry games and lines."""
 import json
 import os
 import urllib.request
@@ -75,35 +79,65 @@ def pitcher(c):
     return None
 
 
-def odds(comp, home_ab):
-    """DraftKings (else the first book): home spread [line, home price, away price] and moneyline [home, away]."""
+def _ln(x):
+    s = str(x if x is not None else "").strip().lower().lstrip("ou")
+    if s in ("pk", "pick", "even", "ev"):
+        return 0.0
+    try:
+        return float(s.replace("+", ""))
+    except ValueError:
+        return None
+
+
+def fix_sign(sp, ml):
+    """ESPN sometimes flips a spread's sign: trust the moneyline's favorite when it clearly disagrees."""
+    if not sp or not ml or sp[0] is None or ml[0] is None or ml[1] is None:
+        return sp
+    p = lambda x: -x / (-x + 100) if x < 0 else 100 / (x + 100)
+    ph = p(ml[0]) / (p(ml[0]) + p(ml[1]))
+    if abs(ph - 0.5) >= 0.12 and abs(sp[0]) >= 2.5 and ((sp[0] < 0) != (ph > 0.5)):
+        return [-sp[0]] + list(sp[1:])
+    return sp
+
+
+def odds_oc(comp):
+    """DraftKings (else the first book) opening and current lines:
+    {"open": {"spread": [home line, home price, away price], "total": [line, over, under], "ml": [home, away]}, "cur": {...}}"""
     lst = comp.get("odds") or []
     if not lst:
-        return {}
+        return {}, {}
     o = next((x for x in lst if "draft" in str(dget(x, "provider", "name") or "").lower()), lst[0])
-    out = {}
-    hl = num(dget(o, "pointSpread", "home", "close", "line"))
-    if hl is None:
-        al = num(dget(o, "pointSpread", "away", "close", "line"))
-        hl = -al if al is not None else None
-    if hl is None and o.get("details") and o.get("spread") is not None:
+    out = {"open": {}, "cur": {}}
+    for which, key in (("open", "open"), ("close", "cur")):
+        l = _ln(dget(o, "pointSpread", "home", which, "line"))
+        if l is None:
+            al = _ln(dget(o, "pointSpread", "away", which, "line"))
+            l = -al if al is not None else None
+        if l is not None:
+            out[key]["spread"] = [l, num(dget(o, "pointSpread", "home", which, "odds")) or -110, num(dget(o, "pointSpread", "away", which, "odds")) or -110]
+        t = _ln(dget(o, "total", "over", which, "line"))
+        if t is not None:
+            out[key]["total"] = [t, num(dget(o, "total", "over", which, "odds")) or -110, num(dget(o, "total", "under", which, "odds")) or -110]
+        h, a = num(dget(o, "moneyline", "home", which, "odds")), num(dget(o, "moneyline", "away", which, "odds"))
+        if h and a:
+            out[key]["ml"] = [h, a]
+    c = out["cur"]                                   # older ESPN layouts: current lines only
+    if "spread" not in c and o.get("details") and o.get("spread") is not None:
         det = str(o["details"]).split()
         v = num(det[-1]) if det else None
+        hab = str(dget(o, "homeTeamOdds", "team", "abbreviation") or "").upper()
         if v is not None:
-            hl = v if det[0].upper() == home_ab else -v
-    if hl is not None:
-        out["spread"] = [hl, num(dget(o, "pointSpread", "home", "close", "odds")) or num(dget(o, "homeTeamOdds", "spreadOdds")) or -110,
-                         num(dget(o, "pointSpread", "away", "close", "odds")) or num(dget(o, "awayTeamOdds", "spreadOdds")) or -110]
-    h = num(dget(o, "moneyline", "home", "close", "odds")) or num(dget(o, "homeTeamOdds", "moneyLine"))
-    a = num(dget(o, "moneyline", "away", "close", "odds")) or num(dget(o, "awayTeamOdds", "moneyLine"))
-    if h and a:
-        out["ml"] = [h, a]
-        if "spread" in out:   # ESPN sometimes flips a spread's sign: trust the moneyline's favorite
-            p = lambda x: -x / (-x + 100) if x < 0 else 100 / (x + 100)
-            ph = p(h) / (p(h) + p(a))
-            if abs(ph - 0.5) >= 0.12 and abs(out["spread"][0]) >= 2.5 and ((out["spread"][0] < 0) != (ph > 0.5)):
-                out["spread"][0] = -out["spread"][0]
-    return out
+            c["spread"] = [v if det[0].upper() == hab else -v, num(dget(o, "homeTeamOdds", "spreadOdds")) or -110, num(dget(o, "awayTeamOdds", "spreadOdds")) or -110]
+    if "total" not in c and num(o.get("overUnder")):
+        c["total"] = [num(o.get("overUnder")), num(o.get("overOdds")) or -110, num(o.get("underOdds")) or -110]
+    if "ml" not in c:
+        h, a = num(dget(o, "homeTeamOdds", "moneyLine")), num(dget(o, "awayTeamOdds", "moneyLine"))
+        if h and a:
+            c["ml"] = [h, a]
+    for k in ("open", "cur"):
+        if "spread" in out[k] and "ml" in out[k]:
+            out[k]["spread"] = fix_sign(out[k]["spread"], out[k]["ml"])
+    return out["open"], out["cur"]
 
 
 def espn_events(sp, days):
@@ -155,10 +189,10 @@ def week_events(sp, now):
     return []
 
 
-def espn_games(sp, d0, d1):
+def espn_games(sp, days):
     mk = ESPN[sp][3]
     out = []
-    evs = week_events(sp, datetime.now(ET)) if sp in WEEKLY else espn_events(sp, [d0, d1])
+    evs = week_events(sp, datetime.now(ET)) if sp in WEEKLY else espn_events(sp, days)
     for ev in evs:
         comp = (ev.get("competitions") or [{}])[0]
         cs = comp.get("competitors") or []
@@ -173,9 +207,11 @@ def espn_games(sp, d0, d1):
         tv = next((b["names"][0] for b in comp.get("broadcasts") or [] if b.get("names")), None)
         start = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ET)
         h, a = team(H), team(A)
+        op, cu = odds_oc(comp)
+        sc = [num(H.get("score")), num(A.get("score"))] if state != "pre" else None
         g = dict(id=f"{sp}-{ev['id']}", sport=sp, market=mk, start=start.isoformat(timespec="minutes"), state=state,
                  detail=st.get("shortDetail") or "", neutral=bool(comp.get("neutralSite")), tv=tv, home=h, away=a,
-                 lines=odds(comp, h["abbr"]))
+                 open=op, cur=cu, score=sc)
         if sp == "mlb":
             g["home"]["sp"], g["away"]["sp"] = pitcher(H), pitcher(A)
         out.append(g)
@@ -190,11 +226,15 @@ def tennis_games(sp, now):
         except Exception:
             continue
         for g in data.values():
-            s = (g.get("snaps") or [None])[-1]
-            ml = [s[7], s[8]] if s and len(s) > 8 and s[7] is not None and s[8] is not None else None
+            sn = [s for s in g.get("snaps") or [] if len(s) > 8 and s[7] is not None and s[8] is not None]
+            mlo = [sn[0][7], sn[0][8]] if sn else None         # first reading Cukey saw = the opener
+            ml = [sn[-1][7], sn[-1][8]] if sn else None
             pl = lambda t: dict(abbr=t.get("short") or t.get("abbr") or "", name=t.get("name") or "", short=t.get("short") or t.get("name") or "", logo="")
+            r = g.get("result") or {}
+            sc = [r.get("hs"), r.get("as")] if r.get("hs") is not None else None
             out.append(dict(id=f"{sp}-{g['id']}", sport=sp, market="ml", start=g["start"], state=g.get("state") or "pre", detail=g.get("detail") or "",
-                            neutral=False, tv=None, home=pl(g["home"]), away=pl(g["away"]), lines=({"ml": ml} if ml else {})))
+                            neutral=False, tv=None, home=pl(g["home"]), away=pl(g["away"]),
+                            open=({"ml": mlo} if mlo else {}), cur=({"ml": ml} if ml else {}), score=sc))
     return out
 
 
@@ -228,16 +268,65 @@ def elo_tables():
     return out
 
 
+RECENT = os.path.join(os.path.dirname(OUT), "recent.json")
+KEEP_DAYS = 10          # games stay in recent.json this long after they start (the page saves your graded picks itself)
+SNAP_DAYS = 1           # every line move is kept until a day after the game starts (today's CLV chart)
+
+
+def update_recent(all_games, now):
+    """open / cur / close lines, every move, scores and finals for each game we've seen recently."""
+    try:
+        R = json.load(open(RECENT)).get("games") or {}
+    except Exception:
+        R = {}
+    stamp = now.isoformat(timespec="minutes")
+    for g in all_games:
+        r = R.get(g["id"]) or dict(sport=g["sport"], start=g["start"],
+                                   away=dict(abbr=g["away"]["abbr"], logo=g["away"].get("logo") or ""),
+                                   home=dict(abbr=g["home"]["abbr"], logo=g["home"].get("logo") or ""), snaps=[])
+        r["start"], r["state"], r["detail"] = g["start"], g["state"], g.get("detail") or ""
+        if g.get("open"):
+            for k, v in g["open"].items():
+                r.setdefault("open", {}).setdefault(k, v)             # the first opener we see is kept
+        if g["state"] == "pre" and g.get("cur"):
+            r["cur"] = g["cur"]
+            last = r["snaps"][-1][1] if r["snaps"] else None
+            if g["cur"] != last:
+                r["snaps"].append([stamp, g["cur"]])
+        elif g["state"] != "pre" and "close" not in r:
+            r["close"] = r.get("cur") or g.get("cur") or {}         # the last pre-game line = the close
+        if g.get("score") and None not in g["score"]:
+            r["score"] = g["score"]
+        R[g["id"]] = r
+    cut = (now - timedelta(days=KEEP_DAYS)).isoformat()
+    scut = (now - timedelta(days=SNAP_DAYS)).isoformat()
+    for k in list(R):
+        if R[k]["start"] < cut:
+            del R[k]
+        elif R[k]["start"] < scut:
+            R[k]["snaps"] = []
+    json.dump(dict(updated=stamp, games=R), open(RECENT, "w"), separators=(",", ":"))
+    return len(R)
+
+
 def main():
     now = datetime.now(ET)
     d0, d1 = now.date(), now.date() + timedelta(days=1)
     keep = {d0.isoformat(), d1.isoformat()}
-    sports = {}
+    wide = {(now.date() + timedelta(days=i)).isoformat() for i in range(-2, 2)}   # finals from the last 2 days too
+    sports, seen = {}, []
     for sp in ESPN:
-        gs = espn_games(sp, d0, d1)
+        gs = espn_games(sp, [d0 - timedelta(days=2), d0 - timedelta(days=1), d0, d1])   # past 2 days: finals for grading
+        seen += [g for g in gs if g["start"][:10] in wide or sp in WEEKLY]
         sports[sp] = gs if sp in WEEKLY else [g for g in gs if g["start"][:10] in keep]
     for sp in TENNIS:
-        sports[sp] = [g for g in tennis_games(sp, now) if g["start"][:10] in keep]
+        tg = tennis_games(sp, now)
+        seen += [g for g in tg if g["start"][:10] in wide]
+        sports[sp] = [g for g in tg if g["start"][:10] in keep]
+    n_recent = update_recent(seen, now)
+    for sp in sports:                                    # the Openers page shows opening lines only
+        for g in sports[sp]:
+            g.pop("cur", None); g.pop("score", None)
     labels = {**{k: v[0] for k, v in ESPN.items()}, **TENNIS}
     for sp in sports:
         sports[sp].sort(key=lambda g: g["start"])
@@ -249,7 +338,7 @@ def main():
             elo = None
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(dict(updated=now.isoformat(timespec="minutes"), labels=labels, sports=sports, elo=elo or {}), open(OUT, "w"), separators=(",", ":"))
-    print({sp: len(v) for sp, v in sports.items()})
+    print({sp: len(v) for sp, v in sports.items()}, "recent:", n_recent)
 
 
 if __name__ == "__main__":
