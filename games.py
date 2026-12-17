@@ -319,20 +319,24 @@ def update_recent(all_games, now):
         r = R.get(g["id"]) or dict(sport=g["sport"], start=g["start"],
                                    away=dict(abbr=g["away"]["abbr"], logo=g["away"].get("logo") or ""),
                                    home=dict(abbr=g["home"]["abbr"], logo=g["home"].get("logo") or ""), snaps=[])
-        r["start"], r["state"], r["detail"] = g["start"], g["state"], g.get("detail") or ""
-        if g["state"] == "final" and "fin" not in r:
-            r["fin"] = stamp
+        prev_state = r.get("state")
+        r["start"], r["detail"] = g["start"], g.get("detail") or ""
+        if g["state"] == "final" and "fin" not in r:   # when it went final; first seen already final: estimate it
+            seen_live = prev_state in ("pre", "live")
+            r["fin"] = stamp if seen_live else (datetime.fromisoformat(g["start"]) + timedelta(hours=3, minutes=30)).isoformat(timespec="minutes")
+        r["state"] = g["state"]
         if g["sport"] in WEEKLY and g.get("stype") == 2:
             # regular-season football: ESPN's "open" can be a look-ahead line, so the opener is the first line we
             # see once the market has reopened for that game (after both teams' previous game and the Sunday reopen)
-            if r.get("open") and "open_at" not in r:
+            if r.get("open") and ("open_at" not in r or r.get("v") != 2):
                 r.pop("open")                            # drop a look-ahead "open" stored before this rule existed
             vf = fb_valid_from(g, all_games, R)
             if g["state"] == "pre" and g.get("cur") and vf is not None and now >= vf:
                 for k, v in g["cur"].items():
                     if k not in r.get("open", {}):
                         r.setdefault("open", {})[k] = v
-                        r.setdefault("open_at", stamp)
+                        r["open_at"] = r.get("open_at") if r.get("v") == 2 else stamp
+                        r["v"] = 2
                         if now - vf > timedelta(hours=12):
                             r["late"] = True             # we started tracking after the reopen: not the true opener
         elif g.get("open"):
