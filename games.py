@@ -338,8 +338,8 @@ def update_recent(all_games, now):
                         r.setdefault("open", {})[k] = v
                         r["open_at"] = r.get("open_at") if r.get("v") == 2 else stamp
                         r["v"] = 2
-                        if now - vf > timedelta(hours=12):
-                            r["late"] = True             # we started tracking after the reopen: not the true opener
+            if r.get("open_at") and vf is not None:      # we started tracking well after the reopen: not the true opener
+                r["late"] = datetime.fromisoformat(r["open_at"]) - vf > timedelta(hours=12)
         elif g.get("open"):
             for k, v in g["open"].items():
                 r.setdefault("open", {}).setdefault(k, v)             # the first opener we see is kept
