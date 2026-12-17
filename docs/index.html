@@ -45,6 +45,13 @@ details.sp .dayh+.vrow{border-top:0}
 .mt{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:800;white-space:nowrap;overflow:hidden}
 .mt{align-items:flex-start}
 .tb{display:grid;grid-template-columns:auto auto;column-gap:5px;align-items:center;min-width:0}
+.mt.stk{flex-direction:column;align-items:stretch;gap:6px;margin-top:17px}
+.stk .tr{display:flex;align-items:center;gap:6px;min-width:0;height:34px}
+.stk .tr img{width:18px;height:18px;object-fit:contain;flex:0 0 auto}
+.stk .tr .nm{display:flex;flex-direction:column;min-width:0;line-height:1.15}
+.stk .tr .ab{font-size:13.5px;overflow:hidden;text-overflow:ellipsis}
+.stk .tr em{font-style:normal;color:var(--muted);font-size:10.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stk .tr .at{width:12px;flex:0 0 auto;text-align:center;margin:0;font-size:11px;align-self:center}
 .tb img{width:16px;height:16px;object-fit:contain}
 .tb .ab{overflow:hidden;text-overflow:ellipsis}
 .tb em{font-style:normal;color:var(--muted);font-size:10.5px;font-weight:500;line-height:1.2}
@@ -72,10 +79,10 @@ select:disabled{opacity:.45}
 .elo .gp{text-align:right;color:var(--muted)}
 .legend{color:var(--muted);font-size:12px;line-height:1.5;margin:10px 4px 0}
 
-.og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;flex:0 0 auto;width:min(58%,330px)}
+.og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;flex:0 0 auto;width:min(63%,350px)}
 .og .mk{display:flex;flex-direction:column;gap:4px;min-width:0}
 .og .mh{color:var(--muted);font-size:9.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;text-align:center}
-.ob{background:var(--card2);border:1px solid var(--line);border-radius:8px;color:var(--text);font:700 11.5px/1.15 inherit;font-family:inherit;padding:4px 3px;cursor:pointer;text-align:center;white-space:nowrap;overflow:hidden}
+.ob{background:var(--card2);border:1px solid var(--line);border-radius:8px;color:var(--text);font:700 11.5px/1.15 inherit;font-family:inherit;padding:4px 2px;cursor:pointer;text-align:center;white-space:nowrap;overflow:hidden;letter-spacing:-.2px}
 .ob small{display:block;color:var(--muted);font-weight:600;font-size:10px}
 .ob.on{background:rgba(64,224,208,.16);border-color:var(--aqua);color:var(--aqua)}.ob.on small{color:var(--aqua)}
 .ob:disabled{opacity:.4;cursor:default}.ob.na{opacity:.3}
@@ -230,10 +237,14 @@ function teamBlock(g, t) {
   const e = eloOf(g.sport, t);
   return `<div class="tb">${t.logo ? img(t.logo) : '<span></span>'}<span class="ab">${ab(t)}</span><span></span><em>${[t.rec, e ?? ''].filter(Boolean).join(' · ')}</em></div>`;
 }
+function teamRow(g, t, pre) {
+  const e = eloOf(g.sport, t), x = [t.rec, e ?? ''].filter(Boolean).join(' · ');
+  return `<div class="tr"><span class="at">${pre}</span>${t.logo ? img(t.logo) : ''}<span class="nm"><span class="ab">${ab(t)}</span>${x ? `<em>${x}</em>` : ''}</span>${pre === '@' && g.neutral ? '<span class="neu">N</span>' : ''}</div>`;
+}
 function matchup(g) {
   const st = g.state === 'live' ? `<span class="live lv">Live</span>` : g.state === 'final' ? '<span class="fin lv">Final</span>' : `<span class="at" style="margin-left:4px">${tm(g.start)}</span>`;
   const pit = g.sport === 'mlb' && (g.away.sp || g.home.sp) ? `<div class="pit">${[g.away, g.home].map(t => t.sp ? `${ab(t)}: ${t.sp.name}${t.sp.era ? ` (${t.sp.era})` : ''}` : `${ab(t)}: TBD`).join(' · ')}</div>` : '';
-  return `<div class="mt">${teamBlock(g, g.away)}<span class="at">@</span>${teamBlock(g, g.home)}${g.neutral ? '<span class="neu">N</span>' : ''}</div><div class="sub">${st}${g.tv ? ' · ' + g.tv : ''}${g.late ? ' · <span style="color:var(--muted)">first line tracked, not the opener</span>' : ''}</div>${pit}`;
+  return `<div class="mt stk">${teamRow(g, g.away, '')}${teamRow(g, g.home, '@')}</div><div class="sub">${st}${g.tv ? ' · ' + g.tv : ''}${g.late ? ' · <span style="color:var(--muted)">first line tracked, not the opener</span>' : ''}</div>${pit}`;
 }
 function btn(g, mk, side, top, price) {
   const k = pkey(g.id, mk, side), on = !!PICKS[k], dis = g.state !== 'pre' || new Date(g.start) <= new Date();
