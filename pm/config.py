@@ -9,7 +9,7 @@ OBJECT_BUDGET = 2500
 OBJECT_SOFT_CAP = 2200        # above this, the post-game close fetch is skipped (the 8 AM scan always runs)
 
 # ---- Schedule (Eastern) ----
-SCAN_HOUR = 8                 # the daily scan: lines as they stand at 8 AM, when Mike line-shops
+SCAN_HOUR = 7                 # the daily scan at 7 AM, so Claude's card is done before Mike line-shops at 8
 UNIT = 1.0
 MODEL_LOCKS = False           # the daily card is Claude's (research + model); model value spots aren't bet on their own
 

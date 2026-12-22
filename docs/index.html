@@ -218,7 +218,7 @@ function plays() {
   const today = ymd(new Date());
   if (VIEW === 'value') {
     const bets = D.bets || [], days = [...new Set(bets.map(b => b.date))].sort().reverse();
-    const wait = !days.includes(today) ? `<div class="panel"><div class="emptymsg">${D.slate === today && D.scanned_at ? "Today's plays lock around 8:35 AM." : "Today's plays lock around 8:35 AM."}</div></div>` : '';
+    const wait = !days.includes(today) ? `<div class="panel"><div class="emptymsg">${D.slate === today && D.scanned_at ? "Today's plays post before 8 AM." : "Today's plays post before 8 AM."}</div></div>` : '';
     return seg + wait + days.slice(0, 7).map((d, i) => dayMenu(d, bets.filter(b => b.date === d), d === today || (i === 0 && !days.includes(today)))).join('') +
       ``;
   }
@@ -385,7 +385,7 @@ async function load() {
   try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) D = x; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}
   if (!D) D = {board: [], bets: [], stats: {}, labels: {}, rules: {edge: .03, over_extra: .01, min_odds: -150, max_odds: 200, w: {nba: .25, nhl: .3}}};
-  document.getElementById('meta').innerHTML = D.scanned_at ? `8 AM scan <b>${tm(D.scanned_at)}</b><br>${D.slate ? dl(D.slate) : ''}` : (D.updated ? `Updated <b>${tm(D.updated)}</b>` : 'Waiting for first scan');
+  document.getElementById('meta').innerHTML = D.scanned_at ? `Scanned <b>${tm(D.scanned_at)}</b><br>${D.slate ? dl(D.slate) : ''}` : (D.updated ? `Updated <b>${tm(D.updated)}</b>` : 'Waiting for first scan');
   render();
 }
 render(); load(); setInterval(load, 10 * 60 * 1000);

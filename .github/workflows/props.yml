@@ -8,14 +8,14 @@ on:
         description: "blank = normal run, selftest = fake odds test, force = rescan now"
         default: ""
   schedule:
-    # 8 AM ET scan (GitHub can start these late, so several tries; each step runs once a day)
-    - cron: "55 12 * * *"
-    - cron: "5 13 * * *"
-    - cron: "20 13 * * *"
-    - cron: "40 13 * * *"
-    - cron: "55 11 * * *"    # daylight time (EDT) equivalents
-    - cron: "5 12 * * *"
-    - cron: "20 12 * * *"
+    # 7 AM ET scan (GitHub can start these late, so several tries; each step runs once a day)
+    - cron: "52 11 * * *"
+    - cron: "2 12 * * *"
+    - cron: "12 12 * * *"
+    - cron: "27 12 * * *"
+    - cron: "52 10 * * *"    # daylight time (EDT) equivalents
+    - cron: "2 11 * * *"
+    - cron: "12 11 * * *"
 permissions:
   contents: write
 concurrency:
