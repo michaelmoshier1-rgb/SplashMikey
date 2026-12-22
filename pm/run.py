@@ -482,17 +482,30 @@ def scan_nhl(state, now, date, logs):
     return rows, ginfo
 
 
+def shut_off():
+    """Self-correction: a (sport, prop type) whose model plays have 100+ closing lines and average CLV below -1% stops
+    locking (still priced and tracked, so it can earn its way back once the measured trust weight adjusts)."""
+    acc = {}
+    for path in glob.glob(os.path.join(LOCKS, "*.json")):
+        for b in (load(path, {}) or {}).get("bets", []):
+            if b.get("src", "model") == "model" and b.get("clv") is not None:
+                a = acc.setdefault((b["sport"], b["market"]), [0, 0.0])
+                a[0] += 1; a[1] += b["clv"]
+    return {k for k, (n, c) in acc.items() if n >= 100 and c / n < -0.01}
+
+
 def lock_and_track(date, rows, now):
     tpath, lpath = os.path.join(TRACK, f"{date}.json"), os.path.join(LOCKS, f"{date}.json")
     track = load(tpath, {})
     lock = load(lpath, {"date": date, "bets": [], "at": now.isoformat(timespec="minutes")})
     have = {b["key"] for b in lock["bets"]}
+    off = shut_off()
     best = {}
     for r in rows:
         if r["key"] not in track:
             track[r["key"]] = {k: r.get(k) for k in ("sport", "market", "sgo_id", "sgo_player", "game", "player", "pid", "team", "opp", "start", "pick",
                                                      "line", "over", "under", "p_over", "p_over_model", "p_over_mkt", "w_model", "ladder")}
-        if not r["value"] or r["key"] in have or (C.SKIP_GTD and r.get("status") == "gtd"):
+        if not r["value"] or r["key"] in have or (C.SKIP_GTD and r.get("status") == "gtd") or (r["sport"], r["market"]) in off:
             continue
         k = (r["sport"], r["sgo_player"]) if r["sgo_player"] != "GAME" else (r["sport"], r["sgo_id"] + ("|tot" if r["market"] == "total" else "|side"))
         if k not in best or r["edge"] > best[k]["edge"]:
