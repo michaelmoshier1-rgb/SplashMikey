@@ -959,9 +959,9 @@ def main():
             traceback.print_exc()
         save(STATE, state)
         return
-    if "--claude" in sys.argv:
-        if merge_claude(today):
-            write_site(state, now, today, [], [])
+    if "--claude" in sys.argv:                           # always rewrite the page, so removed picks drop off too
+        merge_claude(today)
+        write_site(state, now, today, [], [])
         return
     nba_gl = update_nba(now)
     nhl_logs = update_nhl(now)
