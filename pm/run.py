@@ -1,0 +1,527 @@
+"""SplashMikey Props: one run per morning (safe to run more often; each step only happens once a day).
+
+  1. Box scores: NBA (ESPN) and NHL (NHL API) game logs brought up to date.
+  2. Yesterday: book closing lines (one SGO fetch per league) -> CLV; grades from box scores.
+  3. 8 AM scan: FanDuel props for today's NBA and NHL games, priced by the models, blended with the market.
+     Value plays (one per player) are locked at the 8 AM line; every priced prop is tracked for calibration.
+  4. docs/props.json for the page. Claude's morning notes (docs/notes.json) are written separately."""
+import concurrent.futures as cf
+import glob
+import os
+import sys
+import time
+import traceback
+from datetime import datetime, timedelta, timezone
+
+from . import config as C, factors, nba_espn, nhl, sgo
+from .nba_model import Model as NBAModel, market_draws
+from .price import price, LADDER
+from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
+
+STATE = os.path.join(C.DATA, "state.json")
+LOCKS = os.path.join(C.DATA, "locks")
+TRACK = os.path.join(C.DATA, "track")
+NBA_LOGS = os.path.join(C.DATA, "nba_logs.json")
+NBA_PRIOR = os.path.join(C.DATA, "nba_prior.json")
+NHL_LOGS = os.path.join(C.DATA, "nhl_logs.json")
+NHL_PRIOR = os.path.join(C.DATA, "nhl_prior.json")
+OUT = os.path.join(C.DOCS, "props.json")
+LEAGUE = {"nba": "NBA", "nhl": "NHL"}
+
+
+def log(*a):
+    print(f"[{now_et().strftime('%H:%M:%S')}]", *a, flush=True)
+
+
+def objects_used(state, now):
+    cut = (now - timedelta(days=30)).isoformat()
+    state["objects"] = [x for x in state.get("objects", []) if x[0] >= cut]
+    return sum(n for _, n in state["objects"])
+
+
+def sgo_fetch(state, now, sport, label, **params):
+    evs, n = sgo.fetch_events(LEAGUE[sport], includeOpenCloseOdds="true", **params)
+    state.setdefault("objects", []).append([now.isoformat(), n])
+    log(f"SGO {sport} {label}: {len(evs)} events, {n} objects (30 days: {objects_used(state, now)})")
+    return evs
+
+
+def window_utc(date):
+    d = datetime.strptime(date, "%Y-%m-%d").replace(hour=6, tzinfo=ET)
+    f = lambda x: x.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return f(d), f(d + timedelta(days=1))
+
+
+# ---------------- box scores ----------------
+def update_nba(now):
+    gl = load(NBA_LOGS, {"rows": [], "games": [], "scanned_through": None})
+    have = set(gl["games"])
+    start = C.NBA_SEASON_START
+    if gl.get("scanned_through"):
+        start = ymd(datetime.strptime(gl["scanned_through"], "%Y-%m-%d") - timedelta(days=1))
+    added = 0
+    d = datetime.strptime(max(start, C.NBA_SEASON_START), "%Y-%m-%d")
+    while ymd(d) <= ymd(now):
+        for g in nba_espn.scoreboard(ymd(d)):
+            if g["season_type"] not in (2, 3, None) or not g["completed"] or g["espn_id"] in have:
+                continue
+            b = nba_espn.boxscore(g["espn_id"])
+            if not b or not b["rows"]:
+                continue
+            gl["rows"].extend(b["rows"]); gl["games"].append(g["espn_id"]); have.add(g["espn_id"]); added += 1
+            time.sleep(0.1)
+        d += timedelta(days=1)
+    gl["scanned_through"] = ymd(now - timedelta(days=1))
+    save(NBA_LOGS, gl, compact=True)
+    log(f"NBA logs +{added} ({len(gl['games'])} games)")
+    return gl
+
+
+def update_nhl(now):
+    logs = load(NHL_LOGS, {"sk": [], "gl": [], "games": [], "through": None})
+    start = logs.get("through") or C.NHL_SEASON_START
+    start = ymd(datetime.strptime(start, "%Y-%m-%d") - timedelta(days=1))
+    added = nhl.update_logs(logs, start, ymd(now))
+    logs["through"] = ymd(now - timedelta(days=1))
+    save(NHL_LOGS, logs, compact=True)
+    log(f"NHL logs +{added} ({len(logs['games'])} games)")
+    if not os.path.exists(NHL_PRIOR):                    # once: last season's totals as each player's prior
+        yr = C.NHL_PRIOR_SEASON[:4]
+        ids = [f"{yr}02{n:04d}" for n in range(1, 1313)]
+        sk, glr = [], []
+        with cf.ThreadPoolExecutor(8) as ex:
+            for b in ex.map(nhl.boxscore, ids):
+                if b:
+                    sk += b[0]; glr += b[1]
+        save(NHL_PRIOR, nhl.build_prior(sk, glr), compact=True)
+        log(f"NHL prior built from {len(sk)} skater games")
+    return logs
+
+
+# ---------------- closes, CLV and grades ----------------
+def ladder_over(ladder, d):
+    pts = [(float(k), v) for k, v in (ladder or {}).items() if v is not None]
+    return min(pts, key=lambda kv: abs(kv[0] - d))[1] if pts else None
+
+
+def q_close_over(t, pr):
+    """No-vig chance of the over at the tracked/bet line, from the book's closing line."""
+    cl, co, cu = pr.get("close_line"), pr.get("close_over"), pr.get("close_under")
+    if cl is None or (co is None and cu is None):
+        return None, None
+    if co is not None and cu is not None:
+        q = devig(am_to_prob(co), am_to_prob(cu))[0]
+    elif co is not None:
+        q = am_to_prob(co) / 1.045
+    else:
+        q = 1 - am_to_prob(cu) / 1.045
+    d = cl - t["line"]
+    if d:
+        a, b = ladder_over(t["ladder"], 0), ladder_over(t["ladder"], d)
+        if a is not None and b is not None:
+            q += a - b
+    return min(max(q, 0.01), 0.99), cl
+
+
+def actual_value(sport, t, nba_rows_by_game, nhl_logs_idx):
+    comps = C.MARKET_BY_KEY[sport][t["market"]][3]
+    if sport == "nba":
+        rows = nba_rows_by_game.get(str(t["game"]))
+        if rows is None:
+            return "pending"
+        nm = norm_name(t["player"])
+        r = next((x for x in rows if norm_name(x["n"]) == nm), None)
+        if r is None:
+            parts = nm.split(" ")
+            r = next((x for x in rows if x["t"] == t["team"] and norm_name(x["n"]).split(" ")[-1] == parts[-1]
+                      and norm_name(x["n"])[:1] == nm[:1]), None)
+        return None if r is None else sum(r[c] for c in comps)
+    sk, gk, done = nhl_logs_idx
+    if str(t["game"]) not in done:
+        return "pending"
+    if t["market"] == "saves":
+        r = gk.get((str(t["game"]), str(t["pid"])))
+        return None if r is None or r["toi"] < 1 else r["sv"]
+    r = sk.get((str(t["game"]), str(t["pid"])))
+    if r is None:
+        return None
+    key = {"sog": "sog", "g": "gl", "a": "a", "blk": "blk"}
+    return sum(r[key[c]] for c in comps)
+
+
+def settle(state, now, nba_gl, nhl_logs):
+    """For each past date with tracked props: closing lines (one SGO fetch per league, once) and grades."""
+    nba_by_game = {}
+    for r in nba_gl["rows"]:
+        nba_by_game.setdefault(str(r["g"]), []).append(r)
+    nhl_idx = ({(r["g"], r["id"]): r for r in nhl_logs["sk"]}, {(r["g"], r["id"]): r for r in nhl_logs["gl"]}, set(nhl_logs["games"]))
+    today = ymd(now)
+    for path in sorted(glob.glob(os.path.join(TRACK, "*.json")))[-6:]:
+        date = os.path.basename(path)[:-5]
+        if date >= today:
+            continue
+        track = load(path, {})
+        lock = load(os.path.join(LOCKS, f"{date}.json"), {"bets": []})
+        changed = False
+        # closes
+        for sport in ("nba", "nhl"):
+            need = {t["sgo_id"] for t in track.values() if t["sport"] == sport and "q_close" not in t and t.get("sgo_id")}
+            tried = state.setdefault("close_tried", {})
+            k = f"{date}|{sport}"
+            if not need or tried.get(k, 0) >= 2 or objects_used(state, now) > C.OBJECT_SOFT_CAP:
+                continue
+            tried[k] = tried.get(k, 0) + 1
+            try:
+                evs = sgo_fetch(state, now, sport, f"close {date}", eventIDs=",".join(sorted(need)))
+            except Exception as e:
+                log("close fetch failed:", e)
+                continue
+            idx = {}
+            for ev in evs:
+                for pr in sgo.parse_props(ev, sport):
+                    idx[(ev.get("eventID"), pr["sgo_player"], pr["market"])] = pr
+            for key, t in track.items():
+                if t["sport"] != sport or "q_close" in t:
+                    continue
+                pr = idx.get((t["sgo_id"], t["sgo_player"], t["market"]))
+                if not pr:
+                    continue
+                q, cl = q_close_over(t, pr)
+                if q is None:
+                    continue
+                t["q_close"], t["close_line"] = round(q, 4), cl
+                t["close_over"], t["close_under"] = pr.get("close_over"), pr.get("close_under")
+                changed = True
+        # grades (every tracked prop: calibration; bets: results)
+        for key, t in track.items():
+            if "actual" in t:
+                continue
+            v = actual_value(t["sport"], t, nba_by_game, nhl_idx)
+            if v == "pending":
+                continue
+            t["actual"] = v
+            changed = True
+        for b in lock["bets"]:
+            t = track.get(b["key"]) or {}
+            if "res" not in b and "actual" in t:
+                v = t["actual"]
+                if v is None:
+                    b["res"], b["profit"] = "void", 0.0
+                elif v == b["line"]:
+                    b["res"], b["profit"] = "push", 0.0
+                else:
+                    win = (v > b["line"]) == (b["side"] == "over")
+                    b["res"] = "win" if win else "loss"
+                    b["profit"] = round(C.UNIT * (am_to_dec(b["price"]) - 1), 4) if win else -C.UNIT
+                b["actual"] = v
+                changed = True
+            if "clv" not in b and t.get("q_close") is not None:
+                q = t["q_close"] if b["side"] == "over" else 1 - t["q_close"]
+                b["q_close"] = round(q, 4)
+                b["clv"] = round(q - am_to_prob(b["price"]), 4)
+                b["close_line"] = t.get("close_line")
+                b["close_price"] = t.get("close_over") if b["side"] == "over" else t.get("close_under")
+                changed = True
+        if changed:
+            save(path, track, compact=True)
+            save(os.path.join(LOCKS, f"{date}.json"), lock)
+            log(f"settled {date}")
+
+
+# ---------------- the 8 AM scan ----------------
+def scan_nba(state, now, date, gl):
+    games = [g for g in nba_espn.scoreboard(date) if g["state"] == "pre"]
+    if not games:
+        return [], []
+    a, b = window_utc(date)
+    evs = [sgo.summarize_event(e, "nba") for e in sgo_fetch(state, now, "nba", f"scan {date}", startsAfter=a, startsBefore=b)]
+    inj = nba_espn.injuries()
+    model = NBAModel(gl["rows"], load(NBA_PRIOR, {}), date)
+    idx = {(nickname(g["home_name"]), nickname(g["away_name"])): g for g in games}
+    items, ginfo = [], []
+    opp_vals = {}
+    for g, ev in ((idx.get((nickname(e["home_name"]), nickname(e["away_name"]))), e) for e in evs):
+        if not g:
+            continue
+        spread, total = ev.get("spread"), ev.get("total")
+        if spread is None and g.get("espn_spread") is not None:
+            spread = float(g["espn_spread"])
+        if total is None and g.get("espn_total") is not None:
+            total = float(g["espn_total"])
+        home, away = g["home"], g["away"]
+        projs = {home: model.project_team(home, away, date, spread, total, inj),
+                 away: model.project_team(away, home, date, -spread if spread is not None else None, total, inj)}
+        ginfo.append({"sport": "nba", "id": g["espn_id"], "sgo_id": ev["sgo_id"], "home": home, "away": away, "start": g["start_et"],
+                      "spread": spread, "total": total})
+        sims = {}
+        for pr in ev["props"]:
+            nm = norm_name(pr["name"])
+            p = None
+            for t in ([home, away] if pr.get("team_side") != "away" else [away, home]):
+                p = projs[t].get(nm)
+                if p:
+                    break
+            if not p:
+                parts = nm.split(" ")
+                for t in (home, away):
+                    for k, q in projs[t].items():
+                        kp = k.split(" ")
+                        if len(parts) > 1 and len(kp) > 1 and kp[-1] == parts[-1] and kp[0][:1] == parts[0][:1]:
+                            p = q
+                            break
+                    if p:
+                        break
+            if not p or p["mu_min"] < 12:
+                continue
+            if p["pid"] not in sims:
+                sims[p["pid"]] = model.simulate(p)
+            team, opp = p["team"], p["opp"]
+            sp_team = (spread if team == home else -spread) if spread is not None else None
+            comps = C.MARKET_BY_KEY["nba"][pr["market"]][3]
+            for t_ in (home, away):
+                if (t_, pr["market"]) not in opp_vals:
+                    opp_vals[(t_, pr["market"])] = 1
+            items.append({"pr": pr, "x": market_draws(sims[p["pid"]], pr["market"]), "model_p": p, "base": {
+                "key": f"nba|{ev['sgo_id']}|{pr['sgo_player']}|{pr['market']}", "date": date, "game": g["espn_id"], "sgo_id": ev["sgo_id"],
+                "start": g["start_et"], "player": p["name"], "pid": p["pid"], "team": team, "opp": opp, "home": team == home,
+                "status": p["status"], "mu_min": p["mu_min"], "comps": comps}, "ctx": {
+                "spread": sp_team, "total": total, "b2b": p["context"]["b2b"], "teammates_out": p["context"]["new_out"] or None,
+                "blowout": bool(sp_team is not None and abs(sp_team) >= 10 and p["mu_min"] >= 30)}})
+    # matchup rank per stat: how much opponents produce against each team (1 = easiest)
+    teams = sorted({t for g in ginfo for t in (g["home"], g["away"])} | set(model.team_games))
+    allowed = {}
+    for it in items:
+        comps = it["base"]["comps"]
+        k = tuple(comps)
+        if k not in allowed:
+            allowed[k] = {t: sum(model.opp_allowed(t, c) * model.lg[c] for c in comps) for t in teams}
+        it["ctx"]["opp_rank"] = factors.rank(allowed[k], it["base"]["opp"])
+        it["ctx"]["n_teams"] = len(teams)
+    rows = price("nba", items, state.get("weights", {}).get("nba", {}))
+    by_key = {it["base"]["key"]: it for it in items}
+    for r in rows:
+        it = by_key[r["key"]]
+        r["f"] = factors.build(r, factors.series("nba", model, r["pid"], r["market"]), it["ctx"])
+    return rows, ginfo
+
+
+def scan_nhl(state, now, date, logs):
+    games = [g for g in nhl.schedule(date) if g["state"] in ("FUT", "PRE")]
+    if not games:
+        return [], []
+    a, b = window_utc(date)
+    evs = [sgo.summarize_event(e, "nhl") for e in sgo_fetch(state, now, "nhl", f"scan {date}", startsAfter=a, startsBefore=b)]
+    model = nhl.Model(logs, load(NHL_PRIOR, {}), date)
+    teams = sorted({g["home"] for g in games} | {g["away"] for g in games})
+    names = nhl.roster_names(teams)
+    idx = {(nickname(g["home_nick"]), nickname(g["away_nick"])): g for g in games}
+    # name -> (pid, team) for rostered players; goalies keyed separately
+    sk_ids = {}
+    for pid, rows in model.by_p.items():
+        sk_ids.setdefault(rows[0]["t"], {})[norm_name(names.get(pid) or rows[0]["n"])] = pid
+    gk_ids = {}
+    for pid, rows in model.by_g.items():
+        gk_ids.setdefault(rows[0]["t"], {})[norm_name(names.get(pid) or rows[0]["n"])] = pid
+    items, ginfo = [], []
+    shots_allowed = {t: model.factor(t, "sog", True) for t in model.team_games}
+    goals_allowed = {t: model.factor(t, "gl", True) for t in model.team_games}
+    shots_for = {t: model.factor(t, "sog", False) for t in model.team_games}
+    for ev in evs:
+        g = idx.get((nickname(ev["home_name"]), nickname(ev["away_name"])))
+        if not g:
+            continue
+        home, away = g["home"], g["away"]
+        start = to_et(g["start"]).isoformat() if g.get("start") else None
+        ginfo.append({"sport": "nhl", "id": g["id"], "sgo_id": ev["sgo_id"], "home": home, "away": away, "start": start, "total": ev.get("total")})
+        goalies = {}
+        for pr in ev["props"]:
+            if pr["market"] == "saves":
+                team = home if pr.get("team_side") == "home" else away
+                goalies[team] = pr["name"]
+        sims = {}
+        for pr in ev["props"]:
+            nm = norm_name(pr["name"])
+            order = [home, away] if pr.get("team_side") != "away" else [away, home]
+            goalie = pr["market"] == "saves"
+            ids = gk_ids if goalie else sk_ids
+            pid = team = None
+            for t in order:
+                pid = ids.get(t, {}).get(nm)
+                if pid:
+                    team = t
+                    break
+            if not pid:
+                parts = nm.split(" ")
+                for t in order:
+                    for k, v in ids.get(t, {}).items():
+                        kp = k.split(" ")
+                        if len(parts) > 1 and len(kp) > 1 and kp[-1] == parts[-1] and kp[0][:1] == parts[0][:1]:
+                            pid, team = v, t
+                            break
+                    if pid:
+                        break
+            if not pid:
+                continue
+            opp = away if team == home else home
+            if goalie:
+                p = model.goalie(pid, team, opp, date, team == home)
+                if p["gp"] < 3:
+                    continue
+                if ("G", pid) not in sims:
+                    sims[("G", pid)] = model.sim_goalie(p)
+                x = sims[("G", pid)]["saves"]
+                ctx = {"opp_rank": factors.rank(shots_for, opp), "n_teams": len(shots_for), "b2b": p["b2b"], "total": ev.get("total"),
+                       "exp_shots": p["sa_mu"], "save_pct": p["sv"]}
+            else:
+                p = model.skater(pid, team, opp, date, team == home)
+                if not p or p["gp"] < 5 or p["mu_min"] < 9:
+                    continue
+                if pid not in sims:
+                    sims[pid] = model.sim_skater(p)
+                x = nhl.draws_for(pr["market"], sims[pid])
+                ref = shots_allowed if pr["market"] in ("sog",) else goals_allowed if pr["market"] in ("pts", "goals", "ast") else shots_for
+                ctx = {"opp_rank": factors.rank(ref, opp), "n_teams": len(ref), "b2b": p["b2b"], "total": ev.get("total"),
+                       "opp_goalie": goalies.get(opp)}
+            items.append({"pr": pr, "x": x, "base": {
+                "key": f"nhl|{ev['sgo_id']}|{pr['sgo_player']}|{pr['market']}", "date": date, "game": g["id"], "sgo_id": ev["sgo_id"],
+                "start": start, "player": pr["name"], "pid": pid, "team": team, "opp": opp, "home": team == home, "status": "ok",
+                "mu_min": p.get("mu_min"), "goalie": goalie}, "ctx": ctx})
+    rows = price("nhl", items, state.get("weights", {}).get("nhl", {}))
+    by_key = {it["base"]["key"]: it for it in items}
+    for r in rows:
+        it = by_key[r["key"]]
+        r["f"] = factors.build(r, factors.series("nhl", model, r["pid"], r["market"], goalie=r.get("goalie")), it["ctx"])
+    return rows, ginfo
+
+
+def lock_and_track(date, rows, now):
+    tpath, lpath = os.path.join(TRACK, f"{date}.json"), os.path.join(LOCKS, f"{date}.json")
+    track = load(tpath, {})
+    lock = load(lpath, {"date": date, "bets": [], "at": now.isoformat(timespec="minutes")})
+    have = {b["key"] for b in lock["bets"]}
+    best = {}
+    for r in rows:
+        if r["key"] not in track:
+            track[r["key"]] = {k: r.get(k) for k in ("sport", "market", "sgo_id", "sgo_player", "game", "player", "pid", "team", "start",
+                                                     "line", "over", "under", "p_over", "p_over_model", "p_over_mkt", "w_model", "ladder")}
+        if not r["value"] or r["key"] in have or (C.SKIP_GTD and r.get("status") == "gtd"):
+            continue
+        k = (r["sport"], r["sgo_player"])
+        if k not in best or r["edge"] > best[k]["edge"]:
+            best[k] = r
+    taken = {(b["sport"], b["sgo_player"]) for b in lock["bets"]}
+    for k, r in best.items():
+        if C.ONE_PER_PLAYER and k in taken:
+            continue
+        lock["bets"].append({x: r.get(x) for x in ("key", "sport", "date", "game", "sgo_id", "sgo_player", "player", "pid", "team", "opp",
+                                                   "home", "start", "market", "side", "line", "price", "book", "edge", "ev", "p_side",
+                                                   "proj", "fair_line", "ladder")} | {"units": C.UNIT, "at": now.isoformat(timespec="minutes")})
+    save(tpath, track, compact=True)
+    save(lpath, lock)
+    return lock
+
+
+# ---------------- model confidence ----------------
+def model_stats():
+    """Per sport and market, from every tracked prop: calibration of the blended model, market agreement
+    (did the line move toward the model by the close), and the value plays' results / CLV."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(TRACK, "*.json"))):
+        for t in (load(path, {}) or {}).values():
+            sp, mk = t["sport"], t["market"]
+            a = out.setdefault(sp, {}).setdefault(mk, {"n": 0, "graded": 0, "brier_m": 0.0, "brier_q": 0.0, "cal": [[0, 0, 0.0] for _ in range(10)],
+                                                       "sxx": 0.0, "sxy": 0.0, "closed": 0, "tow": 0, "mov": 0})
+            a["n"] += 1
+            if t.get("actual") is not None and t["actual"] != t["line"]:
+                y = 1 if t["actual"] > t["line"] else 0
+                a["graded"] += 1
+                a["brier_m"] += (t["p_over"] - y) ** 2
+                a["brier_q"] += (t["p_over_mkt"] - y) ** 2
+                bnum = min(int(t["p_over"] * 10), 9)
+                a["cal"][bnum][0] += 1; a["cal"][bnum][1] += y; a["cal"][bnum][2] += t["p_over"]
+            if t.get("q_close") is not None:
+                o = logit(t["p_over_mkt"])
+                x, yy = logit(t["p_over_model"]) - o, logit(t["q_close"]) - o
+                a["sxx"] += x * x; a["sxy"] += x * yy; a["closed"] += 1
+                if abs(yy) > 0.02 and abs(x) > 1e-9:
+                    a["mov"] += 1; a["tow"] += (x * yy > 0)
+    res = {}
+    for sp, mks in out.items():
+        res[sp] = {}
+        for mk, a in mks.items():
+            res[sp][mk] = {"n": a["n"], "graded": a["graded"], "closed": a["closed"],
+                           "brier_model": round(a["brier_m"] / a["graded"], 4) if a["graded"] else None,
+                           "brier_market": round(a["brier_q"] / a["graded"], 4) if a["graded"] else None,
+                           "slope": round(a["sxy"] / a["sxx"], 3) if a["sxx"] > 0 else None,
+                           "toward": round(a["tow"] / a["mov"], 3) if a["mov"] else None,
+                           "cal": [[c[0], round(c[1] / c[0], 3) if c[0] else None, round(c[2] / c[0], 3) if c[0] else None] for c in a["cal"]]}
+    return res
+
+
+def weights_from(stats):
+    w = {}
+    for sp, mks in stats.items():
+        for mk, s in mks.items():
+            if s["closed"] >= C.CALIB_MIN and s["slope"] is not None:
+                w.setdefault(sp, {})[mk] = min(C.W_CLAMP[1], max(C.W_CLAMP[0], s["slope"]))
+    return w
+
+
+# ---------------- page data ----------------
+def write_site(state, now, today, slate_rows, ginfo):
+    bets = []
+    for path in sorted(glob.glob(os.path.join(LOCKS, "*.json"))):
+        bets += (load(path, {}) or {}).get("bets", [])
+    stats = model_stats()
+    label = {sp: {m[0]: m[1] for m in C.MARKETS[sp]} for sp in C.MARKETS}
+    plays = [r for r in slate_rows if r["value"]]
+    lock = load(os.path.join(LOCKS, f"{today}.json"), {"bets": []})
+    locked = {b["key"] for b in lock["bets"]}
+    keep = ("key", "sport", "market", "player", "pid", "team", "opp", "home", "start", "line", "side", "price", "book", "over", "under",
+            "open_line", "open_over", "open_under", "proj", "fair_line", "edge", "ev", "p_side", "p_over_model", "p_over_mkt", "mu_min",
+            "status", "f", "value", "goalie")
+    board = [{k: r.get(k) for k in keep} | {"locked": r["key"] in locked} for r in slate_rows]
+    prev = load(OUT, {}) or {}
+    data = {"updated": now.isoformat(timespec="minutes"), "slate": today, "scanned_at": state.get("scanned", {}).get(today),
+            "labels": label, "rules": {"edge": C.EDGE_THRESHOLD, "over_extra": C.OVER_EXTRA_EDGE, "min_odds": C.MIN_ODDS, "max_odds": C.MAX_ODDS,
+                                       "w": C.MODEL_WEIGHT, "weights": state.get("weights", {}), "nhl_bet": sorted(C.NHL_BET_MARKETS)},
+            "budget": [objects_used(state, now), C.OBJECT_BUDGET],
+            "games": ginfo if ginfo else (prev.get("games") if prev.get("slate") == today else []),
+            "board": board if slate_rows else (prev.get("board") if prev.get("slate") == today else []),
+            "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": stats}
+    save(OUT, data, compact=True)
+    log(f"site: {len(plays)} value plays today, {len(bets)} bets all-time")
+
+
+def main():
+    now = now_et()
+    today = ymd(now)
+    force = "--force" in sys.argv
+    state = load(STATE, {})
+    nba_gl = update_nba(now)
+    nhl_logs = update_nhl(now)
+    try:
+        settle(state, now, nba_gl, nhl_logs)
+    except Exception:
+        traceback.print_exc()
+    state["weights"] = weights_from(model_stats())
+    rows, ginfo = [], []
+    if (now.hour >= C.SCAN_HOUR and state.get("scanned", {}).get(today) is None) or force:
+        if not C.SGO_API_KEY:
+            log("SGO_API_KEY missing: add it as a repo secret")
+        else:
+            for sport, fn, data in (("nba", scan_nba, nba_gl), ("nhl", scan_nhl, nhl_logs)):
+                try:
+                    r, gi = fn(state, now, today, data)
+                    rows += r; ginfo += gi
+                except Exception:
+                    traceback.print_exc()
+            if rows:
+                lock_and_track(today, rows, now)
+                state.setdefault("scanned", {})[today] = now.isoformat(timespec="minutes")
+    save(STATE, state)
+    write_site(state, now, today, rows, ginfo)
+
+
+if __name__ == "__main__":
+    main()

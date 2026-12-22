@@ -1,0 +1,48 @@
+name: props
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "blank = normal run, selftest = fake odds test, force = rescan now"
+        default: ""
+  schedule:
+    # 8 AM ET scan (GitHub can start these late, so several tries; each step runs once a day)
+    - cron: "55 12 * * *"
+    - cron: "5 13 * * *"
+    - cron: "20 13 * * *"
+    - cron: "40 13 * * *"
+    - cron: "55 11 * * *"    # daylight time (EDT) equivalents
+    - cron: "5 12 * * *"
+    - cron: "20 12 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: props
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy requests
+      - name: Props
+        env:
+          TZ: America/New_York
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+        run: |
+          if [ "${{ inputs.mode }}" = "selftest" ]; then python -m pm.selftest; exit 0; fi
+          if [ "${{ inputs.mode }}" = "force" ]; then python -m pm.run --force; else python -m pm.run; fi
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "splashmikey-bot"
+          git config user.email "splashmikey-bot@users.noreply.github.com"
+          git add data docs || true
+          git commit -m "props $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
