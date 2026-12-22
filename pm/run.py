@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import config as C, factors, lines, live, nba_espn, nfl, nhl, sgo
+from . import config as C, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -943,6 +943,9 @@ def main():
         lock_and_track(today, rows, now)
         write_site(state, now, today, rows, [], append=True)
         return
+    if "--elo" in sys.argv:
+        elo.export(now)
+        return
     if "--nfl" in sys.argv:                              # NFL logs backfill + a look at the next NFL props (diagnostic)
         logs = update_nfl(now)
         from collections import Counter
@@ -1006,6 +1009,10 @@ def main():
         return
     nba_gl = update_nba(now)
     nhl_logs = update_nhl(now)
+    try:
+        elo.export(now)                                  # daily Elo tab
+    except Exception:
+        traceback.print_exc()
     try:
         nfl_logs = update_nfl(now)
     except Exception:

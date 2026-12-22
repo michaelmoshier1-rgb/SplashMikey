@@ -29,7 +29,7 @@ header{padding:14px 16px 2px;display:flex;justify-content:space-between;align-it
 .logo{height:36px;width:auto;display:block;margin-left:-4px}
 .meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.5}.meta b{color:var(--text);font-weight:600}
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
 @media (max-width:900px){nav{margin:16px 12px 12px}}
 nav button{display:flex;align-items:center;justify-content:center;width:100%;height:30px;background:transparent;color:var(--muted);border:0;border-radius:9px;padding:0;font:500 13.5px/1 inherit;font-family:inherit;cursor:pointer;box-sizing:border-box}
 nav button.on{background:#3a3a3d;color:#f2f2f4;font-weight:700}
@@ -142,7 +142,7 @@ details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:h
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
-<nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button></nav>
+<nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button></nav>
 <main id="main"></main>
 <script>
 /* SplashMikey Props: NBA and NHL player props.
@@ -158,8 +158,8 @@ details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:h
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
-let D = null, N = null;
-if (!['plays', 'res', 'model'].includes(TAB)) TAB = 'plays';
+let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
+if (!['plays', 'res', 'model', 'elo'].includes(TAB)) TAB = 'plays';
 const LAB = {nba: 'NBA', nhl: 'NHL', nfl: 'NFL', ncaaf: 'NCAAF', ncaab: 'NCAAB', epl: 'EPL', atp: 'ATP', wta: 'WTA'};
 const SPS = ['nba', 'nhl', 'ncaab', 'nfl', 'ncaaf', 'epl', 'atp', 'wta'];
 const BOOK = {fanduel: 'FanDuel', draftkings: 'DraftKings', kalshi: 'Kalshi', fanatics: 'Fanatics'};
@@ -507,6 +507,33 @@ function drawModel() {
   SPS.forEach(sp => drawConf(sp, bets.filter(b => b.sport === sp)));
 }
 
+const ESPORTS = [['nfl', 'NFL'], ['ncaaf', 'NCAAF'], ['nba', 'NBA'], ['ncaab', 'NCAAB'], ['nhl', 'NHL'], ['atp', 'ATP'], ['wta', 'WTA']];
+function eloTab() {
+  if (!E || !E.sports) return '<div class="emptymsg">Loading Elo…</div>';
+  if (!E.sports[ESP]) ESP = 'nba';
+  const tennis = ESP === 'atp' || ESP === 'wta', all = E.sports[ESP] || [];
+  const q = EQ.trim().toLowerCase();
+  const rows = all.map((t, i) => [i + 1, t]).filter(([, t]) => !q || (t.name || '').toLowerCase().includes(q) || (t.abbr || '').toLowerCase().includes(q));
+  const chg = c => c == null ? '<span style="color:var(--muted)">–</span>' : c === 0 ? '<span style="color:var(--muted)">0</span>' : `<span style="color:${c > 0 ? 'var(--green)' : 'var(--red)'}">${c > 0 ? '+' : '−'}${Math.abs(c)}</span>`;
+  const upd = new Date(E.updated).toLocaleString('en-US', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York'});
+  return `<div class="seg" id="eseg">${ESPORTS.map(([k, l]) => `<button data-e="${k}" class="${k === ESP ? 'on' : ''}">${l}</button>`).join('')}</div>
+  <div class="panel" style="padding:0;overflow:hidden">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px 4px">
+      <input id="eq" placeholder="Search ${tennis ? 'players' : 'teams'}" value="${EQ.replace(/"/g, '&quot;')}" style="flex:1;min-width:0;background:#0d0d0f;border:1px solid var(--line);border-radius:9px;color:#f2f2f4;padding:7px 10px;font:inherit;font-size:13px">
+      <span class="sub" style="white-space:nowrap">Updated ${upd}</span></div>
+    <table class="blt elot"><colgroup><col style="width:42px"><col><col style="width:62px"><col style="width:56px"><col style="width:${tennis ? 58 : 54}px"></colgroup>
+    <tr><th>#</th><th class="l">${tennis ? 'Player' : 'Team'}</th><th>Elo</th><th>1D</th><th>${tennis ? 'Matches' : 'Net'}</th></tr>
+    ${rows.map(([r, t]) => `<tr><td style="color:var(--muted)">${r}</td><td class="l"><span style="display:inline-flex;align-items:center;gap:7px;max-width:100%">${t.logo ? `<img src="${t.logo}" alt="" style="width:20px;height:20px;object-fit:contain;flex:none" onerror="this.remove()">` : ''}<span style="overflow:hidden;text-overflow:ellipsis">${tennis ? t.name : `${t.name} <span style="color:var(--muted)">${t.abbr}</span>`}</span></span></td>
+      <td style="font-weight:700;color:var(--gold)">${t.elo}</td><td>${chg(t.chg)}</td><td style="color:var(--muted)">${tennis ? t.games : (t.net == null ? '–' : (t.net > 0 ? '+' : '') + t.net.toFixed(1))}</td></tr>`).join('')}
+    </table></div>
+  <div class="legend">Elo from the Cukey ratings, refreshed with every morning scan. 1D = change since the previous day. ${tennis ? 'Top 200 by Elo.' : 'Net = average scoring margin rating vs. an average team.'}</div>`;
+}
+function bindElo() {
+  document.querySelectorAll('#eseg button').forEach(b => b.onclick = () => { ESP = b.dataset.e; keep('smp_esp', ESP); EQ = ''; render(); });
+  const i = document.getElementById('eq');
+  if (i) i.oninput = () => { EQ = i.value; const pos = i.selectionStart; render(); const j = document.getElementById('eq'); if (j) { j.focus(); j.setSelectionRange(pos, pos); } };
+}
+
 function fitBets(root) {   // a bet never gets cut off: shrink just that one until it fits
   root.querySelectorAll('td.bet .bt').forEach(el => {
     el.style.fontSize = '';
@@ -523,12 +550,13 @@ function render() {
     document.body.dataset.glow = !tg ? 'gold' : t.u > 0.0001 ? 'up' : t.u < -0.0001 ? 'down' : 'gold';
     const col = t.u > 0.0001 ? 'var(--green)' : t.u < -0.0001 ? 'var(--red)' : 'var(--gold)';
     document.getElementById('meta').innerHTML = `Updated <b>${tm(D.updated)}</b><br>Today's PnL <b>${t.w}-${t.l}${t.pu ? '-' + t.pu : ''}</b> <b style="color:${col}">${sg(t.u)}u</b>`; }
-  m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : plays();
+  m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') drawPL();
   m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); });
   m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; }));
   if (TAB === 'model') drawModel();
+  if (TAB === 'elo') bindElo();
   fitBets(m); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d)));
 
   m.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { SPORT = b.dataset.sp; keep('smp_sp', SPORT); render(); });
@@ -540,6 +568,7 @@ document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB =
 async function load() {
   const t = Math.floor(Date.now() / 6e4);
   try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) D = x; } catch (e) {}
+  try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}
   if (!D) D = {board: [], bets: [], stats: {}, labels: {}, rules: {edge: .03, over_extra: .01, min_odds: -150, max_odds: 200, w: {nba: .25, nhl: .3}}};
   render();
