@@ -210,7 +210,7 @@ function clvNow(b) {
   if (!r || r.p_over_mkt == null) return null;
   return (b.side === 'over' ? r.p_over_mkt : 1 - r.p_over_mkt) - imp(b.price);
 }
-function logRows(bs) {
+function logRows(bs, units) {
   return bs.map(b => {
     const cv = clvNow(b);
     const r = b.res || 'pending', g = r === 'win' || r === 'loss' || r === 'push';
@@ -218,15 +218,16 @@ function logRows(bs) {
     const tag = gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`;
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.book ? (BOOK[b.book] || b.book) : '&nbsp;'}</span></td>
       <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td><td class="mn">${b.min == null ? '—' : am(b.min)}</td>
-      <td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td></tr>`;
+      ${units ? `<td class="${g ? cls(b.profit) : ''}" style="font-weight:600;${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : '1u'}</td>`
+        : `<td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>`}</tr>`;
   }).join('');
 }
-function dayMenu(d, bs, open) {
+function dayMenu(d, bs, open, units) {
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : '';
   bs = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   return `<details class="day ${dc}" data-d="${d}" ${open ? 'open' : ''}><summary><span>${dl(d)}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} pending</span>` : ''}</span></summary>
-    <table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(bs)}</table></details>`;
+    <table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>${units ? 'Units' : 'CLV'}</th></tr>${logRows(bs, units)}</table></details>`;
 }
 function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
@@ -321,7 +322,7 @@ function results() {
     <div class="cards">${card('All time', S)}${card('Yesterday', stats(all.filter(b => b.date === yest)))}</div>
     <div class="panel"><h3>By sport</h3><table class="tbl">${hdr}${SPS.filter(sp => all.some(b => b.sport === sp)).map(sp => trow(LAB[sp], stats(all.filter(b => b.sport === sp)))).join('')}</table>
       <div class="sec">By prop</div><table class="tbl">${hdr}${mk.map(k => { const [sp, m] = k.split('|'); return trow(`${LAB[sp]} ${mlab(sp, m)}`, stats(all.filter(b => b.sport === sp && b.market === m))); }).join('')}</table></div>
-    <div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map((d, i) => dayMenu(d, all.filter(b => b.date === d), false)).join('')}`;
+    <div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map((d, i) => dayMenu(d, all.filter(b => b.date === d), false, true)).join('')}`;
 }
 
 /* ---------- Model ---------- */
