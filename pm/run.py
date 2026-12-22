@@ -309,7 +309,7 @@ def scan_nba(state, now, date, gl):
             base = model.team_recent(t, "pts") * model.opp_allowed(o, "pts") ** 0.8
             w = sum(v["mean"]["pts"] for v in model.project_team(t, o, date, None, None, inj).values())
             wo = sum(v["mean"]["pts"] for v in model.project_team(t, o, date, None, None, {}).values())
-            return base * (min(max(w / wo, 0.9), 1.05) if wo > 0 else 1.0)
+            return base * (min(max(w / wo, 0.85), 1.05) ** 0.5 if wo > 0 else 1.0)   # damped: teams replace much of a missing scorer
         ph, pa = team_pts(home, away), team_pts(away, home)
         if ph > 60 and pa > 60:
             rng = np.random.default_rng(int(g["espn_id"]) % 2 ** 31)
