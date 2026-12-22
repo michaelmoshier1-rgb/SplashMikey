@@ -19,7 +19,6 @@ on:
     - cron: "2 16,22 * * *"    # 11 AM and 5 PM ET news rescans (EST)
     - cron: "12 16,22 * * *"
     - cron: "2 15,21 * * *"    # EDT equivalents
-    - cron: "17,47 0-5,13-23 * * *"   # Today's CLV refresh every 30 min, 8 AM to 1 AM ET (no scan)
 permissions:
   contents: write
 concurrency:
@@ -42,7 +41,6 @@ jobs:
           TZ: America/New_York
           SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
         run: |
-          if [ "${{ github.event.schedule }}" = "17,47 0-5,13-23 * * *" ]; then python -m pm.run --live; exit 0; fi
           case "${{ github.event.schedule }}" in "2 16,22 * * *"|"12 16,22 * * *"|"2 15,21 * * *") python -m pm.run --rescan; exit 0;; esac
           if [ "${{ inputs.mode }}" = "rescan" ]; then python -m pm.run --rescan; exit 0; fi
           if [ "${{ github.event_name }}" = "push" ]; then python -m pm.run --claude; exit 0; fi

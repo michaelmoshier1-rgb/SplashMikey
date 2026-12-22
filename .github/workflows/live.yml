@@ -1,0 +1,45 @@
+name: live
+# GitHub drops and delays scheduled runs, so instead of one short run per refresh this job stays up for ~6 hours and
+# refreshes Today's CLV, grades and the page itself every 15 minutes (8 AM - 1 AM ET). The hourly schedule only makes
+# sure a new job is waiting when the current one ends (one runs, one waits; extra triggers are dropped).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: live
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy requests
+      - name: Refresh every 15 minutes
+        env:
+          TZ: America/New_York
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+        run: |
+          git config user.name "splashmikey-bot"
+          git config user.email "splashmikey-bot@users.noreply.github.com"
+          end=$(( $(date +%s) + 340*60 ))
+          while [ $(date +%s) -lt $end ]; do
+            h=$(date +%-H)
+            if [ $h -ge 8 ] || [ $h -lt 1 ]; then
+              git pull -q --rebase -X theirs || true
+              python -m pm.run --live || true
+              git add data docs || true
+              if git commit -qm "live $(date -u +%Y-%m-%dT%H:%MZ)"; then
+                for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+              fi
+            fi
+            now=$(date +%s); sleep $(( 900 - now % 900 + 60 ))
+          done
