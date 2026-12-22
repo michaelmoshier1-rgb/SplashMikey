@@ -632,7 +632,7 @@ def merge_claude(date):
         lock["bets"].append({"key": k, "src": "claude", "sport": t["sport"], "date": date, "game": t["game"], "sgo_id": t["sgo_id"],
                              "sgo_player": t["sgo_player"], "player": t["player"], "pid": t.get("pid"), "team": t.get("team"), "opp": t.get("opp"),
                              "start": t.get("start"), "market": t["market"], "side": side, "line": t["line"], "price": price,
-                             "book": r.get("book"), "edge": round((r["p_over"] if side == "over" else 1 - r["p_over"]) - be, 4),
+                             "book": r.get("book"), "edge": round((t.get("p_over", r["p_over_model"]) if side == "over" else 1 - t.get("p_over", r["p_over_model"])) - be, 4),
                              "p_side": round(pm_, 4), "ladder": t.get("ladder"), "units": C.UNIT, "why": p.get("why"),
                              "pick": (r.get("pick") and (pick_text(dict(r, side=side)))) or None, "at": n.get("written_at")})
         added += 1
