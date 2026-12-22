@@ -73,7 +73,7 @@ def price(sport, items, weights):
                          p_over=round(blend, 4), p_over_model=round(adj, 4), p_over_raw=round(it["raw"], 4), p_over_mkt=round(q, 4),
                          bias=round(bias.get(mk, 0.0), 3), w_model=wm, push=round(it["push"], 3),
                          side=best["side"], price=best["price"], edge=round(best["edge"], 4), ev=round(best["ev"], 4), p_side=round(best["p"], 4),
-                         value=bool(ok_mkt and best["edge"] >= C.edge_needed(best["side"]) and C.MIN_ODDS <= best["price"] <= C.MAX_ODDS),
+                         value=bool(ok_mkt and best["edge"] >= C.edge_needed("under" if it["base"].get("game_line") and mk != "total" else best["side"]) and C.MIN_ODDS <= best["price"] <= C.MAX_ODDS),
                          ladder=ladder))
     rows.sort(key=lambda r: -r["edge"])
     return rows
