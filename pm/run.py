@@ -580,10 +580,53 @@ def weights_from(stats):
 
 
 # ---------------- page data ----------------
+def team_logo(sport, abbr, gid=None, side=None):
+    if not abbr:
+        return None
+    if sport == "nba":
+        return f"https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/{abbr.lower()}.png"
+    if sport == "nhl":
+        return f"https://assets.nhle.com/logos/nhl/svg/{abbr}_dark.svg"
+    d = lines._get("docs/data.json") or {}
+    for g in (d.get("lines") or {}).get(sport) or []:
+        if str(g.get("id")) == str(gid):
+            for sd in ("home", "away"):
+                if (g.get(sd) or {}).get("abbr") == abbr:
+                    return g[sd].get("logo")
+    if sport in ("nfl",):
+        return f"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/{abbr.lower()}.png"
+    return None
+
+
+def add_logos(b):
+    """logos: the player's team (props), the team we're on (spread / ML), both teams (totals)."""
+    if b.get("logos") is not None:
+        return b
+    gl = b.get("sgo_player") == "GAME"
+    if gl and b["market"] == "total":
+        ts = [b.get("opp"), b.get("team")]
+    elif gl:
+        ts = [b.get("team") if b["side"] == "over" else b.get("opp")]
+    else:
+        ts = [b.get("team")]
+    b["logos"] = [x for x in (team_logo(b["sport"], t, b.get("game")) for t in ts) if x]
+    return b
+
+
+
 def write_site(state, now, today, slate_rows, ginfo, append=False):
     bets = []
     for path in sorted(glob.glob(os.path.join(LOCKS, "*.json"))):
-        bets += (load(path, {}) or {}).get("bets", [])
+        lk = load(path, {}) or {}
+        n0 = sum(1 for b in lk.get("bets", []) if b.get("logos") is None)
+        for b in lk.get("bets", []):
+            try:
+                add_logos(b)
+            except Exception:
+                b["logos"] = []
+        if n0:
+            save(path, lk)
+        bets += lk.get("bets", [])
     stats = model_stats()
     label = {sp: dict({m[0]: m[1] for m in C.MARKETS.get(sp, [])}, **GAME_LABEL) for sp in C.MODEL_WEIGHT}
     plays = [r for r in slate_rows if r["value"]]
