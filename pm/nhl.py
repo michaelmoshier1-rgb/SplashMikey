@@ -63,7 +63,8 @@ def schedule(date):
                     "home": h.get("abbrev"), "away": a.get("abbrev"), "home_name": nm(h), "away_name": nm(a),
                     "home_nick": ((h.get("name") or h.get("commonName") or {}).get("default") or ""),
                     "away_nick": ((a.get("name") or a.get("commonName") or {}).get("default") or ""),
-                    "home_score": h.get("score"), "away_score": a.get("score")})
+                    "home_score": h.get("score"), "away_score": a.get("score"),
+                    "tv": next((b.get("network") for b in sorted(g.get("tvBroadcasts") or [], key=lambda b: b.get("market") != "N")), None)})
     return out
 
 

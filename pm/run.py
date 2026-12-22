@@ -669,6 +669,31 @@ def add_min(b, track):
     return b
 
 
+def add_tv(b):
+    """The TV network: NHL from the NHL schedule (national broadcast first), every other sport from Cukey's games."""
+    if b.get("tv") is not None:
+        return b
+    b["tv"] = ""
+    try:
+        if b["sport"] == "nhl":
+            for d in {b["date"], (b.get("start") or b["date"])[:10]}:
+                g = next((x for x in nhl.schedule(d) if str(x["id"]) == str(b["game"])), None)
+                if g:
+                    b["tv"] = g.get("tv") or ""
+                    break
+        else:
+            st = to_et(b["start"]) if b.get("start") else None
+            for m in {b["date"][:7], st.astimezone(timezone.utc).strftime("%Y-%m") if st else b["date"][:7]}:
+                g = ((lines._get(f"data/games/{b['sport']}/{m}.json") or {}).get(str(b["game"])))
+                if g:
+                    tv = g.get("tv")
+                    b["tv"] = (tv[0] if isinstance(tv, list) and tv else tv) or ""
+                    break
+    except Exception:
+        b["tv"] = ""
+    return b
+
+
 def add_logos(b):
     """logos: the player's team (props), the team we're on (spread / ML), both teams (totals)."""
     if b.get("logos") is not None:
@@ -689,7 +714,7 @@ def write_site(state, now, today, slate_rows, ginfo, append=False):
     bets = []
     for path in sorted(glob.glob(os.path.join(LOCKS, "*.json"))):
         lk = load(path, {}) or {}
-        n0 = sum(1 for b in lk.get("bets", []) if b.get("logos") is None or b.get("min") is None)
+        n0 = sum(1 for b in lk.get("bets", []) if b.get("logos") is None or b.get("min") is None or b.get("tv") is None)
         trk = load(os.path.join(TRACK, os.path.basename(path)), {}) if n0 else {}
         for b in lk.get("bets", []):
             try:
@@ -697,6 +722,7 @@ def write_site(state, now, today, slate_rows, ginfo, append=False):
             except Exception:
                 b["logos"] = []
             add_min(b, trk)
+            add_tv(b)
         if n0:
             save(path, lk)
         bets += lk.get("bets", [])

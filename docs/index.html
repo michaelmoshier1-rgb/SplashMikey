@@ -241,7 +241,7 @@ function logRows(bs, units) {
     const r = b.res || 'pending', g = r === 'win' || r === 'loss' || r === 'push';
     const gl = b.pick || (b.player || '').includes(' @ ');
     const tag = gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`;
-    return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.book ? (BOOK[b.book] || b.book) : '&nbsp;'}</span></td>
+    return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.tv || '&nbsp;'}</span></td>
       <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td><td class="mn">${b.min == null ? '—' : am(b.min)}</td>
       ${units ? `<td class="${g ? cls(b.profit) : ''}" style="font-weight:600;${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : '1u'}</td>`
         : `<td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>`}</tr>`;
