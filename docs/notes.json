@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "written_at": "2026-12-22T11:30:00-05:00",
- "summary": "Injury-driven slate: Detroit is without Cade Cunningham and Jalen Duren at an OKC team missing six rotation players, Toronto is without Barnes and Kawhi with Poeltl questionable, and Golden State lists Curry, Green, Horford, Melton and Payton as questionable on the front end of a back-to-back (avoided). Today's angle is role changes from those absences, favoring props where the model and the line move agree; NHL has only three confirmed goalies, so NHL exposure is small (two assist overs). Second pass added college game lines: five NCAAB sides/totals where Cukey and an outside model agree, and two bowl unders where QB/WR opt-outs look underpriced in the total.",
+ "written_at": "2026-12-22T12:46-05:00",
+ "summary": "Revised 12:55 PM under the new card rules: every pick must clear the board's blended edge (3%, 4% on overs) unless there's news the line hasn't absorbed. Dropped 11 plays that didn't (5 NBA/NHL role-change props, TOR/WSH under, 3 college sides/totals from the 'two-model consensus' angle, 2 college football unders). Kept Topic U12.5 PRA, OKC ML, SMU -3.5; Charleston Southern +4.5 had already tipped and stays on the record. Added six college basketball spots with 3-8% edge, unchanged lines since 8 AM, spreads under 20 and no game where the model is wildly off the market.",
  "plays": {
   "nba|vtdHTXPBtYUbxfVB33Po|NIKOLA_TOPIC_1_NBA|ra": {
    "verdict": "Lean",
@@ -51,58 +51,25 @@
  },
  "picks": [
   {
-   "key": "nba|CtfUWNjsRE0SVk6UQtWs|JAMISON_BATTLE_1_NBA|pr",
-   "side": "over",
-   "why": "Barnes/Kawhi out; 19.4 P+R L5, line up but still short",
-   "angle": "injury usage bump (with market)"
-  },
-  {
-   "key": "nba|CtfUWNjsRE0SVk6UQtWs|ANTHONY_DAVIS_1_NBA|ra",
-   "side": "over",
-   "why": "TOR bigs out/questionable; 15.9 R+A L10",
-   "angle": "depleted opponent frontcourt"
-  },
-  {
    "key": "nba|vtdHTXPBtYUbxfVB33Po|NIKOLA_TOPIC_1_NBA|pra",
    "side": "under",
    "why": "7.4 PRA avg in ~13 min; line already cut 14.5 to 12.5",
-   "angle": "model + market move agree"
-  },
-  {
-   "key": "nba|06lY0j7DpfiCuhaR6zCD|SANTI_ALDAMA_1_NBA|pr",
-   "side": "under",
-   "why": "12.5 L10 P+R; line cut 16.5 to 15.5",
-   "angle": "model + market move agree"
+   "angle": "model + market move agree",
+   "p": 0.582
   },
   {
    "key": "nba|vtdHTXPBtYUbxfVB33Po|GAME|ml",
    "side": "over",
    "why": "DET without Cade, Duren, Prince; model 74%",
-   "angle": "star-out game line"
-  },
-  {
-   "key": "nhl|8943mi6a5uPKUTrZX7p6|ARTEMI_PANARIN_1_NHL|ast",
-   "side": "over",
-   "why": "assist in 7/10, total moved up to 6.5",
-   "angle": "NHL assist model edge + rising total"
-  },
-  {
-   "key": "nhl|3GfLjiaYRGzcSxMI34ia|NICK_SUZUKI_1_NHL|ast",
-   "side": "over",
-   "why": "assist in 7/10, high-juice game over",
-   "angle": "NHL assist model edge + rising total"
-  },
-  {
-   "key": "nba|CtfUWNjsRE0SVk6UQtWs|GAME|total",
-   "side": "under",
-   "why": "Raptors without Barnes/Kawhi/TJD; model 214",
-   "angle": "depleted-roster under (vs move)"
+   "angle": "star-out game line",
+   "p": 0.586
   },
   {
    "key": "ncaab|cukey401906813|GAME|spread",
    "side": "over",
    "angle": "two-model consensus (CBB)",
-   "why": "SMU -3.5 vs OU: Cukey fair SMU -8.5, RotoWire also on SMU"
+   "why": "SMU -3.5 vs OU: Cukey fair SMU -8.5, RotoWire also on SMU",
+   "p": 0.551
   },
   {
    "key": "ncaab|cukey401911387|GAME|spread",
@@ -111,34 +78,40 @@
    "why": "Charleston Southern +4.5: Cukey fair 1.5, Dimers model also on CHSO +3.5"
   },
   {
-   "key": "ncaab|cukey401920725|GAME|spread",
+   "key": "ncaab|cukey401917586|GAME|ml",
+   "side": "under",
+   "p": 0.641,
+   "angle": "model edge (3-8%, spread under 20)"
+  },
+  {
+   "key": "ncaab|cukey401911478|GAME|spread",
    "side": "over",
-   "angle": "two-model consensus (CBB)",
-   "why": "Eastern Washington +5.5 vs WSU: Cukey fair EWU +3.5, Dimers also on EWU"
+   "p": 0.593,
+   "angle": "model edge (3-8%, spread under 20)"
   },
   {
-   "key": "ncaab|cukey401925635|GAME|total",
+   "key": "ncaab|cukey401920127|GAME|spread",
    "side": "over",
-   "angle": "two-model consensus (CBB)",
-   "why": "Coppin St @ JMU over 137.5: Cukey fair 142.5, Dimers also over"
+   "p": 0.58,
+   "angle": "model edge (3-8%, spread under 20)"
   },
   {
-   "key": "ncaab|cukey401920574|GAME|spread",
-   "side": "under",
-   "angle": "two-model consensus (CBB)",
-   "why": "Creighton +3.5 @ Xavier: Cukey fair 2.5, RotoWire also on Creighton"
+   "key": "ncaab|cukey401911529|GAME|spread",
+   "side": "over",
+   "p": 0.598,
+   "angle": "model edge (3-8%, spread under 20)"
   },
   {
-   "key": "ncaaf|cukey401874411|GAME|total",
+   "key": "ncaab|cukey401918082|GAME|spread",
    "side": "under",
-   "angle": "bowl opt-out under",
-   "why": "ASU without QB Boley and WRs Harris/Miller; total only moved 49.5 to 48.5 while spread moved 5 pts"
+   "p": 0.596,
+   "angle": "model edge (3-8%, spread under 20)"
   },
   {
-   "key": "ncaaf|cukey401874410|GAME|total",
+   "key": "ncaab|cukey401911354|GAME|total",
    "side": "under",
-   "angle": "bowl opt-out under",
-   "why": "Toledo starting QB Richter out, untested backups; VSiN under 53, board 51.5"
+   "p": 0.576,
+   "angle": "model edge (3-8%, spread under 20)"
   }
  ]
 }

@@ -23,3 +23,6 @@ Second pass (college game lines added to board at 10:50 ET; NCAAB model fair lin
 - 2026-12-22 | ncaab|cukey401920574|GAME|spread | under | two-model consensus (CBB) | Creighton +3.5 @ Xavier: Cukey fair 2.5, RotoWire also on Creighton
 - 2026-12-22 | ncaaf|cukey401874411|GAME|total | under | bowl opt-out under | ASU without QB Boley and WRs Harris/Miller; total only moved 49.5 to 48.5 while spread moved 5 pts
 - 2026-12-22 | ncaaf|cukey401874410|GAME|total | under | bowl opt-out under | Toledo starting QB Richter out, untested backups; VSiN under 53, board 51.5
+
+## 2026-12-22 revision (2026-12-22T12:46-05:00)
+New card rules adopted (see data/card_rules.md). Dropped 11 picks with board edge below the bar; kept Topic U12.5 PRA, OKC ML, SMU -3.5; CHSO +4.5 already live. Added PAC ML -132, SJSU -7.5, UNLV -11.5, SEA -15.5, COLG +14.5, UMBC/GCU U151.5 (model edge 3-8%, lines unchanged since 8 AM). Angle 'two-model consensus' retired.
