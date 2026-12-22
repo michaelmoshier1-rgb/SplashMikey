@@ -122,6 +122,10 @@ details.day.dup{border-color:var(--green)}details.day.ddn{border-color:var(--red
 .blt .tm2,.blt .tv{display:block;font-size:10px;color:var(--muted);font-weight:500;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 tr.bl.p td{background:rgba(255,214,10,.07)}tr.bl.p td.bet .bt{color:var(--gold)}
 tr.bl.r-win td{background:rgba(0,200,5,.13)}tr.bl.r-loss td{background:rgba(255,80,0,.13)}tr.bl.r-push td{background:rgba(255,255,255,.05)}
+.blt.u5 th:last-child,.blt.u5 td.uc{text-align:center;padding-left:6px;padding-right:0;position:relative}
+.blt.u5 td.uc::before{content:'';position:absolute;top:0;bottom:0;right:0;left:6px;border-radius:5px 0 0 5px;background:rgba(255,214,10,.07)}
+.blt.u5 tr.bl.r-win td.uc::before{background:rgba(0,200,5,.10)}.blt.u5 tr.bl.r-loss td.uc::before{background:rgba(255,80,0,.10)}
+.blt.u5 td.uc>span.u{position:relative;font-weight:700}
 tr.bl.r-win td.bet .bt{color:var(--green)}tr.bl.r-loss td.bet .bt{color:var(--red)}
 .mpan{background:#0d0d0f;margin-bottom:10px}.mhd{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
 .mtt{font-size:15px;font-weight:700}.msb{color:var(--muted);font-size:12.5px;margin-top:3px}.mbig{font-size:26px;font-weight:800;line-height:1.1}
@@ -242,9 +246,9 @@ function logRows(bs, units) {
     const gl = b.pick || (b.player || '').includes(' @ ');
     const tag = gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`;
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.tv || '&nbsp;'}</span></td>
-      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td><td class="mn">${b.min == null ? '—' : am(b.min)}</td>
-      ${units ? `<td class="${g ? cls(b.profit) : ''}" style="font-weight:600;${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : '1u'}</td>`
-        : `<td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>`}</tr>`;
+      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td>${units ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
+      <td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>
+      ${units ? `<td class="uc ${g ? cls(b.profit) : ''}"><span class="u" style="${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : '1u'}</span></td>` : ''}</tr>`;
   }).join('');
 }
 function dayMenu(d, bs, open, units) {
@@ -252,7 +256,7 @@ function dayMenu(d, bs, open, units) {
   const dc = !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : '';
   bs = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   return `<details class="day ${dc}" data-d="${d}" ${open ? 'open' : ''}><summary><span>${dl(d)}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} pending</span>` : ''}</span></summary>
-    <table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>${units ? 'Units' : 'CLV'}</th></tr>${logRows(bs, units)}</table></details>`;
+    <table class="blt${units ? ' u5' : ''}"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th>${units ? '<th>CLV</th><th>Units</th>' : '<th>Min</th><th>CLV</th>'}</tr>${logRows(bs, units)}</table></details>`;
 }
 function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
