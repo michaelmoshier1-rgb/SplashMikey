@@ -608,16 +608,12 @@ def prob_to_am(q):
 
 def add_min(b, track):
     """Min = the worst American price that still leaves MIN_EDGE on the pick's win chance: Claude's own estimate
-    ('p' on the pick) or, if it didn't give one, the 8 AM no-vig market chance plus 3%."""
+    ('p' on the pick), else 3% over the break-even of the price it was taken at."""
     if b.get("min") is not None:
         return b
     p = b.get("p")
-    if p is None:
-        t = track.get(b["key"]) or {}
-        q = t.get("p_over_mkt")
-        if q is None:
-            return b
-        p = (q if b["side"] == "over" else 1 - q) + 0.03
+    if p is None:                        # no estimate given: assume the 3% edge a pick needs at the price it was taken
+        p = am_to_prob(b["price"]) + 0.03
     b["min"] = prob_to_am(p - MIN_EDGE)
     return b
 
