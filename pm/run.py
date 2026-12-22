@@ -303,8 +303,14 @@ def scan_nba(state, now, date, gl):
         ginfo.append({"sport": "nba", "id": g["espn_id"], "sgo_id": ev["sgo_id"], "home": home, "away": away, "start": g["start_et"],
                       "spread": spread, "total": total})
         # game lines: team points from the player projections WITHOUT the market's spread / total, plus home court
-        ph = sum(v["mean"]["pts"] for v in model.project_team(home, away, date, None, None, inj).values())
-        pa = sum(v["mean"]["pts"] for v in model.project_team(away, home, date, None, None, inj).values())
+        # team scoring = recent points x what the opponent allows, then scaled by how much tonight's absences
+        # change the team's summed player projections (with vs without the injury report)
+        def team_pts(t, o):
+            base = model.team_recent(t, "pts") * model.opp_allowed(o, "pts") ** 0.8
+            w = sum(v["mean"]["pts"] for v in model.project_team(t, o, date, None, None, inj).values())
+            wo = sum(v["mean"]["pts"] for v in model.project_team(t, o, date, None, None, {}).values())
+            return base * (min(max(w / wo, 0.9), 1.05) if wo > 0 else 1.0)
+        ph, pa = team_pts(home, away), team_pts(away, home)
         if ph > 60 and pa > 60:
             rng = np.random.default_rng(int(g["espn_id"]) % 2 ** 31)
             m, t = ph - pa + 2.2, ph + pa

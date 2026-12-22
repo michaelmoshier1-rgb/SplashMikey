@@ -44,7 +44,8 @@ def price(sport, items, weights):
     gaps = {}
     for it in pend:
         gaps.setdefault(it["pr"]["market"], []).append(logit(it["raw"]) - logit(it["q"]))
-    bias = {m: (sorted(v)[len(v) // 2] if len(v) >= C.BIAS_MIN_PROPS else 0.0) for m, v in gaps.items()}
+    game_mk = {it["pr"]["market"] for it in pend if it["base"].get("game_line")}
+    bias = {m: (sorted(v)[len(v) // 2] if len(v) >= (6 if m in game_mk else C.BIAS_MIN_PROPS) else 0.0) for m, v in gaps.items()}
     rows = []
     for it in pend:
         pr, x, line, q = it["pr"], it["x"], it["pr"]["line"], it["q"]
