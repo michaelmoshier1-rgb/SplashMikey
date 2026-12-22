@@ -129,7 +129,8 @@
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
    ],
    "tv": "ESPNU",
-   "p": 0.551
+   "p": 0.551,
+   "min": -118
   },
   {
    "key": "ncaab|cukey401917586|GAME|ml",
@@ -171,7 +172,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/279.png"
    ],
-   "tv": "ESPN+"
+   "tv": "ESPN+",
+   "min": -171
   },
   {
    "key": "ncaab|cukey401911478|GAME|spread",
@@ -213,7 +215,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/23.png"
    ],
-   "tv": "MW+"
+   "tv": "MW+",
+   "min": -140
   },
   {
    "key": "ncaab|cukey401920127|GAME|spread",
@@ -255,7 +258,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png"
    ],
-   "tv": "MW+"
+   "tv": "MW+",
+   "min": -133
   },
   {
    "key": "ncaab|cukey401911529|GAME|spread",
@@ -297,7 +301,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2547.png"
    ],
-   "tv": "ESPN+"
+   "tv": "ESPN+",
+   "min": -143
   },
   {
    "key": "ncaab|cukey401918082|GAME|spread",
@@ -339,7 +344,12 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png"
    ],
-   "tv": "ACCNX"
+   "tv": "ACCNX",
+   "q_close": 0.5162,
+   "clv": -0.0007,
+   "close_line": 14.5,
+   "close_price": -118.0,
+   "min": -142
   },
   {
    "key": "ncaab|cukey401911354|GAME|total",
@@ -382,7 +392,8 @@
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png",
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2253.png"
    ],
-   "tv": "MW+"
+   "tv": "MW+",
+   "min": -130
   }
  ],
  "at": "2026-12-22T10:50-05:00"
