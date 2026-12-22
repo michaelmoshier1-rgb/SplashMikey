@@ -364,6 +364,58 @@ def update_recent(all_games, now):
     return R
 
 
+DOGS = os.path.join(os.path.dirname(OUT), "elodog_live.json")
+
+
+def update_elodog(sports, R, elo, now):
+    """Elo Dogs, live: when a game's opener is out, if the moneyline underdog has the higher Elo (raw Elo from the
+    Elo tab, as it stands before the game), log the underdog at the opening price. Close and result fill in later."""
+    try:
+        L = json.load(open(DOGS))
+    except Exception:
+        L = {"bets": {}}
+    B = L.setdefault("bets", {})
+    for sp, gs in sports.items():
+        m = {}
+        for r in (elo or {}).get(sp) or []:
+            for k in (r[0], r[1]):
+                if k and k not in m:
+                    m[k] = r[3]
+        for g in gs:
+            ml = (g.get("open") or {}).get("ml")
+            if g["id"] in B or g.get("state") != "pre" or not ml or len(ml) < 2 or None in ml[:2]:
+                continue
+            eh = m.get(g["home"].get("abbr")) or m.get(g["home"].get("name"))
+            ea = m.get(g["away"].get("abbr")) or m.get(g["away"].get("name"))
+            if eh is None or ea is None:
+                continue
+            ih, ia = (100 / (x + 100) if x > 0 else -x / (-x + 100) for x in ml[:2])
+            if ih == ia:
+                continue
+            dog = "home" if ih < ia else "away"
+            gap = (eh - ea) if dog == "home" else (ea - eh)
+            if gap <= 0:
+                continue
+            t = g[dog]
+            B[g["id"]] = dict(sp=sp, d=g["start"][:10], start=g["start"], side=dog, dog=t.get("abbr") or t.get("name"),
+                              game=f"{g['away'].get('abbr') or g['away'].get('name')} @ {g['home'].get('abbr') or g['home'].get('name')}",
+                              price=ml[0] if dog == "home" else ml[1], gap=int(gap), at=now.isoformat(timespec="minutes"))
+    for gid, b in B.items():
+        if b.get("res"):
+            continue
+        r = R.get(gid) or {}
+        c = (r.get("close") or {}).get("ml")
+        if c and len(c) >= 2 and None not in c[:2]:
+            b["close"] = c[:2]
+        sc = r.get("score")
+        if r.get("state") == "final" and sc and None not in sc[:2]:
+            hs, as_ = sc[0], sc[1]
+            b["res"] = "P" if hs == as_ else "W" if (hs > as_) == (b["side"] == "home") else "L"
+    L["updated"] = now.isoformat(timespec="minutes")
+    json.dump(L, open(DOGS, "w"), separators=(",", ":"))
+    return len(B)
+
+
 def main():
     now = datetime.now(ET)
     d0, d1 = now.date(), now.date() + timedelta(days=1)
@@ -403,6 +455,10 @@ def main():
         except Exception:
             elo = None
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    try:
+        print("elo dogs:", update_elodog(sports, R, elo, now))
+    except Exception as e:
+        print("elo dogs failed:", e)
     json.dump(dict(updated=now.isoformat(timespec="minutes"), labels=labels, sports=sports, elo=elo or {}), open(OUT, "w"), separators=(",", ":"))
     print({sp: len(v) for sp, v in sports.items()}, "recent:", n_recent)
 

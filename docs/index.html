@@ -16,8 +16,8 @@ body{padding-bottom:40px}
 header{padding:12px 16px 2px;display:flex;justify-content:flex-end;align-items:center;gap:12px;max-width:900px;margin:0 auto}
 .logo{font-size:28px;font-weight:900;letter-spacing:-.5px;line-height:1}.logo .a{color:var(--aqua);text-shadow:0 0 10px rgba(64,224,208,.5)}
 .meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.6}.meta b{color:var(--text);font-weight:600}
-nav{display:flex;gap:8px;max-width:900px;margin:10px auto 0;padding:0 12px 6px}
-nav button{flex:1 1 0;background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 6px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+nav{display:flex;gap:6px;max-width:900px;margin:10px auto 0;padding:0 12px 6px}
+nav button{flex:1 1 0;background:var(--card);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:7px 4px;font:600 12.5px inherit;white-space:nowrap;font-family:inherit;cursor:pointer}
 nav button.on{background:#f2f2f4;color:#000;border-color:#f2f2f4;font-weight:800}
 main{padding:6px 12px 0;max-width:900px;margin:0 auto}
 details.sp{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
@@ -116,7 +116,7 @@ select:disabled{opacity:.45}
 </head>
 <body>
 <header><div class="meta" id="meta">Loading…</div></header>
-<nav id="tabs"><button data-t="open">Openers</button><button data-t="picks">My Picks</button><button data-t="res">Results</button><button data-t="elo">Elo</button></nav>
+<nav id="tabs"><button data-t="open">Openers</button><button data-t="picks">My Picks</button><button data-t="res">Results</button><button data-t="elo">Elo</button><button data-t="dogs">Dogs</button></nav>
 <main id="main"></main>
 <script>
 /* SplashMikey.
@@ -135,8 +135,8 @@ const SD_S = {nfl: 13.5, ncaaf: 15.5, nba: 12, ncaab: 10.5, nhl: 2.3, mlb: 3.5};
 const SD_T = {nfl: 13.5, ncaaf: 16, nba: 18, ncaab: 15, nhl: 2.2, mlb: 4.5};
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-let TAB = kept('sm_tab2', 'open'), PICKS = kept('sm_picks', {}), OPEN = {}, D = null, R = {games: {}}, RANGE = kept('sm_rng', 'all');
-if (!['open', 'picks', 'res', 'elo'].includes(TAB)) TAB = 'open';
+let TAB = kept('sm_tab2', 'open'), PICKS = kept('sm_picks', {}), OPEN = {}, D = null, R = {games: {}}, DOGB = null, DOGL = null, RANGE = kept('sm_rng', 'all');
+if (!['open', 'picks', 'res', 'elo', 'dogs'].includes(TAB)) TAB = 'open';
 
 const ln = v => v === 0 ? 'PK' : (v > 0 ? '+' : '−') + Math.abs(v);
 const am = p => p == null ? '' : (p > 0 ? '+' + Math.round(p) : '−' + Math.abs(Math.round(p)));
@@ -390,6 +390,62 @@ function resTab() {
       return `<div class="drow"><div>${new Date(d + 'T12:00').toLocaleDateString([], {weekday: 'short', month: 'short', day: 'numeric'})}<span>${s.w}-${s.l}${s.pend ? ' · ' + s.pend + ' pending' : ''}${s.clv != null ? ' · CLV ' + sg(s.clv * 100, 1) + '%' : ''}</span></div><b class="${cls(s.n ? s.u : null)}">${s.n ? sg(s.u) + 'u' : 'pending'}</b></div>`; }).join('')}</div>`;
 }
 
+/* ---------- Elo Dogs tab ---------- */
+// Rule: the moneyline underdog (by the opening price) whose pre-game Elo is higher than the favorite's. 1u at the opener.
+function dogRows() {   // backtest + live, one shape: {sp, d, game, dog, price, close (dog's price), gap, res, clv, live}
+  const bt = ((DOGB || {}).bets || []).map(b => ({sp: b[0], d: b[1], game: b[2], dog: b[3], price: b[4], close: b[5], gap: b[6], res: b[7], clv: b[8], live: false}));
+  const lv = Object.values((DOGL || {}).bets || {}).map(b => {
+    let clv = null, cp = null;
+    if (b.close) { const qh = imp(b.close[0]), qa = imp(b.close[1]); clv = (b.side === 'home' ? qh : qa) / (qh + qa) - imp(b.price); cp = b.side === 'home' ? b.close[0] : b.close[1]; }
+    return {sp: b.sp, d: b.d, start: b.start, game: b.game, dog: b.dog, price: b.price, close: cp, gap: b.gap, res: b.res || null, clv, live: true};
+  });
+  return {bt, lv};
+}
+function dstats(bs) {
+  const g = bs.filter(b => b.res), w = g.filter(b => b.res === 'W').length, l = g.filter(b => b.res === 'L').length;
+  const u = g.reduce((a, b) => a + (b.res === 'W' ? dec(b.price) - 1 : b.res === 'L' ? -1 : 0), 0);
+  const c = bs.filter(b => b.clv != null && b.res).map(b => b.clv);
+  const ev = bs.filter(b => b.clv != null && b.res).reduce((a, b) => a + evOf(b.clv, b.price), 0);
+  return {n: g.length, w, l, pu: g.length - w - l, u, roi: g.length ? u / g.length : null, clv: c.length ? c.reduce((a, x) => a + x, 0) / c.length : null,
+          beat: c.length ? c.filter(x => x > 0).length / c.length : null, ev, pend: bs.length - g.length};
+}
+function dogsTab() {
+  if (!DOGB) return '<div class="emptymsg">Loading…</div>';
+  const {bt, lv} = dogRows(), S = dstats(bt), L = dstats(lv);
+  const days = [...new Set(bt.map(b => b.d))].sort();
+  let cu = 0, ce = 0; const pa = [[new Date(days[0] + 'T12:00').getTime(), 0]], pe = [[pa[0][0], 0]];
+  for (const d of days) { const s = dstats(bt.filter(b => b.d === d)); cu += s.u; ce += s.ev; const t = new Date(d + 'T12:00').getTime(); pa.push([t, cu]); pe.push([t, ce]); }
+  const w = Math.min(860, (document.getElementById('main').clientWidth || 380) - 34), tot = S.u;
+  const fmtd = d => new Date(d + 'T12:00').toLocaleDateString([], {month: 'short', year: '2-digit'});
+  const pct = (v, d = 1) => v == null ? '—' : sg(v * 100, d) + '%';
+  const card = (k, s, sub) => `<div class="card"><div class="k">${k}</div><div class="v ${cls(s.n ? s.u : null)}">${s.n ? sg(s.u, 1) + 'u' : '—'}</div>
+    <div class="l"><b>${s.w}-${s.l}${s.pu ? '-' + s.pu : ''}</b><br>ROI <b class="${cls(s.roi)}">${pct(s.roi)}</b><br>CLV <b class="${cls(s.clv)}">${pct(s.clv, 2)}</b>${s.beat == null ? '' : ` · beat <b>${Math.round(s.beat * 100)}%</b>`}<br>${sub}</div></div>`;
+  const hdr = '<tr><th></th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th><th>Beat</th></tr>';
+  const trow = (lab, s) => `<tr><td>${lab}</td><td class="${cls(s.u)}">${sg(s.u, 1)}u</td><td>${s.w}-${s.l}</td><td class="${cls(s.roi)}">${pct(s.roi)}</td><td class="${cls(s.clv)}">${pct(s.clv, 2)}</td><td>${s.beat == null ? '—' : Math.round(s.beat * 100) + '%'}</td></tr>`;
+  const sps = ORDER.filter(sp => bt.some(b => b.sp === sp));
+  const gaps = [[0, 25, '0–25'], [25, 50, '25–50'], [50, 100, '50–100'], [100, 1e9, '100+']];
+  const prices = [[-1e9, 130, 'Under +130'], [130, 170, '+130 to +169'], [170, 250, '+170 to +249'], [250, 1e9, '+250 and up']];
+  const seas = Object.entries((DOGB || {}).seasons || {}).map(([k, v]) => `${LABEL[k] || k.toUpperCase()} ${v}`).join(' · ');
+  const open = lv.filter(b => !b.res).sort((a, b) => (a.start || a.d).localeCompare(b.start || b.d));
+  const done = lv.filter(b => b.res).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 30);
+  const lrow = b => `<div class="prow"><div class="pt">${new Date(b.d + 'T12:00').toLocaleDateString([], {month: 'short', day: 'numeric'})}${b.start ? `<span>${tm(b.start)}</span>` : ''}</div>
+    <div class="pb">${b.dog} ML <span style="display:inline;color:var(--text);font-weight:700">${am(b.price)}</span><span>${LABEL[b.sp]} · ${b.game} · Elo +${b.gap}</span></div>
+    <div class="pc"><span class="${cls(b.clv)}" style="font-size:13.5px;font-weight:800">${b.clv == null ? '—' : sg(b.clv * 100) + '%'}</span><span class="${b.res === 'W' ? 'up' : b.res === 'L' ? 'dn' : ''}">${b.res === 'W' ? 'WIN ' + sg(dec(b.price) - 1) + 'u' : b.res === 'L' ? 'LOSS −1.00u' : b.res === 'P' ? 'PUSH' : b.close ? 'close ' + am(b.close) : 'open'}</span></div></div>`;
+  return `<div class="panel"><h3>Elo Dogs <span>backtest · ${S.n.toLocaleString()} bets</span></h3>
+      <div style="color:var(--muted);font-size:12.5px;line-height:1.5;margin:4px 0 10px">Bet the moneyline underdog whenever its Elo going into the game is higher than the favorite's. Opening price, 1u each. Ratings walk forward game by game, so every bet only knows earlier results.</div>
+      <div class="big ${cls(tot)}">${sg(tot, 1)}u</div>
+      <div style="color:var(--muted);font-size:13px;margin:4px 0 8px">ROI <b class="${cls(S.roi)}">${pct(S.roi)}</b> · expected from CLV <b class="${cls(S.ev)}">${sg(S.ev, 1)}u</b></div>
+      ${lineChart([{pts: pe, color: '#6ea8ff', w: 2, dash: '5 4'}, {pts: pa, color: tot >= 0 ? '#00c805' : '#ff5000', w: 2.4}], {w, h: 200, fmt: v => `${v > 0 ? '+' : ''}${v}u`, minStep: 10, xl0: fmtd(days[0]), xl1: fmtd(days[days.length - 1])})}
+      <div style="display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:4px"><span><i style="display:inline-block;width:14px;border-top:2.4px solid ${tot >= 0 ? '#00c805' : '#ff5000'};vertical-align:middle;margin-right:5px"></i>Actual</span><span><i style="display:inline-block;width:14px;border-top:2px dashed #6ea8ff;vertical-align:middle;margin-right:5px"></i>Expected (CLV)</span></div></div>
+    <div class="cards">${card('Backtest', S, `${S.n.toLocaleString()} bets`)}${card('Live', L, L.pend ? L.pend + ' open' : 'since Dec 22')}</div>
+    <div class="panel"><h3>By sport <span>backtest</span></h3><table class="tbl">${hdr}${sps.map(sp => trow(LABEL[sp], dstats(bt.filter(b => b.sp === sp)))).join('')}</table>
+      <div class="sec" style="margin-top:14px">By Elo edge (dog minus favorite)</div><table class="tbl">${hdr}${gaps.map(([a, b, l]) => trow(l, dstats(bt.filter(x => x.gap > a && x.gap <= b)))).join('')}</table>
+      <div class="sec" style="margin-top:14px">By opening price</div><table class="tbl">${hdr}${prices.map(([a, b, l]) => trow(l, dstats(bt.filter(x => x.price >= a && x.price < b)))).join('')}</table>
+      <div class="legend">Seasons: ${seas}. Prices: DraftKings opener and close via ESPN; tennis uses the first and last Kalshi price. CLV = the dog's no-vig closing chance minus the break-even of the opening price.</div></div>
+    <div class="panel"><h3>Live plays <span>${open.length} open</span></h3>${open.length ? open.map(lrow).join('') : '<div class="emptymsg" style="border:0;padding:6px 0">None open right now. Plays appear as openers come out.</div>'}
+      ${done.length ? `<div class="sec">Graded</div>${done.map(lrow).join('')}` : ''}</div>`;
+}
+
 /* ---------- Elo tab ---------- */
 function eloMenus() {   // Elo tab: every team (or player) in each sport, best first. 1500 = average.
   const E = D.elo || {};
@@ -411,7 +467,7 @@ function render() {
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="emptymsg">Loading…</div>'; return; }
   settle();
-  m.innerHTML = TAB === 'elo' ? eloMenus() : TAB === 'picks' ? picksTab() : TAB === 'res' ? resTab() : openers();
+  m.innerHTML = TAB === 'dogs' ? dogsTab() : TAB === 'elo' ? eloMenus() : TAB === 'picks' ? picksTab() : TAB === 'res' ? resTab() : openers();
   m.querySelectorAll('button.ob').forEach(b => b.onclick = e => { e.preventDefault(); togglePick(b); });
   m.querySelectorAll('button.x').forEach(b => b.onclick = () => { delete PICKS[b.dataset.k]; keep('sm_picks', PICKS); render(); });
   m.querySelectorAll('.rng button').forEach(b => b.onclick = () => { RANGE = b.dataset.r; keep('sm_rng', RANGE); render(); });
@@ -421,6 +477,8 @@ document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB =
 async function load() {
   const t = Math.floor(Date.now() / 6e4);
   try { const x = await fetch('games.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) { D = x; ELOMAP = null; } } catch (e) {}
+  try { const z = await fetch('elodog_live.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) DOGL = z; } catch (e) {}
+  if (!DOGB) try { DOGB = await fetch('elodog.json?t=' + t).then(r => r.ok ? r.json() : null); } catch (e) {}
   try { const y = await fetch('recent.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) R = y; } catch (e) {}
   if (!D) { document.getElementById('meta').textContent = 'No games yet'; D = {sports: {}}; }
   else document.getElementById('meta').innerHTML = `Updated <b>${tm(D.updated)}</b>`;
