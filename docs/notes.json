@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
- "written_at": "2026-12-22T10:58:00-05:00",
- "summary": "Injury-driven slate: Detroit is without Cade Cunningham and Jalen Duren at an OKC team missing six rotation players, Toronto is without Barnes and Kawhi with Poeltl questionable, and Golden State lists Curry, Green, Horford, Melton and Payton as questionable on the front end of a back-to-back (avoided). Today's angle is role changes from those absences, favoring props where the model and the line move agree; NHL has only three confirmed goalies, so NHL exposure is small (two assist overs).",
+ "written_at": "2026-12-22T11:30:00-05:00",
+ "summary": "Injury-driven slate: Detroit is without Cade Cunningham and Jalen Duren at an OKC team missing six rotation players, Toronto is without Barnes and Kawhi with Poeltl questionable, and Golden State lists Curry, Green, Horford, Melton and Payton as questionable on the front end of a back-to-back (avoided). Today's angle is role changes from those absences, favoring props where the model and the line move agree; NHL has only three confirmed goalies, so NHL exposure is small (two assist overs). Second pass added college game lines: five NCAAB sides/totals where Cukey and an outside model agree, and two bowl unders where QB/WR opt-outs look underpriced in the total.",
  "plays": {
   "nba|vtdHTXPBtYUbxfVB33Po|NIKOLA_TOPIC_1_NBA|ra": {
    "verdict": "Lean",
@@ -97,6 +97,48 @@
    "side": "under",
    "why": "Raptors without Barnes/Kawhi/TJD; model 214",
    "angle": "depleted-roster under (vs move)"
+  },
+  {
+   "key": "ncaab|cukey401906813|GAME|spread",
+   "side": "over",
+   "angle": "two-model consensus (CBB)",
+   "why": "SMU -3.5 vs OU: Cukey fair SMU -8.5, RotoWire also on SMU"
+  },
+  {
+   "key": "ncaab|cukey401911387|GAME|spread",
+   "side": "under",
+   "angle": "two-model consensus (CBB)",
+   "why": "Charleston Southern +4.5: Cukey fair 1.5, Dimers model also on CHSO +3.5"
+  },
+  {
+   "key": "ncaab|cukey401920725|GAME|spread",
+   "side": "over",
+   "angle": "two-model consensus (CBB)",
+   "why": "Eastern Washington +5.5 vs WSU: Cukey fair EWU +3.5, Dimers also on EWU"
+  },
+  {
+   "key": "ncaab|cukey401925635|GAME|total",
+   "side": "over",
+   "angle": "two-model consensus (CBB)",
+   "why": "Coppin St @ JMU over 137.5: Cukey fair 142.5, Dimers also over"
+  },
+  {
+   "key": "ncaab|cukey401920574|GAME|spread",
+   "side": "under",
+   "angle": "two-model consensus (CBB)",
+   "why": "Creighton +3.5 @ Xavier: Cukey fair 2.5, RotoWire also on Creighton"
+  },
+  {
+   "key": "ncaaf|cukey401874411|GAME|total",
+   "side": "under",
+   "angle": "bowl opt-out under",
+   "why": "ASU without QB Boley and WRs Harris/Miller; total only moved 49.5 to 48.5 while spread moved 5 pts"
+  },
+  {
+   "key": "ncaaf|cukey401874410|GAME|total",
+   "side": "under",
+   "angle": "bowl opt-out under",
+   "why": "Toledo starting QB Richter out, untested backups; VSiN under 53, board 51.5"
   }
  ]
 }

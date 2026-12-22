@@ -14,3 +14,12 @@ Record before today: 0 closed Claude bets (first card), so no angle weighting ye
 - 2026-12-22 | nhl|8943mi6a5uPKUTrZX7p6|ARTEMI_PANARIN_1_NHL|ast | over | NHL assist model edge + rising total | assist in 7/10, total moved up to 6.5
 - 2026-12-22 | nhl|3GfLjiaYRGzcSxMI34ia|NICK_SUZUKI_1_NHL|ast | over | NHL assist model edge + rising total | assist in 7/10, high-juice game over
 - 2026-12-22 | nba|CtfUWNjsRE0SVk6UQtWs|GAME|total | under | depleted-roster under (vs move) | Raptors without Barnes/Kawhi/TJD; model 214
+
+Second pass (college game lines added to board at 10:50 ET; NCAAB model fair lines diverge widely from market, so only taken where an outside model agreed):
+- 2026-12-22 | ncaab|cukey401906813|GAME|spread | over | two-model consensus (CBB) | SMU -3.5 vs OU: Cukey fair SMU -8.5, RotoWire also on SMU
+- 2026-12-22 | ncaab|cukey401911387|GAME|spread | under | two-model consensus (CBB) | Charleston Southern +4.5: Cukey fair 1.5, Dimers model also on CHSO +3.5
+- 2026-12-22 | ncaab|cukey401920725|GAME|spread | over | two-model consensus (CBB) | Eastern Washington +5.5 vs WSU: Cukey fair EWU +3.5, Dimers also on EWU
+- 2026-12-22 | ncaab|cukey401925635|GAME|total | over | two-model consensus (CBB) | Coppin St @ JMU over 137.5: Cukey fair 142.5, Dimers also over
+- 2026-12-22 | ncaab|cukey401920574|GAME|spread | under | two-model consensus (CBB) | Creighton +3.5 @ Xavier: Cukey fair 2.5, RotoWire also on Creighton
+- 2026-12-22 | ncaaf|cukey401874411|GAME|total | under | bowl opt-out under | ASU without QB Boley and WRs Harris/Miller; total only moved 49.5 to 48.5 while spread moved 5 pts
+- 2026-12-22 | ncaaf|cukey401874410|GAME|total | under | bowl opt-out under | Toledo starting QB Richter out, untested backups; VSiN under 53, board 51.5
