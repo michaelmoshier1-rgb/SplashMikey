@@ -26,13 +26,13 @@ body[data-glow=up]{--gl:0,160,25}body[data-glow=down]{--gl:220,50,0}body[data-gl
 header{padding:12px 16px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:900px;margin:0 auto}
 .logo{font-size:22px;font-weight:900;letter-spacing:-.5px}.logo b{color:var(--aqua);text-shadow:0 0 10px rgba(64,224,208,.5)}
 .meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.5}.meta b{color:var(--text);font-weight:600}
-nav{display:flex;gap:4px;max-width:876px;margin:10px auto 8px;padding:4px;background:#121214;border:1px solid #1e1e21;border-radius:14px}
-@media (max-width:900px){nav{margin:10px 12px 8px}}
-nav{align-items:stretch}
-nav button{flex:1 1 0;display:flex;align-items:center;justify-content:center;height:38px;margin:0;background:transparent;color:var(--muted);border:0;border-radius:10px;padding:0 4px;font:500 14px/1 inherit;font-family:inherit;cursor:pointer}
+button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:876px;margin:10px auto 10px;padding:4px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
+@media (max-width:900px){nav{margin:10px 12px 10px}}
+nav button{display:flex;align-items:center;justify-content:center;width:100%;height:40px;background:transparent;color:var(--muted);border:0;border-radius:10px;padding:0;font:500 14px/1 inherit;font-family:inherit;cursor:pointer;box-sizing:border-box}
 nav button.on{background:#3a3a3d;color:#f2f2f4;font-weight:700}
 main{padding:6px 12px 0;max-width:900px;margin:0 auto}
-.seg{display:flex;gap:4px;margin:4px 0 10px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:12px}
+.seg{display:flex;gap:4px;margin:4px 0 10px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:12px;box-sizing:border-box}
 .seg button{flex:1 1 0;display:flex;align-items:center;justify-content:center;height:30px;margin:0;background:transparent;border:0;color:var(--muted);border-radius:9px;padding:0 4px;font:500 12.5px/1 inherit;font-family:inherit;cursor:pointer}
 .seg button.on{background:#3a3a3d;color:#f2f2f4;font-weight:700}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
