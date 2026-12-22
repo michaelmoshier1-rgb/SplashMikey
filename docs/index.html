@@ -219,7 +219,7 @@ function plays() {
     const bets = D.bets || [], days = [...new Set(bets.map(b => b.date))].sort().reverse();
     const wait = !days.includes(today) ? `<div class="panel"><div class="emptymsg">${D.slate === today && D.scanned_at ? "Today's plays lock around 8:35 AM." : "Today's plays lock around 8:35 AM."}</div></div>` : '';
     return seg + wait + days.slice(0, 7).map((d, i) => dayMenu(d, bets.filter(b => b.date === d), d === today || (i === 0 && !days.includes(today)))).join('') +
-      `<div class="legend">1u each at the 8 AM price. CLV is no-vig, so a line that never moves sits near −2.4% (the juice): until tip it shows the 8 AM number, then the closing line.</div>`;
+      ``;
   }
   const B = (D.board || []).filter(p => SPORT === 'all' || p.sport === SPORT);
   const have = SPS.filter(sp => (D.board || []).some(p => p.sport === sp));
