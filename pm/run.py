@@ -231,6 +231,16 @@ def settle(state, now, nba_gl, nhl_logs):
                 continue
             t["actual"] = v
             changed = True
+        changed = apply_grades(lock, track) or changed
+        if changed:
+            save(path, track, compact=True)
+            save(os.path.join(LOCKS, f"{date}.json"), lock)
+            log(f"settled {date}")
+
+
+def apply_grades(lock, track):
+    changed = False
+    if True:
         for b in lock["bets"]:
             t = track.get(b["key"]) or {}
             if "res" not in b and "actual" in t:
@@ -252,10 +262,51 @@ def settle(state, now, nba_gl, nhl_logs):
                 b["close_line"] = t.get("close_line")
                 b["close_price"] = t.get("close_over") if b["side"] == "over" else t.get("close_under")
                 changed = True
-        if changed:
-            save(path, track, compact=True)
-            save(os.path.join(LOCKS, f"{date}.json"), lock)
-            log(f"settled {date}")
+    return changed
+
+
+def grade_today(now):
+    """Through the day: grade the card's plays as their games finish (box scores / final scores), and take the
+    closing line for game lines once a game starts (Cukey). Props get their closing CLV the next morning."""
+    date = ymd(now - timedelta(hours=5))
+    lpath, tpath = os.path.join(LOCKS, f"{date}.json"), os.path.join(TRACK, f"{date}.json")
+    lock, track = load(lpath, {}) or {}, load(tpath, {}) or {}
+    open_ = [b for b in lock.get("bets", []) if "res" not in b]
+    if not open_:
+        return 0
+    changed = lines.settle({b["key"]: track[b["key"]] for b in open_ if b["key"] in track}, date)
+    nba_rows, nhl_idx = {}, None
+    for b in open_:
+        t = track.get(b["key"])
+        if not t or "actual" in t or str(t.get("sgo_id", "")).startswith("cukey"):
+            continue
+        st = to_et(t.get("start")) if t.get("start") else None
+        if st and st > now:
+            continue
+        if t.get("sgo_player") == "GAME":
+            v = actual_value(t["sport"], t, {}, None, date)
+        elif t["sport"] == "nba":
+            if game_score("nba", date, t["game"]) is None:
+                continue
+            if t["game"] not in nba_rows:
+                bx = nba_espn.boxscore(t["game"])
+                nba_rows[str(t["game"])] = (bx or {}).get("rows") or []
+            v = actual_value("nba", t, nba_rows, None, date)
+        else:
+            bx = nhl.boxscore(t["game"])
+            if not bx:
+                continue
+            v = actual_value("nhl", t, {}, ({(r["g"], r["id"]): r for r in bx[0]}, {(r["g"], r["id"]): r for r in bx[1]}, {str(t["game"])}), date)
+        if v == "pending":
+            continue
+        t["actual"] = v
+        changed = True
+    n0 = sum(1 for b in open_ if "res" in b)
+    changed = apply_grades(lock, track) or changed
+    if changed:
+        save(tpath, track, compact=True)
+        save(lpath, lock)
+    return sum(1 for b in lock["bets"] if "res" in b) - n0
 
 
 # ---------------- the 8 AM scan ----------------
@@ -723,6 +774,12 @@ def main():
     force = "--force" in sys.argv
     state = load(STATE, {})
     if "--live" in sys.argv:                             # Today's CLV refresh (no scan)
+        try:
+            g = grade_today(now)
+            if g:
+                log(f"graded {g} plays")
+        except Exception:
+            traceback.print_exc()
         n = live.run(state, now, sgo_fetch)
         save(STATE, state)
         write_site(state, now, today, [], [])

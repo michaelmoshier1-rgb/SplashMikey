@@ -24,11 +24,13 @@ header{padding:12px 16px 2px;display:flex;justify-content:space-between;align-it
 .meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.5}.meta b{color:var(--text);font-weight:600}
 nav{display:flex;gap:4px;max-width:876px;margin:10px auto 8px;padding:4px;background:#121214;border:1px solid #1e1e21;border-radius:14px}
 @media (max-width:900px){nav{margin:10px 12px 8px}}
-nav button{flex:1 1 0;background:transparent;color:var(--muted);border:0;border-radius:10px;padding:9px 4px;font:500 14px inherit;font-family:inherit;cursor:pointer}
+nav{align-items:stretch}
+nav button{flex:1 1 0;display:flex;align-items:center;justify-content:center;height:38px;margin:0;background:transparent;color:var(--muted);border:0;border-radius:10px;padding:0 4px;font:500 14px/1 inherit;font-family:inherit;cursor:pointer}
 nav button.on{background:#3a3a3d;color:#f2f2f4;font-weight:700}
 main{padding:6px 12px 0;max-width:900px;margin:0 auto}
-.seg{display:flex;gap:6px;margin:4px 0 10px}.seg button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:5px 12px;font:700 12px inherit;font-family:inherit;cursor:pointer}
-.seg button.on{background:var(--aqua);border-color:var(--aqua);color:#000}
+.seg{display:flex;gap:4px;margin:4px 0 10px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:12px}
+.seg button{flex:1 1 0;display:flex;align-items:center;justify-content:center;height:30px;margin:0;background:transparent;border:0;color:var(--muted);border-radius:9px;padding:0 4px;font:500 12.5px/1 inherit;font-family:inherit;cursor:pointer}
+.seg button.on{background:#3a3a3d;color:#f2f2f4;font-weight:700}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
 .panel h3{font-size:15px;font-weight:800;display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .panel h3 span{font-size:12px;color:var(--muted);font-weight:600}
@@ -222,21 +224,13 @@ function dayMenu(d, bs, open) {
     <table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(bs)}</table></details>`;
 }
 function plays() {
-  const seg = `<div class="seg">${[['value', 'Plays'], ['all', 'All lines']].map(([k, l]) => `<button data-v="${k}" class="${VIEW === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
-  const today = ymd(new Date());
-  if (VIEW === 'value') {
-    const bets = D.bets || [], days = [...new Set(bets.map(b => b.date))].sort().reverse();
-    const wait = !days.includes(today) ? `<div class="panel"><div class="emptymsg">${D.slate === today && D.scanned_at ? "Today's plays post before 8 AM." : "Today's plays post before 8 AM."}</div></div>` : '';
-    return seg + clvTodayPanel() + wait + days.slice(0, 7).map(d => dayMenu(d, bets.filter(b => b.date === d), !!DOPEN[d])).join('') +
-      ``;
-  }
-  const B = (D.board || []).filter(p => SPORT === 'all' || p.sport === SPORT);
-  const have = SPS.filter(sp => (D.board || []).some(p => p.sport === sp));
-  const chips = `<div class="seg" style="flex-wrap:wrap">${[['all', 'All'], ...have.map(sp => [sp, LAB[sp]])].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
-  const rows = B.filter(p => !Q || (p.player + ' ' + p.team + ' ' + p.opp + ' ' + mlab(p.sport, p.market)).toLowerCase().includes(Q.toLowerCase())).sort((a, b) => b.edge - a.edge);
-  return seg + chips + `<input class="q" id="q" placeholder="Search player, team or prop" value="${Q}">` + `<div class="panel">${rows.length ? rows.slice(0, 400).map(p => `<div class="row"><div class="a"><b>${p.game_line ? p.opp + ' @ ' + p.team : p.player}</b> <span style="display:inline">${p.game_line ? '' : p.team}</span><span>${LAB[p.sport]} · ${mlab(p.sport, p.market)}${p.game_line ? '' : ` · proj ${p.proj} · fair ${ln(p.fair_line)}`}${p.claude ? ' · <b style="color:var(--gold)">on the card</b>' : ''}</span></div>
-     <div class="c">${p.game_line ? gpick(p, p.side) : (p.side === 'over' ? 'O' : 'U') + ' ' + ln(p.line)} ${am(p.price)}<span class="${cls(p.edge)}">model ${pct(p.edge)}</span></div></div>`).join('') : '<div class="emptymsg">No lines priced yet today.</div>'}</div>
-     <div class="legend">Every line priced this morning with the model's best side and its edge after blending with the market. The model is one of Claude's inputs; it doesn't bet on its own.</div>`;
+  const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
+  const bs = last ? bets.filter(b => b.date === last) : [];   // the latest card stays up until the next one posts
+  const s = stats(bs), g = s.w + s.l + s.pu;
+  const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
+  const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span>Open Bets</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} pending</span>` : ''}${!bs.length ? 'Posts before 8 AM' : ''}</span></summary>
+    ${bs.length ? `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>` : ''}</details>` + clvTodayPanel();
 }
 
 function clvTodayPanel() {
@@ -301,7 +295,7 @@ function lineChart(series, o) {
 function results() {
   const all = (D.bets || []).filter(b => SPORT === 'all' || b.sport === SPORT);
   const hv = SPS.filter(sp => (D.bets || []).some(b => b.sport === sp));
-  const seg = `<div class="seg" style="flex-wrap:wrap">${[['all', 'All'], ...hv.map(sp => [sp, LAB[sp]])].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  const seg = `<div class="seg">${[['all', 'All'], ...hv.map(sp => [sp, LAB[sp]])].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   if (!all.length) return seg + `<div class="panel"><div class="emptymsg">No plays yet. The first 8 AM scan locks today's value plays; they're graded the next morning.</div></div>`;
   const S = stats(all), days = [...new Set(all.map(b => b.date))].sort(), today = ymd(new Date());
   const cut = RANGE === '1w' ? ymd(new Date(Date.now() - 7 * 864e5)) : RANGE === '1m' ? ymd(new Date(Date.now() - 30 * 864e5)) : '';
@@ -424,7 +418,7 @@ function render() {
     const col = t.u > 0.0001 ? 'var(--green)' : t.u < -0.0001 ? 'var(--red)' : 'var(--gold)';
     document.getElementById('meta').innerHTML = `Updated <b>${tm(D.updated)}</b><br>Today's PnL <b>${t.w}-${t.l}${t.pu ? '-' + t.pu : ''}</b> <b style="color:${col}">${sg(t.u)}u</b>`; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : plays();
-  if (TAB === 'plays' && VIEW === 'value') drawClvToday();
+  if (TAB === 'plays') drawClvToday();
   m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; }));
   if (TAB === 'model') drawModel();
   fitBets(m); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d)));
