@@ -65,7 +65,7 @@ def price(sport, items, weights):
         for d in LADDER:
             o, u, _ = line_probs(x, line + d)
             ladder[str(d)] = round(o / (o + u), 4) if (o + u) > 0 else None
-        ok_mkt = sport != "nhl" or mk in C.NHL_BET_MARKETS
+        ok_mkt = it["base"].get("game_line") or sport != "nhl" or mk in C.NHL_BET_MARKETS
         rows.append(dict(it["base"], sport=sport, market=mk, book=pr["book"], line=line, over=pr.get("over"), under=pr.get("under"),
                          open_line=pr.get("open_line"), open_over=pr.get("open_over"), open_under=pr.get("open_under"),
                          sgo_player=pr["sgo_player"], proj=round(float(np.mean(x)), 2), fair_line=fair_line(x),

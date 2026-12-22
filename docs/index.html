@@ -86,7 +86,7 @@ input.q{width:100%;background:var(--card2);border:1px solid var(--line);color:va
    Results: graded plays, CLV vs FanDuel's closing line (no-vig). Model: per sport calibration and market agreement. */
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-let TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng', 'all'), Q = '';
+let SRC = kept('smp_src', 'all'), TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng', 'all'), Q = '';
 let D = null, N = null;
 if (!['plays', 'res', 'model'].includes(TAB)) TAB = 'plays';
 const LAB = {nba: 'NBA', nhl: 'NHL'};
@@ -136,11 +136,20 @@ function noteHtml(p) {
   if (!n) return '';
   return `<div class="note"><p><span class="vd ${n.verdict || 'Lean'}">${(n.verdict || '').toUpperCase()}</span>${n.note || ''}</p>${n.why_line ? `<p class="w">Why the line is here: ${n.why_line}</p>` : ''}</div>`;
 }
-function playCard(p) {
+function gpick(p, side) {
+  const f = v => v === 0 ? 'PK' : (v > 0 ? '+' : '') + ln(v);
+  if (p.market === 'total') return `${side === 'over' ? 'OVER' : 'UNDER'} ${ln(p.line)}`;
+  if (p.market === 'ml') return `${side === 'over' ? p.team : p.opp} ML`;
+  return side === 'over' ? `${p.team} ${f(-p.line)}` : `${p.opp} ${f(p.line)}`;
+}
+function playCard(p0, asClaude) {
+  const p = asClaude && p0.claude && p0.claude !== p0.side ? Object.assign({}, p0, {side: p0.claude, price: p0.claude === 'over' ? p0.over : p0.under,
+    edge: (p0.claude === 'over' ? p0.p_over_model : 1 - p0.p_over_model) - imp(p0.claude === 'over' ? p0.over : p0.under)}) : p0;
+  if (p.game_line) return gameCard(p, asClaude);
   const f = p.f || {}, sigs = f.signals || [], agree = sigs.filter(s => s[1]).length;
   const winModel = p.side === 'over' ? p.p_over_model : 1 - p.p_over_model, winMkt = p.side === 'over' ? p.p_over_mkt : 1 - p.p_over_mkt;
   return `<div class="play ${p.locked ? 'lk' : ''}"><div class="ph"><div><div class="pn">${p.player}<small>${p.team} ${p.home ? 'vs' : '@'} ${p.opp}</small></div>
-      <div class="pm">${LAB[p.sport]} · ${mlab(p.sport, p.market)} · ${tm(p.start)}${p.locked ? ' · <b class="au">LOCKED 1u</b>' : ''}</div></div>
+      <div class="pm">${LAB[p.sport]} · ${mlab(p.sport, p.market)} · ${tm(p.start)}${badges(p, asClaude)}</div></div>
       <div class="edge"><b>${pct(p.edge)}</b><span>EDGE</span></div></div>
     <div class="bet"><span class="s">${p.side === 'over' ? 'OVER' : 'UNDER'} ${ln(p.line)}</span><span class="pr">${am(p.price)}</span><span class="bk">${p.book === 'fanduel' ? 'FanDuel' : p.book} · 8 AM</span>${spark(f.last10, p.line)}</div>
     <div class="nums"><div><span>Proj</span><b>${p.proj}</b></div><div><span>Fair line</span><b>${ln(p.fair_line)}</b></div><div><span>Model win</span><b>${Math.round(winModel * 100)}%</b></div><div><span>Market</span><b>${Math.round(winMkt * 100)}%</b></div></div>
@@ -156,13 +165,30 @@ function plays() {
   if (!B.length) return seg + `<div class="panel"><div class="emptymsg">${D.slate === today ? 'No props priced yet today.' : 'Today\'s 8 AM scan hasn\'t run yet.'}<br>Props are scanned once a day at 8 AM ET.</div></div>`;
   const nhead = N && N.date === D.slate && N.summary ? `<div class="panel"><h3>Morning read <span>Claude · ${tm(N.written_at)}</span></h3><div class="sub" style="margin-top:6px;color:#d6d6da">${N.summary}</div></div>` : '';
   if (VIEW === 'value') {
-    const v = B.filter(p => p.locked).sort((a, b) => b.edge - a.edge);
-    return seg + nhead + (v.length ? v.map(playCard).join('') : `<div class="panel"><div class="emptymsg">No value plays on today's slate.</div></div>`) +
+    const v = B.filter(p => p.locked).sort((a, b) => b.edge - a.edge), c = B.filter(p => p.claude);
+    return seg + nhead + (c.length ? `<div class="sec" style="margin-top:4px">Claude's card · ${c.length}</div>` + c.map(p => playCard(p, true)).join('') : '') +
+      `<div class="sec">Model value plays · ${v.length}</div>` +
+      (v.length ? v.map(p => playCard(p, false)).join('') : `<div class="panel"><div class="emptymsg">No value plays on today's slate.</div></div>`) +
       `<div class="legend">Value = model blended with FanDuel's no-vig price, ${Math.round(D.rules.edge * 100)}%+ edge (overs ${Math.round((D.rules.edge + D.rules.over_extra) * 100)}%), ${am(D.rules.min_odds)} to ${am(D.rules.max_odds)}, one per player. Locked at the 8 AM line, 1u each. NHL goals are priced but not bet.</div>`;
   }
   const rows = B.filter(p => !Q || (p.player + ' ' + p.team + ' ' + mlab(p.sport, p.market)).toLowerCase().includes(Q.toLowerCase())).sort((a, b) => b.edge - a.edge);
-  return seg + `<input class="q" id="q" placeholder="Search player, team or prop" value="${Q}">` + `<div class="panel">${rows.slice(0, 400).map(p => `<div class="row"><div class="a"><b>${p.player}</b> <span style="display:inline">${p.team}</span><span>${LAB[p.sport]} · ${mlab(p.sport, p.market)} · proj ${p.proj} · fair ${ln(p.fair_line)}</span></div>
-     <div class="c ${p.locked ? 'au' : ''}">${p.side === 'over' ? 'O' : 'U'} ${ln(p.line)} ${am(p.price)}<span class="${cls(p.edge)}">${pct(p.edge)}</span></div></div>`).join('')}</div>`;
+  return seg + `<input class="q" id="q" placeholder="Search player, team or prop" value="${Q}">` + `<div class="panel">${rows.slice(0, 400).map(p => `<div class="row"><div class="a"><b>${p.game_line ? p.opp + ' @ ' + p.team : p.player}</b> <span style="display:inline">${p.game_line ? '' : p.team}</span><span>${LAB[p.sport]} · ${mlab(p.sport, p.market)}${p.game_line ? '' : ` · proj ${p.proj} · fair ${ln(p.fair_line)}`}</span></div>
+     <div class="c ${p.locked ? 'au' : ''}">${p.game_line ? gpick(p, p.side) : (p.side === 'over' ? 'O' : 'U') + ' ' + ln(p.line)} ${am(p.price)}<span class="${cls(p.edge)}">${pct(p.edge)}</span></div></div>`).join('')}</div>`;
+}
+
+function badges(p, asClaude) {
+  return (p.locked && !asClaude ? ' · <b class="au">MODEL 1u</b>' : '') + (asClaude || p.claude ? ' · <b style="color:var(--gold)">CLAUDE PICK</b>' : '');
+}
+function gameCard(p, asClaude) {
+  const f = p.f || {}, winModel = p.side === 'over' ? p.p_over_model : 1 - p.p_over_model, winMkt = p.side === 'over' ? p.p_over_mkt : 1 - p.p_over_mkt;
+  const projTxt = p.market === 'total' ? (f.proj_home + f.proj_away).toFixed(1) : (p.market === 'spread' ? `${p.team} ${(f.proj_home - f.proj_away) > 0 ? '−' : '+'}${Math.abs(f.proj_home - f.proj_away).toFixed(1)}` : `${Math.round(winModel * 100)}%`);
+  return `<div class="play ${p.locked || asClaude ? 'lk' : ''}"><div class="ph"><div><div class="pn">${p.opp} @ ${p.team}</div>
+      <div class="pm">${LAB[p.sport]} · ${mlab(p.sport, p.market)} · ${tm(p.start)}${badges(p, asClaude)}</div></div>
+      <div class="edge"><b class="${cls(p.edge)}">${pct(p.edge)}</b><span>EDGE</span></div></div>
+    <div class="bet"><span class="s">${gpick(p, p.side)}</span><span class="pr">${am(p.price)}</span><span class="bk">FanDuel · 8 AM</span></div>
+    <div class="nums"><div><span>Model</span><b>${projTxt}</b></div><div><span>Score proj.</span><b style="font-size:12.5px">${p.opp} ${f.proj_away} – ${p.team} ${f.proj_home}</b></div><div><span>Model win</span><b>${Math.round(winModel * 100)}%</b></div><div><span>Market</span><b>${Math.round(winMkt * 100)}%</b></div></div>
+    ${p.open_line != null && p.open_line !== p.line ? `<div class="chips"><span class="chip">Opened ${p.market === 'spread' ? gpick(Object.assign({}, p, {line: p.open_line}), p.side) : ln(p.open_line)}</span></div>` : ''}
+    ${noteHtml(p)}</div>`;
 }
 
 /* ---------- Results ---------- */
@@ -184,8 +210,9 @@ function lineChart(series, o) {
     ${series.map(s => s.pts.length ? `<path d="${s.pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('')}" fill="none" stroke="${s.color}" stroke-width="${s.w || 2}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ''}/><circle cx="${X(s.pts[s.pts.length - 1][0])}" cy="${Y(s.pts[s.pts.length - 1][1])}" r="3.5" fill="${s.color}"/>` : '').join('')}</svg>`;
 }
 function results() {
-  const all = (D.bets || []).filter(b => SPORT === 'all' || b.sport === SPORT);
-  const seg = `<div class="seg">${[['all', 'All'], ['nba', 'NBA'], ['nhl', 'NHL']].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
+  const all = (D.bets || []).filter(b => (SPORT === 'all' || b.sport === SPORT) && (SRC === 'all' || (b.src || 'model') === SRC));
+  const seg = `<div class="seg">${[['all', 'All'], ['nba', 'NBA'], ['nhl', 'NHL']].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}
+    <span style="flex:1"></span>${[['all', 'Both'], ['model', 'Model'], ['claude', 'Claude']].map(([k, l]) => `<button data-src="${k}" class="${SRC === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   if (!all.length) return seg + `<div class="panel"><div class="emptymsg">No plays yet. The first 8 AM scan locks today's value plays; they're graded the next morning.</div></div>`;
   const S = stats(all), days = [...new Set(all.map(b => b.date))].sort(), today = ymd(new Date());
   const cut = RANGE === '1w' ? ymd(new Date(Date.now() - 7 * 864e5)) : RANGE === '1m' ? ymd(new Date(Date.now() - 30 * 864e5)) : '';
@@ -205,9 +232,10 @@ function results() {
       <div class="rng">${[['1w', '1W'], ['1m', '1M'], ['all', 'ALL']].map(([k, l]) => `<button data-r="${k}" class="${RANGE === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>
     <div class="cards">${card('All time', S)}${card('Yesterday', stats(all.filter(b => b.date === yest)))}</div>
     <div class="panel"><h3>By sport</h3><table class="tbl">${hdr}${['nba', 'nhl'].filter(sp => all.some(b => b.sport === sp)).map(sp => trow(LAB[sp], stats(all.filter(b => b.sport === sp)))).join('')}</table>
+      <div class="sec">By source</div><table class="tbl">${hdr}${[['model', 'Model plays'], ['claude', "Claude's card"]].map(([k, l]) => trow(l, stats(all.filter(b => (b.src || 'model') === k)))).join('')}</table>
       <div class="sec">By prop</div><table class="tbl">${hdr}${mk.map(k => { const [sp, m] = k.split('|'); return trow(`${LAB[sp]} ${mlab(sp, m)}`, stats(all.filter(b => b.sport === sp && b.market === m))); }).join('')}</table></div>
-    <div class="panel"><h3>Bet log <span>${all.length} plays</span></h3>${all.slice().reverse().slice(0, 150).map(b => `<div class="row"><div class="a"><b>${b.player}</b> <span style="display:inline">${b.team}</span>
-      <span>${dl(b.date)} · ${LAB[b.sport]} ${mlab(b.sport, b.market)} · ${b.side === 'over' ? 'O' : 'U'} ${ln(b.line)} ${am(b.price)}${b.actual != null ? ' · actual ' + b.actual : ''}</span></div>
+    <div class="panel"><h3>Bet log <span>${all.length} plays</span></h3>${all.slice().reverse().slice(0, 150).map(b => `<div class="row"><div class="a"><b>${b.pick ? b.pick : b.player}</b> <span style="display:inline">${b.pick ? b.player : b.team}${b.src === 'claude' ? ' · <b style="color:var(--gold)">Claude</b>' : ''}</span>
+      <span>${dl(b.date)} · ${LAB[b.sport]} ${mlab(b.sport, b.market)}${b.pick ? '' : ` · ${b.side === 'over' ? 'O' : 'U'} ${ln(b.line)}`} ${am(b.price)}${b.actual != null ? ' · actual ' + b.actual : ''}</span></div>
       <div class="c ${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : 'mu'}">${b.res ? (b.res === 'win' ? '+' + (b.profit || 0).toFixed(2) + 'u' : b.res === 'loss' ? '−1.00u' : b.res.toUpperCase()) : 'pending'}<span class="${cls(b.clv)}">CLV ${pct(b.clv, 1)}</span></div></div>`).join('')}</div>`;
 }
 
@@ -254,6 +282,7 @@ function render() {
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : plays();
   m.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { SPORT = b.dataset.sp; keep('smp_sp', SPORT); render(); });
   m.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { VIEW = b.dataset.v; keep('smp_view', VIEW); render(); });
+  m.querySelectorAll('[data-src]').forEach(b => b.onclick = () => { SRC = b.dataset.src; keep('smp_src', SRC); render(); });
   m.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { RANGE = b.dataset.r; keep('smp_rng', RANGE); render(); });
   const q = document.getElementById('q'); if (q) q.oninput = () => { Q = q.value; const pos = q.selectionStart; render(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); };
 }

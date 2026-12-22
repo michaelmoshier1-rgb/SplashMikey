@@ -127,4 +127,51 @@ def summarize_event(ev, sport):
             "home_name": ((teams.get("home") or {}).get("names") or {}).get("long"),
             "away_name": ((teams.get("away") or {}).get("names") or {}).get("long"),
             "starts": st.get("startsAt"), "started": st.get("started"), "finalized": st.get("finalized"),
-            "spread": spread, "total": total, "props": parse_props(ev, sport)}
+            "spread": spread, "total": total, "props": parse_props(ev, sport), "lines": parse_game(ev, sport)}
+
+
+def _game_entry(odd, book):
+    e = (odd.get("byBookmaker") or {}).get(book)
+    if not e or e.get("available") is False:
+        return None
+    price = parse_am(e.get("odds"))
+    if price is None:
+        return None
+    line = fnum(e.get("spread")) if e.get("spread") is not None else fnum(e.get("overUnder"))
+    oline = fnum(e.get("openSpread")) if e.get("openSpread") is not None else fnum(e.get("openOverUnder"))
+    cline = fnum(e.get("closeSpread")) if e.get("closeSpread") is not None else fnum(e.get("closeOverUnder"))
+    return {"price": price, "line": line, "open_price": parse_am(e.get("openOdds")), "open_line": oline,
+            "close_price": parse_am(e.get("closeOdds")), "close_line": cline}
+
+
+def parse_game(ev, sport):
+    """FanDuel spread (home line), total and moneyline. Over = home side for spread / ML."""
+    odds = ev.get("odds") or {}
+    pairs = {"spread": ("points-home-game-sp-home", "points-away-game-sp-away"),
+             "total": ("points-all-game-ou-over", "points-all-game-ou-under"),
+             "ml": ("points-home-game-ml-home", "points-away-game-ml-away")}
+    out = []
+    for mk, (a, b) in pairs.items():
+        if sport == "nhl" and mk == "spread":
+            continue
+        oa, ob = odds.get(a), odds.get(b)
+        if not oa or not ob:
+            continue
+        for book in C.BOOK_PRIORITY:
+            ea, eb = _game_entry(oa, book), _game_entry(ob, book)
+            if ea and eb:
+                break
+        else:
+            continue
+        line = 0.0 if mk == "ml" else ea["line"]
+        if line is None:
+            continue
+        cl = 0.0 if mk == "ml" else ea["close_line"]
+        ol = 0.0 if mk == "ml" else ea["open_line"]
+        if mk == "spread":                              # store as the home margin needed: home covers if margin > -spread
+            line, cl, ol = -line, (-cl if cl is not None else None), (-ol if ol is not None else None)
+        out.append({"sgo_player": "GAME", "name": "", "market": mk, "book": book, "line": line, "over": ea["price"], "under": eb["price"],
+                    "open_line": ol, "open_over": ea["open_price"], "open_under": eb["open_price"],
+                    "close_line": cl, "close_over": ea["close_price"], "close_under": eb["close_price"],
+                    "fair_line": None, "fair_over": None, "fair_under": None})
+    return out

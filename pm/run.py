@@ -6,6 +6,7 @@
      Value plays (one per player) are locked at the 8 AM line; every priced prop is tracked for calibration.
   4. docs/props.json for the page. Claude's morning notes (docs/notes.json) are written separately."""
 import concurrent.futures as cf
+import numpy as np
 import glob
 import os
 import sys
@@ -123,7 +124,32 @@ def q_close_over(t, pr):
     return min(max(q, 0.01), 0.99), cl
 
 
-def actual_value(sport, t, nba_rows_by_game, nhl_logs_idx):
+SCORES = {}
+
+
+def game_score(sport, date, gid):
+    """(home score, away score) of a finished game, or None."""
+    k = (sport, date)
+    if k not in SCORES:
+        SCORES[k] = {}
+        for d in (date, ymd(datetime.strptime(date, "%Y-%m-%d") + timedelta(days=1))):
+            if sport == "nba":
+                for g in nba_espn.scoreboard(d):
+                    if g["completed"]:
+                        SCORES[k][str(g["espn_id"])] = (float(g["home_score"]), float(g["away_score"]))
+            else:
+                for g in nhl.schedule(d):
+                    if g["state"] in ("OFF", "FINAL") and g["home_score"] is not None:
+                        SCORES[k][str(g["id"])] = (float(g["home_score"]), float(g["away_score"]))
+    return SCORES[k].get(str(gid))
+
+
+def actual_value(sport, t, nba_rows_by_game, nhl_logs_idx, date=None):
+    if t.get("sgo_player") == "GAME":
+        sc = game_score(sport, date, t["game"])
+        if sc is None:
+            return "pending"
+        return sc[0] + sc[1] if t["market"] == "total" else sc[0] - sc[1]
     comps = C.MARKET_BY_KEY[sport][t["market"]][3]
     if sport == "nba":
         rows = nba_rows_by_game.get(str(t["game"]))
@@ -196,7 +222,7 @@ def settle(state, now, nba_gl, nhl_logs):
         for key, t in track.items():
             if "actual" in t:
                 continue
-            v = actual_value(t["sport"], t, nba_by_game, nhl_idx)
+            v = actual_value(t["sport"], t, nba_by_game, nhl_idx, date)
             if v == "pending":
                 continue
             t["actual"] = v
@@ -229,6 +255,29 @@ def settle(state, now, nba_gl, nhl_logs):
 
 
 # ---------------- the 8 AM scan ----------------
+GAME_LABEL = {"spread": "Spread", "total": "Total", "ml": "Moneyline"}
+
+
+def game_items(sport, ev, gid, home, away, start, date, draws_margin, draws_total, proj):
+    """Spread / total / moneyline as priced items. Spread and ML: 'over' = home side (x = home margin)."""
+    items = []
+    for ln in ev.get("lines") or []:
+        x = draws_total if ln["market"] == "total" else draws_margin
+        items.append({"pr": ln, "x": x, "base": {
+            "key": f"{sport}|{ev['sgo_id']}|GAME|{ln['market']}", "date": date, "game": gid, "sgo_id": ev["sgo_id"], "start": start,
+            "player": f"{away} @ {home}", "pid": None, "team": home, "opp": away, "home": True, "status": "ok", "game_line": True},
+            "ctx": proj})
+    return items
+
+
+def pick_text(r):
+    def f(v):
+        return "PK" if v == 0 else (f"+{v:g}" if v > 0 else f"{v:g}")
+    if r["market"] == "total":
+        return f"{'Over' if r['side'] == 'over' else 'Under'} {r['line']:g}"
+    if r["market"] == "ml":
+        return f"{r['team'] if r['side'] == 'over' else r['opp']} ML"
+    return f"{r['team']} {f(-r['line'])}" if r["side"] == "over" else f"{r['opp']} {f(r['line'])}"
 def scan_nba(state, now, date, gl):
     games = [g for g in nba_espn.scoreboard(date) if g["state"] == "pre"]
     if not games:
@@ -253,6 +302,14 @@ def scan_nba(state, now, date, gl):
                  away: model.project_team(away, home, date, -spread if spread is not None else None, total, inj)}
         ginfo.append({"sport": "nba", "id": g["espn_id"], "sgo_id": ev["sgo_id"], "home": home, "away": away, "start": g["start_et"],
                       "spread": spread, "total": total})
+        # game lines: team points from the player projections WITHOUT the market's spread / total, plus home court
+        ph = sum(v["mean"]["pts"] for v in model.project_team(home, away, date, None, None, inj).values())
+        pa = sum(v["mean"]["pts"] for v in model.project_team(away, home, date, None, None, inj).values())
+        if ph > 60 and pa > 60:
+            rng = np.random.default_rng(int(g["espn_id"]) % 2 ** 31)
+            m, t = ph - pa + 2.2, ph + pa
+            items += game_items("nba", ev, g["espn_id"], home, away, g["start_et"], date, rng.normal(m, 12.0, C.N_SIMS),
+                                rng.normal(t, 17.5, C.N_SIMS), {"proj_home": round(ph + 1.1, 1), "proj_away": round(pa - 1.1, 1)})
         sims = {}
         for pr in ev["props"]:
             nm = norm_name(pr["name"])
@@ -291,6 +348,8 @@ def scan_nba(state, now, date, gl):
     teams = sorted({t for g in ginfo for t in (g["home"], g["away"])} | set(model.team_games))
     allowed = {}
     for it in items:
+        if it["base"].get("game_line"):
+            continue
         comps = it["base"]["comps"]
         k = tuple(comps)
         if k not in allowed:
@@ -301,6 +360,9 @@ def scan_nba(state, now, date, gl):
     by_key = {it["base"]["key"]: it for it in items}
     for r in rows:
         it = by_key[r["key"]]
+        if r.get("game_line"):
+            r["f"], r["pick"] = dict(it["ctx"]), pick_text(r)
+            continue
         r["f"] = factors.build(r, factors.series("nba", model, r["pid"], r["market"]), it["ctx"])
     return rows, ginfo
 
@@ -338,6 +400,29 @@ def scan_nhl(state, now, date, logs):
             if pr["market"] == "saves":
                 team = home if pr.get("team_side") == "home" else away
                 goalies[team] = pr["name"]
+        # game lines: each team's expected goals from its last lineup's skater projections
+        xg = {}
+        for t, o in ((home, away), (away, home)):
+            last = model.team_games.get(t, [])[:1]
+            if not last:
+                continue
+            lineup = {r["id"] for r in logs["sk"] if r["g"] == last[0][1] and r["t"] == t}
+            tot = 0.0
+            for pid_ in lineup:
+                sp_ = model.skater(pid_, t, o, date, t == home)
+                if sp_:
+                    tot += sp_["mean"]["g"]
+            xg[t] = tot
+        if xg.get(home, 0) > 1.5 and xg.get(away, 0) > 1.5:
+            rng = np.random.default_rng(int(g["id"]) % 2 ** 31)
+            gh = rng.poisson(rng.gamma(xg[home] / 0.08, 0.08, C.N_SIMS))
+            ga = rng.poisson(rng.gamma(xg[away] / 0.08, 0.08, C.N_SIMS))
+            tie = gh == ga
+            hw = rng.random(C.N_SIMS) < xg[home] / (xg[home] + xg[away])
+            margin = np.where(tie, np.where(hw, 1, -1), gh - ga).astype(float)
+            total = (gh + ga + tie).astype(float)
+            items += game_items("nhl", ev, g["id"], home, away, start, date, margin, total,
+                                {"proj_home": round(xg[home], 2), "proj_away": round(xg[away], 2)})
         sims = {}
         for pr in ev["props"]:
             nm = norm_name(pr["name"])
@@ -390,6 +475,9 @@ def scan_nhl(state, now, date, logs):
     by_key = {it["base"]["key"]: it for it in items}
     for r in rows:
         it = by_key[r["key"]]
+        if r.get("game_line"):
+            r["f"], r["pick"] = dict(it["ctx"]), pick_text(r)
+            continue
         r["f"] = factors.build(r, factors.series("nhl", model, r["pid"], r["market"], goalie=r.get("goalie")), it["ctx"])
     return rows, ginfo
 
@@ -402,20 +490,21 @@ def lock_and_track(date, rows, now):
     best = {}
     for r in rows:
         if r["key"] not in track:
-            track[r["key"]] = {k: r.get(k) for k in ("sport", "market", "sgo_id", "sgo_player", "game", "player", "pid", "team", "start",
+            track[r["key"]] = {k: r.get(k) for k in ("sport", "market", "sgo_id", "sgo_player", "game", "player", "pid", "team", "opp", "start", "pick",
                                                      "line", "over", "under", "p_over", "p_over_model", "p_over_mkt", "w_model", "ladder")}
         if not r["value"] or r["key"] in have or (C.SKIP_GTD and r.get("status") == "gtd"):
             continue
-        k = (r["sport"], r["sgo_player"])
+        k = (r["sport"], r["sgo_player"]) if r["sgo_player"] != "GAME" else (r["sport"], r["sgo_id"] + ("|tot" if r["market"] == "total" else "|side"))
         if k not in best or r["edge"] > best[k]["edge"]:
             best[k] = r
-    taken = {(b["sport"], b["sgo_player"]) for b in lock["bets"]}
+    taken = {(b["sport"], b["sgo_player"]) if b["sgo_player"] != "GAME" else (b["sport"], b["sgo_id"] + ("|tot" if b["market"] == "total" else "|side"))
+             for b in lock["bets"]}
     for k, r in best.items():
         if C.ONE_PER_PLAYER and k in taken:
             continue
         lock["bets"].append({x: r.get(x) for x in ("key", "sport", "date", "game", "sgo_id", "sgo_player", "player", "pid", "team", "opp",
                                                    "home", "start", "market", "side", "line", "price", "book", "edge", "ev", "p_side",
-                                                   "proj", "fair_line", "ladder")} | {"units": C.UNIT, "at": now.isoformat(timespec="minutes")})
+                                                   "proj", "fair_line", "ladder", "pick")} | {"units": C.UNIT, "src": "model", "at": now.isoformat(timespec="minutes")})
     save(tpath, track, compact=True)
     save(lpath, lock)
     return lock
@@ -473,24 +562,59 @@ def write_site(state, now, today, slate_rows, ginfo):
     for path in sorted(glob.glob(os.path.join(LOCKS, "*.json"))):
         bets += (load(path, {}) or {}).get("bets", [])
     stats = model_stats()
-    label = {sp: {m[0]: m[1] for m in C.MARKETS[sp]} for sp in C.MARKETS}
+    label = {sp: dict({m[0]: m[1] for m in C.MARKETS[sp]}, **GAME_LABEL) for sp in C.MARKETS}
     plays = [r for r in slate_rows if r["value"]]
     lock = load(os.path.join(LOCKS, f"{today}.json"), {"bets": []})
-    locked = {b["key"] for b in lock["bets"]}
+    locked = {b["key"] for b in lock["bets"] if b.get("src", "model") == "model"}
+    cpick = {b["key"]: b["side"] for b in lock["bets"] if b.get("src") == "claude"}
     keep = ("key", "sport", "market", "player", "pid", "team", "opp", "home", "start", "line", "side", "price", "book", "over", "under",
             "open_line", "open_over", "open_under", "proj", "fair_line", "edge", "ev", "p_side", "p_over_model", "p_over_mkt", "mu_min",
-            "status", "f", "value", "goalie")
-    board = [{k: r.get(k) for k in keep} | {"locked": r["key"] in locked} for r in slate_rows]
+            "status", "f", "value", "goalie", "pick", "game_line")
     prev = load(OUT, {}) or {}
+    src = slate_rows if slate_rows else ((prev.get("board") or []) if prev.get("slate") == today else [])
+    board = [{k: r.get(k) for k in keep} | {"locked": r["key"] in locked, "claude": cpick.get(r["key"])} for r in src]
     data = {"updated": now.isoformat(timespec="minutes"), "slate": today, "scanned_at": state.get("scanned", {}).get(today),
             "labels": label, "rules": {"edge": C.EDGE_THRESHOLD, "over_extra": C.OVER_EXTRA_EDGE, "min_odds": C.MIN_ODDS, "max_odds": C.MAX_ODDS,
                                        "w": C.MODEL_WEIGHT, "weights": state.get("weights", {}), "nhl_bet": sorted(C.NHL_BET_MARKETS)},
             "budget": [objects_used(state, now), C.OBJECT_BUDGET],
             "games": ginfo if ginfo else (prev.get("games") if prev.get("slate") == today else []),
-            "board": board if slate_rows else (prev.get("board") if prev.get("slate") == today else []),
+            "board": board,
             "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": stats}
     save(OUT, data, compact=True)
     log(f"site: {len(plays)} value plays today, {len(bets)} bets all-time")
+
+
+def merge_claude(date):
+    """Claude's morning picks (docs/notes.json 'picks': board keys + side) become tracked bets at the board's price."""
+    n = load(os.path.join(C.DOCS, "notes.json"), {}) or {}
+    if n.get("date") != date or not n.get("picks"):
+        return 0
+    track = load(os.path.join(TRACK, f"{date}.json"), {})
+    lpath = os.path.join(LOCKS, f"{date}.json")
+    lock = load(lpath, {"date": date, "bets": []})
+    have = {(b["key"], b.get("src")) for b in lock["bets"]}
+    board = {r["key"]: r for r in (load(OUT, {}) or {}).get("board", [])}
+    added = 0
+    for p in n["picks"]:
+        k, side = p.get("key"), p.get("side")
+        t, r = track.get(k), board.get(k)
+        if not t or not r or side not in ("over", "under") or (k, "claude") in have:
+            continue
+        price = t["over"] if side == "over" else t["under"]
+        if price is None:
+            continue
+        be = am_to_prob(price)
+        pm_ = r["p_over_model"] if side == "over" else 1 - r["p_over_model"]
+        lock["bets"].append({"key": k, "src": "claude", "sport": t["sport"], "date": date, "game": t["game"], "sgo_id": t["sgo_id"],
+                             "sgo_player": t["sgo_player"], "player": t["player"], "pid": t.get("pid"), "team": t.get("team"), "opp": t.get("opp"),
+                             "start": t.get("start"), "market": t["market"], "side": side, "line": t["line"], "price": price,
+                             "book": r.get("book"), "edge": round((r["p_over"] if side == "over" else 1 - r["p_over"]) - be, 4),
+                             "p_side": round(pm_, 4), "ladder": t.get("ladder"), "units": C.UNIT, "why": p.get("why"),
+                             "pick": (r.get("pick") and (pick_text(dict(r, side=side)))) or None, "at": n.get("written_at")})
+        added += 1
+    if added:
+        save(lpath, lock)
+    return added
 
 
 def main():
@@ -498,6 +622,10 @@ def main():
     today = ymd(now)
     force = "--force" in sys.argv
     state = load(STATE, {})
+    if "--claude" in sys.argv:
+        if merge_claude(today):
+            write_site(state, now, today, [], [])
+        return
     nba_gl = update_nba(now)
     nhl_logs = update_nhl(now)
     try:
@@ -521,6 +649,13 @@ def main():
                 state.setdefault("scanned", {})[today] = now.isoformat(timespec="minutes")
     save(STATE, state)
     write_site(state, now, today, rows, ginfo)
+    for d in (ymd(now - timedelta(days=1)), today):
+        try:
+            if merge_claude(d):
+                log(f"Claude picks merged for {d}")
+                write_site(state, now, today, [], [])
+        except Exception:
+            traceback.print_exc()
 
 
 if __name__ == "__main__":
