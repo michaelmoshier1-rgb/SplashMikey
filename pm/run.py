@@ -653,6 +653,9 @@ def scan_nfl(state, now, date, logs):
     for r in rows:
         it = by_key[r["key"]]
         r["f"] = factors.build(r, factors.series("nfl", model, r["pid"], r["market"]), it["ctx"])
+        # role change the market already knows (backup starting, injury return, demotion): history misleads, no model flag
+        if r["line"] >= 1.5 and r["proj"] > 0 and not 0.6 <= r["proj"] / r["line"] <= 1.6:
+            r["value"], r["status"] = False, "role"
     return rows, ginfo
 
 
