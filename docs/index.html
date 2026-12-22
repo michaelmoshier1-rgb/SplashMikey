@@ -89,7 +89,9 @@ const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
 let SRC = kept('smp_src', 'all'), TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng', 'all'), Q = '';
 let D = null, N = null;
 if (!['plays', 'res', 'model'].includes(TAB)) TAB = 'plays';
-const LAB = {nba: 'NBA', nhl: 'NHL'};
+const LAB = {nba: 'NBA', nhl: 'NHL', nfl: 'NFL', ncaaf: 'NCAAF', ncaab: 'NCAAB', epl: 'EPL', atp: 'ATP', wta: 'WTA'};
+const SPS = ['nba', 'nhl', 'ncaab', 'nfl', 'ncaaf', 'epl', 'atp', 'wta'];
+const BOOK = {fanduel: 'FanDuel', draftkings: 'DraftKings', kalshi: 'Kalshi', fanatics: 'Fanatics'};
 const imp = p => p > 0 ? 100 / (p + 100) : -p / (-p + 100);
 const dec = p => p > 0 ? 1 + p / 100 : 1 + 100 / -p;
 const am = p => p == null ? '—' : (p > 0 ? '+' + Math.round(p) : '−' + Math.abs(Math.round(p)));
@@ -159,7 +161,8 @@ function playCard(p0, asClaude) {
 }
 function plays() {
   const B = (D.board || []).filter(p => SPORT === 'all' || p.sport === SPORT);
-  const seg = `<div class="seg">${[['all', 'All'], ['nba', 'NBA'], ['nhl', 'NHL']].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}
+  const have = SPS.filter(sp => (D.board || []).some(p => p.sport === sp));
+  const seg = `<div class="seg" style="flex-wrap:wrap">${[['all', 'All'], ...have.map(sp => [sp, LAB[sp]])].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}
     <span style="flex:1"></span>${[['value', 'Value'], ['all', 'All lines']].map(([k, l]) => `<button data-v="${k}" class="${VIEW === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   const today = ymd(new Date());
   if (!B.length) return seg + `<div class="panel"><div class="emptymsg">${D.slate === today ? 'No props priced yet today.' : 'Today\'s 8 AM scan hasn\'t run yet.'}<br>Props are scanned once a day at 8 AM ET.</div></div>`;
@@ -181,12 +184,26 @@ function badges(p, asClaude) {
 }
 function gameCard(p, asClaude) {
   const f = p.f || {}, winModel = p.side === 'over' ? p.p_over_model : 1 - p.p_over_model, winMkt = p.side === 'over' ? p.p_over_mkt : 1 - p.p_over_mkt;
+  if (f.proj_home == null) return otherCard(p, asClaude, winModel, winMkt);
   const projTxt = p.market === 'total' ? (f.proj_home + f.proj_away).toFixed(1) : (p.market === 'spread' ? `${p.team} ${(f.proj_home - f.proj_away) > 0 ? '−' : '+'}${Math.abs(f.proj_home - f.proj_away).toFixed(1)}` : `${Math.round(winModel * 100)}%`);
   return `<div class="play ${p.locked || asClaude ? 'lk' : ''}"><div class="ph"><div><div class="pn">${p.opp} @ ${p.team}</div>
       <div class="pm">${LAB[p.sport]} · ${mlab(p.sport, p.market)} · ${tm(p.start)}${badges(p, asClaude)}</div></div>
       <div class="edge"><b class="${cls(p.edge)}">${pct(p.edge)}</b><span>EDGE</span></div></div>
-    <div class="bet"><span class="s">${gpick(p, p.side)}</span><span class="pr">${am(p.price)}</span><span class="bk">FanDuel · 8 AM</span></div>
+    <div class="bet"><span class="s">${gpick(p, p.side)}</span><span class="pr">${am(p.price)}</span><span class="bk">${BOOK[p.book] || p.book} · 8 AM</span></div>
     <div class="nums"><div><span>Model</span><b>${projTxt}</b></div><div><span>Score proj.</span><b style="font-size:12.5px">${p.opp} ${f.proj_away} – ${p.team} ${f.proj_home}</b></div><div><span>Model win</span><b>${Math.round(winModel * 100)}%</b></div><div><span>Market</span><b>${Math.round(winMkt * 100)}%</b></div></div>
+    ${p.open_line != null && p.open_line !== p.line ? `<div class="chips"><span class="chip">Opened ${p.market === 'spread' ? gpick(Object.assign({}, p, {line: p.open_line}), p.side) : ln(p.open_line)}</span></div>` : ''}
+    ${noteHtml(p)}</div>`;
+}
+
+function otherCard(p, asClaude, winModel, winMkt) {
+  const f = p.f || {}, inj = f.injuries ? [...(f.injuries.home || []), ...(f.injuries.away || [])] : [];
+  const fl = p.market === 'total' ? (f.fair_total != null ? f.fair_total.toFixed(1) : '—') : p.market === 'spread' ? (f.fair_line != null ? `${p.team} ${f.fair_line > 0 ? '+' : ''}${f.fair_line}` : '—') : (f.fair_p != null ? Math.round(f.fair_p * 100) + '% ' + p.team : '—');
+  return `<div class="play ${p.locked || asClaude ? 'lk' : ''}"><div class="ph"><div><div class="pn">${p.opp} @ ${p.team}</div>
+      <div class="pm">${LAB[p.sport]} · ${mlab(p.sport, p.market)} · ${tm(p.start)}${badges(p, asClaude)}</div></div>
+      <div class="edge"><b class="${cls(p.edge)}">${pct(p.edge)}</b><span>EDGE</span></div></div>
+    <div class="bet"><span class="s">${gpick(p, p.side)}</span><span class="pr">${am(p.price)}</span><span class="bk">${BOOK[p.book] || p.book} · 8 AM</span></div>
+    <div class="nums"><div><span>Fair</span><b style="font-size:12.5px">${fl}</b></div><div><span>Model win</span><b>${Math.round(winModel * 100)}%</b></div><div><span>Market</span><b>${Math.round(winMkt * 100)}%</b></div><div><span>Games</span><b>${f.rating_games ?? '—'}</b></div></div>
+    ${inj.length ? `<div class="chips">${inj.slice(0, 4).map(x => `<span class="chip o">${typeof x === 'string' ? x : (x.name || x.n || JSON.stringify(x)).toString().slice(0, 40)}</span>`).join('')}</div>` : ''}
     ${p.open_line != null && p.open_line !== p.line ? `<div class="chips"><span class="chip">Opened ${p.market === 'spread' ? gpick(Object.assign({}, p, {line: p.open_line}), p.side) : ln(p.open_line)}</span></div>` : ''}
     ${noteHtml(p)}</div>`;
 }
@@ -211,7 +228,8 @@ function lineChart(series, o) {
 }
 function results() {
   const all = (D.bets || []).filter(b => (SPORT === 'all' || b.sport === SPORT) && (SRC === 'all' || (b.src || 'model') === SRC));
-  const seg = `<div class="seg">${[['all', 'All'], ['nba', 'NBA'], ['nhl', 'NHL']].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}
+  const hv = SPS.filter(sp => (D.bets || []).some(b => b.sport === sp));
+  const seg = `<div class="seg" style="flex-wrap:wrap">${[['all', 'All'], ...hv.map(sp => [sp, LAB[sp]])].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}
     <span style="flex:1"></span>${[['all', 'Both'], ['model', 'Model'], ['claude', 'Claude']].map(([k, l]) => `<button data-src="${k}" class="${SRC === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
   if (!all.length) return seg + `<div class="panel"><div class="emptymsg">No plays yet. The first 8 AM scan locks today's value plays; they're graded the next morning.</div></div>`;
   const S = stats(all), days = [...new Set(all.map(b => b.date))].sort(), today = ymd(new Date());
@@ -231,7 +249,7 @@ function results() {
       <div style="display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:4px"><span><i style="display:inline-block;width:14px;border-top:2.6px solid ${tot >= 0 ? '#00c805' : '#ff5000'};vertical-align:middle;margin-right:5px"></i>Actual</span><span><i style="display:inline-block;width:14px;border-top:2px dashed #6ea8ff;vertical-align:middle;margin-right:5px"></i>Expected (CLV)</span></div>
       <div class="rng">${[['1w', '1W'], ['1m', '1M'], ['all', 'ALL']].map(([k, l]) => `<button data-r="${k}" class="${RANGE === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>
     <div class="cards">${card('All time', S)}${card('Yesterday', stats(all.filter(b => b.date === yest)))}</div>
-    <div class="panel"><h3>By sport</h3><table class="tbl">${hdr}${['nba', 'nhl'].filter(sp => all.some(b => b.sport === sp)).map(sp => trow(LAB[sp], stats(all.filter(b => b.sport === sp)))).join('')}</table>
+    <div class="panel"><h3>By sport</h3><table class="tbl">${hdr}${SPS.filter(sp => all.some(b => b.sport === sp)).map(sp => trow(LAB[sp], stats(all.filter(b => b.sport === sp)))).join('')}</table>
       <div class="sec">By source</div><table class="tbl">${hdr}${[['model', 'Model plays'], ['claude', "Claude's card"]].map(([k, l]) => trow(l, stats(all.filter(b => (b.src || 'model') === k)))).join('')}</table>
       <div class="sec">By prop</div><table class="tbl">${hdr}${mk.map(k => { const [sp, m] = k.split('|'); return trow(`${LAB[sp]} ${mlab(sp, m)}`, stats(all.filter(b => b.sport === sp && b.market === m))); }).join('')}</table></div>
     <div class="panel"><h3>Bet log <span>${all.length} plays</span></h3>${all.slice().reverse().slice(0, 150).map(b => `<div class="row"><div class="a"><b>${b.pick ? b.pick : b.player}</b> <span style="display:inline">${b.pick ? b.player : b.team}${b.src === 'claude' ? ' · <b style="color:var(--gold)">Claude</b>' : ''}</span>
@@ -268,7 +286,8 @@ function confidence(sp) {
     ${calRows ? `<div class="sec">Calibration (blended over %, all graded props)</div><table class="tbl"><tr><th>Predicted</th><th>Props</th><th>Avg pred.</th><th>Actual</th></tr>${calRows}</table>` : ''}</div>`;
 }
 function model() {
-  return confidence('nba') + confidence('nhl') + `<div class="panel"><h3>How it works</h3><div class="sub" style="margin-top:6px">
+  const on = SPS.filter(sp => sp === 'nba' || sp === 'nhl' || (D.bets || []).some(b => b.sport === sp) || ((D.stats || {})[sp]));
+  return on.map(confidence).join('') + `<div class="panel"><h3>How it works</h3><div class="sub" style="margin-top:6px">
     <p><b style="color:var(--text)">NBA.</b> Each player's minutes (recent-weighted, minus blowout risk when the spread is 10+ and back-to-backs, plus minutes and usage freed by teammates ruled out) times his per-minute rates (shrunk toward last season), scaled by the market's implied team total, pace and what the opponent allows. 10,000 simulated games per player.</p>
     <p style="margin-top:8px"><b style="color:var(--text)">NHL.</b> Skaters: expected ice time times per-60 rates (shrunk toward last season), opponent shots and goals allowed, home and back-to-back. Goalies: shots expected from both teams' shot volumes, a save % shrunk toward league average, and a 6% chance he's pulled. Shots on goal, saves, points, assists and blocks are bet; goals are tracked only.</p>
     <p style="margin-top:8px"><b style="color:var(--text)">Edge.</b> The model's chance is blended with FanDuel's no-vig price, after removing the model's typical lean for that prop type on the slate. Value needs 3% edge (overs 4%). Hit rates, droughts, matchup rank and line moves are shown for context and the agree count; droughts are info only, since in testing they didn't predict anything.</p>

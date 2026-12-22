@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import config as C, factors, nba_espn, nhl, sgo
+from . import config as C, factors, lines, nba_espn, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -218,9 +218,13 @@ def settle(state, now, nba_gl, nhl_logs):
                 t["q_close"], t["close_line"] = round(q, 4), cl
                 t["close_over"], t["close_under"] = pr.get("close_over"), pr.get("close_under")
                 changed = True
+        try:
+            changed = lines.settle(track, date) or changed
+        except Exception:
+            traceback.print_exc()
         # grades (every tracked prop: calibration; bets: results)
         for key, t in track.items():
-            if "actual" in t:
+            if "actual" in t or t["sport"] not in ("nba", "nhl"):
                 continue
             v = actual_value(t["sport"], t, nba_by_game, nhl_idx, date)
             if v == "pending":
@@ -576,12 +580,12 @@ def weights_from(stats):
 
 
 # ---------------- page data ----------------
-def write_site(state, now, today, slate_rows, ginfo):
+def write_site(state, now, today, slate_rows, ginfo, append=False):
     bets = []
     for path in sorted(glob.glob(os.path.join(LOCKS, "*.json"))):
         bets += (load(path, {}) or {}).get("bets", [])
     stats = model_stats()
-    label = {sp: dict({m[0]: m[1] for m in C.MARKETS[sp]}, **GAME_LABEL) for sp in C.MARKETS}
+    label = {sp: dict({m[0]: m[1] for m in C.MARKETS.get(sp, [])}, **GAME_LABEL) for sp in C.MODEL_WEIGHT}
     plays = [r for r in slate_rows if r["value"]]
     lock = load(os.path.join(LOCKS, f"{today}.json"), {"bets": []})
     locked = {b["key"] for b in lock["bets"] if b.get("src", "model") == "model"}
@@ -590,7 +594,8 @@ def write_site(state, now, today, slate_rows, ginfo):
             "open_line", "open_over", "open_under", "proj", "fair_line", "edge", "ev", "p_side", "p_over_model", "p_over_mkt", "mu_min",
             "status", "f", "value", "goalie", "pick", "game_line")
     prev = load(OUT, {}) or {}
-    src = slate_rows if slate_rows else ((prev.get("board") or []) if prev.get("slate") == today else [])
+    old = (prev.get("board") or []) if prev.get("slate") == today else []
+    src = (old + slate_rows) if append else (slate_rows if slate_rows else old)
     board = [{k: r.get(k) for k in keep} | {"locked": r["key"] in locked, "claude": cpick.get(r["key"])} for r in src]
     data = {"updated": now.isoformat(timespec="minutes"), "slate": today, "scanned_at": state.get("scanned", {}).get(today),
             "labels": label, "rules": {"edge": C.EDGE_THRESHOLD, "over_extra": C.OVER_EXTRA_EDGE, "min_odds": C.MIN_ODDS, "max_odds": C.MAX_ODDS,
@@ -641,6 +646,14 @@ def main():
     today = ymd(now)
     force = "--force" in sys.argv
     state = load(STATE, {})
+    if "--lines" in sys.argv:                            # add the other sports' game lines to today's board
+        seen = set()
+        for pth in sorted(glob.glob(os.path.join(TRACK, "*.json")))[-4:]:
+            seen |= set(load(pth, {}) or {})
+        rows = lines.scan(state, now, today, seen)
+        lock_and_track(today, rows, now)
+        write_site(state, now, today, rows, [], append=True)
+        return
     if "--claude" in sys.argv:
         if merge_claude(today):
             write_site(state, now, today, [], [])
@@ -663,9 +676,16 @@ def main():
                     rows += r; ginfo += gi
                 except Exception:
                     traceback.print_exc()
-            if rows:
-                lock_and_track(today, rows, now)
-                state.setdefault("scanned", {})[today] = now.isoformat(timespec="minutes")
+        seen = set()
+        for pth in sorted(glob.glob(os.path.join(TRACK, "*.json")))[-4:]:
+            seen |= set(load(pth, {}) or {})
+        try:
+            rows += lines.scan(state, now, today, seen)
+        except Exception:
+            traceback.print_exc()
+        if rows:
+            lock_and_track(today, rows, now)
+            state.setdefault("scanned", {})[today] = now.isoformat(timespec="minutes")
     save(STATE, state)
     write_site(state, now, today, rows, ginfo)
     for d in (ymd(now - timedelta(days=1)), today):

@@ -40,6 +40,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then python -m pm.run --claude; exit 0; fi
           if [ "${{ inputs.mode }}" = "selftest" ]; then python -m pm.selftest; exit 0; fi
+          if [ "${{ inputs.mode }}" = "lines" ]; then python -m pm.run --lines; exit 0; fi
           if [ "${{ inputs.mode }}" = "force" ]; then python -m pm.run --force; else python -m pm.run; fi
       - name: Save
         if: always()

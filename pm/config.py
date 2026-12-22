@@ -15,7 +15,7 @@ UNIT = 1.0
 # ---- Betting rules (both sports) ----
 # The model never bets alone: its probability is blended with the de-vigged FanDuel market in log-odds,
 # after removing the model's typical gap to the market for that prop type on the slate.
-MODEL_WEIGHT = {"nba": 0.25, "nhl": 0.30}
+MODEL_WEIGHT = {"nba": 0.25, "nhl": 0.30, "nfl": 0.20, "ncaaf": 0.20, "ncaab": 0.30, "epl": 0.20, "atp": 0.25, "wta": 0.25}
 EDGE_THRESHOLD = 0.03         # blended win chance minus the price's break-even
 OVER_EXTRA_EDGE = 0.01        # overs need 1% more (books shade overs)
 MIN_ODDS, MAX_ODDS = -150, 200
