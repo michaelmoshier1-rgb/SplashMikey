@@ -26,3 +26,4 @@ Second pass (college game lines added to board at 10:50 ET; NCAAB model fair lin
 
 ## 2026-12-22 revision (2026-12-22T12:46-05:00)
 New card rules adopted (see data/card_rules.md). Dropped 11 picks with board edge below the bar; kept Topic U12.5 PRA, OKC ML, SMU -3.5; CHSO +4.5 already live. Added PAC ML -132, SJSU -7.5, UNLV -11.5, SEA -15.5, COLG +14.5, UMBC/GCU U151.5 (model edge 3-8%, lines unchanged since 8 AM). Angle 'two-model consensus' retired.
+- Removed CHSO +4.5 (board edge -0.2%, fails rule 1) at Mike's request.
