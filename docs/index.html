@@ -193,7 +193,7 @@ function chips(p) {
   if (f.teammates_out && f.teammates_out.length) c.push([`Out: ${f.teammates_out.slice(0, 3).join(', ')}`, 'o']);
   if (f.opp_goalie) c.push([`vs G ${f.opp_goalie}`, '']);
   if (f.exp_shots) c.push([`Exp. shots ${f.exp_shots} · sv ${(f.save_pct * 100).toFixed(1)}%`, '']);
-  if (f.spread != null && sp === 'nba') c.push([`${p.team} ${f.spread > 0 ? '+' : ''}${f.spread} · total ${f.total ?? '—'}`, '']);
+  if (f.spread != null && (sp === 'nba' || sp === 'nfl')) c.push([`${p.team} ${f.spread > 0 ? '+' : ''}${f.spread} · total ${f.total ?? '—'}`, '']);
   if (f.total != null && sp === 'nhl') c.push([`Game total ${f.total}`, '']);
   if (f.line_move) c.push([`Line ${ln(f.line_move[0])} → ${ln(f.line_move[1])}`, ((f.line_move[1] - f.line_move[0]) > 0) === (side === 'over') ? 'g' : 'r']);
   if (p.status && p.status !== 'ok') c.push([p.status.toUpperCase(), 'r']);

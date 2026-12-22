@@ -13,6 +13,10 @@ def series(sport, model, pid, market, goalie=False):
         rows = model.by_player.get(pid) or []
         comps = C.MARKET_BY_KEY["nba"][market][3]
         return [(r["d"], sum(r[c] for c in comps), r["min"], r["o"]) for r in rows]
+    if sport == "nfl":
+        rows = model.by_player.get(pid) or []
+        comps = C.MARKET_BY_KEY["nfl"][market][3]
+        return [(r["d"], sum(r[c] for c in comps), r["att"] + r["ra"] + r["tgt"], r["o"]) for r in rows]
     if goalie:
         rows = [r for r in (model.by_g.get(pid) or []) if r["toi"] >= 40]
         return [(r["d"], r["sv"], r["toi"], r["o"]) for r in rows]

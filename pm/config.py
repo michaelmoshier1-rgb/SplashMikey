@@ -65,7 +65,24 @@ NHL_MARKETS = [
 ]
 NHL_BET_MARKETS = {"sog", "saves", "pts", "ast", "blk"}   # goals are priced and tracked, not bet (long prices, noisiest)
 
-MARKETS = {"nba": NBA_MARKETS, "nhl": NHL_MARKETS}
+# ---- NFL ----
+NFL_SEASON_START = "2026-09-01"
+# key, label, SGO statID, components (from the ESPN box score)
+NFL_MARKETS = [
+    ("pyd", "Passing Yards", "passing_yards", ["pyd"]),
+    ("pcmp", "Completions", "passing_completions", ["cmp"]),
+    ("patt", "Pass Attempts", "passing_attempts", ["att"]),
+    ("ptd", "Passing TDs", "passing_touchdowns", ["ptd"]),
+    ("int", "Interceptions", "passing_interceptions", ["int"]),
+    ("ryd", "Rushing Yards", "rushing_yards", ["ryd"]),
+    ("ratt", "Rush Attempts", "rushing_attempts", ["ra"]),
+    ("recyd", "Receiving Yards", "receiving_yards", ["recyd"]),
+    ("rec", "Receptions", "receiving_receptions", ["rec"]),
+    ("rry", "Rush+Rec Yards", "rushing+receiving_yards", ["ryd", "recyd"]),
+    ("pry", "Pass+Rush Yards", "passing+rushing_yards", ["pyd", "ryd"]),
+]
+
+MARKETS = {"nba": NBA_MARKETS, "nhl": NHL_MARKETS, "nfl": NFL_MARKETS}
 MARKET_BY_KEY = {sp: {m[0]: m for m in ms} for sp, ms in MARKETS.items()}
 STAT_TO_MARKET = {sp: {m[2]: m for m in ms} for sp, ms in MARKETS.items()}
 

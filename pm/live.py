@@ -68,12 +68,12 @@ def run(state, now, sgo_fetch):
             if q is not None:
                 cur[b["key"]] = q
     # FanDuel refresh for props (and NHL game lines) a couple of times a day
-    need = [b for b in bets if b["key"] not in cur and b["sport"] in ("nba", "nhl")]
+    need = [b for b in bets if b["key"] not in cur and b["sport"] in ("nba", "nhl", "nfl")]
     done = state.setdefault("live_sgo", {})
     slot = next((h for h in LIVE_SGO_HOURS if now.hour >= h and f"{date}|{h}" not in done), None)
     if need and slot is not None and C.SGO_API_KEY:
         done[f"{date}|{slot}"] = now.isoformat(timespec="minutes")
-        for sport in ("nba", "nhl"):
+        for sport in ("nba", "nhl", "nfl"):
             ids = sorted({b["sgo_id"] for b in need if b["sport"] == sport and not str(b["sgo_id"]).startswith("cukey")
                           and (to_et(b["start"]) is None or to_et(b["start"]) > now)})
             if not ids:

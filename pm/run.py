@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import config as C, factors, lines, live, nba_espn, nhl, sgo
+from . import config as C, factors, lines, live, nba_espn, nfl, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -27,7 +27,8 @@ NBA_PRIOR = os.path.join(C.DATA, "nba_prior.json")
 NHL_LOGS = os.path.join(C.DATA, "nhl_logs.json")
 NHL_PRIOR = os.path.join(C.DATA, "nhl_prior.json")
 OUT = os.path.join(C.DOCS, "props.json")
-LEAGUE = {"nba": "NBA", "nhl": "NHL"}
+NFL_LOGS = os.path.join(C.DATA, "nfl_logs.json")
+LEAGUE = {"nba": "NBA", "nhl": "NHL", "nfl": "NFL"}
 
 
 def log(*a):
@@ -99,6 +100,29 @@ def update_nhl(now):
     return logs
 
 
+def update_nfl(now):
+    logs = load(NFL_LOGS, {"rows": [], "games": [], "scores": {}, "through": None})
+    have = set(logs["games"])
+    start = logs.get("through") or C.NFL_SEASON_START
+    d = datetime.strptime(start, "%Y-%m-%d") - timedelta(days=1)
+    added = 0
+    while ymd(d) <= ymd(now):
+        for g in nfl.scoreboard(ymd(d)):
+            if g["season_type"] not in (2, 3, None) or not g["completed"] or g["espn_id"] in have:
+                continue
+            b = nfl.boxscore(g["espn_id"])
+            if not b or not b["rows"]:
+                continue
+            logs["rows"].extend(b["rows"]); logs["games"].append(g["espn_id"]); logs["scores"][g["espn_id"]] = b["score"]
+            have.add(g["espn_id"]); added += 1
+            time.sleep(0.1)
+        d += timedelta(days=1)
+    logs["through"] = ymd(now - timedelta(days=1))
+    save(NFL_LOGS, logs, compact=True)
+    log(f"NFL logs +{added} ({len(logs['games'])} games)")
+    return logs
+
+
 # ---------------- closes, CLV and grades ----------------
 def ladder_over(ladder, d):
     pts = [(float(k), v) for k, v in (ladder or {}).items() if v is not None]
@@ -151,6 +175,15 @@ def actual_value(sport, t, nba_rows_by_game, nhl_logs_idx, date=None):
             return "pending"
         return sc[0] + sc[1] if t["market"] == "total" else sc[0] - sc[1]
     comps = C.MARKET_BY_KEY[sport][t["market"]][3]
+    if sport == "nfl":
+        rows = nba_rows_by_game.get(str(t["game"]))
+        if rows is None:
+            return "pending"
+        r = next((x for x in rows if str(x["id"]) == str(t.get("pid"))), None)
+        if r is None:
+            nm = norm_name(t["player"])
+            r = next((x for x in rows if norm_name(x["n"]) == nm), None)
+        return None if r is None else sum(r[c] for c in comps)
     if sport == "nba":
         rows = nba_rows_by_game.get(str(t["game"]))
         if rows is None:
@@ -175,11 +208,14 @@ def actual_value(sport, t, nba_rows_by_game, nhl_logs_idx, date=None):
     return sum(r[key[c]] for c in comps)
 
 
-def settle(state, now, nba_gl, nhl_logs):
+def settle(state, now, nba_gl, nhl_logs, nfl_logs=None):
     """For each past date with tracked props: closing lines (one SGO fetch per league, once) and grades."""
     nba_by_game = {}
     for r in nba_gl["rows"]:
         nba_by_game.setdefault(str(r["g"]), []).append(r)
+    nfl_by_game = {}
+    for r in (nfl_logs or {}).get("rows", []):
+        nfl_by_game.setdefault(str(r["g"]), []).append(r)
     nhl_idx = ({(r["g"], r["id"]): r for r in nhl_logs["sk"]}, {(r["g"], r["id"]): r for r in nhl_logs["gl"]}, set(nhl_logs["games"]))
     today = ymd(now)
     for path in sorted(glob.glob(os.path.join(TRACK, "*.json")))[-6:]:
@@ -190,8 +226,9 @@ def settle(state, now, nba_gl, nhl_logs):
         lock = load(os.path.join(LOCKS, f"{date}.json"), {"bets": []})
         changed = False
         # closes
-        for sport in ("nba", "nhl"):
-            need = {t["sgo_id"] for t in track.values() if t["sport"] == sport and "q_close" not in t and t.get("sgo_id")}
+        for sport in ("nba", "nhl", "nfl"):
+            need = {t["sgo_id"] for t in track.values() if t["sport"] == sport and "q_close" not in t and t.get("sgo_id")
+                    and not str(t["sgo_id"]).startswith("cukey")}
             tried = state.setdefault("close_tried", {})
             k = f"{date}|{sport}"
             if not need or tried.get(k, 0) >= 2 or objects_used(state, now) > C.OBJECT_SOFT_CAP:
@@ -224,9 +261,9 @@ def settle(state, now, nba_gl, nhl_logs):
             traceback.print_exc()
         # grades (every tracked prop: calibration; bets: results)
         for key, t in track.items():
-            if "actual" in t or t["sport"] not in ("nba", "nhl"):
+            if "actual" in t or t["sport"] not in ("nba", "nhl", "nfl") or str(t.get("sgo_id", "")).startswith("cukey"):
                 continue
-            v = actual_value(t["sport"], t, nba_by_game, nhl_idx, date)
+            v = actual_value(t["sport"], t, nfl_by_game if t["sport"] == "nfl" else nba_by_game, nhl_idx, date)
             if v == "pending":
                 continue
             t["actual"] = v
@@ -285,6 +322,13 @@ def grade_today(now):
             continue
         if t.get("sgo_player") == "GAME":
             v = actual_value(t["sport"], t, {}, None, date)
+        elif t["sport"] == "nfl":
+            g = next((x for d_ in {date, (t.get("start") or date)[:10]} for x in nfl.scoreboard(d_) if str(x["espn_id"]) == str(t["game"])), None)
+            if not g or not g["completed"]:
+                continue
+            if str(t["game"]) not in nba_rows:
+                nba_rows[str(t["game"])] = (nfl.boxscore(t["game"]) or {}).get("rows") or []
+            v = actual_value("nfl", t, nba_rows, None, date)
         elif t["sport"] == "nba":
             if game_score("nba", date, t["game"]) is None:
                 continue
@@ -540,6 +584,75 @@ def scan_nhl(state, now, date, logs):
             r["f"], r["pick"] = dict(it["ctx"]), pick_text(r)
             continue
         r["f"] = factors.build(r, factors.series("nhl", model, r["pid"], r["market"], goalie=r.get("goalie")), it["ctx"])
+    return rows, ginfo
+
+
+def scan_nfl(state, now, date, logs):
+    games = [g for g in nfl.scoreboard(date) if g["state"] == "pre"]
+    if not games:
+        return [], []
+    a, b = window_utc(date)
+    evs = [sgo.summarize_event(e, "nfl") for e in sgo_fetch(state, now, "nfl", f"scan {date}", startsAfter=a, startsBefore=b)]
+    model = nfl.Model(logs, date)
+    idx = {(nickname(g["home_name"]), nickname(g["away_name"])): g for g in games}
+    ids = {}
+    for pid, rows in model.by_player.items():
+        ids.setdefault(rows[0]["t"], {})[norm_name(rows[0]["n"])] = pid
+    items, ginfo = [], []
+    for ev in evs:
+        g = idx.get((nickname(ev["home_name"] or ""), nickname(ev["away_name"] or "")))
+        if not g:
+            continue
+        home, away = g["home"], g["away"]
+        spread, total = ev.get("spread"), ev.get("total")          # spread: home's line
+        ginfo.append({"sport": "nfl", "id": g["espn_id"], "sgo_id": ev["sgo_id"], "home": home, "away": away, "start": g["start_et"],
+                      "spread": spread, "total": total})
+        sims = {}
+        for pr in ev["props"]:
+            nm = norm_name(pr["name"])
+            order = [home, away] if pr.get("team_side") != "away" else [away, home]
+            pid = team = None
+            for t in order:
+                pid = ids.get(t, {}).get(nm)
+                if pid:
+                    team = t
+                    break
+            if not pid:
+                parts = nm.split(" ")
+                for t in order:
+                    for k, v in ids.get(t, {}).items():
+                        kp = k.split(" ")
+                        if len(parts) > 1 and len(kp) > 1 and kp[-1] == parts[-1] and kp[0][:1] == parts[0][:1]:
+                            pid, team = v, t
+                            break
+                    if pid:
+                        break
+            if not pid:
+                continue
+            opp = away if team == home else home
+            sp_team = None if spread is None else (spread if team == home else -spread)
+            if pid not in sims:
+                p = model.project(pid, team, opp, sp_team, total)
+                if not p or p["use"] < 2:
+                    sims[pid] = None
+                else:
+                    sims[pid] = (p, model.sim(p, int(pid) % 2 ** 31 if str(pid).isdigit() else 7))
+            if not sims[pid]:
+                continue
+            p, sm = sims[pid]
+            x = nfl.draws_for(pr["market"], sm)
+            st0 = C.MARKET_BY_KEY["nfl"][pr["market"]][3][0]
+            ref = {t_: float(np.mean([v[st0] for v in vs])) for t_, vs in model.allowed.items() if vs}
+            ctx = {"opp_rank": factors.rank(ref, opp), "n_teams": len(ref), "spread": sp_team, "total": total, "env": p["env"]}
+            items.append({"pr": pr, "x": x, "base": {
+                "key": f"nfl|{ev['sgo_id']}|{pr['sgo_player']}|{pr['market']}", "date": date, "game": g["espn_id"], "sgo_id": ev["sgo_id"],
+                "start": g["start_et"], "player": pr["name"], "pid": pid, "team": team, "opp": opp, "home": team == home, "status": "ok",
+                "mu_min": round(p["use"], 1)}, "ctx": ctx})
+    rows = price("nfl", items, state.get("weights", {}).get("nfl", {}))
+    by_key = {it["base"]["key"]: it for it in items}
+    for r in rows:
+        it = by_key[r["key"]]
+        r["f"] = factors.build(r, factors.series("nfl", model, r["pid"], r["market"]), it["ctx"])
     return rows, ginfo
 
 
@@ -819,6 +932,30 @@ def main():
         lock_and_track(today, rows, now)
         write_site(state, now, today, rows, [], append=True)
         return
+    if "--nfl" in sys.argv:                              # NFL logs backfill + a look at the next NFL props (diagnostic)
+        logs = update_nfl(now)
+        from collections import Counter
+        print("players", len({r["id"] for r in logs["rows"]}), "rows", len(logs["rows"]), "sample", logs["rows"][-1] if logs["rows"] else None)
+        try:
+            a_ = now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            b_ = (now + timedelta(days=3, hours=20)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            evs = sgo_fetch(state, now, "nfl", "probe", startsAfter=a_, startsBefore=b_)
+            c = Counter(o.get("statID") for e in evs for o in (e.get("odds") or {}).values()
+                        if o.get("betTypeID") == "ou" and o.get("statEntityID") not in ("home", "away", "all"))
+            print("player ou statIDs", c.most_common(25))
+            for e in evs:
+                se = sgo.summarize_event(e, "nfl")
+                print(se["away_name"], "@", se["home_name"], se["starts"], "spread", se["spread"], "total", se["total"], "props", len(se["props"]))
+            save(STATE, state)
+            for d_ in sorted({to_et(e["status"]["startsAt"]).strftime("%Y-%m-%d") for e in evs if (e.get("status") or {}).get("startsAt")}):
+                r_, gi = scan_nfl(state, now, d_, logs)
+                print(d_, "priced", len(r_), "value", sum(x["value"] for x in r_), Counter(x["market"] for x in r_))
+                for x in r_[:6]:
+                    print("  ", x["player"], x["market"], x["line"], x["side"], "proj", x["proj"], "model", x["p_over_model"], "mkt", x["p_over_mkt"], "edge", x["edge"])
+        except Exception:
+            traceback.print_exc()
+        save(STATE, state)
+        return
     if "--claude" in sys.argv:
         if merge_claude(today):
             write_site(state, now, today, [], [])
@@ -826,7 +963,12 @@ def main():
     nba_gl = update_nba(now)
     nhl_logs = update_nhl(now)
     try:
-        settle(state, now, nba_gl, nhl_logs)
+        nfl_logs = update_nfl(now)
+    except Exception:
+        traceback.print_exc()
+        nfl_logs = load(NFL_LOGS, {"rows": [], "games": [], "scores": {}})
+    try:
+        settle(state, now, nba_gl, nhl_logs, nfl_logs)
     except Exception:
         traceback.print_exc()
     state["weights"] = weights_from(model_stats())
@@ -835,7 +977,7 @@ def main():
         if not C.SGO_API_KEY:
             log("SGO_API_KEY missing: add it as a repo secret")
         else:
-            for sport, fn, data in (("nba", scan_nba, nba_gl), ("nhl", scan_nhl, nhl_logs)):
+            for sport, fn, data in (("nba", scan_nba, nba_gl), ("nhl", scan_nhl, nhl_logs), ("nfl", scan_nfl, nfl_logs)):
                 try:
                     r, gi = fn(state, now, today, data)
                     rows += r; ginfo += gi

@@ -49,7 +49,7 @@ def game_lines(ev, sport):
     odds = ev.get("odds") or {}
     tot = odds.get("points-all-game-ou-over") or {}
     total = fnum(tot.get("bookOverUnder")) if tot.get("bookOverUnder") is not None else fnum(tot.get("fairOverUnder"))
-    if sport == "nba":
+    if sport in ("nba", "nfl"):
         sp = odds.get("points-home-game-sp-home") or {}
         spread = fnum(sp.get("bookSpread")) if sp.get("bookSpread") is not None else fnum(sp.get("fairSpread"))
         return spread, total
