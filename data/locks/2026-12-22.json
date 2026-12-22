@@ -349,7 +349,10 @@
    "clv": -0.0007,
    "close_line": 14.5,
    "close_price": -118.0,
-   "min": -142
+   "min": -142,
+   "res": "win",
+   "profit": 0.9346,
+   "actual": 11.0
   },
   {
    "key": "ncaab|cukey401911354|GAME|total",
