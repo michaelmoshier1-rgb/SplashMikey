@@ -551,7 +551,7 @@ function nextScan() {               // the scans: 7 AM card, 11 AM and 5 PM news
 }
 function cdText() {
   const ms = nextScan(), h = Math.floor(ms / 3.6e6), m = Math.floor(ms % 3.6e6 / 6e4), sec = Math.floor(ms % 6e4 / 1e3);
-  return `${h}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')}`;
+  return `${h}h ${m}m ${sec}s`;
 }
 setInterval(() => { const e = document.getElementById('cdb'); if (e) e.textContent = cdText(); }, 1000);
 render(); load(); setInterval(load, 5 * 60 * 1000);
