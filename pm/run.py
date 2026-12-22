@@ -598,6 +598,30 @@ def team_logo(sport, abbr, gid=None, side=None):
     return None
 
 
+MIN_EDGE = 0.01      # the worst price still worth taking leaves at least 1% edge on Claude's win chance
+
+
+def prob_to_am(q):
+    q = min(max(q, 0.01), 0.99)
+    return int(round(-100 * q / (1 - q))) if q >= 0.5 else int(round(100 * (1 - q) / q))
+
+
+def add_min(b, track):
+    """Min = the worst American price that still leaves MIN_EDGE on the pick's win chance: Claude's own estimate
+    ('p' on the pick) or, if it didn't give one, the 8 AM no-vig market chance plus 3%."""
+    if b.get("min") is not None:
+        return b
+    p = b.get("p")
+    if p is None:
+        t = track.get(b["key"]) or {}
+        q = t.get("p_over_mkt")
+        if q is None:
+            return b
+        p = (q if b["side"] == "over" else 1 - q) + 0.03
+    b["min"] = prob_to_am(p - MIN_EDGE)
+    return b
+
+
 def add_logos(b):
     """logos: the player's team (props), the team we're on (spread / ML), both teams (totals)."""
     if b.get("logos") is not None:
@@ -618,12 +642,14 @@ def write_site(state, now, today, slate_rows, ginfo, append=False):
     bets = []
     for path in sorted(glob.glob(os.path.join(LOCKS, "*.json"))):
         lk = load(path, {}) or {}
-        n0 = sum(1 for b in lk.get("bets", []) if b.get("logos") is None)
+        n0 = sum(1 for b in lk.get("bets", []) if b.get("logos") is None or b.get("min") is None)
+        trk = load(os.path.join(TRACK, os.path.basename(path)), {}) if n0 else {}
         for b in lk.get("bets", []):
             try:
                 add_logos(b)
             except Exception:
                 b["logos"] = []
+            add_min(b, trk)
         if n0:
             save(path, lk)
         bets += lk.get("bets", [])
@@ -675,7 +701,7 @@ def merge_claude(date):
         lock["bets"].append({"key": k, "src": "claude", "sport": t["sport"], "date": date, "game": t["game"], "sgo_id": t["sgo_id"],
                              "sgo_player": t["sgo_player"], "player": t["player"], "pid": t.get("pid"), "team": t.get("team"), "opp": t.get("opp"),
                              "start": t.get("start"), "market": t["market"], "side": side, "line": t["line"], "price": price,
-                             "book": r.get("book"), "edge": round((t.get("p_over", r["p_over_model"]) if side == "over" else 1 - t.get("p_over", r["p_over_model"])) - be, 4),
+                             "book": r.get("book"), "p": p.get("p") if isinstance(p.get("p"), (int, float)) and 0 < p.get("p") < 1 else None, "edge": round((t.get("p_over", r["p_over_model"]) if side == "over" else 1 - t.get("p_over", r["p_over_model"])) - be, 4),
                              "p_side": round(pm_, 4), "ladder": t.get("ladder"), "units": C.UNIT, "why": p.get("why"),
                              "pick": pick_text(dict(r, side=side, line=t["line"])) if (r.get("game_line") or t.get("sgo_player") == "GAME") else None,
                              "at": n.get("written_at")})

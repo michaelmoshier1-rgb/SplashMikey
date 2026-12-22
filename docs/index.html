@@ -75,7 +75,8 @@ details.day.dup{border-color:var(--green)}details.day.ddn{border-color:var(--red
 .blt td{padding:8px 3px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
 .blt th.l,.blt td.l{text-align:left}
 .blt th:first-child,.blt td:first-child{padding-left:14px}.blt th:last-child,.blt td:last-child{padding-right:14px}
-.blt th:nth-child(1){width:21%}.blt th:nth-child(2){width:44%}.blt th:nth-child(3){width:14%}.blt th:nth-child(4){width:21%}
+.blt th:nth-child(1){width:20%}.blt th:nth-child(2){width:37%}.blt th:nth-child(3){width:13%}.blt th:nth-child(4){width:13%}.blt th:nth-child(5){width:17%}
+.blt td.mn{color:var(--aqua);font-weight:600}
 .blt tr.bl td{height:38px;vertical-align:middle;border-bottom:2px solid var(--card)}
 .blt td.bet{font-weight:600;display:table-cell;margin:0}.blt td.bet .bt{display:block;white-space:nowrap;overflow:hidden;text-overflow:clip;font-weight:600}
 .blt .lg{width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:5px}.blt .lg+.lg{margin-left:-2px}
@@ -201,7 +202,7 @@ function logRows(bs) {
     const gl = b.pick || (b.player || '').includes(' @ ');
     const tag = gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`;
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.book ? (BOOK[b.book] || b.book) : '&nbsp;'}</span></td>
-      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td>
+      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td><td class="mn">${b.min == null ? '—' : am(b.min)}</td>
       <td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td></tr>`;
   }).join('');
 }
@@ -210,7 +211,7 @@ function dayMenu(d, bs, open) {
   const dc = !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : '';
   bs = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   return `<details class="day ${dc}" ${open ? 'open' : ''}><summary><span>${dl(d)}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} pending</span>` : ''}</span></summary>
-    <table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(bs)}</table></details>`;
+    <table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(bs)}</table></details>`;
 }
 function plays() {
   const seg = `<div class="seg">${[['value', 'Plays'], ['all', 'All lines']].map(([k, l]) => `<button data-v="${k}" class="${VIEW === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
