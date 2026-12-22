@@ -41,7 +41,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
    ],
-   "min": -111
+   "min": -111,
+   "tv": "NBA League Pass"
   },
   {
    "key": "nba|CtfUWNjsRE0SVk6UQtWs|ANTHONY_DAVIS_1_NBA|ra",
@@ -83,7 +84,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
    ],
-   "min": -106
+   "min": -106,
+   "tv": "NBA League Pass"
   },
   {
    "key": "nba|vtdHTXPBtYUbxfVB33Po|NIKOLA_TOPIC_1_NBA|pra",
@@ -125,7 +127,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
    ],
-   "min": -130
+   "min": -130,
+   "tv": "NBC"
   },
   {
    "key": "nba|06lY0j7DpfiCuhaR6zCD|SANTI_ALDAMA_1_NBA|pr",
@@ -167,7 +170,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
    ],
-   "min": -111
+   "min": -111,
+   "tv": "NBC"
   },
   {
    "key": "nba|vtdHTXPBtYUbxfVB33Po|GAME|ml",
@@ -209,7 +213,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
    ],
-   "min": -132
+   "min": -132,
+   "tv": "NBC"
   },
   {
    "key": "nhl|8943mi6a5uPKUTrZX7p6|ARTEMI_PANARIN_1_NHL|ast",
@@ -251,7 +256,8 @@
    "logos": [
     "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg"
    ],
-   "min": 107
+   "min": 107,
+   "tv": "ESPN+"
   },
   {
    "key": "nhl|3GfLjiaYRGzcSxMI34ia|NICK_SUZUKI_1_NHL|ast",
@@ -293,7 +299,8 @@
    "logos": [
     "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg"
    ],
-   "min": -115
+   "min": -115,
+   "tv": "TSN2"
   },
   {
    "key": "nba|CtfUWNjsRE0SVk6UQtWs|GAME|total",
@@ -336,7 +343,8 @@
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
    ],
-   "min": -113
+   "min": -113,
+   "tv": "NBA League Pass"
   },
   {
    "key": "ncaab|cukey401906813|GAME|spread",
@@ -378,7 +386,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png"
    ],
-   "min": -116
+   "min": -116,
+   "tv": "ESPNU"
   },
   {
    "key": "ncaab|cukey401911387|GAME|spread",
@@ -420,7 +429,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png"
    ],
-   "min": -124
+   "min": -124,
+   "tv": "ESPN+"
   },
   {
    "key": "ncaab|cukey401920725|GAME|spread",
@@ -462,7 +472,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png"
    ],
-   "min": -129
+   "min": -129,
+   "tv": ""
   },
   {
    "key": "ncaab|cukey401925635|GAME|total",
@@ -505,7 +516,8 @@
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2154.png",
     "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png"
    ],
-   "min": -125
+   "min": -125,
+   "tv": "ESPN+"
   },
   {
    "key": "ncaab|cukey401920574|GAME|spread",
@@ -547,7 +559,8 @@
    "logos": [
     "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png"
    ],
-   "min": -114
+   "min": -114,
+   "tv": "FS1"
   },
   {
    "key": "ncaaf|cukey401874411|GAME|total",
@@ -590,7 +603,8 @@
     "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
     "https://a.espncdn.com/i/teamlogos/ncaa/500/264.png"
    ],
-   "min": -121
+   "min": -121,
+   "tv": "ESPN"
   },
   {
    "key": "ncaaf|cukey401874410|GAME|total",
@@ -633,7 +647,8 @@
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
     "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png"
    ],
-   "min": -128
+   "min": -128,
+   "tv": "ESPN"
   }
  ],
  "at": "2026-12-22T10:50-05:00"
