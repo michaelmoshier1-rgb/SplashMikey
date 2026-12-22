@@ -7,6 +7,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="SplashMikey">
 <title>SplashMikey</title>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" href="icon.png">
 <style>
 :root{--bg:#000;--card:#121214;--card2:#1a1a1d;--line:#26262a;--text:#f2f2f4;--muted:#8a8a8e;
   --gold:#ffd60a;--aqua:#40e0d0;--green:#00c805;--red:#ff5000;--orange:#ff9f0a;--blue:#6ea8ff}
@@ -24,7 +26,7 @@ body[data-glow=up]{--gl:0,160,25}body[data-glow=down]{--gl:220,50,0}body[data-gl
 .panel h3 .ctv3 .cdir{font-size:.55em;margin-right:5px;vertical-align:.18em}
 #c3 svg text{fill:var(--muted);font-size:10px}
 header{padding:12px 16px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:900px;margin:0 auto}
-.logo{font-size:22px;font-weight:900;letter-spacing:-.5px}.logo b{color:var(--aqua);text-shadow:0 0 10px rgba(64,224,208,.5)}
+.logo{height:54px;width:auto;display:block;margin-left:-4px}
 .meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.5}.meta b{color:var(--text);font-weight:600}
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
 nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;max-width:876px;margin:10px auto 10px;padding:4px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
@@ -134,7 +136,7 @@ input.q{width:100%;background:var(--card2);border:1px solid var(--line);color:va
 </style>
 </head>
 <body>
-<header><div class="logo">Splash<b>Mikey</b> <span style="font-size:12px;color:var(--muted);font-weight:700">PROPS</span></div><div class="meta" id="meta">Loading…</div></header>
+<header><img class="logo" src="logo.png" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
 <nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button></nav>
 <main id="main"></main>
 <script>
