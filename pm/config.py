@@ -11,6 +11,7 @@ OBJECT_SOFT_CAP = 2200        # above this, the post-game close fetch is skipped
 # ---- Schedule (Eastern) ----
 SCAN_HOUR = 8                 # the daily scan: lines as they stand at 8 AM, when Mike line-shops
 UNIT = 1.0
+MODEL_LOCKS = False           # the daily card is Claude's (research + model); model value spots aren't bet on their own
 
 # ---- Betting rules (both sports) ----
 # The model never bets alone: its probability is blended with the de-vigged FanDuel market in log-odds,

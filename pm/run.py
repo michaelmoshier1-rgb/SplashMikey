@@ -522,7 +522,7 @@ def lock_and_track(date, rows, now):
             best[k] = r
     taken = {(b["sport"], b["sgo_player"]) if b["sgo_player"] != "GAME" else (b["sport"], b["sgo_id"] + ("|tot" if b["market"] == "total" else "|side"))
              for b in lock["bets"]}
-    for k, r in best.items():
+    for k, r in (best.items() if C.MODEL_LOCKS else []):     # the card is Claude's: the model's value flags are an input, not bets
         if C.ONE_PER_PLAYER and k in taken:
             continue
         lock["bets"].append({x: r.get(x) for x in ("key", "sport", "date", "game", "sgo_id", "sgo_player", "player", "pid", "team", "opp",
