@@ -133,7 +133,10 @@ tr.bl.r-win td.bet .bt{color:var(--green)}tr.bl.r-loss td.bet .bt{color:var(--re
 .mtt{font-size:15px;font-weight:700}.msb{color:var(--muted);font-size:12.5px;margin-top:3px}.mbig{font-size:26px;font-weight:800;line-height:1.1}
 .mft{font-size:13px;margin-top:6px;line-height:1.6}.mpan svg text{fill:var(--muted);font-size:10px}
 input.q{width:100%;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 10px;font:500 13px inherit;font-family:inherit;margin-bottom:8px}
-.obh{display:inline-flex;align-items:center;gap:8px}
+.obh{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:none}
+details.day[data-d="open"]>summary{align-items:center;gap:10px}
+details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;text-align:right}
+@media (max-width:440px){details.day[data-d="open"]>summary{font-size:13px;padding:12px 12px;gap:8px}.obh{gap:6px}.cdb{font-size:10.5px!important;padding:3px 7px!important}}
 .cdb{font:600 11.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--gold);background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.35);border-radius:999px;padding:4px 9px;font-variant-numeric:tabular-nums}
 </style>
 </head>
@@ -268,7 +271,7 @@ function plays() {
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} pending</span>` : ''}${!bs.length ? 'Posts before 8 AM' : ''}</span></summary>
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? 'Posts before 8 AM' : ''}</span></summary>
     ${bs.length ? `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>` : ''}</details>` + clvTodayPanel();
 }
 
