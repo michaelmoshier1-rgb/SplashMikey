@@ -430,7 +430,11 @@
     "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png"
    ],
    "min": -124,
-   "tv": "ESPN+"
+   "tv": "ESPN+",
+   "q_close": 0.4978,
+   "clv": -0.0349,
+   "close_line": 4.5,
+   "close_price": -109.0
   },
   {
    "key": "ncaab|cukey401920725|GAME|spread",
