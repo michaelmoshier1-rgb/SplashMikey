@@ -634,7 +634,8 @@ def merge_claude(date):
                              "start": t.get("start"), "market": t["market"], "side": side, "line": t["line"], "price": price,
                              "book": r.get("book"), "edge": round((t.get("p_over", r["p_over_model"]) if side == "over" else 1 - t.get("p_over", r["p_over_model"])) - be, 4),
                              "p_side": round(pm_, 4), "ladder": t.get("ladder"), "units": C.UNIT, "why": p.get("why"),
-                             "pick": (r.get("pick") and (pick_text(dict(r, side=side)))) or None, "at": n.get("written_at")})
+                             "pick": pick_text(dict(r, side=side, line=t["line"])) if (r.get("game_line") or t.get("sgo_player") == "GAME") else None,
+                             "at": n.get("written_at")})
         added += 1
     if added:
         save(lpath, lock)
