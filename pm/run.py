@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import config as C, factors, lines, nba_espn, nhl, sgo
+from . import config as C, factors, lines, live, nba_espn, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -658,6 +658,16 @@ def write_site(state, now, today, slate_rows, ginfo, append=False):
     keep = ("key", "sport", "market", "player", "pid", "team", "opp", "home", "start", "line", "side", "price", "book", "over", "under",
             "open_line", "open_over", "open_under", "proj", "fair_line", "edge", "ev", "p_side", "p_over_model", "p_over_mkt", "mu_min",
             "status", "f", "value", "goalie", "pick", "game_line")
+    card_day = ymd(now - timedelta(hours=5))
+    lv = load(os.path.join(C.DATA, "live", f"{card_day}.json"), {}) or {}
+    for b in bets:
+        if b.get("date") == card_day and b.get("clv") is None and (lv.get(b["key"]) or {}).get("clv") is not None:
+            b["live_clv"] = lv[b["key"]]["clv"]
+    try:
+        today_clv = live.series(card_day, bets, load(os.path.join(TRACK, f"{card_day}.json"), {}) or {})
+    except Exception:
+        traceback.print_exc()
+        today_clv = []
     prev = load(OUT, {}) or {}
     old = (prev.get("board") or []) if prev.get("slate") == today else []
     src = (old + slate_rows) if append else (slate_rows if slate_rows else old)
@@ -667,7 +677,7 @@ def write_site(state, now, today, slate_rows, ginfo, append=False):
                                        "w": C.MODEL_WEIGHT, "weights": state.get("weights", {}), "nhl_bet": sorted(C.NHL_BET_MARKETS)},
             "budget": [objects_used(state, now), C.OBJECT_BUDGET],
             "games": ginfo if ginfo else (prev.get("games") if prev.get("slate") == today else []),
-            "board": board,
+            "board": board, "card_day": card_day, "today_clv": today_clv,
             "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": stats}
     save(OUT, data, compact=True)
     log(f"site: {len(plays)} value plays today, {len(bets)} bets all-time")
@@ -712,6 +722,12 @@ def main():
     today = ymd(now)
     force = "--force" in sys.argv
     state = load(STATE, {})
+    if "--live" in sys.argv:                             # Today's CLV refresh (no scan)
+        n = live.run(state, now, sgo_fetch)
+        save(STATE, state)
+        write_site(state, now, today, [], [])
+        log(f"live CLV: {n} picks priced")
+        return
     if "--lines" in sys.argv:                            # add the other sports' game lines to today's board
         seen = set()
         for pth in sorted(glob.glob(os.path.join(TRACK, "*.json")))[-4:]:

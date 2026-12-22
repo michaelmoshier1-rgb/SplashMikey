@@ -16,6 +16,7 @@ on:
     - cron: "52 10 * * *"    # daylight time (EDT) equivalents
     - cron: "2 11 * * *"
     - cron: "12 11 * * *"
+    - cron: "17,47 0-5,13-23 * * *"   # Today's CLV refresh every 30 min, 8 AM to 1 AM ET (no scan)
 permissions:
   contents: write
 concurrency:
@@ -38,6 +39,7 @@ jobs:
           TZ: America/New_York
           SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
         run: |
+          if [ "${{ github.event.schedule }}" = "17,47 0-5,13-23 * * *" ]; then python -m pm.run --live; exit 0; fi
           if [ "${{ github.event_name }}" = "push" ]; then python -m pm.run --claude; exit 0; fi
           if [ "${{ inputs.mode }}" = "selftest" ]; then python -m pm.selftest; exit 0; fi
           if [ "${{ inputs.mode }}" = "lines" ]; then python -m pm.run --lines; exit 0; fi
