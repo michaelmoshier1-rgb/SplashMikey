@@ -863,9 +863,15 @@ def write_site(state, now, today, slate_rows, ginfo, append=False):
         today_clv = []
     prev = load(OUT, {}) or {}
     old = (prev.get("board") or []) if prev.get("slate") == today else []
-    src = (old + slate_rows) if append else (slate_rows if slate_rows else old)
+    if append:
+        newb = {r["key"].split("@")[0] for r in slate_rows}
+        src = [r for r in old if r["key"].split("@")[0] not in newb] + slate_rows
+    else:
+        src = slate_rows if slate_rows else old
     board = [{k: r.get(k) for k in keep} | {"locked": r["key"] in locked, "claude": cpick.get(r["key"])} for r in src]
     data = {"updated": now.isoformat(timespec="minutes"), "slate": today, "scanned_at": state.get("scanned", {}).get(today),
+            "rescans": {k.split("|")[1]: v for k, v in state.get("rescans", {}).items() if k.startswith(today)},
+            "scan_hours": [C.SCAN_HOUR] + list(C.RESCAN_HOURS),
             "labels": label, "rules": {"edge": C.EDGE_THRESHOLD, "over_extra": C.OVER_EXTRA_EDGE, "min_odds": C.MIN_ODDS, "max_odds": C.MAX_ODDS,
                                        "w": C.MODEL_WEIGHT, "weights": state.get("weights", {}), "nhl_bet": sorted(C.NHL_BET_MARKETS)},
             "budget": [objects_used(state, now), C.OBJECT_BUDGET],
@@ -885,13 +891,15 @@ def merge_claude(date):
     lpath = os.path.join(LOCKS, f"{date}.json")
     lock = load(lpath, {"date": date, "bets": []})
     have = {(b["key"], b.get("src")) for b in lock["bets"]}
+    have_base = {b["key"].split("@")[0] for b in lock["bets"] if b.get("src") == "claude"}
     board = {r["key"]: r for r in (load(OUT, {}) or {}).get("board", [])}
     added = 0
     for p in n["picks"]:
         k, side = p.get("key"), p.get("side")
         t, r = track.get(k), board.get(k)
-        if not t or not r or side not in ("over", "under") or (k, "claude") in have:
+        if not t or not r or side not in ("over", "under") or (k, "claude") in have or k.split("@")[0] in have_base:
             continue
+        have_base.add(k.split("@")[0])
         price = t["over"] if side == "over" else t["under"]
         if price is None:
             continue
@@ -958,6 +966,39 @@ def main():
         except Exception:
             traceback.print_exc()
         save(STATE, state)
+        return
+    if "--rescan" in sys.argv:                           # 11 AM / 5 PM: re-price today's games not yet started
+        slot = max((h for h in C.RESCAN_HOURS if now.hour >= h), default=None)
+        done = state.setdefault("rescans", {})
+        if slot is None or (f"{today}|{slot}" in done and not force) or state.get("scanned", {}).get(today) is None or not C.SGO_API_KEY:
+            log("rescan: nothing to do"); return
+        done[f"{today}|{slot}"] = now.isoformat(timespec="minutes")
+        nba_gl = load(NBA_LOGS, {"rows": [], "games": []})
+        nhl_logs = load(NHL_LOGS, {"sk": [], "gl": [], "games": []})
+        nfl_logs = load(NFL_LOGS, {"rows": [], "games": [], "scores": {}})
+        rows = []
+        for sport, fn, data in (("nba", scan_nba, nba_gl), ("nhl", scan_nhl, nhl_logs), ("nfl", scan_nfl, nfl_logs)):
+            try:
+                rows += fn(state, now, today, data)[0]
+            except Exception:
+                traceback.print_exc()
+        seen = set()
+        for pth in sorted(glob.glob(os.path.join(TRACK, "*.json")))[-4:]:
+            if os.path.basename(pth)[:-5] < today:
+                seen |= set(load(pth, {}) or {})
+        try:
+            rows += lines.scan(state, now, today, seen)
+        except Exception:
+            traceback.print_exc()
+        track = load(os.path.join(TRACK, f"{today}.json"), {}) or {}
+        for r in rows:                                   # a changed line or price is a new bet: its own key and tracked price
+            t = track.get(r["key"])
+            if t and (t.get("line"), t.get("over"), t.get("under")) != (r["line"], r.get("over"), r.get("under")):
+                r["key"] = f"{r['key']}@{slot}"
+        lock_and_track(today, rows, now)
+        save(STATE, state)
+        write_site(state, now, today, rows, [], append=True)
+        log(f"rescan {slot}: {len(rows)} rows, {sum(r['value'] for r in rows)} value")
         return
     if "--claude" in sys.argv:                           # always rewrite the page, so removed picks drop off too
         merge_claude(today)

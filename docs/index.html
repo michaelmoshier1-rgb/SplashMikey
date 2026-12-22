@@ -541,11 +541,12 @@ async function load() {
   if (!D) D = {board: [], bets: [], stats: {}, labels: {}, rules: {edge: .03, over_extra: .01, min_odds: -150, max_odds: 200, w: {nba: .25, nhl: .3}}};
   render();
 }
-function nextScan() {               // the 7 AM ET scan, every day
+function nextScan() {               // the scans: 7 AM card, 11 AM and 5 PM news rescans (ET)
   const now = new Date();
   const et = new Date(now.toLocaleString('en-US', {timeZone: 'America/New_York'}));
-  const t = new Date(et); t.setHours(7, 0, 0, 0);
-  if (et >= t) t.setDate(t.getDate() + 1);
+  const hrs = (D && D.scan_hours) || [7, 11, 17];
+  for (const h of hrs) { const t = new Date(et); t.setHours(h, 0, 0, 0); if (t > et) return t - et; }
+  const t = new Date(et); t.setDate(t.getDate() + 1); t.setHours(hrs[0], 0, 0, 0);
   return t - et;
 }
 function cdText() {
