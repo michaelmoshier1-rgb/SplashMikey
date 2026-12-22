@@ -16,8 +16,12 @@ body{padding-bottom:40px}
 html{background:#000}
 body{--gl:210,170,0;background:linear-gradient(to bottom,rgba(var(--gl),.36) 0,rgba(var(--gl),.26) 50px,rgba(var(--gl),.14) 100px,rgba(var(--gl),.05) 125px,rgba(0,0,0,0) 142px) no-repeat,#000;background-size:100% 142px,auto}
 body[data-glow=up]{--gl:0,160,25}body[data-glow=down]{--gl:220,50,0}body[data-glow=gold]{--gl:210,170,0}
-.ctv3{text-align:right;line-height:1.2;font-size:18px;font-weight:700}.ctv3 .ev3{display:flex;align-items:center;justify-content:flex-end;gap:5px;line-height:1;font-size:11px;font-weight:600;margin-top:4px}
-.ctv3 .evl{font-size:8.5px;font-weight:700;letter-spacing:.5px;color:#b8b8bc;padding-top:2px}.cdir{font-size:.55em;margin-right:5px;vertical-align:.18em}
+.panel h3 .ctv3,.panel h3 .ctv3 span{color:inherit;font-size:inherit;font-weight:inherit}
+.panel h3 .ctv3{text-align:right;line-height:1.2;font-size:18px;font-weight:700;color:var(--text)}
+.panel h3 .ctv3 .ev3{display:flex;align-items:center;justify-content:flex-end;gap:5px;line-height:1;font-size:11px;font-weight:600;margin-top:2px}
+.panel h3 .ctv3 .ev3>span{line-height:1;display:block}
+.panel h3 .ctv3 .evl{font-size:8.5px;font-weight:700;letter-spacing:.5px;color:#b8b8bc;padding-top:2px}
+.panel h3 .ctv3 .cdir{font-size:.55em;margin-right:5px;vertical-align:.18em}
 #c3 svg text{fill:var(--muted);font-size:10px}
 header{padding:12px 16px 2px;display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:900px;margin:0 auto}
 .logo{font-size:22px;font-weight:900;letter-spacing:-.5px}.logo b{color:var(--aqua);text-shadow:0 0 10px rgba(64,224,208,.5)}
@@ -247,7 +251,7 @@ function drawClvToday() {
   const last = P_[P_.length - 1], col = v => v >= 0 ? 'var(--green)' : 'var(--red)';
   const dir = p => { const i = P_.indexOf(p), q = i > 0 ? P_[i - 1] : null, d = q ? Math.round(p.avg * 10000) - Math.round(q.avg * 10000) : 0;
     return `<span class="cdir">${d > 0 ? '▲' : d < 0 ? '▼' : '▶'}</span>`; };
-  const setV = p => { tv.innerHTML = `<span style="color:${col(p.avg)}">${dir(p)}${sg(p.avg * 100, 2)}%</span><span class="ev3"><span class="evl">EXP PROFIT</span><span style="color:${col(p.xp)}">${sg(p.xp, 2)}u</span></span>`; };
+  const setV = p => { tv.innerHTML = `<span style="color:${col(p.avg)}">${dir(p)}${Math.abs(p.avg * 100).toFixed(2)}%</span><span class="ev3"><span class="evl">EXP PROFIT</span><span style="color:${col(p.xp)}">${sg(p.xp, 2)}u</span></span>`; };
   const W = el.clientWidth || 600, H = 160, L = 40, R = 10, T = 10, B = 22;
   const m = Math.max(0.5, ...P_.map(p => Math.abs(p.avg * 100))) * 1.15;
   const t0 = new Date(day + 'T00:15').getTime(), t1 = new Date(day + 'T23:45').getTime();
