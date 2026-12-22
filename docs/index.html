@@ -91,6 +91,7 @@ main{padding:6px 12px 0;max-width:900px;margin:0 auto}
 .hero .rng2 button{background:none;border:0;color:var(--muted);font:700 14px inherit;font-family:inherit;padding:6px 10px;border-radius:8px;cursor:pointer}
 .hero .rng2 button.on{color:#000}
 #c1 svg text{fill:var(--muted);font-size:12px}
+.stk{position:absolute;top:12px;right:14px;display:flex;align-items:center;gap:3px;font-weight:800;font-size:16px;line-height:1}
 .kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .kpi .k{color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
@@ -323,10 +324,33 @@ function lineChart(series, o) {
     ${series.map(s => s.pts.length ? `<path d="${s.pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('')}" fill="none" stroke="${s.color}" stroke-width="${s.w || 2}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ''}/><circle cx="${X(s.pts[s.pts.length - 1][0])}" cy="${Y(s.pts[s.pts.length - 1][1])}" r="3.5" fill="${s.color}"/>` : '').join('')}</svg>`;
 }
 const RANGES = ['1D', '1W', '1M', '3M', 'YTD', 'ALL'];
+function dayStreak(all) {   // consecutive finished days all up or all down (days with pending plays skipped)
+  const days = [...new Set(all.map(b => b.date))].sort().reverse();
+  let n = 0, dir = 0;
+  for (const d of days) {
+    const bs = all.filter(b => b.date === d);
+    if (bs.some(b => !b.res)) continue;
+    const s = stats(bs); if (!s.n) continue;
+    const sgn = s.u > 0.0001 ? 1 : s.u < -0.0001 ? -1 : 0;
+    if (!sgn) break;
+    if (!dir) dir = sgn;
+    if (sgn !== dir) break;
+    n++;
+  }
+  return n >= 2 ? {n, dir} : null;
+}
+function streakBadge(st) {
+  if (!st) return '';
+  const hot = st.dir > 0, c = hot ? '#ff9f0a' : '#64d2ff';
+  const ico = hot
+    ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="${c}"><path d="M12 2c.6 3.2-1 5.2-2.6 7C7.8 10.8 6 12.7 6 15.5 6 19.1 8.7 22 12 22s6-2.9 6-6.5c0-2.4-1.1-4.2-2.3-5.6-.2 1.5-.9 2.6-2 3.2.4-3.6-.6-7.6-1.7-11.1zm0 18c-1.7 0-3-1.4-3-3.1 0-1.4.9-2.3 1.8-3.2.5-.5 1-1 1.3-1.7.8 1.1 2.9 2.6 2.9 4.9 0 1.7-1.3 3.1-3 3.1z"/></svg>`
+    : `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2.5L15 4M9 20l3-2.5 3 2.5M4.3 10.3l3.7.7-1.2 3.6M19.7 13.7l-3.7-.7 1.2-3.6M4.3 13.7L8 13l-1.2-3.6M19.7 10.3L16 11l1.2 3.6"/></svg>`;
+  return `<div class="stk" style="color:${c}">${ico}<span>${st.n}</span></div>`;
+}
 function results() {
   const all = D.bets || [], day = D.card_day || ymd(new Date()), S = stats(all), T = stats(all.filter(b => b.date === day));
   const pc = v => v == null ? '<span class="nil">—</span>' : `<span class="${cls(v)}">${Math.abs(v * 100).toFixed(1)}%</span>`;
-  const tile = (k, s) => `<div class="kpi"><div class="k">${k}</div><div class="v ${s.n ? cls(s.u) : ''}">${sg(s.u)}u</div>
+  const tile = (k, s, st) => `<div class="kpi" style="position:relative">${streakBadge(st)}<div class="k">${k}</div><div class="v ${s.n ? cls(s.u) : ''}">${sg(s.u)}u</div>
     <div class="rec2">${s.w}-${s.l}${s.pu ? '-' + s.pu : ''}</div><div class="ln"><span class="lb">ROI</span>${pc(s.roi)}</div><div class="ln"><span class="lb">CLV</span>${pc(s.clv)}</div>
     ${s.pend ? `<div class="pd">${s.pend} pending</div>` : ''}</div>`;
   const grp = b => `${LAB[b.sport]} ${(b.player || '').includes(' @ ') ? ({spread: 'Spreads', total: 'Totals', ml: 'Moneylines'}[b.market] || b.market) : 'Props'}`;
@@ -334,7 +358,7 @@ function results() {
   const days = [...new Set(all.map(b => b.date))].sort();
   let h = `<div class="hero"><div class="big2"><span id="hv"></span><span class="roi" id="hr"></span></div><div class="chg" id="hc"></div><div id="c1"></div>
     <div class="rng2">${RANGES.map(r => `<button data-r2="${r}" class="${r === RANGE ? 'on' : ''}">${r}</button>`).join('')}</div></div>
-    <div class="kpis">${tile('All time', S)}${tile('Today', T)}</div>`;
+    <div class="kpis">${tile('All time', S, dayStreak(all))}${tile('Today', T)}</div>`;
   h += `<div class="panel"><table class="spt"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th class="l">Model</th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th></tr>` +
     (groups.length ? groups.map(({k, s}) => { const g = s.w + s.l + s.pu;
       return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u) + 'u' : '0.00u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
