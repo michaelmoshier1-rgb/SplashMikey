@@ -80,6 +80,30 @@ main{padding:6px 12px 0;max-width:900px;margin:0 auto}
 .emptymsg{color:var(--muted);font-size:13px;padding:18px 6px;text-align:center;line-height:1.5}
 .legend{color:var(--muted);font-size:11.5px;line-height:1.5;margin-top:10px}
 .conf{display:flex;align-items:center;gap:10px;margin:8px 0 2px}.conf .bar{flex:1;height:8px;border-radius:99px;background:var(--card2);overflow:hidden}.conf .bar i{display:block;height:100%;border-radius:99px}
+.hero{background:var(--card);border:1px solid var(--line);transition:border-color .2s;border-radius:14px;padding:14px 14px 10px;margin:4px 0 12px}
+.hero.up{border-color:rgba(0,200,5,.45)}.hero.down{border-color:rgba(255,80,0,.45)}
+.hero .big2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+#hv{font-size:34px;font-weight:700;letter-spacing:-.8px;line-height:1.05;color:var(--text)}
+.roi{font-size:15px;font-weight:700}#hr .rl{color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.4px}
+.chg{font-size:15px;font-weight:700;margin:6px 0 10px}.chg.up{color:var(--green)}.chg.down{color:var(--red)}.chg.flat{color:var(--muted)}
+.chg i{font-style:normal;margin-right:6px;font-size:13px}.chg span{color:var(--muted);font-weight:500;margin-left:4px}
+.hero .rng2{display:flex;justify-content:space-between;margin-top:10px;padding:0 2px}
+.hero .rng2 button{background:none;border:0;color:var(--muted);font:700 14px inherit;font-family:inherit;padding:6px 10px;border-radius:8px;cursor:pointer}
+.hero .rng2 button.on{color:#000}
+#c1 svg text{fill:var(--muted);font-size:12px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.kpi .k{color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
+.kpi .v{font-size:21px;font-weight:700;margin-top:3px}
+.kpi .rec2{font-size:16px;font-weight:700;color:var(--text);margin-top:6px}
+.kpi .ln{font-size:13.5px;font-weight:700;margin-top:4px;display:flex;gap:6px;align-items:baseline}
+.kpi .ln .lb{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.3px}.kpi .nil{color:var(--muted)}
+.kpi .pd{color:var(--muted);font-size:12px;margin-top:5px}
+.spt{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+.spt col.c1{width:33%}.spt col.c2{width:18%}.spt col.c3{width:15%}.spt col.c4{width:18%}.spt col.c5{width:16%}.spt th{font-size:11px;font-weight:600;color:var(--muted);text-align:right;padding:0 0 8px;white-space:nowrap}
+.spt td{font-size:14px;font-weight:700;text-align:right;padding:12px 0;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spt th.l,.spt td.l{text-align:left}.spt td.l{color:var(--muted);font-weight:600;font-size:13.5px}.spt td.w{color:var(--text)}
+@media(max-width:380px){.spt td{font-size:12.5px}.spt td.l{font-size:12px}}
 details.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
 details.day>summary{list-style:none;cursor:pointer;padding:13px 14px;display:flex;justify-content:space-between;font-weight:650;font-size:14px}
 details.day>summary::-webkit-details-marker{display:none}
@@ -121,7 +145,7 @@ input.q{width:100%;background:var(--card2);border:1px solid var(--line);color:va
    Results: graded plays, CLV vs FanDuel's closing line (no-vig). Model: per sport calibration and market agreement. */
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
-let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng', 'all'), Q = '';
+let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
 let D = null, N = null;
 if (!['plays', 'res', 'model'].includes(TAB)) TAB = 'plays';
 const LAB = {nba: 'NBA', nhl: 'NHL', nfl: 'NFL', ncaaf: 'NCAAF', ncaab: 'NCAAB', epl: 'EPL', atp: 'ATP', wta: 'WTA'};
@@ -298,31 +322,72 @@ function lineChart(series, o) {
     <text x="${L}" y="${H - 4}" fill="#888" font-size="10.5">${o.xl0 || ''}</text><text x="${W - R}" y="${H - 4}" fill="#888" font-size="10.5" text-anchor="end">${o.xl1 || ''}</text>
     ${series.map(s => s.pts.length ? `<path d="${s.pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('')}" fill="none" stroke="${s.color}" stroke-width="${s.w || 2}" ${s.dash ? `stroke-dasharray="${s.dash}"` : ''}/><circle cx="${X(s.pts[s.pts.length - 1][0])}" cy="${Y(s.pts[s.pts.length - 1][1])}" r="3.5" fill="${s.color}"/>` : '').join('')}</svg>`;
 }
+const RANGES = ['1D', '1W', '1M', '3M', 'YTD', 'ALL'];
 function results() {
-  const all = (D.bets || []).filter(b => SPORT === 'all' || b.sport === SPORT);
-  const hv = SPS.filter(sp => (D.bets || []).some(b => b.sport === sp));
-  const seg = `<div class="seg">${[['all', 'All'], ...hv.map(sp => [sp, LAB[sp]])].map(([k, l]) => `<button data-sp="${k}" class="${SPORT === k ? 'on' : ''}">${l}</button>`).join('')}</div>`;
-  if (!all.length) return seg + `<div class="panel"><div class="emptymsg">No plays yet. The first 8 AM scan locks today's value plays; they're graded the next morning.</div></div>`;
-  const S = stats(all), days = [...new Set(all.map(b => b.date))].sort(), today = ymd(new Date());
-  const cut = RANGE === '1w' ? ymd(new Date(Date.now() - 7 * 864e5)) : RANGE === '1m' ? ymd(new Date(Date.now() - 30 * 864e5)) : '';
-  const dd = days.filter(d => d >= cut); let cu = 0, ce = 0; const pa = [[0, 0]], pe = [[0, 0]];
-  dd.forEach((d, i) => { const s = stats(all.filter(b => b.date === d)); cu += s.u; ce += s.ev; pa.push([i + 1, cu]); pe.push([i + 1, ce]); });
-  const tot = cu, w = Math.min(860, (document.getElementById('main').clientWidth || 380) - 34);
-  const card = (k, s) => `<div class="card"><div class="k">${k}</div><div class="v ${cls(s.n ? s.u : null)}">${s.n ? sg(s.u) + 'u' : '—'}</div>
-    <div class="l"><b>${s.w}-${s.l}${s.pu ? '-' + s.pu : ''}</b><br>ROI <b class="${cls(s.roi)}">${pct(s.roi)}</b><br>CLV <b class="${cls(s.clv)}">${pct(s.clv, 2)}</b>${s.beat == null ? '' : ` · beat <b>${Math.round(s.beat * 100)}%</b>`}<br>${s.pend ? s.pend + ' pending' : '&nbsp;'}</div></div>`;
-  const hdr = '<tr><th></th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th><th>Beat</th></tr>';
-  const trow = (l, s) => `<tr><td>${l}</td><td class="${cls(s.u)}">${sg(s.u)}u</td><td>${s.w}-${s.l}</td><td class="${cls(s.roi)}">${pct(s.roi)}</td><td class="${cls(s.clv)}">${pct(s.clv, 2)}</td><td>${s.beat == null ? '—' : Math.round(s.beat * 100) + '%'}</td></tr>`;
-  const mk = [...new Set(all.map(b => b.sport + '|' + b.market))];
-  const yest = ymd(new Date(Date.now() - 864e5));
-  return seg + `<div class="panel" style="border-color:${tot >= 0 ? 'rgba(0,200,5,.5)' : 'rgba(255,80,0,.5)'}"><div class="big ${cls(tot)}">${sg(tot)}u</div>
-      <div class="sub" style="margin:4px 0 8px">Expected from CLV <b class="${cls(ce)}">${sg(ce)}u</b> · ${dd.length} days</div>
-      ${lineChart([{pts: pe, color: '#6ea8ff', w: 2, dash: '5 4'}, {pts: pa, color: tot >= 0 ? '#00c805' : '#ff5000', w: 2.6}], {w, h: 200, fmt: v => `${v > 0 ? '+' : ''}${v}u`, xl0: dd[0] ? dl(dd[0]) : '', xl1: dd.length ? dl(dd[dd.length - 1]) : ''})}
-      <div style="display:flex;gap:14px;font-size:12px;color:var(--muted);margin-top:4px"><span><i style="display:inline-block;width:14px;border-top:2.6px solid ${tot >= 0 ? '#00c805' : '#ff5000'};vertical-align:middle;margin-right:5px"></i>Actual</span><span><i style="display:inline-block;width:14px;border-top:2px dashed #6ea8ff;vertical-align:middle;margin-right:5px"></i>Expected (CLV)</span></div>
-      <div class="rng">${[['1w', '1W'], ['1m', '1M'], ['all', 'ALL']].map(([k, l]) => `<button data-r="${k}" class="${RANGE === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>
-    <div class="cards">${card('All time', S)}${card('Yesterday', stats(all.filter(b => b.date === yest)))}</div>
-    <div class="panel"><h3>By sport</h3><table class="tbl">${hdr}${SPS.filter(sp => all.some(b => b.sport === sp)).map(sp => trow(LAB[sp], stats(all.filter(b => b.sport === sp)))).join('')}</table>
-      <div class="sec">By prop</div><table class="tbl">${hdr}${mk.map(k => { const [sp, m] = k.split('|'); return trow(`${LAB[sp]} ${mlab(sp, m)}`, stats(all.filter(b => b.sport === sp && b.market === m))); }).join('')}</table></div>
-    <div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map((d, i) => dayMenu(d, all.filter(b => b.date === d), false, true)).join('')}`;
+  const all = D.bets || [], day = D.card_day || ymd(new Date()), S = stats(all), T = stats(all.filter(b => b.date === day));
+  const pc = v => v == null ? '<span class="nil">—</span>' : `<span class="${cls(v)}">${Math.abs(v * 100).toFixed(1)}%</span>`;
+  const tile = (k, s) => `<div class="kpi"><div class="k">${k}</div><div class="v ${s.n ? cls(s.u) : ''}">${sg(s.u)}u</div>
+    <div class="rec2">${s.w}-${s.l}${s.pu ? '-' + s.pu : ''}</div><div class="ln"><span class="lb">ROI</span>${pc(s.roi)}</div><div class="ln"><span class="lb">CLV</span>${pc(s.clv)}</div>
+    ${s.pend ? `<div class="pd">${s.pend} pending</div>` : ''}</div>`;
+  const grp = b => `${LAB[b.sport]} ${(b.player || '').includes(' @ ') ? ({spread: 'Spreads', total: 'Totals', ml: 'Moneylines'}[b.market] || b.market) : 'Props'}`;
+  const groups = [...new Set(all.map(grp))].map(k => ({k, s: stats(all.filter(b => grp(b) === k))})).sort((a, b) => b.s.u - a.s.u);
+  const days = [...new Set(all.map(b => b.date))].sort();
+  let h = `<div class="hero"><div class="big2"><span id="hv"></span><span class="roi" id="hr"></span></div><div class="chg" id="hc"></div><div id="c1"></div>
+    <div class="rng2">${RANGES.map(r => `<button data-r2="${r}" class="${r === RANGE ? 'on' : ''}">${r}</button>`).join('')}</div></div>
+    <div class="kpis">${tile('All time', S)}${tile('Today', T)}</div>`;
+  h += `<div class="panel"><table class="spt"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th class="l">Model</th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th></tr>` +
+    (groups.length ? groups.map(({k, s}) => { const g = s.w + s.l + s.pu;
+      return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u) + 'u' : '0.00u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
+      : '<tr><td class="l" colspan="5">No plays yet.</td></tr>') + `</table></div>`;
+  h += `<div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map(d => dayMenu(d, all.filter(b => b.date === d), !!DOPEN['r' + d], true).replace('data-d="' + d + '"', 'data-d="r' + d + '"')).join('')}`;
+  return h;
+}
+function drawPL() {
+  const all = D.bets || [], day = D.card_day || ymd(new Date()), T = stats(all.filter(b => b.date === day));
+  const el = document.getElementById('c1'), hv = document.getElementById('hv'), hc = document.getElementById('hc'), hr_ = document.getElementById('hr'); if (!el) return;
+  const endT = b => b.start ? new Date(b.start).getTime() + 3 * 36e5 : new Date(b.date + 'T23:00').getTime();
+  const ev = all.filter(b => ['win', 'loss', 'push'].includes(b.res)).map(b => ({t: endT(b), u: b.profit || 0, r: b.res === 'push' ? 0 : 1})).sort((a, b) => a.t - b.t);
+  const now = Date.now(), DAY = 864e5, mid = new Date(day + 'T05:00').getTime();
+  const first = Math.min(ev.length ? ev[0].t : now, ...all.map(b => new Date(b.date + 'T07:00').getTime()));
+  const start = {'1D': mid, '1W': now - 7 * DAY, '1M': now - 30 * DAY, '3M': now - 91 * DAY, 'YTD': new Date(day.slice(0, 4) + '-01-01T00:00').getTime(), 'ALL': Math.min(first, now - DAY)}[RANGE] || Math.min(first, now - DAY);
+  const base = ev.filter(e => e.t < start).reduce((a, e) => a + e.u, 0), inR = ev.filter(e => e.t >= start && e.t <= now);
+  const pts = [{v: base, t: start}]; let cur = base; inR.forEach(e => { cur += e.u; pts.push({v: cur, t: e.t}); });
+  const N = Math.max(pts.length - 1, 1), col = cur - base >= -1e-9 ? 'var(--green)' : 'var(--red)';
+  const riskTo = k => inR.slice(0, k).reduce((a, e) => a + e.r, 0);
+  const setHead = (chg, risk) => { hv.textContent = sg(chg) + 'u'; const roi = risk ? chg / risk : null;
+    hr_.innerHTML = roi == null ? '' : `<span class="rl">ROI</span> <span class="${cls(roi)}">${Math.abs(roi * 100).toFixed(1)}%</span>`; };
+  const tc = Math.abs(T.u) < 5e-4 ? 'flat' : T.u > 0 ? 'up' : 'down';
+  hc.className = 'chg ' + tc; hc.innerHTML = `<i>${tc === 'down' ? '▼' : '▲'}</i>${sg(T.u)}u (${T.w}-${T.l}${T.pu ? '-' + T.pu : ''}) <span>Today</span>`;
+  setHead(cur - base, riskTo(inR.length));
+  document.querySelectorAll('.rng2 button').forEach(b => { b.style.background = b.dataset.r2 === RANGE ? col : ''; });
+  const hb = document.querySelector('.hero'); if (hb) hb.className = 'hero ' + (cur - base >= -1e-9 ? 'up' : 'down');
+  const W = el.clientWidth || 600, H = 230, Pd = 6;
+  let lo = Math.min(base, ...pts.map(p => p.v)), hi = Math.max(base, ...pts.map(p => p.v));
+  const pd = Math.max((hi - lo) * .15, .5); lo -= pd; hi += pd;
+  const x = i => Pd + (W - 2 * Pd) * (pts.length < 2 ? 1 : i / N), y = v => Pd + (H - 2 * Pd) * (1 - (v - lo) / (hi - lo));
+  let g = `<line x1="0" x2="${W}" y1="${y(base).toFixed(1)}" y2="${y(base).toFixed(1)}" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="1.5 7" stroke-linecap="round"/>`;
+  const sv = (() => { const v = pts.map(p => p.v), n = v.length; if (n < 3) return v;
+    const SM = {'1D': [.5, 20], '1W': [.8, 16], '1M': [1.1, 12], '3M': [1.4, 10], 'YTD': [1.7, 8], 'ALL': [2, 7]}[RANGE] || [.9, 14], sgm = Math.max(SM[0], (n - 1) / SM[1]), r = Math.ceil(sgm * 3);
+    const sm = v.map((_, i) => { let a = 0, w = 0; for (let j = i - r; j <= i + r; j++) { const k = Math.max(0, Math.min(n - 1, j)), q = Math.exp(-((j - i) ** 2) / (2 * sgm * sgm)); a += v[k] * q; w += q; } return a / w; });
+    const d0 = v[0] - sm[0], d1 = v[n - 1] - sm[n - 1]; return sm.map((s, i) => s + d0 + (d1 - d0) * i / (n - 1)); })();
+  const SP = smoothPath(sv.map((v, i) => [x(i), y(v)]));
+  { const fc = cur - base >= -1e-9 ? '#00c805' : '#ff5000', top = Math.min(...sv.map(v => y(v)));
+    g += `<defs><linearGradient id="plg" gradientUnits="userSpaceOnUse" x1="0" y1="${top.toFixed(1)}" x2="0" y2="${H}"><stop offset="0" stop-color="${fc}" stop-opacity=".32"/><stop offset="1" stop-color="${fc}" stop-opacity="0"/></linearGradient></defs>`;
+    g += `<path d="${SP}L${x(pts.length - 1).toFixed(1)},${H}L${x(0).toFixed(1)},${H}Z" fill="url(#plg)" stroke="none"/>`; }
+  g += `<path d="${SP}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linejoin="round"/>`;
+  g += `<circle cx="${x(pts.length - 1).toFixed(1)}" cy="${y(cur).toFixed(1)}" r="5" fill="${col}"/>`;
+  if (!inR.length) g += `<text x="${W / 2}" y="${y(base) - 12}" text-anchor="middle">No bets graded ${RANGE === '1D' ? 'yet today' : 'in this range'}</text>`;
+  g += `<line id="xh" y1="0" y2="${H}" stroke="#777" opacity="0"/><circle id="dd" r="5" fill="${col}" stroke="#000" stroke-width="2" opacity="0"/><rect id="hit" x="0" y="0" width="${W}" height="${H}" fill="transparent"/>`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" height="${H}" style="display:block;width:100%">${g}</svg>`;
+  const svg = el.querySelector('svg'), xh = svg.querySelector('#xh'), dd = svg.querySelector('#dd');
+  const mv = e => { if (!inR.length) return; const r = svg.getBoundingClientRect(), px = ((e.touches ? e.touches[0].clientX : e.clientX) - r.left) * W / r.width;
+    const k = Math.max(0, Math.min(N, Math.round((px - Pd) / (W - 2 * Pd) * N))), p = pts[k];
+    xh.setAttribute('x1', x(k)); xh.setAttribute('x2', x(k)); xh.setAttribute('opacity', 1); dd.setAttribute('cx', x(k)); dd.setAttribute('cy', y(sv[k])); dd.setAttribute('opacity', 1);
+    setHead(p.v - base, riskTo(k)); };
+  const out = () => { xh.setAttribute('opacity', 0); dd.setAttribute('opacity', 0); setHead(cur - base, riskTo(inR.length)); };
+  const hit = svg.querySelector('#hit');
+  hit.addEventListener('mousemove', mv); hit.addEventListener('touchstart', mv, {passive: true}); hit.addEventListener('touchmove', mv, {passive: true});
+  hit.addEventListener('mouseleave', out); hit.addEventListener('touchend', out);
 }
 
 /* ---------- Model ---------- */
@@ -425,13 +490,15 @@ function render() {
     document.getElementById('meta').innerHTML = `Updated <b>${tm(D.updated)}</b><br>Today's PnL <b>${t.w}-${t.l}${t.pu ? '-' + t.pu : ''}</b> <b style="color:${col}">${sg(t.u)}u</b>`; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : plays();
   if (TAB === 'plays') drawClvToday();
+  if (TAB === 'res') drawPL();
+  m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); });
   m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; }));
   if (TAB === 'model') drawModel();
   fitBets(m); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d)));
 
   m.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { SPORT = b.dataset.sp; keep('smp_sp', SPORT); render(); });
   m.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { VIEW = b.dataset.v; keep('smp_view', VIEW); render(); });
-  m.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { RANGE = b.dataset.r; keep('smp_rng', RANGE); render(); });
+  m.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { RANGE = b.dataset.r; keep('smp_rng2', RANGE); render(); });
   const q = document.getElementById('q'); if (q) q.oninput = () => { Q = q.value; const pos = q.selectionStart; render(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); };
 }
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; keep('smp_tab', TAB); render(); window.scrollTo(0, 0); });
