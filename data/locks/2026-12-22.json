@@ -130,7 +130,11 @@
    ],
    "tv": "ESPNU",
    "p": 0.551,
-   "min": -118
+   "min": -118,
+   "q_close": 0.4913,
+   "clv": -0.0161,
+   "close_line": 3.5,
+   "close_price": -106.0
   },
   {
    "key": "ncaab|cukey401917586|GAME|ml",
