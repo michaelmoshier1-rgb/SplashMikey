@@ -31,6 +31,10 @@ header{padding:14px 16px 2px;display:flex;justify-content:space-between;align-it
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
 @media (max-width:900px){nav{margin:16px 12px 12px}}
+nav#master{grid-template-columns:repeat(2,1fr);margin-bottom:8px}
+nav#master button{height:34px;font-size:14px;font-weight:600;letter-spacing:.2px}
+nav#master button.on{color:var(--gold)}
+nav#master+nav#tabs{margin-top:0}
 nav button{display:flex;align-items:center;justify-content:center;width:100%;height:30px;background:transparent;color:var(--muted);border:0;border-radius:9px;padding:0;font:500 13.5px/1 inherit;font-family:inherit;cursor:pointer;box-sizing:border-box}
 nav button.on{background:#3a3a3d;color:#f2f2f4;font-weight:700}
 main{padding:6px 12px 0;max-width:900px;margin:0 auto}
@@ -142,6 +146,7 @@ details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:h
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
+<nav id="master"><button data-m="claude">+ClaudEV</button><button data-m="dawgz">+Dawgz</button></nav>
 <nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button></nav>
 <main id="main"></main>
 <script>
@@ -158,6 +163,7 @@ details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:h
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
+let DC = null, DZ = null, MODEL = kept('smp_model', 'claude');
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
 if (!['plays', 'res', 'model', 'elo'].includes(TAB)) TAB = 'plays';
 const LAB = {nba: 'NBA', nhl: 'NHL', nfl: 'NFL', ncaaf: 'NCAAF', ncaab: 'NCAAB', epl: 'EPL', atp: 'ATP', wta: 'WTA'};
@@ -246,14 +252,14 @@ function clvNow(b) {
   if (!r || r.p_over_mkt == null) return null;
   return (b.side === 'over' ? r.p_over_mkt : 1 - r.p_over_mkt) - imp(b.price);
 }
-function logRows(bs, units) {
+function logRows(bs, units, noMin) {
   return bs.map(b => {
     const cv = clvNow(b);
     const r = b.res || 'pending', g = r === 'win' || r === 'loss' || r === 'push';
     const gl = b.pick || (b.player || '').includes(' @ ');
     const tag = gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`;
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.tv || '&nbsp;'}</span></td>
-      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td>${units ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
+      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td>${units || noMin ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
       <td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>
       ${units ? `<td class="uc ${g ? cls(b.profit) : ''}"><span class="u" style="${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : '1u'}</span></td>` : ''}</tr>`;
   }).join('');
@@ -271,8 +277,8 @@ function plays() {
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? 'Posts before 8 AM' : ''}</span></summary>
-    ${bs.length ? `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>` : ''}</details>` + clvTodayPanel();
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'dawgz' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
+    ${bs.length ? (MODEL === 'dawgz' ? `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
 }
 
 function clvTodayPanel() {
@@ -544,6 +550,7 @@ function fitBets(root) {   // a bet never gets cut off: shrink just that one unt
 }
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
+  document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MODEL));
   const m = document.getElementById('main');
   if (!D) { m.innerHTML = '<div class="emptymsg">Loading…</div>'; return; }
   { const day = D.card_day || ymd(new Date()), t = stats((D.bets || []).filter(b => b.date === day)), tg = t.w + t.l + t.pu;
@@ -564,10 +571,13 @@ function render() {
   m.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { RANGE = b.dataset.r; keep('smp_rng2', RANGE); render(); });
   const q = document.getElementById('q'); if (q) q.oninput = () => { Q = q.value; const pos = q.selectionStart; render(); const n = document.getElementById('q'); n.focus(); n.setSelectionRange(pos, pos); };
 }
+document.querySelectorAll('#master button').forEach(b => b.onclick = () => { MODEL = b.dataset.m; keep('smp_model', MODEL); D = MODEL === 'dawgz' ? (DZ || {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}) : DC; DOPEN = {}; render(); window.scrollTo(0, 0); });
 document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB = b.dataset.t; keep('smp_tab', TAB); render(); window.scrollTo(0, 0); });
 async function load() {
   const t = Math.floor(Date.now() / 6e4);
-  try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) D = x; } catch (e) {}
+  try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) DC = x; } catch (e) {}
+  try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
+  D = MODEL === 'dawgz' ? (DZ || {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}) : DC;
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}
   if (!D) D = {board: [], bets: [], stats: {}, labels: {}, rules: {edge: .03, over_extra: .01, min_odds: -150, max_odds: 200, w: {nba: .25, nhl: .3}}};

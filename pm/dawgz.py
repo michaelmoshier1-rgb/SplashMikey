@@ -1,0 +1,237 @@
+"""+Dawgz: at 8 AM ET, for every game today, if the team with the higher pre-game Elo has the worse season record,
+bet that team's moneyline at the 8 AM price (any price). Identical records or Elo: no bet.
+Ratings, lines, closes and results all come from Cukey (Elo + DraftKings via ESPN; tennis via Kalshi)."""
+import glob
+import json
+import os
+from datetime import datetime, timedelta
+
+import requests
+
+from . import config as C, lines
+from .util import am_to_prob, devig
+
+LOCK_HOUR = 8
+SPORTS = ["nfl", "ncaaf", "nba", "ncaab", "nhl", "atp", "wta"]
+SEASON = {"nfl": "2026-08-01", "ncaaf": "2026-08-01", "nba": "2026-10-01", "nhl": "2026-10-01", "ncaab": "2026-11-01",
+          "atp": "2026-01-01", "wta": "2026-01-01"}
+DIR = os.path.join(C.DATA, "dawgz")
+OUT = os.path.join(C.DOCS, "dawgz.json")
+LABEL = {"nba": "NBA", "nhl": "NHL", "nfl": "NFL", "ncaaf": "NCAAF", "ncaab": "NCAAB", "atp": "ATP", "wta": "WTA"}
+
+
+def _load(p, d):
+    try:
+        with open(p) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return d
+
+
+def _save(p, obj):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w") as f:
+        json.dump(obj, f, indent=1)
+
+
+def months(start, end):
+    d = datetime.strptime(start[:7] + "-01", "%Y-%m-%d")
+    while d.strftime("%Y-%m") <= end[:7]:
+        yield d.strftime("%Y-%m")
+        d = (d + timedelta(days=32)).replace(day=1)
+
+
+def games(sp, start, end):
+    out = {}
+    for m in months(start, end):
+        out.update(lines._get(f"data/games/{sp}/{m}.json") or {})
+    return out
+
+
+def tkey(sp, t):
+    return (t.get("name") or "").lower() if sp in ("atp", "wta") else str(t.get("id"))
+
+
+def records(gs, sp, before):
+    """{team: [wins, losses]} from final games this season that started before `before` (ET date)."""
+    rec = {}
+    for g in gs.values():
+        r = g.get("result")
+        if not r or g.get("state") != "final" or (g.get("start") or "")[:10] < SEASON[sp] or (g.get("start") or "")[:10] >= before:
+            continue
+        hs, as_ = r.get("hs"), r.get("as")
+        if hs is None or as_ is None or hs == as_:
+            continue
+        h, a = tkey(sp, g["home"]), tkey(sp, g["away"])
+        rec.setdefault(h, [0, 0]); rec.setdefault(a, [0, 0])
+        if hs > as_:
+            rec[h][0] += 1; rec[a][1] += 1
+        else:
+            rec[a][0] += 1; rec[h][1] += 1
+    return rec
+
+
+ESPN = {"nfl": ("football/nfl", {}), "ncaaf": ("football/college-football", {"groups": 80, "limit": 400}),
+        "nba": ("basketball/nba", {}), "ncaab": ("basketball/mens-college-basketball", {"groups": 50, "limit": 400}),
+        "nhl": ("hockey/nhl", {})}
+
+
+def espn_records(sp, date):
+    """{team id: win share} entering today's games, from ESPN's scoreboard records (ties count half in the NFL;
+    NHL overtime/shootout losses count as losses). A game already final has its result taken back out."""
+    path, extra = ESPN[sp]
+    try:
+        r = requests.get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard",
+                         params=dict(extra, dates=date.replace("-", "")), headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+        evs = r.json().get("events", []) if r.status_code == 200 else []
+    except (requests.RequestException, ValueError):
+        evs = []
+    out = {}
+    for e in evs:
+        comp = (e.get("competitions") or [{}])[0]
+        post = ((e.get("status") or {}).get("type") or {}).get("state") == "post"
+        for c in comp.get("competitors", []):
+            recs = c.get("records") or []
+            rec = next((x for x in recs if x.get("type") == "total" or (x.get("name") or "").lower() in ("overall", "all splits")), recs[0] if recs else None)
+            if not rec or not rec.get("summary"):
+                continue
+            try:
+                parts = [int(x) for x in rec["summary"].split("-")]
+            except ValueError:
+                continue
+            w, l = parts[0], parts[1] if len(parts) > 1 else 0
+            t = parts[2] if len(parts) > 2 else 0
+            if post:                                     # back out today's result
+                tie = not any(x.get("winner") for x in comp.get("competitors", []))
+                if c.get("winner"):
+                    w -= 1
+                elif sp == "nfl" and tie:
+                    t -= 1
+                elif sp == "nhl" and ((e.get("status") or {}).get("period") or 3) > 3:
+                    t -= 1                               # overtime / shootout loss
+                else:
+                    l -= 1
+            gp = w + l + t
+            if gp <= 0:
+                continue
+            share = (w + 0.5 * t) / gp if sp == "nfl" else w / gp
+            out[str((c.get("team") or {}).get("id"))] = (share, f"{w}-{l}" + (f"-{t}" if len(parts) > 2 else ""))
+    return out
+
+
+def ml_at(g, t_iso):
+    """Moneyline [home, away] from the last snapshot at or before t_iso."""
+    s = [z for z in g.get("snaps") or [] if z[0] <= t_iso and len(z) >= 9 and z[7] is not None and z[8] is not None]
+    return [s[-1][7], s[-1][8]] if s else None
+
+
+def pick_games(date, now=None):
+    """Today's +Dawgz bets: (sp, game, side 'home'/'away', price, info)."""
+    cd = lines._get("docs/data.json") or {}
+    lock_t = f"{date}T{LOCK_HOUR:02d}:00-05:00"
+    out = []
+    for sp in SPORTS:
+        elo = {tkey(sp, t): t["elo"] for t in (cd.get("teams") or {}).get(sp) or [] if t.get("elo") is not None}
+        gs = games(sp, SEASON[sp], date)
+        if sp in ESPN:
+            rec = espn_records(sp, date)
+        else:                                            # tennis: this year's match record from Cukey's results
+            rec = {k: (v[0] / sum(v), f"{v[0]}-{v[1]}") for k, v in records(gs, sp, date).items() if sum(v)}
+        for g in gs.values():
+            if (g.get("start") or "")[:10] != date:
+                continue
+            if g.get("start") <= lock_t:            # already started at lock time
+                continue
+            h, a = tkey(sp, g["home"]), tkey(sp, g["away"])
+            if h not in elo or a not in elo or h not in rec or a not in rec:
+                continue
+            eh, ea = round(elo[h]), round(elo[a])
+            (ph, rh), (pa, ra) = rec[h], rec[a]
+            if eh == ea or abs(ph - pa) < 1e-9:
+                continue
+            side = "home" if eh > ea else "away"
+            if (ph if side == "home" else pa) >= (pa if side == "home" else ph):
+                continue                            # the higher-Elo team must have the worse record
+            ml = ml_at(g, lock_t)
+            if not ml:
+                continue
+            price = ml[0] if side == "home" else ml[1]
+            team, opp = (g["home"], g["away"]) if side == "home" else (g["away"], g["home"])
+            out.append({"key": f"dawgz|{sp}|{g['id']}", "date": date, "sport": sp, "game": g["id"], "start": g["start"],
+                        "side": "over" if side == "home" else "under", "price": price, "ml_home": ml[0], "ml_away": ml[1],
+                        "player": f"{g['away'].get('abbr')} @ {g['home'].get('abbr')}", "pick": f"{team.get('abbr')} ML",
+                        "team": g["home"].get("abbr"), "opp": g["away"].get("abbr"), "home": side == "home", "logos": [team.get("logo")] if team.get("logo") else [],
+                        "tv": g.get("tv"), "elo": [eh, ea] if side == "home" else [ea, eh],
+                        "rec": [rh, ra] if side == "home" else [ra, rh], "at": lock_t, "src": "dawgz", "market": "ml"})
+    return out
+
+
+def lock(date, now):
+    p = os.path.join(DIR, f"{date}.json")
+    if os.path.exists(p):
+        return False
+    bets = pick_games(date, now)
+    _save(p, {"date": date, "locked_at": now.isoformat(timespec="minutes"), "bets": bets})
+    print(f"dawgz: {len(bets)} plays locked for {date}")
+    return True
+
+
+def _clv(b, ml):
+    if not ml or ml[0] is None or ml[1] is None:
+        return None
+    qh = devig(am_to_prob(ml[0]), am_to_prob(ml[1]))[0]
+    q = qh if b["side"] == "over" else 1 - qh
+    return round(q - am_to_prob(b["price"]), 4)
+
+
+def refresh(now):
+    """Grades, closing CLV and live CLV for every +Dawgz bet; writes docs/dawgz.json."""
+    cd = lines._get("docs/data.json") or {}
+    cur = {(sp, str(g["id"])): g for sp, gs in (cd.get("lines") or {}).items() for g in gs}
+    bets = []
+    for p in sorted(glob.glob(os.path.join(DIR, "*.json"))):
+        lk = _load(p, {})
+        changed = False
+        for b in lk.get("bets", []):
+            if b.get("res") in ("win", "loss", "push") and b.get("clv") is not None:
+                continue
+            g = (lines._get(f"data/games/{b['sport']}/{b['start'][:7]}.json") or {}).get(str(b["game"])) or {}
+            close = (g.get("close") or {}).get("ml")
+            if close and b.get("clv") is None:
+                c = _clv(b, close)
+                if c is not None:
+                    b["clv"], b["close"] = c, close[0] if b["side"] == "over" else close[1]; changed = True
+            r = g.get("result")
+            if r and g.get("state") == "final" and r.get("hs") is not None and b.get("res") not in ("win", "loss", "push"):
+                hs, as_ = r["hs"], r["as"]
+                won = (hs > as_) if b["side"] == "over" else (as_ > hs)
+                b["res"] = "push" if hs == as_ else ("win" if won else "loss")
+                pr = b["price"]
+                b["profit"] = 0.0 if hs == as_ else (round((pr / 100 if pr > 0 else 100 / -pr), 3) if won else -1.0)
+                changed = True
+            if b.get("clv") is None:
+                cg = cur.get((b["sport"], str(b["game"])))
+                if cg and (cg.get("cur") or {}).get("ml"):
+                    b["live_clv"] = _clv(b, cg["cur"]["ml"]); changed = True
+        if changed:
+            _save(p, lk)
+        bets += lk.get("bets", [])
+    card_day = (now - timedelta(hours=5)).strftime("%Y-%m-%d")
+    hist = _load(os.path.join(DIR, "clv_series.json"), {})
+    today = [b for b in bets if b["date"] == card_day]
+    vals = [b.get("clv") if b.get("clv") is not None else b.get("live_clv") for b in today]
+    vals = [v for v in vals if v is not None]
+    if vals:
+        ser = hist.setdefault(card_day, [])
+        avg = sum(vals) / len(vals)
+        exp = sum((v + am_to_prob(b["price"])) * ((b["price"] / 100 if b["price"] > 0 else 100 / -b["price"])) - (1 - v - am_to_prob(b["price"]))
+                  for b in today for v in [b.get("clv") if b.get("clv") is not None else b.get("live_clv")] if v is not None)
+        ser.append([now.isoformat(timespec="minutes"), round(avg, 4), round(exp, 3), len(vals)])
+        hist = {k: v for k, v in hist.items() if k >= (now - timedelta(days=3)).strftime("%Y-%m-%d")}
+        _save(os.path.join(DIR, "clv_series.json"), hist)
+    data = {"updated": now.isoformat(timespec="minutes"), "slate": card_day, "card_day": card_day, "scan_hours": [LOCK_HOUR],
+            "labels": {sp: {"ml": "Moneyline"} for sp in SPORTS}, "board": [], "today_clv": hist.get(card_day, []),
+            "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": {}, "model": "dawgz"}
+    with open(OUT, "w") as f:
+        json.dump(data, f, separators=(",", ":"))
+    print(f"dawgz: page {len(bets)} bets")

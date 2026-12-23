@@ -42,6 +42,7 @@ jobs:
           SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
         run: |
           case "${{ github.event.schedule }}" in "2 16,22 * * *"|"12 16,22 * * *"|"2 15,21 * * *") python -m pm.run --rescan; exit 0;; esac
+          if [ "${{ inputs.mode }}" = "dawgz" ]; then python -m pm.run --dawgz 2026-12-22; exit 0; fi
           if [ "${{ inputs.mode }}" = "rescan" ]; then python -m pm.run --rescan; exit 0; fi
           if [ "${{ github.event_name }}" = "push" ]; then python -m pm.run --claude; exit 0; fi
           if [ "${{ inputs.mode }}" = "selftest" ]; then python -m pm.selftest; exit 0; fi

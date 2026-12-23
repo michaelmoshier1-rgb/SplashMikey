@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import config as C, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
+from . import config as C, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -932,6 +932,12 @@ def main():
             traceback.print_exc()
         n = live.run(state, now, sgo_fetch)
         save(STATE, state)
+        try:                                             # +Dawgz rides the same 15-minute loop: lock at 8 AM, then grade / CLV
+            if now.hour >= dawgz.LOCK_HOUR:
+                dawgz.lock(today, now)
+            dawgz.refresh(now)
+        except Exception:
+            traceback.print_exc()
         write_site(state, now, today, [], [])
         log(f"live CLV: {n} picks priced")
         return
@@ -942,6 +948,12 @@ def main():
         rows = lines.scan(state, now, today, seen)
         lock_and_track(today, rows, now)
         write_site(state, now, today, rows, [], append=True)
+        return
+    if "--dawgz" in sys.argv:                            # +Dawgz: lock at 8 AM ET (once a day), then grades / CLV
+        d_ = sys.argv[sys.argv.index("--dawgz") + 1] if len(sys.argv) > sys.argv.index("--dawgz") + 1 and sys.argv[sys.argv.index("--dawgz") + 1][:2] == "20" else None
+        if d_ or now.hour >= dawgz.LOCK_HOUR:
+            dawgz.lock(d_ or today, now)
+        dawgz.refresh(now)
         return
     if "--elo" in sys.argv:
         elo.export(now)
