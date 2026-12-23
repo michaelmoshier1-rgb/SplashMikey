@@ -68,7 +68,9 @@
    "src": "dawgz",
    "market": "ml",
    "clv": -0.0103,
-   "close": 134.0
+   "close": 134.0,
+   "res": "win",
+   "profit": 1.39
   },
   {
    "key": "dawgz|nhl|401892992",
