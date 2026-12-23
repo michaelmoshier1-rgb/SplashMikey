@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-23",
+ "locked_at": "2026-12-23T08:01-05:00",
+ "bets": [
+  {
+   "key": "dawgz|nba|401910172",
+   "date": "2026-12-23",
+   "sport": "nba",
+   "game": "401910172",
+   "start": "2026-12-23T19:00-05:00",
+   "side": "under",
+   "price": 106.0,
+   "ml_home": -125.0,
+   "ml_away": 106.0,
+   "player": "DET @ ATL",
+   "pick": "DET ML",
+   "team": "ATL",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1605,
+    1570
+   ],
+   "rec": [
+    "17-12",
+    "17-11"
+   ],
+   "at": "2026-12-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "live_clv": -0.0191
+  }
+ ]
+}
