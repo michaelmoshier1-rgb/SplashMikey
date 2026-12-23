@@ -27,3 +27,12 @@ Second pass (college game lines added to board at 10:50 ET; NCAAB model fair lin
 ## 2026-12-22 revision (2026-12-22T12:46-05:00)
 New card rules adopted (see data/card_rules.md). Dropped 11 picks with board edge below the bar; kept Topic U12.5 PRA, OKC ML, SMU -3.5; CHSO +4.5 already live. Added PAC ML -132, SJSU -7.5, UNLV -11.5, SEA -15.5, COLG +14.5, UMBC/GCU U151.5 (model edge 3-8%, lines unchanged since 8 AM). Angle 'two-model consensus' retired.
 - Removed CHSO +4.5 (board edge -0.2%, fails rule 1) at Mike's request.
+
+## 2026-12-23
+
+Record before today: 9 Claude picks (all 12-22), 6-3. Closing CLV on the 7 graded college lines averaged -2.4% (only one positive), so the college game-line picks beat the result but not the close. Average p 0.59 vs 67% hit rate on 9 picks: too few to judge calibration. No angle has 30 closed picks, so nothing new retired under rule 8 ("two-model consensus" stays retired). Note: the lock files don't store "angle", so per-angle CLV has to be joined from this journal by key.
+Board: NBA only (1373 rows, scan rerun by force at 07:23 ET because the 7 AM scan hadn't landed). Skipped NJIT@WAG (11% ML edge, rule 4) and SA@BKN spread (3.6%, no research reason, NBA spread model trails market Brier).
+Dropped against news: Vucevic U18.5 P+R (7.2%, but he starts at C with Banchero/Wagner/Bitadze out), Bona unders (Embiid, LeBron out), Achiuwa unders (Murray out, lines moved up).
+- 2026-12-23 | nba|eCOHBUxOB8HEtSGHj81l|BRANDIN_PODZIEMSKI_1_NBA|pra | over | 0.56 | injury usage bump (board edge) | edge 6.2%; Butler/Moody/Porzingis out, Curry/Green/Horford/Melton pending; GS B2B
+- 2026-12-23 | nba|LZdQtAbSzjQnvbttNKw4|DEMAR_DEROZAN_1_NBA|pra | over | 0.57 | line below baseline (board edge) | edge 4.7%; 14.7 season / 15.4 L10 vs 10.5
+- 2026-12-23 | nba|oPMLiuzHc6v93hXysPz0|ISAIAH_HARTENSTEIN_1_NBA|reb | over | 0.53 | injury usage bump (board edge) | edge 4.0% at +106; 12.0 L10; OKC B2B
