@@ -1,5 +1,5 @@
 """+Dawgz: at 8 AM ET, for every game today, if the team with the higher pre-game Elo has the worse season record,
-bet that team's moneyline at the 8 AM price, underdogs only (+100 or longer); no tennis. Identical records or Elo: no bet.
+bet that team's moneyline at the 8 AM price, underdogs only (longer odds than the opponent); no tennis. Identical records or Elo: no bet.
 Ratings, lines, closes and results all come from Cukey (Elo + DraftKings via ESPN; tennis via Kalshi)."""
 import glob
 import json
@@ -156,8 +156,9 @@ def pick_games(date, now=None):
             if not ml:
                 continue
             price = ml[0] if side == "home" else ml[1]
-            if price is None or price < 100:            # underdogs only (+100 or longer)
-                continue
+            other = ml[1] if side == "home" else ml[0]
+            if price is None or other is None or am_to_prob(price) >= am_to_prob(other):
+                continue                                # underdogs only: longer odds than the opponent
             team, opp = (g["home"], g["away"]) if side == "home" else (g["away"], g["home"])
             out.append({"key": f"dawgz|{sp}|{g['id']}", "date": date, "sport": sp, "game": g["id"], "start": g["start"],
                         "side": "over" if side == "home" else "under", "price": price, "ml_home": ml[0], "ml_away": ml[1],
