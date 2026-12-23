@@ -290,7 +290,10 @@
    "q_close": 0.4935,
    "clv": -0.0139,
    "close_line": 11.5,
-   "close_price": -107.0
+   "close_price": -107.0,
+   "res": "loss",
+   "profit": -1.0,
+   "actual": 3.0
   },
   {
    "key": "ncaab|cukey401911529|GAME|spread",

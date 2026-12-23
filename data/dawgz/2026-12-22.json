@@ -104,7 +104,9 @@
    "market": "ml",
    "live_clv": -0.0211,
    "clv": -0.0211,
-   "close": 102.0
+   "close": 102.0,
+   "res": "loss",
+   "profit": -1.0
   }
  ]
 }
