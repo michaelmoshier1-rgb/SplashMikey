@@ -120,7 +120,9 @@ details.day.dup{border-color:var(--green)}details.day.ddn{border-color:var(--red
 .blt td{padding:8px 3px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12.5px}
 .blt th.l,.blt td.l{text-align:left}
 .blt th:first-child,.blt td:first-child{padding-left:14px}.blt th:last-child,.blt td:last-child{padding-right:14px}
-.blt th:nth-child(1){width:20%}.blt th:nth-child(2){width:37%}.blt th:nth-child(3){width:13%}.blt th:nth-child(4){width:13%}.blt th:nth-child(5){width:17%}
+.blt th:nth-child(1){width:19%}.blt th:nth-child(2){width:45%}.blt th:nth-child(3){width:12%}.blt th:nth-child(4){width:11%}.blt th:nth-child(5){width:13%}
+.blt.c4 th:nth-child(2){width:56%}.blt.c4 th:nth-child(3){width:12%}.blt.c4 th:nth-child(4){width:13%}
+@media (max-width:440px){.blt td:not(.l),.blt th:not(.l){font-size:11px;padding-left:1px;padding-right:1px}.blt th:last-child,.blt td:last-child{padding-right:10px}.blt th:first-child,.blt td:first-child{padding-left:10px}.blt th:nth-child(1){width:19%}.blt th:nth-child(2){width:41%}.blt th:nth-child(3){width:12%}.blt th:nth-child(4){width:12%}.blt th:nth-child(5){width:16%}.blt.c4 th:nth-child(2){width:53%}.blt.c4 th:nth-child(3){width:12%}.blt.c4 th:nth-child(4){width:16%}.blt td.l:first-child{font-size:11.5px}}
 .blt td.mn{color:var(--aqua);font-weight:600}
 .blt tr.bl td{height:38px;vertical-align:middle;border-bottom:2px solid var(--card)}
 .blt td.bet{font-weight:600;display:table-cell;margin:0}.blt td.bet .bt{display:block;white-space:nowrap;overflow:hidden;text-overflow:clip;font-weight:600}
@@ -278,7 +280,7 @@ function plays() {
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'dawgz' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
-    ${bs.length ? (MODEL === 'dawgz' ? `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
+    ${bs.length ? (MODEL === 'dawgz' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
 }
 
 function clvTodayPanel() {
