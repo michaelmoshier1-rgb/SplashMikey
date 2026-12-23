@@ -43,7 +43,10 @@
    ],
    "tv": "NBC",
    "p": 0.582,
-   "min": -134
+   "min": -134,
+   "res": "win",
+   "profit": 0.8333,
+   "actual": 10.0
   },
   {
    "key": "nba|vtdHTXPBtYUbxfVB33Po|GAME|ml",
@@ -87,7 +90,10 @@
    ],
    "tv": "NBC",
    "p": 0.586,
-   "min": -136
+   "min": -136,
+   "res": "loss",
+   "profit": -1.0,
+   "actual": -10.0
   },
   {
    "key": "ncaab|cukey401906813|GAME|spread",
@@ -134,7 +140,10 @@
    "q_close": 0.4913,
    "clv": -0.0161,
    "close_line": 3.5,
-   "close_price": -106.0
+   "close_price": -106.0,
+   "res": "win",
+   "profit": 0.9709,
+   "actual": 22.0
   },
   {
    "key": "ncaab|cukey401917586|GAME|ml",
