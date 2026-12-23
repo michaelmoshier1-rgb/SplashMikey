@@ -1,5 +1,5 @@
 """+Dawgz: at 8 AM ET, for every game today, if the team with the higher pre-game Elo has the worse season record,
-bet that team's moneyline at the 8 AM price (any price). Identical records or Elo: no bet.
+bet that team's moneyline at the 8 AM price, underdogs only (+100 or longer); no tennis. Identical records or Elo: no bet.
 Ratings, lines, closes and results all come from Cukey (Elo + DraftKings via ESPN; tennis via Kalshi)."""
 import glob
 import json
@@ -12,7 +12,7 @@ from . import config as C, lines
 from .util import am_to_prob, devig
 
 LOCK_HOUR = 8
-SPORTS = ["nfl", "ncaaf", "nba", "ncaab", "nhl", "atp", "wta"]
+SPORTS = ["nfl", "ncaaf", "nba", "ncaab", "nhl"]            # no tennis
 SEASON = {"nfl": "2026-08-01", "ncaaf": "2026-08-01", "nba": "2026-10-01", "nhl": "2026-10-01", "ncaab": "2026-11-01",
           "atp": "2026-01-01", "wta": "2026-01-01"}
 DIR = os.path.join(C.DATA, "dawgz")
@@ -156,6 +156,8 @@ def pick_games(date, now=None):
             if not ml:
                 continue
             price = ml[0] if side == "home" else ml[1]
+            if price is None or price < 100:            # underdogs only (+100 or longer)
+                continue
             team, opp = (g["home"], g["away"]) if side == "home" else (g["away"], g["home"])
             out.append({"key": f"dawgz|{sp}|{g['id']}", "date": date, "sport": sp, "game": g["id"], "start": g["start"],
                         "side": "over" if side == "home" else "under", "price": price, "ml_home": ml[0], "ml_away": ml[1],
