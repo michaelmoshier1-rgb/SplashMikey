@@ -17,6 +17,10 @@ SEASON = {"nfl": "2026-08-01", "ncaaf": "2026-08-01", "nba": "2026-10-01", "nhl"
           "atp": "2026-01-01", "wta": "2026-01-01"}
 DIR = os.path.join(C.DATA, "dawgz")
 OUT = os.path.join(C.DOCS, "dawgz.json")
+# +Median: underdogs of +200 or longer, only when both teams are on the same side of their league's median Elo. Same 8 AM lock, sports, prices and grading as +Dawgz.
+VARIANTS = {"dawgz": (DIR, OUT), "median": (os.path.join(C.DATA, "median"), os.path.join(C.DOCS, "median.json"))}
+BIG_MIN = 200
+MIN_GAMES = {"nfl": 8, "ncaaf": 3, "nba": 10, "ncaab": 3, "nhl": 20}    # same team lists as the Elo tab
 LABEL = {"nba": "NBA", "nhl": "NHL", "nfl": "NFL", "ncaaf": "NCAAF", "ncaab": "NCAAB", "atp": "ATP", "wta": "WTA"}
 
 
@@ -169,13 +173,54 @@ def pick_games(date, now=None):
     return out
 
 
-def lock(date, now):
-    p = os.path.join(DIR, f"{date}.json")
+def pick_big(date, now=None):
+    """+Median: the underdog at +200 or longer, when both teams are above, or both below, the league's median Elo."""
+    cd = lines._get("docs/data.json") or {}
+    lock_t = f"{date}T{LOCK_HOUR:02d}:00-05:00"
+    out = []
+    for sp in SPORTS:
+        teams = [t for t in (cd.get("teams") or {}).get(sp) or [] if t.get("elo") is not None and (t.get("games") or 0) >= MIN_GAMES.get(sp, 1)]
+        if not teams:
+            continue
+        elo = {tkey(sp, t): t["elo"] for t in teams}
+        es = sorted(elo.values()); n = len(es)
+        avg = es[n // 2] if n % 2 else (es[n // 2 - 1] + es[n // 2]) / 2      # league median Elo
+        for g in games(sp, SEASON[sp], date).values():
+            if (g.get("start") or "")[:10] != date or g.get("start") <= lock_t:
+                continue
+            h, a = tkey(sp, g["home"]), tkey(sp, g["away"])
+            if h not in elo or a not in elo:
+                continue
+            eh, ea = round(elo[h]), round(elo[a])
+            if not ((elo[h] > avg and elo[a] > avg) or (elo[h] < avg and elo[a] < avg)):
+                continue                                # both green or both red
+            ml = ml_at(g, lock_t)
+            if not ml or ml[0] is None or ml[1] is None:
+                continue
+            side = "home" if am_to_prob(ml[0]) < am_to_prob(ml[1]) else "away" if am_to_prob(ml[1]) < am_to_prob(ml[0]) else None
+            if not side:
+                continue
+            price = ml[0] if side == "home" else ml[1]
+            if price < BIG_MIN:
+                continue                                # +200 or longer only
+            team = g["home"] if side == "home" else g["away"]
+            out.append({"key": f"median|{sp}|{g['id']}", "date": date, "sport": sp, "game": g["id"], "start": g["start"],
+                        "side": "over" if side == "home" else "under", "price": price, "ml_home": ml[0], "ml_away": ml[1],
+                        "player": f"{g['away'].get('abbr')} @ {g['home'].get('abbr')}", "pick": f"{team.get('abbr')} ML",
+                        "team": g["home"].get("abbr"), "opp": g["away"].get("abbr"), "home": side == "home",
+                        "logos": [team.get("logo")] if team.get("logo") else [], "tv": g.get("tv"),
+                        "elo": [eh, ea] if side == "home" else [ea, eh], "elo_median": round(avg, 1), "zone": "green" if elo[h] > avg else "red",
+                        "at": lock_t, "src": "median", "market": "ml"})
+    return out
+
+
+def lock(date, now, v="dawgz"):
+    p = os.path.join(VARIANTS[v][0], f"{date}.json")
     if os.path.exists(p):
         return False
-    bets = pick_games(date, now)
+    bets = pick_big(date, now) if v == "median" else pick_games(date, now)
     _save(p, {"date": date, "locked_at": now.isoformat(timespec="minutes"), "bets": bets})
-    print(f"dawgz: {len(bets)} plays locked for {date}")
+    print(f"{v}: {len(bets)} plays locked for {date}")
     return True
 
 
@@ -187,12 +232,13 @@ def _clv(b, ml):
     return round(q - am_to_prob(b["price"]), 4)
 
 
-def refresh(now):
+def refresh(now, v="dawgz"):
+    DIR, OUT = VARIANTS[v]
     """Grades, closing CLV and live CLV for every +Dawgz bet; writes docs/dawgz.json."""
     cd = lines._get("docs/data.json") or {}
     cur = {(sp, str(g["id"])): g for sp, gs in (cd.get("lines") or {}).items() for g in gs}
     bets = []
-    for p in sorted(glob.glob(os.path.join(DIR, "*.json"))):
+    for p in sorted(glob.glob(os.path.join(DIR, "2*.json"))):
         lk = _load(p, {})
         changed = False
         for b in lk.get("bets", []):
@@ -234,7 +280,7 @@ def refresh(now):
         _save(os.path.join(DIR, "clv_series.json"), hist)
     data = {"updated": now.isoformat(timespec="minutes"), "slate": card_day, "card_day": card_day, "scan_hours": [LOCK_HOUR],
             "labels": {sp: {"ml": "Moneyline"} for sp in SPORTS}, "board": [], "today_clv": hist.get(card_day, []),
-            "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": {}, "model": "dawgz"}
+            "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": {}, "model": v}
     with open(OUT, "w") as f:
         json.dump(data, f, separators=(",", ":"))
     print(f"dawgz: page {len(bets)} bets")

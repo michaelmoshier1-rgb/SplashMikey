@@ -933,9 +933,10 @@ def main():
         n = live.run(state, now, sgo_fetch)
         save(STATE, state)
         try:                                             # +Dawgz rides the same 15-minute loop: lock at 8 AM, then grade / CLV
-            if now.hour >= dawgz.LOCK_HOUR:
-                dawgz.lock(today, now)
-            dawgz.refresh(now)
+            for v_ in dawgz.VARIANTS:
+                if now.hour >= dawgz.LOCK_HOUR:
+                    dawgz.lock(today, now, v_)
+                dawgz.refresh(now, v_)
         except Exception:
             traceback.print_exc()
         write_site(state, now, today, [], [])
@@ -951,9 +952,10 @@ def main():
         return
     if "--dawgz" in sys.argv:                            # +Dawgz: lock at 8 AM ET (once a day), then grades / CLV
         d_ = sys.argv[sys.argv.index("--dawgz") + 1] if len(sys.argv) > sys.argv.index("--dawgz") + 1 and sys.argv[sys.argv.index("--dawgz") + 1][:2] == "20" else None
-        if d_ or now.hour >= dawgz.LOCK_HOUR:
-            dawgz.lock(d_ or today, now)
-        dawgz.refresh(now)
+        for v_ in dawgz.VARIANTS:
+            if d_ or now.hour >= dawgz.LOCK_HOUR:
+                dawgz.lock(d_ or today, now, v_)
+            dawgz.refresh(now, v_)
         return
     if "--elo" in sys.argv:
         elo.export(now)
