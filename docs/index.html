@@ -283,7 +283,7 @@ function plays() {
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets${MODEL === 'median' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'dawgz' ? 'Locks at 8 AM and on +200 dogs' : 'Posts before 8 AM') : ''}</span></summary>
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets${MODEL === 'median' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'dawgz' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
     ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
 }
 
