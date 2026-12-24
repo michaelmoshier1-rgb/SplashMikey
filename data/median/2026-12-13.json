@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nfl|401873112",
-   "date": "2026-12-13",
-   "sport": "nfl",
-   "game": "401873112",
-   "start": "2026-12-13T13:00-05:00",
-   "side": "under",
-   "price": -176.0,
-   "ml_home": 148.0,
-   "ml_away": -176.0,
-   "player": "DEN @ NYJ",
-   "pick": "DEN ML",
-   "team": "NYJ",
-   "opp": "DEN",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
-   ],
-   "tv": "CBS",
-   "elo": [
-    1616,
-    1365
-   ],
-   "elo_median": 1485.0,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-05T14:43-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.568,
-   "clv": -0.0143,
-   "close": -185.0
-  },
-  {
    "key": "median|nfl|401873114",
    "date": "2026-12-13",
    "sport": "nfl",
@@ -74,42 +38,6 @@
    "profit": 2.0,
    "clv": 0.0804,
    "close": 132.0
-  },
-  {
-   "key": "median|nfl|401873113",
-   "date": "2026-12-13",
-   "sport": "nfl",
-   "game": "401873113",
-   "start": "2026-12-13T13:00-05:00",
-   "side": "under",
-   "price": -138.0,
-   "ml_home": 117.0,
-   "ml_away": -138.0,
-   "player": "HOU @ WSH",
-   "pick": "HOU ML",
-   "team": "WSH",
-   "opp": "HOU",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
-   ],
-   "tv": "CBS",
-   "elo": [
-    1553,
-    1469
-   ],
-   "elo_median": 1485.0,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-05T14:43-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.0009,
-   "close": -153.0
   },
   {
    "key": "median|nfl|401873115",
@@ -220,42 +148,6 @@
    "close": 340.0
   },
   {
-   "key": "median|nba|401910099",
-   "date": "2026-12-13",
-   "sport": "nba",
-   "game": "401910099",
-   "start": "2026-12-13T15:30-05:00",
-   "side": "over",
-   "price": -195.0,
-   "ml_home": -195.0,
-   "ml_away": 163.0,
-   "player": "TOR @ OKC",
-   "pick": "OKC ML",
-   "team": "OKC",
-   "opp": "TOR",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
-   ],
-   "tv": "KSBI",
-   "elo": [
-    1560,
-    1495
-   ],
-   "elo_median": 1504.8,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-12T19:45-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.513,
-   "clv": -0.0676,
-   "close": -162.0
-  },
-  {
    "key": "median|nfl|401873118",
    "date": "2026-12-13",
    "sport": "nfl",
@@ -362,42 +254,6 @@
    "profit": -1.0,
    "clv": -0.0724,
    "close": 363.0
-  },
-  {
-   "key": "median|nba|401910100",
-   "date": "2026-12-13",
-   "sport": "nba",
-   "game": "401910100",
-   "start": "2026-12-13T17:00-05:00",
-   "side": "under",
-   "price": -115.0,
-   "ml_home": -103.0,
-   "ml_away": -115.0,
-   "player": "DET @ IND",
-   "pick": "DET ML",
-   "team": "IND",
-   "opp": "DET",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-   ],
-   "tv": "DAZN IND",
-   "elo": [
-    1655,
-    1413
-   ],
-   "elo_median": 1513.0,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-13T15:41-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0217,
-   "close": -115.0
   }
  ]
 }

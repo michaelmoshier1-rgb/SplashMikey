@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nba|401909868",
-   "date": "2026-10-26",
-   "sport": "nba",
-   "game": "401909868",
-   "start": "2026-10-26T19:00-04:00",
-   "side": "over",
-   "price": -142.0,
-   "ml_home": -142.0,
-   "ml_away": 120.0,
-   "player": "WSH @ CHA",
-   "pick": "CHA ML",
-   "team": "CHA",
-   "opp": "WSH",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-   ],
-   "tv": null,
-   "elo": [
-    1597,
-    1259
-   ],
-   "elo_median": 1543.5,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-10-26T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.704,
-   "clv": -0.0233,
-   "close": -142.0
-  },
-  {
    "key": "median|nba|401909871",
    "date": "2026-10-26",
    "sport": "nba",

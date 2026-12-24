@@ -4,78 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nhl|401892978",
-   "date": "2026-12-21",
-   "sport": "nhl",
-   "game": "401892978",
-   "start": "2026-12-21T14:00-05:00",
-   "side": "under",
-   "price": -135.0,
-   "ml_home": 114.0,
-   "ml_away": -135.0,
-   "player": "WSH @ TOR",
-   "pick": "WSH ML",
-   "team": "TOR",
-   "opp": "WSH",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
-   ],
-   "tv": "ESPN+",
-   "elo": [
-    1519,
-    1441
-   ],
-   "elo_median": 1500.9,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-20T12:30-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.741,
-   "clv": -0.0024,
-   "close": -148.0
-  },
-  {
-   "key": "median|nba|401910159",
-   "date": "2026-12-21",
-   "sport": "nba",
-   "game": "401910159",
-   "start": "2026-12-21T19:00-05:00",
-   "side": "under",
-   "price": -111.0,
-   "ml_home": -107.0,
-   "ml_away": -111.0,
-   "player": "PHI @ CHA",
-   "pick": "PHI ML",
-   "team": "CHA",
-   "opp": "PHI",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
-   ],
-   "tv": "NBA League Pass",
-   "elo": [
-    1532,
-    1444
-   ],
-   "elo_median": 1522.3,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-20T20:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.0043,
-   "close": -124.0
-  },
-  {
    "key": "median|nba|401910164",
    "date": "2026-12-21",
    "sport": "nba",
@@ -110,42 +38,6 @@
    "profit": 2.84,
    "clv": 0.0043,
    "close": 263.0
-  },
-  {
-   "key": "median|nba|401910165",
-   "date": "2026-12-21",
-   "sport": "nba",
-   "game": "401910165",
-   "start": "2026-12-21T20:00-05:00",
-   "side": "under",
-   "price": -161.0,
-   "ml_home": 135.0,
-   "ml_away": -161.0,
-   "player": "MEM @ NO",
-   "pick": "MEM ML",
-   "team": "NO",
-   "opp": "MEM",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-   ],
-   "tv": "NBA League Pass",
-   "elo": [
-    1539,
-    1303
-   ],
-   "elo_median": 1522.3,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-20T23:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.621,
-   "clv": -0.0136,
-   "close": -169.0
   },
   {
    "key": "median|nfl|401873139",

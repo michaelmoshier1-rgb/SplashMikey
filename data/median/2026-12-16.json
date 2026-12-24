@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nba|401910119",
-   "date": "2026-12-16",
-   "sport": "nba",
-   "game": "401910119",
-   "start": "2026-12-16T19:00-05:00",
-   "side": "over",
-   "price": -192.0,
-   "ml_home": -192.0,
-   "ml_away": 160.0,
-   "player": "PHX @ DET",
-   "pick": "DET ML",
-   "team": "DET",
-   "opp": "PHX",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-   ],
-   "tv": "Suns Live",
-   "elo": [
-    1607,
-    1458
-   ],
-   "elo_median": 1516.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-15T16:45-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.021,
-   "close": -197.0
-  },
-  {
    "key": "median|nba|401910120",
    "date": "2026-12-16",
    "sport": "nba",
@@ -74,78 +38,6 @@
    "profit": -1.0,
    "clv": 0.0004,
    "close": 205.0
-  },
-  {
-   "key": "median|nba|401910121",
-   "date": "2026-12-16",
-   "sport": "nba",
-   "game": "401910121",
-   "start": "2026-12-16T19:00-05:00",
-   "side": "over",
-   "price": -169.0,
-   "ml_home": -169.0,
-   "ml_away": 142.0,
-   "player": "CLE @ ORL",
-   "pick": "ORL ML",
-   "team": "ORL",
-   "opp": "CLE",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-   ],
-   "tv": "DAZN CLE",
-   "elo": [
-    1585,
-    1422
-   ],
-   "elo_median": 1517.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-16T08:45-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0749,
-   "close": -136.0
-  },
-  {
-   "key": "median|nba|401910123",
-   "date": "2026-12-16",
-   "sport": "nba",
-   "game": "401910123",
-   "start": "2026-12-16T19:30-05:00",
-   "side": "under",
-   "price": -119.0,
-   "ml_home": 100.0,
-   "ml_away": -119.0,
-   "player": "SA @ TOR",
-   "pick": "SA ML",
-   "team": "TOR",
-   "opp": "SA",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-   ],
-   "tv": "DAZN SAS",
-   "elo": [
-    1748,
-    1461
-   ],
-   "elo_median": 1517.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-16T09:15-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.84,
-   "clv": 0.0201,
-   "close": -142.0
   },
   {
    "key": "median|nhl|401892944",

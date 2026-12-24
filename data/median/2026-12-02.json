@@ -40,42 +40,6 @@
    "close": 136.0
   },
   {
-   "key": "median|nhl|401892841",
-   "date": "2026-12-02",
-   "sport": "nhl",
-   "game": "401892841",
-   "start": "2026-12-02T20:00-05:00",
-   "side": "over",
-   "price": -142.0,
-   "ml_home": -142.0,
-   "ml_away": 120.0,
-   "player": "PIT @ STL",
-   "pick": "STL ML",
-   "team": "STL",
-   "opp": "PIT",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
-   ],
-   "tv": null,
-   "elo": [
-    1508,
-    1465
-   ],
-   "elo_median": 1498.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-02T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.044,
-   "close": -130.0
-  },
-  {
    "key": "median|nba|401910083",
    "date": "2026-12-02",
    "sport": "nba",

@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nfl|401873057",
-   "date": "2026-11-15",
-   "sport": "nfl",
-   "game": "401873057",
-   "start": "2026-11-15T13:00-05:00",
-   "side": "under",
-   "price": -135.0,
-   "ml_home": 114.0,
-   "ml_away": -135.0,
-   "player": "JAX @ TEN",
-   "pick": "JAX ML",
-   "team": "TEN",
-   "opp": "JAX",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-   ],
-   "tv": null,
-   "elo": [
-    1640,
-    1293
-   ],
-   "elo_median": 1483.7,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-15T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.741,
-   "clv": 0.2572,
-   "close": -650.0
-  },
-  {
    "key": "median|nfl|401873059",
    "date": "2026-11-15",
    "sport": "nfl",
@@ -76,78 +40,6 @@
    "close": 195.0
   },
   {
-   "key": "median|nba|401909990",
-   "date": "2026-11-15",
-   "sport": "nba",
-   "game": "401909990",
-   "start": "2026-11-15T18:00-05:00",
-   "side": "under",
-   "price": -158.0,
-   "ml_home": 133.0,
-   "ml_away": -158.0,
-   "player": "NY @ TOR",
-   "pick": "NY ML",
-   "team": "TOR",
-   "opp": "NY",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-   ],
-   "tv": null,
-   "elo": [
-    1699,
-    1487
-   ],
-   "elo_median": 1499.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-15T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.633,
-   "clv": -0.0032,
-   "close": -173.0
-  },
-  {
-   "key": "median|nhl|401892721",
-   "date": "2026-11-15",
-   "sport": "nhl",
-   "game": "401892721",
-   "start": "2026-11-15T19:30-05:00",
-   "side": "under",
-   "price": -155.0,
-   "ml_home": 130.0,
-   "ml_away": -155.0,
-   "player": "EDM @ PHI",
-   "pick": "EDM ML",
-   "team": "PHI",
-   "opp": "EDM",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
-   ],
-   "tv": null,
-   "elo": [
-    1540,
-    1485
-   ],
-   "elo_median": 1493.7,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-15T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.645,
-   "clv": -0.0564,
-   "close": -135.0
-  },
-  {
    "key": "median|nba|401909992",
    "date": "2026-11-15",
    "sport": "nba",
@@ -182,42 +74,6 @@
    "profit": -1.0,
    "clv": -0.0603,
    "close": 281.0
-  },
-  {
-   "key": "median|nhl|401892725",
-   "date": "2026-11-15",
-   "sport": "nhl",
-   "game": "401892725",
-   "start": "2026-11-15T21:00-05:00",
-   "side": "under",
-   "price": -170.0,
-   "ml_home": 142.0,
-   "ml_away": -170.0,
-   "player": "NSH @ SJ",
-   "pick": "NSH ML",
-   "team": "SJ",
-   "opp": "NSH",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
-   ],
-   "tv": null,
-   "elo": [
-    1504,
-    1433
-   ],
-   "elo_median": 1493.7,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-15T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0259,
-   "close": -170.0
   }
  ]
 }

@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nhl|401892927",
-   "date": "2026-12-14",
-   "sport": "nhl",
-   "game": "401892927",
-   "start": "2026-12-14T19:00-05:00",
-   "side": "under",
-   "price": -135.0,
-   "ml_home": 114.0,
-   "ml_away": -135.0,
-   "player": "FLA @ PHI",
-   "pick": "FLA ML",
-   "team": "PHI",
-   "opp": "FLA",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
-   ],
-   "tv": "ESPN+",
-   "elo": [
-    1532,
-    1480
-   ],
-   "elo_median": 1501.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-13T12:29-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0484,
-   "close": -122.0
-  },
-  {
    "key": "median|nba|401910109",
    "date": "2026-12-14",
    "sport": "nba",
@@ -76,42 +40,6 @@
    "close": 239.0
   },
   {
-   "key": "median|nba|401910110",
-   "date": "2026-12-14",
-   "sport": "nba",
-   "game": "401910110",
-   "start": "2026-12-14T20:00-05:00",
-   "side": "over",
-   "price": -110.0,
-   "ml_home": -110.0,
-   "ml_away": -107.0,
-   "player": "GS @ MEM",
-   "pick": "MEM ML",
-   "team": "MEM",
-   "opp": "GS",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-   ],
-   "tv": "DAZN MEM",
-   "elo": [
-    1536,
-    1491
-   ],
-   "elo_median": 1513.0,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-14T15:15-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.909,
-   "clv": -0.0293,
-   "close": -106.0
-  },
-  {
    "key": "median|nfl|401873123",
    "date": "2026-12-14",
    "sport": "nfl",
@@ -146,78 +74,6 @@
    "profit": -1.0,
    "clv": 0.022,
    "close": 213.0
-  },
-  {
-   "key": "median|nba|401910113",
-   "date": "2026-12-14",
-   "sport": "nba",
-   "game": "401910113",
-   "start": "2026-12-14T21:00-05:00",
-   "side": "under",
-   "price": -195.0,
-   "ml_home": 163.0,
-   "ml_away": -195.0,
-   "player": "MIN @ UTAH",
-   "pick": "MIN ML",
-   "team": "UTAH",
-   "opp": "MIN",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
-   ],
-   "tv": "KJZZ-TV",
-   "elo": [
-    1685,
-    1314
-   ],
-   "elo_median": 1513.0,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-14T11:30-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 0.513,
-   "clv": -0.0065,
-   "close": -214.0
-  },
-  {
-   "key": "median|nhl|401892929",
-   "date": "2026-12-14",
-   "sport": "nhl",
-   "game": "401892929",
-   "start": "2026-12-14T21:00-05:00",
-   "side": "over",
-   "price": -155.0,
-   "ml_home": -155.0,
-   "ml_away": 130.0,
-   "player": "UTA @ COL",
-   "pick": "COL ML",
-   "team": "COL",
-   "opp": "UTA",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
-   ],
-   "tv": "ESPN+",
-   "elo": [
-    1581,
-    1500
-   ],
-   "elo_median": 1501.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-12-13T12:29-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0249,
-   "close": -155.0
   }
  ]
 }

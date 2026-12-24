@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nhl|401892630",
-   "date": "2026-11-02",
-   "sport": "nhl",
-   "game": "401892630",
-   "start": "2026-11-02T19:00-05:00",
-   "side": "over",
-   "price": -175.0,
-   "ml_home": -175.0,
-   "ml_away": 145.0,
-   "player": "DET @ FLA",
-   "pick": "FLA ML",
-   "team": "FLA",
-   "opp": "DET",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
-   ],
-   "tv": null,
-   "elo": [
-    1512,
-    1486
-   ],
-   "elo_median": 1497.7,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-02T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0139,
-   "close": -185.0
-  },
-  {
    "key": "median|nba|401909909",
    "date": "2026-11-02",
    "sport": "nba",
@@ -74,42 +38,6 @@
    "profit": -1.0,
    "clv": -0.0853,
    "close": 360.0
-  },
-  {
-   "key": "median|nba|401909911",
-   "date": "2026-11-02",
-   "sport": "nba",
-   "game": "401909911",
-   "start": "2026-11-02T19:30-05:00",
-   "side": "over",
-   "price": -120.0,
-   "ml_home": -120.0,
-   "ml_away": 100.0,
-   "player": "WSH @ ORL",
-   "pick": "ORL ML",
-   "team": "ORL",
-   "opp": "WSH",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-   ],
-   "tv": null,
-   "elo": [
-    1520,
-    1290
-   ],
-   "elo_median": 1515.6,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-02T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.0369,
-   "close": -154.0
   },
   {
    "key": "median|nba|401909913",
@@ -182,78 +110,6 @@
    "profit": 2.05,
    "clv": 0.0176,
    "close": 178.0
-  },
-  {
-   "key": "median|nba|401909920",
-   "date": "2026-11-02",
-   "sport": "nba",
-   "game": "401909920",
-   "start": "2026-11-02T22:00-05:00",
-   "side": "under",
-   "price": -198.0,
-   "ml_home": 164.0,
-   "ml_away": -198.0,
-   "player": "TOR @ LAC",
-   "pick": "TOR ML",
-   "team": "LAC",
-   "opp": "TOR",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-   ],
-   "tv": null,
-   "elo": [
-    1535,
-    1466
-   ],
-   "elo_median": 1515.6,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-02T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.505,
-   "clv": 0.0035,
-   "close": -229.0
-  },
-  {
-   "key": "median|nba|401909921",
-   "date": "2026-11-02",
-   "sport": "nba",
-   "game": "401909921",
-   "start": "2026-11-02T22:00-05:00",
-   "side": "over",
-   "price": -120.0,
-   "ml_home": -120.0,
-   "ml_away": 100.0,
-   "player": "MIA @ LAL",
-   "pick": "LAL ML",
-   "team": "LAL",
-   "opp": "MIA",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
-   ],
-   "tv": null,
-   "elo": [
-    1600,
-    1486
-   ],
-   "elo_median": 1515.6,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-02T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.833,
-   "clv": -0.0027,
-   "close": -130.0
   }
  ]
 }

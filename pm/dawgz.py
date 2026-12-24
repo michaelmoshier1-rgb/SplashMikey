@@ -298,9 +298,7 @@ def scan_median(now):
             p_dog, p_fav = (ml[0], ml[1]) if dog == "home" else (ml[1], ml[0])
             if ((e_dog > med and e_fav > med) or (e_dog < med and e_fav < med)) and p_dog >= BIG_MIN:
                 side, price, rule = dog, p_dog, "dog"           # same tier, the dog at +200 or longer
-            elif e_fav > med > e_dog and FAV_MAX <= p_fav < 0:
-                side, price, rule = fav, p_fav, "fav"           # above-median favorite vs below-median dog, -199 or shorter
-            else:
+            else:                                       # (favorites rule removed Dec 24: +200 dogs only)
                 continue
             team = hm if side == "home" else aw
             ab = (lambda t: t.get("short") or t.get("abbr")) if tennis else (lambda t: t.get("abbr"))

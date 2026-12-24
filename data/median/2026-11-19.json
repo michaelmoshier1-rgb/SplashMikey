@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nhl|401892743",
-   "date": "2026-11-19",
-   "sport": "nhl",
-   "game": "401892743",
-   "start": "2026-11-19T19:00-05:00",
-   "side": "over",
-   "price": -175.0,
-   "ml_home": -175.0,
-   "ml_away": 145.0,
-   "player": "PHI @ OTT",
-   "pick": "OTT ML",
-   "team": "OTT",
-   "opp": "PHI",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
-   ],
-   "tv": null,
-   "elo": [
-    1528,
-    1483
-   ],
-   "elo_median": 1495.3,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-19T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0643,
-   "close": -148.0
-  },
-  {
    "key": "median|nhl|401892747",
    "date": "2026-11-19",
    "sport": "nhl",
@@ -110,78 +74,6 @@
    "profit": -1.0,
    "clv": 0.0827,
    "close": 171.0
-  },
-  {
-   "key": "median|nhl|401892750",
-   "date": "2026-11-19",
-   "sport": "nhl",
-   "game": "401892750",
-   "start": "2026-11-19T20:00-05:00",
-   "side": "under",
-   "price": -198.0,
-   "ml_home": 164.0,
-   "ml_away": -198.0,
-   "player": "MIN @ CGY",
-   "pick": "MIN ML",
-   "team": "CGY",
-   "opp": "MIN",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
-   ],
-   "tv": null,
-   "elo": [
-    1566,
-    1469
-   ],
-   "elo_median": 1495.3,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-19T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.505,
-   "clv": 0.0161,
-   "close": -245.0
-  },
-  {
-   "key": "median|nhl|401892751",
-   "date": "2026-11-19",
-   "sport": "nhl",
-   "game": "401892751",
-   "start": "2026-11-19T21:00-05:00",
-   "side": "over",
-   "price": -155.0,
-   "ml_home": -155.0,
-   "ml_away": 130.0,
-   "player": "ANA @ COL",
-   "pick": "COL ML",
-   "team": "COL",
-   "opp": "ANA",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
-   ],
-   "tv": null,
-   "elo": [
-    1563,
-    1476
-   ],
-   "elo_median": 1495.3,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-19T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.645,
-   "clv": -0.0651,
-   "close": -130.0
   }
  ]
 }

@@ -4,78 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nba|401909923",
-   "date": "2026-11-04",
-   "sport": "nba",
-   "game": "401909923",
-   "start": "2026-11-04T19:00-05:00",
-   "side": "under",
-   "price": -124.0,
-   "ml_home": 105.0,
-   "ml_away": -124.0,
-   "player": "ATL @ WSH",
-   "pick": "ATL ML",
-   "team": "WSH",
-   "opp": "ATL",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-   ],
-   "tv": null,
-   "elo": [
-    1519,
-    1321
-   ],
-   "elo_median": 1501.5,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-04T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.806,
-   "clv": -0.0169,
-   "close": -127.0
-  },
-  {
-   "key": "median|nba|401909925",
-   "date": "2026-11-04",
-   "sport": "nba",
-   "game": "401909925",
-   "start": "2026-11-04T19:30-05:00",
-   "side": "under",
-   "price": -136.0,
-   "ml_home": 115.0,
-   "ml_away": -136.0,
-   "player": "CHA @ BKN",
-   "pick": "CHA ML",
-   "team": "BKN",
-   "opp": "CHA",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-   ],
-   "tv": null,
-   "elo": [
-    1511,
-    1260
-   ],
-   "elo_median": 1501.5,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-04T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.0285,
-   "close": -170.0
-  },
-  {
    "key": "median|nba|401909927",
    "date": "2026-11-04",
    "sport": "nba",
@@ -146,42 +74,6 @@
    "profit": 2.79,
    "clv": 0.0298,
    "close": 227.0
-  },
-  {
-   "key": "median|nba|401909932",
-   "date": "2026-11-04",
-   "sport": "nba",
-   "game": "401909932",
-   "start": "2026-11-04T21:00-05:00",
-   "side": "under",
-   "price": -140.0,
-   "ml_home": 118.0,
-   "ml_away": -140.0,
-   "player": "POR @ PHX",
-   "pick": "POR ML",
-   "team": "PHX",
-   "opp": "POR",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-   ],
-   "tv": null,
-   "elo": [
-    1580,
-    1461
-   ],
-   "elo_median": 1501.5,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-04T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.714,
-   "clv": -0.0113,
-   "close": -148.0
   }
  ]
 }

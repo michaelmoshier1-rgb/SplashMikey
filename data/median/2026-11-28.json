@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nhl|401892813",
-   "date": "2026-11-28",
-   "sport": "nhl",
-   "game": "401892813",
-   "start": "2026-11-28T19:00-05:00",
-   "side": "over",
-   "price": -192.0,
-   "ml_home": -192.0,
-   "ml_away": 160.0,
-   "player": "WPG @ NJ",
-   "pick": "NJ ML",
-   "team": "NJ",
-   "opp": "WPG",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
-   ],
-   "tv": null,
-   "elo": [
-    1530,
-    1497
-   ],
-   "elo_median": 1499.1,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-28T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.521,
-   "clv": -0.0351,
-   "close": -185.0
-  },
-  {
    "key": "median|nba|401910050",
    "date": "2026-11-28",
    "sport": "nba",
@@ -74,42 +38,6 @@
    "profit": -1.0,
    "clv": -0.0379,
    "close": 453.0
-  },
-  {
-   "key": "median|nhl|401892822",
-   "date": "2026-11-28",
-   "sport": "nhl",
-   "game": "401892822",
-   "start": "2026-11-28T22:00-05:00",
-   "side": "under",
-   "price": -170.0,
-   "ml_home": 142.0,
-   "ml_away": -170.0,
-   "player": "EDM @ SEA",
-   "pick": "EDM ML",
-   "team": "SEA",
-   "opp": "EDM",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
-   ],
-   "tv": null,
-   "elo": [
-    1530,
-    1458
-   ],
-   "elo_median": 1499.1,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-28T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.588,
-   "clv": -0.0466,
-   "close": -155.0
   }
  ]
 }

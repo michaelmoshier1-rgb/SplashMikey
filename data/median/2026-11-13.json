@@ -4,42 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "median|nba|401909296",
-   "date": "2026-11-13",
-   "sport": "nba",
-   "game": "401909296",
-   "start": "2026-11-13T19:00-05:00",
-   "side": "under",
-   "price": -130.0,
-   "ml_home": 110.0,
-   "ml_away": -130.0,
-   "player": "NY @ IND",
-   "pick": "NY ML",
-   "team": "IND",
-   "opp": "NY",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-   ],
-   "tv": null,
-   "elo": [
-    1714,
-    1306
-   ],
-   "elo_median": 1494.4,
-   "zone": "split",
-   "rule": "fav",
-   "at": "2026-11-13T08:00-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.1672,
-   "close": -321.0
-  },
-  {
    "key": "median|nba|401909297",
    "date": "2026-11-13",
    "sport": "nba",
