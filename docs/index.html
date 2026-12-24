@@ -617,13 +617,16 @@ function postsTab() {
   const rbox = `<div class="panel post recap"><div class="ph"><span>Yesterday's results · ${R.lbl}</span>${R.text ? '<button class="cpy" data-k="__recap">Copy</button>' : ''}</div>
     ${R.text ? `<pre class="ptxt">${R.text}</pre><div class="pmeta">${R.pend ? R.pend + ' still pending · ' : ''}${[...R.text].length}/280</div>`
       : `<div class="ptxt" style="color:var(--muted)">${R.n ? 'Results not graded yet.' : 'No Cukey_ plays that day.'}</div>`}</div>`;
-  return rbox + postsList();
+  const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'}), td = et(Date.now());
+  const none = !((DA && DA.bets) || []).some(b => et(b.start) === td);
+  const nbox = none ? `<div class="panel post"><div class="ph"><span>Today · no plays</span><button class="cpy" data-k="__none">Copy</button></div><pre class="ptxt">No Plays Today</pre></div>` : '';
+  return rbox + nbox + postsList(none);
 }
 let RECAP = '';
-function postsList() {
+function postsList(none) {
   const now = Date.now(), W = (WU && WU.posts) || {};
   const open = ((DA && DA.bets) || []).filter(b => !b.res && new Date(b.start).getTime() > now).sort((a, b) => a.start.localeCompare(b.start));
-  if (!open.length) return '<div class="emptymsg">No open plays right now. Write-ups post at 9 AM for every open play, and each one disappears at tip-off.</div>';
+  if (!open.length) return none ? '' : '<div class="emptymsg">No open plays right now. Write-ups post at 9 AM for every open play, and each one disappears at tip-off.</div>';
   return open.map(b => { const w = W[b.key];
     return `<div class="panel post"><div class="ph"><span>${tm(b.start)} · ${b.mname}</span>${w ? `<button class="cpy" data-k="${b.key}">Copy</button>` : ''}</div>
       ${w ? `<pre class="ptxt" id="pt-${b.key.replace(/\W/g, '')}">${w.text.replace(/</g, '&lt;')}</pre><div class="pmeta">${w.text.length}/280</div>`
@@ -631,7 +634,7 @@ function postsList() {
 }
 function bindPosts() {
   document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
-    const w = btn.dataset.k === '__recap' ? {text: RECAP} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
+    const w = btn.dataset.k === '__none' ? {text: 'No Plays Today'} : btn.dataset.k === '__recap' ? {text: RECAP} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
     try { await navigator.clipboard.writeText(w.text); }
     catch (e) { const t = document.createElement('textarea'); t.value = w.text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
     btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
