@@ -520,6 +520,7 @@ function eloTab() {
   if (!E || !E.sports) return '<div class="emptymsg">Loading Elo…</div>';
   if (!E.sports[ESP]) ESP = 'nba';
   const tennis = ESP === 'atp' || ESP === 'wta', all = E.sports[ESP] || [];
+  const es = all.map(t => t.elo).sort((x, y) => x - y), med = es.length ? (es.length % 2 ? es[(es.length - 1) / 2] : (es[es.length / 2 - 1] + es[es.length / 2]) / 2) : 0;
   const q = EQ.trim().toLowerCase();
   const rows = all.map((t, i) => [i + 1, t]).filter(([, t]) => !q || (t.name || '').toLowerCase().includes(q) || (t.abbr || '').toLowerCase().includes(q));
   const chg = c => c == null ? '<span style="color:var(--muted)">–</span>' : c === 0 ? '<span style="color:var(--muted)">0</span>' : `<span style="color:${c > 0 ? 'var(--green)' : 'var(--red)'}">${c > 0 ? '+' : '−'}${Math.abs(c)}</span>`;
@@ -532,7 +533,7 @@ function eloTab() {
     <table class="blt elot"><colgroup><col style="width:42px"><col><col style="width:62px"><col style="width:56px"><col style="width:${tennis ? 58 : 54}px"></colgroup>
     <tr><th>#</th><th class="l">${tennis ? 'Player' : 'Team'}</th><th>Elo</th><th>1D</th><th>${tennis ? 'Matches' : 'Net'}</th></tr>
     ${rows.map(([r, t]) => `<tr><td style="color:var(--muted)">${r}</td><td class="l"><span style="display:inline-flex;align-items:center;gap:7px;max-width:100%">${t.logo ? `<img src="${t.logo}" alt="" style="width:20px;height:20px;object-fit:contain;flex:none" onerror="this.remove()">` : ''}<span style="overflow:hidden;text-overflow:ellipsis">${tennis ? t.name : `${t.name} <span style="color:var(--muted)">${t.abbr}</span>`}</span></span></td>
-      <td style="font-weight:700;color:${r <= all.length / 2 ? 'var(--green)' : 'var(--red)'}">${t.elo}</td><td>${chg(t.chg)}</td><td style="color:var(--muted)">${tennis ? t.games : (t.net == null ? '–' : (t.net > 0 ? '+' : '') + t.net.toFixed(1))}</td></tr>`).join('')}
+      <td style="font-weight:700;color:${t.elo > med ? 'var(--green)' : t.elo < med ? 'var(--red)' : 'var(--muted)'}">${t.elo}</td><td>${chg(t.chg)}</td><td style="color:var(--muted)">${tennis ? t.games : (t.net == null ? '–' : (t.net > 0 ? '+' : '') + t.net.toFixed(1))}</td></tr>`).join('')}
     </table></div>
   <div class="legend">Elo from the Cukey ratings, refreshed with every morning scan. 1D = change since the previous day. ${tennis ? 'Top 200 by Elo.' : 'Net = average scoring margin rating vs. an average team.'}</div>`;
 }
