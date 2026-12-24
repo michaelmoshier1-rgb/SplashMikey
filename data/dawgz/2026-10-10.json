@@ -38,7 +38,8 @@
    "res": "win",
    "profit": 1.24,
    "clv": 0.0021,
-   "close": 114.0
+   "close": 114.0,
+   "rule": "dawgz"
   }
  ]
 }

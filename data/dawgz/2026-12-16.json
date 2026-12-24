@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-16",
+ "bets": [
+  {
+   "key": "median|nba|401910120",
+   "date": "2026-12-16",
+   "sport": "nba",
+   "game": "401910120",
+   "start": "2026-12-16T19:00-05:00",
+   "side": "under",
+   "price": 218.0,
+   "ml_home": -266.0,
+   "ml_away": 218.0,
+   "player": "GS @ IND",
+   "pick": "GS ML",
+   "team": "IND",
+   "opp": "GS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   ],
+   "tv": "DAZN IND",
+   "elo": [
+    1480,
+    1446
+   ],
+   "elo_median": 1517.4,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-12-16T17:30-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0004,
+   "close": 205.0
+  },
+  {
+   "key": "median|nhl|401892944",
+   "date": "2026-12-16",
+   "sport": "nhl",
+   "game": "401892944",
+   "start": "2026-12-16T21:00-05:00",
+   "side": "under",
+   "price": 215.0,
+   "ml_home": -265.0,
+   "ml_away": 215.0,
+   "player": "VAN @ ANA",
+   "pick": "VAN ML",
+   "team": "ANA",
+   "opp": "VAN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1355,
+    1470
+   ],
+   "elo_median": 1501.9,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-12-15T11:30-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.002,
+   "close": 200.0
+  }
+ ],
+ "locked_at": "2026-12-16T08:00-05:00"
+}

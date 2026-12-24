@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-06",
+ "bets": [
+  {
+   "key": "median|nfl|401873095",
+   "date": "2026-12-06",
+   "sport": "nfl",
+   "game": "401873095",
+   "start": "2026-12-06T13:00-05:00",
+   "side": "over",
+   "price": 249.0,
+   "ml_home": 249.0,
+   "ml_away": -307.0,
+   "player": "SF @ NYG",
+   "pick": "NYG ML",
+   "team": "NYG",
+   "opp": "SF",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+   ],
+   "tv": "Fox",
+   "elo": [
+    1493,
+    1684
+   ],
+   "elo_median": 1485.0,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-12-05T14:43-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0362,
+   "close": 284.0
+  },
+  {
+   "key": "median|nfl|401873101",
+   "date": "2026-12-06",
+   "sport": "nfl",
+   "game": "401873101",
+   "start": "2026-12-06T13:00-05:00",
+   "side": "under",
+   "price": 240.0,
+   "ml_home": -294.0,
+   "ml_away": 240.0,
+   "player": "LAC @ TB",
+   "pick": "LAC ML",
+   "team": "TB",
+   "opp": "LAC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+   ],
+   "tv": "CBS",
+   "elo": [
+    1359,
+    1440
+   ],
+   "elo_median": 1485.0,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-12-05T14:43-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0053,
+   "close": 233.0
+  },
+  {
+   "key": "median|nfl|401873105",
+   "date": "2026-12-06",
+   "sport": "nfl",
+   "game": "401873105",
+   "start": "2026-12-06T16:25-05:00",
+   "side": "over",
+   "price": 389.0,
+   "ml_home": 389.0,
+   "ml_away": -509.0,
+   "player": "BUF @ NE",
+   "pick": "NE ML",
+   "team": "NE",
+   "opp": "BUF",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+   ],
+   "tv": "CBS",
+   "elo": [
+    1552,
+    1718
+   ],
+   "elo_median": 1485.0,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-12-05T14:43-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 3.89,
+   "clv": 0.0067,
+   "close": 355.0
+  }
+ ],
+ "locked_at": "2026-12-06T08:00-05:00"
+}

@@ -18,7 +18,7 @@ SEASON = {"nfl": "2026-08-01", "ncaaf": "2026-08-01", "nba": "2026-10-01", "nhl"
 DIR = os.path.join(C.DATA, "dawgz")
 OUT = os.path.join(C.DOCS, "dawgz.json")
 # +Median: underdogs of +200 or longer, only when both teams are on the same side of their league's median Elo. Same 8 AM lock, sports, prices and grading as +Dawgz.
-VARIANTS = {"dawgz": (DIR, OUT), "median": (os.path.join(C.DATA, "median"), os.path.join(C.DOCS, "median.json"))}
+VARIANTS = {"dawgz": (DIR, OUT)}          # Dec 24: +Median folded into +Dawgz (same bets file, page and alerts)
 BIG_MIN = 200
 MIN_GAMES = {"nfl": 8, "ncaaf": 3, "nba": 10, "ncaab": 3, "nhl": 20, "atp": 20, "wta": 20}   # same lists as the Elo tab
 MEDIAN_SPORTS = ["nfl", "nba", "nhl"]                        # +Median: pro leagues only (no college, no tennis)
@@ -266,12 +266,12 @@ def scan_median(now):
     while both teams sit on the same side of the league median Elo. One bet per game, at the price seen then."""
     if now.hour < LOCK_HOUR:
         return []
-    DIR_ = VARIANTS["median"][0]
+    DIR_ = DIR                                  # +Median plays live inside +Dawgz
     cd = lines._get("docs/data.json") or {}
     meds = median_elos(cd)
-    have = set()
+    have = set()                                # one bet per game across both rules
     for p in glob.glob(os.path.join(DIR_, "2*.json")):
-        have |= {b["key"] for b in _load(p, {}).get("bets", [])}
+        have |= {(b["sport"], str(b["game"])) for b in _load(p, {}).get("bets", [])}
     new = []
     for sp in MEDIAN_SPORTS:
         if sp not in meds:
@@ -280,7 +280,7 @@ def scan_median(now):
         tennis = sp in ("atp", "wta")
         for g in (cd.get("lines") or {}).get(sp) or []:
             key = f"median|{sp}|{g['id']}"
-            if key in have or g.get("state") != "pre" or not g.get("start") or datetime.fromisoformat(g["start"]) <= now:
+            if (sp, str(g["id"])) in have or g.get("state") != "pre" or not g.get("start") or datetime.fromisoformat(g["start"]) <= now:
                 continue
             ml = (g.get("cur") or {}).get("ml")
             if not ml or ml[0] is None or ml[1] is None:
@@ -314,21 +314,28 @@ def scan_median(now):
             lk = _load(p, {"date": date, "bets": []})
             lk["bets"].append(b)
             _save(p, lk)
-            have.add(key)
+            have.add((sp, str(g["id"])))
             new.append(b)
             print("median lock:", sp, b["player"], b["pick"], price)
     if new:
-        notify(new, f"{len(new)} play{'s' if len(new) != 1 else ''} locked")
+        notify(new, f"+Dawgz - {len(new)} play{'s' if len(new) != 1 else ''} locked", tag="wolf")
         print(f"median: locked {len(new)}")
     return new
 
 
 def lock(date, now, v="dawgz"):
-    p = os.path.join(VARIANTS[v][0], f"{date}.json")
-    if os.path.exists(p):
+    """The 8 AM +Dawgz card (higher Elo, worse record, underdog). +Median plays already in the day's file stay."""
+    p = os.path.join(DIR, f"{date}.json")
+    lk = _load(p, {"date": date, "bets": []})
+    if lk.get("locked_at"):
         return False
-    bets = pick_big(date, now) if v == "median" else pick_games(date, now)
-    _save(p, {"date": date, "locked_at": now.isoformat(timespec="minutes"), "bets": bets})
+    have = {(b["sport"], str(b["game"])) for b in lk["bets"]}
+    bets = [b for b in pick_games(date, now) if (b["sport"], str(b["game"])) not in have]
+    for b in bets:
+        b["rule"] = "dawgz"
+    lk["bets"] += bets
+    lk["locked_at"] = now.isoformat(timespec="minutes")
+    _save(p, lk)
     print(f"{v}: {len(bets)} plays locked for {date}")
     if v == "dawgz" and bets:
         notify(bets, f"+Dawgz - {len(bets)} play{'s' if len(bets) != 1 else ''} locked", tag="wolf")

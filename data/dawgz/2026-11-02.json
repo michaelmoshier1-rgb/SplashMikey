@@ -4,6 +4,42 @@
  "backfill": true,
  "bets": [
   {
+   "key": "median|nba|401909909",
+   "date": "2026-11-02",
+   "sport": "nba",
+   "game": "401909909",
+   "start": "2026-11-02T19:30-05:00",
+   "side": "over",
+   "price": 240.0,
+   "ml_home": 240.0,
+   "ml_away": -298.0,
+   "player": "ATL @ IND",
+   "pick": "IND ML",
+   "team": "IND",
+   "opp": "ATL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+   ],
+   "tv": null,
+   "elo": [
+    1285,
+    1511
+   ],
+   "elo_median": 1515.6,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-02T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0853,
+   "close": 360.0
+  },
+  {
    "key": "dawgz|nba|401909914",
    "date": "2026-11-02",
    "sport": "nba",
@@ -38,7 +74,44 @@
    "res": "win",
    "profit": 2.05,
    "clv": 0.0176,
-   "close": 178.0
+   "close": 178.0,
+   "rule": "dawgz"
+  },
+  {
+   "key": "median|nba|401909913",
+   "date": "2026-11-02",
+   "sport": "nba",
+   "game": "401909913",
+   "start": "2026-11-02T20:00-05:00",
+   "side": "under",
+   "price": 310.0,
+   "ml_home": -395.0,
+   "ml_away": 310.0,
+   "player": "SAC @ DAL",
+   "pick": "SAC ML",
+   "team": "DAL",
+   "opp": "SAC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+   ],
+   "tv": null,
+   "elo": [
+    1269,
+    1454
+   ],
+   "elo_median": 1515.6,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-02T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 3.1,
+   "clv": 0.0377,
+   "close": 241.0
   }
  ]
 }

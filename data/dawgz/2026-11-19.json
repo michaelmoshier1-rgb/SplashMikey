@@ -38,7 +38,80 @@
    "res": "win",
    "profit": 1.2,
    "clv": -0.018,
-   "close": 120.0
+   "close": 120.0,
+   "rule": "dawgz"
+  },
+  {
+   "key": "median|nhl|401892747",
+   "date": "2026-11-19",
+   "sport": "nhl",
+   "game": "401892747",
+   "start": "2026-11-19T19:00-05:00",
+   "side": "under",
+   "price": 215.0,
+   "ml_home": -265.0,
+   "ml_away": 215.0,
+   "player": "MTL @ CAR",
+   "pick": "MTL ML",
+   "team": "CAR",
+   "opp": "MTL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+   ],
+   "tv": null,
+   "elo": [
+    1539,
+    1616
+   ],
+   "elo_median": 1495.3,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-11-19T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.15,
+   "clv": -0.0615,
+   "close": 275.0
+  },
+  {
+   "key": "median|nba|401910019",
+   "date": "2026-11-19",
+   "sport": "nba",
+   "game": "401910019",
+   "start": "2026-11-19T20:00-05:00",
+   "side": "under",
+   "price": 268.0,
+   "ml_home": -334.0,
+   "ml_away": 268.0,
+   "player": "GS @ MEM",
+   "pick": "GS ML",
+   "team": "MEM",
+   "opp": "GS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   ],
+   "tv": null,
+   "elo": [
+    1459,
+    1477
+   ],
+   "elo_median": 1516.3,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-19T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0827,
+   "close": 171.0
   }
  ]
 }

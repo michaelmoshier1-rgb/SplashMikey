@@ -1,0 +1,42 @@
+{
+ "date": "2026-10-28",
+ "bets": [
+  {
+   "key": "median|nba|401909883",
+   "date": "2026-10-28",
+   "sport": "nba",
+   "game": "401909883",
+   "start": "2026-10-28T19:00-04:00",
+   "side": "under",
+   "price": 245.0,
+   "ml_home": -305.0,
+   "ml_away": 245.0,
+   "player": "CHA @ DET",
+   "pick": "CHA ML",
+   "team": "DET",
+   "opp": "CHA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   ],
+   "tv": null,
+   "elo": [
+    1600,
+    1673
+   ],
+   "elo_median": 1543.5,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-10-28T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0034,
+   "close": 235.0
+  }
+ ],
+ "locked_at": "2026-10-28T08:00-05:00"
+}

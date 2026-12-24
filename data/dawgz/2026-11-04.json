@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-04",
+ "bets": [
+  {
+   "key": "median|nba|401909927",
+   "date": "2026-11-04",
+   "sport": "nba",
+   "game": "401909927",
+   "start": "2026-11-04T20:00-05:00",
+   "side": "under",
+   "price": 212.0,
+   "ml_home": -258.0,
+   "ml_away": 212.0,
+   "player": "IND @ MEM",
+   "pick": "IND ML",
+   "team": "MEM",
+   "opp": "IND",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+   ],
+   "tv": null,
+   "elo": [
+    1278,
+    1401
+   ],
+   "elo_median": 1501.5,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-04T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.12,
+   "clv": 0.0118,
+   "close": 189.0
+  },
+  {
+   "key": "median|nba|401909930",
+   "date": "2026-11-04",
+   "sport": "nba",
+   "game": "401909930",
+   "start": "2026-11-04T20:30-05:00",
+   "side": "under",
+   "price": 279.0,
+   "ml_home": -348.0,
+   "ml_away": 279.0,
+   "player": "MIN @ HOU",
+   "pick": "MIN ML",
+   "team": "HOU",
+   "opp": "MIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "elo": [
+    1630,
+    1685
+   ],
+   "elo_median": 1501.5,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-11-04T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.79,
+   "clv": 0.0298,
+   "close": 227.0
+  }
+ ],
+ "locked_at": "2026-11-04T08:00-05:00"
+}

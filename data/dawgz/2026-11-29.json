@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-29",
+ "bets": [
+  {
+   "key": "median|nba|401910056",
+   "date": "2026-11-29",
+   "sport": "nba",
+   "game": "401910056",
+   "start": "2026-11-29T18:00-05:00",
+   "side": "under",
+   "price": 203.0,
+   "ml_home": -246.0,
+   "ml_away": 203.0,
+   "player": "ATL @ NY",
+   "pick": "ATL ML",
+   "team": "NY",
+   "opp": "ATL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+   ],
+   "tv": null,
+   "elo": [
+    1576,
+    1726
+   ],
+   "elo_median": 1523.1,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-11-29T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.03,
+   "clv": 0.0256,
+   "close": 170.0
+  }
+ ],
+ "locked_at": "2026-11-29T08:00-05:00"
+}

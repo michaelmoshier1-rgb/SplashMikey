@@ -36,7 +36,116 @@
    "clv": -0.0415,
    "close": 116.0,
    "res": "loss",
-   "profit": -1.0
+   "profit": -1.0,
+   "rule": "dawgz"
+  },
+  {
+   "key": "median|nba|401910174",
+   "date": "2026-12-23",
+   "sport": "nba",
+   "game": "401910174",
+   "start": "2026-12-23T19:00-05:00",
+   "side": "over",
+   "price": 258.0,
+   "ml_home": 258.0,
+   "ml_away": -319.0,
+   "player": "CLE @ WSH",
+   "pick": "WSH ML",
+   "team": "WSH",
+   "opp": "CLE",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1296,
+    1478
+   ],
+   "elo_median": 1529.0,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-12-22T23:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0625,
+   "close": 343.0
+  },
+  {
+   "key": "median|nba|401910175",
+   "date": "2026-12-23",
+   "sport": "nba",
+   "game": "401910175",
+   "start": "2026-12-23T19:30-05:00",
+   "side": "under",
+   "price": 324.0,
+   "ml_home": -413.0,
+   "ml_away": 324.0,
+   "player": "POR @ BOS",
+   "pick": "POR ML",
+   "team": "BOS",
+   "opp": "POR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1539,
+    1753
+   ],
+   "elo_median": 1529.0,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-12-22T17:45-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0261,
+   "close": 358.0
+  },
+  {
+   "key": "median|nba|401910180",
+   "date": "2026-12-23",
+   "sport": "nba",
+   "game": "401910180",
+   "start": "2026-12-23T20:00-05:00",
+   "side": "under",
+   "price": 217.0,
+   "ml_home": -264.0,
+   "ml_away": 217.0,
+   "player": "TOR @ MEM",
+   "pick": "TOR ML",
+   "team": "MEM",
+   "opp": "TOR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1474,
+    1526
+   ],
+   "elo_median": 1529.0,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-12-22T23:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0006,
+   "close": 205.0
   }
  ]
 }

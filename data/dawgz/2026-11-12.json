@@ -38,7 +38,80 @@
    "res": "loss",
    "profit": -1.0,
    "clv": -0.0178,
-   "close": 130.0
+   "close": 130.0,
+   "rule": "dawgz"
+  },
+  {
+   "key": "median|nba|401909976",
+   "date": "2026-11-12",
+   "sport": "nba",
+   "game": "401909976",
+   "start": "2026-11-12T19:00-05:00",
+   "side": "under",
+   "price": 341.0,
+   "ml_home": -410.0,
+   "ml_away": 341.0,
+   "player": "TOR @ PHI",
+   "pick": "TOR ML",
+   "team": "PHI",
+   "opp": "TOR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+   ],
+   "tv": null,
+   "elo": [
+    1499,
+    1591
+   ],
+   "elo_median": 1494.2,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-11-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0678,
+   "close": 226.0
+  },
+  {
+   "key": "median|nba|401909979",
+   "date": "2026-11-12",
+   "sport": "nba",
+   "game": "401909979",
+   "start": "2026-11-12T21:00-05:00",
+   "side": "under",
+   "price": 206.0,
+   "ml_home": -250.0,
+   "ml_away": 206.0,
+   "player": "CHA @ PHX",
+   "pick": "CHA ML",
+   "team": "PHX",
+   "opp": "CHA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   ],
+   "tv": null,
+   "elo": [
+    1484,
+    1489
+   ],
+   "elo_median": 1494.2,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0161,
+   "close": 180.0
   }
  ]
 }

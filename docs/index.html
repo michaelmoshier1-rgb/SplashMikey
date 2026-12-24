@@ -31,7 +31,7 @@ header{padding:14px 16px 2px;display:flex;justify-content:space-between;align-it
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
 @media (max-width:900px){nav{margin:16px 12px 12px}}
-nav#master{grid-template-columns:repeat(3,1fr);margin-bottom:8px}
+nav#master{grid-template-columns:repeat(2,1fr);margin-bottom:8px}
 nav#master button{height:34px;font-size:14px;font-weight:600;letter-spacing:.2px}
 nav#master button.on{color:var(--gold)}
 nav#master+nav#tabs{margin-top:0}
@@ -148,7 +148,7 @@ details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:h
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
-<nav id="master"><button data-m="claude">+ClaudEV</button><button data-m="dawgz">+Dawgz</button><button data-m="median">+Median</button></nav>
+<nav id="master"><button data-m="claude">+ClaudEV</button><button data-m="dawgz">+Dawgz</button></nav>
 <nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button></nav>
 <main id="main"></main>
 <script>
@@ -166,6 +166,7 @@ const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == nu
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
 let DC = null, DZ = null, DM = null, MODEL = kept('smp_model', 'claude');
+if (MODEL === 'median') MODEL = 'dawgz';   // +Median now lives inside +Dawgz
 function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'median' ? (DM || empty) : DC; }
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
 if (!['plays', 'res', 'model', 'elo'].includes(TAB)) TAB = 'plays';
@@ -277,12 +278,12 @@ function dayMenu(d, bs, open, units) {
 function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
   const today_ = D.card_day || ymd(new Date());
-  const bs = MODEL === 'median' ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
+  const bs = MODEL === 'dawgz' ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
     : last ? bets.filter(b => b.date === last) : [];   // the latest card stays up until the next one posts
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets${MODEL === 'median' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'median' ? 'Locks when a dog hits +200' : MODEL !== 'claude' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets${MODEL === 'median' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'dawgz' ? 'Locks at 8 AM and on +200 dogs' : 'Posts before 8 AM') : ''}</span></summary>
     ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
 }
 
@@ -583,7 +584,6 @@ async function load() {
   const t = Math.floor(Date.now() / 6e4);
   try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) DC = x; } catch (e) {}
   try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
-  try { const w2 = await fetch('median.json?t=' + t).then(r => r.ok ? r.json() : null); if (w2) DM = w2; } catch (e) {}
   D = pickD();
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}

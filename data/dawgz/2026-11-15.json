@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-15",
+ "bets": [
+  {
+   "key": "median|nfl|401873059",
+   "date": "2026-11-15",
+   "sport": "nfl",
+   "game": "401873059",
+   "start": "2026-11-15T13:00-05:00",
+   "side": "under",
+   "price": 235.0,
+   "ml_home": -290.0,
+   "ml_away": 235.0,
+   "player": "MIA @ IND",
+   "pick": "MIA ML",
+   "team": "IND",
+   "opp": "MIA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+   ],
+   "tv": null,
+   "elo": [
+    1361,
+    1389
+   ],
+   "elo_median": 1483.7,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-15T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0265,
+   "close": 195.0
+  },
+  {
+   "key": "median|nba|401909992",
+   "date": "2026-11-15",
+   "sport": "nba",
+   "game": "401909992",
+   "start": "2026-11-15T20:00-05:00",
+   "side": "over",
+   "price": 220.0,
+   "ml_home": 220.0,
+   "ml_away": -268.0,
+   "player": "ATL @ MIL",
+   "pick": "MIL ML",
+   "team": "MIL",
+   "opp": "ATL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+   ],
+   "tv": null,
+   "elo": [
+    1262,
+    1497
+   ],
+   "elo_median": 1499.4,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-15T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0603,
+   "close": 281.0
+  }
+ ],
+ "locked_at": "2026-11-15T08:00-05:00"
+}

@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-16",
+ "bets": [
+  {
+   "key": "median|nhl|401892727",
+   "date": "2026-11-16",
+   "sport": "nhl",
+   "game": "401892727",
+   "start": "2026-11-16T21:30-05:00",
+   "side": "under",
+   "price": 285.0,
+   "ml_home": -360.0,
+   "ml_away": 285.0,
+   "player": "VAN @ UTA",
+   "pick": "VAN ML",
+   "team": "UTA",
+   "opp": "VAN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+   ],
+   "tv": null,
+   "elo": [
+    1383,
+    1492
+   ],
+   "elo_median": 1493.7,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-11-16T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.85,
+   "clv": -0.0006,
+   "close": 270.0
+  }
+ ],
+ "locked_at": "2026-11-16T08:00-05:00"
+}

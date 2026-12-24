@@ -38,7 +38,8 @@
    "res": "loss",
    "profit": -1.0,
    "clv": -0.0339,
-   "close": 100.0
+   "close": 100.0,
+   "rule": "dawgz"
   },
   {
    "key": "dawgz|nhl|401892592",
@@ -75,7 +76,8 @@
    "res": "win",
    "profit": 1.1,
    "clv": 0.0064,
-   "close": -102.0
+   "close": -102.0,
+   "rule": "dawgz"
   }
  ]
 }

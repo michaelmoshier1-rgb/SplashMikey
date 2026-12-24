@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-08",
+ "bets": [
+  {
+   "key": "median|nba|401937080",
+   "date": "2026-12-08",
+   "sport": "nba",
+   "game": "401937080",
+   "start": "2026-12-08T21:30-05:00",
+   "side": "over",
+   "price": 234.0,
+   "ml_home": 234.0,
+   "ml_away": -287.0,
+   "player": "SA @ MEM",
+   "pick": "MEM ML",
+   "team": "MEM",
+   "opp": "SA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+   ],
+   "tv": "Prime Video",
+   "elo": [
+    1543,
+    1750
+   ],
+   "elo_median": 1509.7,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-12-06T11:33-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0662,
+   "close": 312.0
+  }
+ ],
+ "locked_at": "2026-12-08T08:00-05:00"
+}

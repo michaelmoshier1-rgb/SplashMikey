@@ -38,7 +38,44 @@
    "res": "loss",
    "profit": -1.0,
    "clv": -0.062,
-   "close": 110.0
+   "close": 110.0,
+   "rule": "dawgz"
+  },
+  {
+   "key": "median|nba|401910050",
+   "date": "2026-11-28",
+   "sport": "nba",
+   "game": "401910050",
+   "start": "2026-11-28T20:30-05:00",
+   "side": "under",
+   "price": 373.0,
+   "ml_home": -486.0,
+   "ml_away": 373.0,
+   "player": "PHI @ HOU",
+   "pick": "PHI ML",
+   "team": "HOU",
+   "opp": "PHI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+   ],
+   "tv": null,
+   "elo": [
+    1626,
+    1649
+   ],
+   "elo_median": 1523.1,
+   "zone": "green",
+   "rule": "median",
+   "at": "2026-11-28T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0379,
+   "close": 453.0
   }
  ]
 }

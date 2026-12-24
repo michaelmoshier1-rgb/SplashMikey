@@ -1,0 +1,42 @@
+{
+ "date": "2026-10-04",
+ "bets": [
+  {
+   "key": "median|nfl|401872966",
+   "date": "2026-10-04",
+   "sport": "nfl",
+   "game": "401872966",
+   "start": "2026-10-04T13:00-04:00",
+   "side": "under",
+   "price": 260.0,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "player": "ARI @ NYG",
+   "pick": "ARI ML",
+   "team": "NYG",
+   "opp": "ARI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+   ],
+   "tv": null,
+   "elo": [
+    1404,
+    1430
+   ],
+   "elo_median": 1489.9,
+   "zone": "red",
+   "rule": "median",
+   "at": "2026-10-04T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.265,
+   "close": -130.0
+  }
+ ],
+ "locked_at": "2026-10-04T08:00-05:00"
+}
