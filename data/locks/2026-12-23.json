@@ -43,7 +43,10 @@
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
    ],
    "min": -122,
-   "tv": "NBA League Pass"
+   "tv": "NBA League Pass",
+   "res": "win",
+   "profit": 0.9259,
+   "actual": 30.0
   },
   {
    "key": "nba|LZdQtAbSzjQnvbttNKw4|DEMAR_DEROZAN_1_NBA|pra",
