@@ -1,1 +1,1811 @@
-{"updated": null, "posts": {}}
+{
+ "updated": null,
+ "posts": {
+  "median|nfl|401872935": {
+   "text": "NFL 🏈\n\nBrowns ML (+200)\n\nAt +200 the Browns only need to win 33% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-09-20T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401872941": {
+   "text": "NFL 🏈\n\nRaiders ML (+330)\n\nAt +330 the Raiders only need to win 23% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-09-20T16:05-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401872966": {
+   "text": "NFL 🏈\n\nCardinals ML (+260)\n\nThe Cardinals (1-2, -6.0 per game) aren't far off the Giants (2-1, -3.0) on the season. The price treats this as a bigger gap than the numbers support.",
+   "start": "2026-10-04T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892453|total|over": {
+   "text": "NHL 🏒\n\nWild/Sabres o5.5 (-125)\n\nLast time Wild and Sabres met, the game finished 4-5. A 5.5 line invites a repeat of that kind of game, and the price on the over is fair.",
+   "start": "2026-10-06T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401891805": {
+   "text": "NHL 🏒\n\nWild ML (+124)\n\nAt +124 the Wild only need to win 45% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-10-10T18:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892484|total|under": {
+   "text": "NHL 🏒\n\nHurricanes/Flyers u6.5 (-130)\n\nLeague-wide, 22 of 42 NHL games this past week landed under 6.5 (avg 6.2 goals). Hurricanes-Flyers fits the current scoring climate, so we'll ride it.",
+   "start": "2026-10-11T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892485": {
+   "text": "NHL 🏒\n\nSabres ML (-108)\n\nThe Sabres have been better than their 1-2 record in spots like this, and the Panthers at 1-1 are being priced on reputation. Value side of a matchup the market has set too wide.",
+   "start": "2026-10-12T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892498": {
+   "text": "NHL 🏒\n\nAvalanche ML (-108)\n\nThe Avalanche have been better than their 1-2 record in spots like this, and the Stars at 1-1 are being priced on reputation. Value side of a matchup the market has set too wide.",
+   "start": "2026-10-13T20:45-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892506": {
+   "text": "NHL 🏒\n\nSabres ML (+100)\n\nThe Maple Leafs played last night and are on a back-to-back; the Sabres come in with 2 days off. Fresh legs vs a tired team is a real edge.",
+   "start": "2026-10-15T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892509|total|over": {
+   "text": "NHL 🏒\n\nKraken/Lightning o5.5 (-135)\n\nLeague-wide, 26 of 46 NHL games this past week landed over 5.5 (avg 6.3 goals). Kraken-Lightning fits the current scoring climate, so we'll ride it.",
+   "start": "2026-10-15T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892508": {
+   "text": "NHL 🏒\n\nFlyers ML (+114)\n\nAt +114 the Flyers only need to win 47% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-10-15T19:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892514|total|over": {
+   "text": "NHL 🏒\n\nBlues/Wild o5.5 (-122)\n\nLeague-wide, 29 of 50 NHL games this past week landed over 5.5 (avg 6.3 goals). Blues-Wild fits the current scoring climate, so we'll ride it.",
+   "start": "2026-10-15T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892516|total|over": {
+   "text": "NHL 🏒\n\nFlames/Golden Knights o5.5 (-130)\n\nLeague-wide, 30 of 52 NHL games this past week landed over 5.5 (avg 6.3 goals). Flames-Golden Knights fits the current scoring climate, so we'll ride it.",
+   "start": "2026-10-15T22:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892519|total|over": {
+   "text": "NHL 🏒\n\nDevils/Capitals o5.5 (-135)\n\nBlend these two teams' season scoring environments and you get about 7.0 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-10-17T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892529|total|over": {
+   "text": "NHL 🏒\n\nBlues/Predators o5.5 (-130)\n\nOffenses are rolling: Predators scoring 3.0 a game over their last five, Blues 4.0. Put those together and 5.5 looks short.",
+   "start": "2026-10-17T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892534|total|over": {
+   "text": "NHL 🏒\n\nHurricanes/Flames o5.5 (-135)\n\nLeague-wide, 31 of 49 NHL games this past week landed over 5.5 (avg 6.4 goals). Hurricanes-Flames fits the current scoring climate, so we'll ride it.",
+   "start": "2026-10-18T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892535|total|over": {
+   "text": "NHL 🏒\n\nDucks/Rangers o5.5 (-135)\n\nKeeping the puck out has been a problem for both: Ducks have given up 3.2 per game in their last five, Rangers 2.8. 5.5 is a low bar for these two.",
+   "start": "2026-10-19T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892541|total|under": {
+   "text": "NHL 🏒\n\nDucks/Islanders u6.5 (-135)\n\nShot volume points under: these teams' recent games average 50.1 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-10-20T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892546": {
+   "text": "NHL 🏒\n\nWild ML (+102)\n\nMatchup history: Wild 4-2 vs the Oilers since 2024. They've had their number.",
+   "start": "2026-10-20T21:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892549": {
+   "text": "NHL 🏒\n\nLightning ML (-108)\n\nThe Lightning already have 2 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-10-20T22:45-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892549|total|over": {
+   "text": "NHL 🏒\n\nLightning/Golden Knights o5.5 (-135)\n\nOffenses are rolling: Golden Knights scoring 4.2 a game over their last five, Lightning 3.4. Put those together and 5.5 looks short.",
+   "start": "2026-10-20T22:45-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892554|total|under": {
+   "text": "NHL 🏒\n\nSharks/Senators u6.5 (-112)\n\nSharks games are averaging 5.9 total goals this season and Senators games 5.4. A 6.5 line sits on the wrong side of both, so we're on the under.",
+   "start": "2026-10-22T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892558|total|over": {
+   "text": "NHL 🏒\n\nGolden Knights/Blues o5.5 (-130)\n\nIn 5 of the last 6 Golden Knights-Blues games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-10-22T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892560|total|over": {
+   "text": "NHL 🏒\n\nWild/Flames o5.5 (-135)\n\nOver the last five games the Flames have allowed 4.2 goals a night and the Wild 3.2. Bad defense on both sides is how overs cash.",
+   "start": "2026-10-22T21:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909094": {
+   "text": "NBA 🏀\n\nNuggets ML (+225)\n\nThe Thunder played last night and are on a back-to-back; the Nuggets come in with 175 days off. Fresh legs vs a tired team is a real edge.",
+   "start": "2026-10-22T21:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909844": {
+   "text": "NBA 🏀\n\nMavericks ML (+170)\n\nAt +170 the Mavericks only need to win 37% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-10-23T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892565|total|over": {
+   "text": "NHL 🏒\n\nLightning/Avalanche o5.5 (-135)\n\nThese two have gone over 5.5 in 3 of their last 4 meetings. The matchup keeps producing goals.",
+   "start": "2026-10-23T21:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892567|total|over": {
+   "text": "NHL 🏒\n\nKings/Devils o5.5 (-115)\n\nThe Devils and Kings are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-10-24T15:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892571": {
+   "text": "NHL 🏒\n\nSabres ML (+120)\n\nAt +120 the Sabres only need to win 45% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-10-24T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892569|total|under": {
+   "text": "NHL 🏒\n\nRangers/Senators u6.5 (-125)\n\nThese two have gone under 6.5 in 4 of their last 6 meetings. The matchup keeps producing low totals.",
+   "start": "2026-10-24T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892572|total|over": {
+   "text": "NHL 🏒\n\nGolden Knights/Blue Jackets o5.5 (-135)\n\nSeason O/U records: Golden Knights 8-1, Blue Jackets 3-3 to the over. Both teams have consistently beaten the number this way.",
+   "start": "2026-10-24T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892576|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Flames o5.5 (-135)\n\nRed Wings games are averaging 6.4 total goals this season and Flames games 6.3. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-10-24T22:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401891807|total|over": {
+   "text": "NHL 🏒\n\nCanadiens/Jets o5.5 (-135)\n\nThe Canadiens are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-10-25T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909867": {
+   "text": "NBA 🏀\n\nKings ML (+136)\n\nAt +136 the Kings only need to win 42% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-10-25T21:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892582|total|over": {
+   "text": "NHL 🏒\n\nKings/Rangers o5.5 (-125)\n\nOver the last five games the Rangers have allowed 4.4 goals a night and the Kings 3.0. Bad defense on both sides is how overs cash.",
+   "start": "2026-10-26T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909871": {
+   "text": "NBA 🏀\n\nMavericks ML (+235)\n\nAt +235 the Mavericks only need to win 30% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-10-26T19:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892585": {
+   "text": "NHL 🏒\n\nFlyers ML (-105)\n\nRecords say Blue Jackets, scoring says Flyers: Flyers are -0.67 per game on the season vs -1.14 for Blue Jackets. Buying the team the underlying numbers like.",
+   "start": "2026-10-27T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892589|total|over": {
+   "text": "NHL 🏒\n\nIslanders/Predators o5.5 (-125)\n\nIn 3 of the last 4 Islanders-Predators games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-10-27T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892591|total|over": {
+   "text": "NHL 🏒\n\nPanthers/Jets o5.5 (-125)\n\nKeeping the puck out has been a problem for both: Panthers have given up 3.2 per game in their last five, Jets 2.8. 5.5 is a low bar for these two.",
+   "start": "2026-10-27T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892592": {
+   "text": "NHL 🏒\n\nWild ML (+110)\n\nMammoth have been leaking 4.2 goals per game over their last five; Wild are holding teams to 2.0. That defensive gap is worth paying for.",
+   "start": "2026-10-27T21:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909883": {
+   "text": "NBA 🏀\n\nHornets ML (+245)\n\nThe Pistons played last night and are on a back-to-back; the Hornets come in with 2 days off. Fresh legs vs a tired team is a real edge.",
+   "start": "2026-10-28T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892596|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Capitals u6.5 (-130)\n\nShot volume points under: these teams' recent games average 53.6 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-10-28T19:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892601|total|over": {
+   "text": "NHL 🏒\n\nJets/Lightning o5.5 (-122)\n\nThe Jets are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-10-29T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892603|total|over": {
+   "text": "NHL 🏒\n\nBlue Jackets/Hurricanes o5.5 (-135)\n\nThese two have gone over 5.5 in 6 of their last 8 meetings. The matchup keeps producing goals.",
+   "start": "2026-10-29T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892600|total|over": {
+   "text": "NHL 🏒\n\nBlackhawks/Red Wings o5.5 (-125)\n\nAgainst their own closing totals, Blackhawks games are 4-5 to the over this season and Red Wings games 7-3. Books keep misjudging both.",
+   "start": "2026-10-29T19:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892604|total|over": {
+   "text": "NHL 🏒\n\nBruins/Blues o5.5 (-130)\n\nTrend check: Bruins games have gone over 5.5 6 of their last 9; Blues games 6 of 10. Two teams pointing the same way.",
+   "start": "2026-10-29T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892606|total|over": {
+   "text": "NHL 🏒\n\nCanadiens/Stars o5.5 (-130)\n\nOffenses are rolling: Stars scoring 3.4 a game over their last five, Canadiens 3.0. Put those together and 5.5 looks short.",
+   "start": "2026-10-29T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892607|total|over": {
+   "text": "NHL 🏒\n\nIslanders/Wild o5.5 (-120)\n\nLeague-wide, 27 of 45 NHL games this past week landed over 5.5 (avg 6.4 goals). Islanders-Wild fits the current scoring climate, so we'll ride it.",
+   "start": "2026-10-29T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892609|total|over": {
+   "text": "NHL 🏒\n\nSenators/Kings o5.5 (-125)\n\nOver the last five games the Kings have allowed 2.4 goals a night and the Senators 3.6. Bad defense on both sides is how overs cash.",
+   "start": "2026-10-29T22:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892612|total|over": {
+   "text": "NHL 🏒\n\nJets/Panthers o5.5 (-125)\n\nThe Jets are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-10-30T19:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909280": {
+   "text": "NBA 🏀\n\nKnicks ML (+105)\n\nMatchup history: Knicks 10-3 vs the 76ers since 2024. They've had their number.",
+   "start": "2026-10-30T19:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909279": {
+   "text": "NBA 🏀\n\nPistons -8.5 (-102)\n\nThe Pistons are 4-1 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-10-30T19:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892613": {
+   "text": "NHL 🏒\n\nFlames ML (+102)\n\nDefense is the edge: the Flames have allowed 2.0 goals a game over their last five, the Kraken 4.6. The steadier team is the one getting this number.",
+   "start": "2026-10-30T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892615": {
+   "text": "NHL 🏒\n\nBlues ML (-102)\n\nSeason profiles: Blues 5-6 with a +0.2 differential, Red Wings 6-5 at +0.2. That's closer than this line implies, so the value sits with the Blues.",
+   "start": "2026-10-31T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892614|total|under": {
+   "text": "NHL 🏒\n\nBlackhawks/Bruins u6.5 (-125)\n\nShot volume points under: these teams' recent games average 52.9 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-10-31T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892615|total|over": {
+   "text": "NHL 🏒\n\nBlues/Red Wings o5.5 (-120)\n\nAgainst their own closing totals, Blues games are 6-5 to the over this season and Red Wings games 7-4. Books keep misjudging both.",
+   "start": "2026-10-31T13:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892618|total|over": {
+   "text": "NHL 🏒\n\nSabres/Kings o5.5 (-135)\n\nOffenses are rolling: Kings scoring 3.4 a game over their last five, Sabres 3.2. Put those together and 5.5 looks short.",
+   "start": "2026-10-31T16:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909899": {
+   "text": "NBA 🏀\n\nKings ML (+340)\n\nSchedule spot: Grizzlies on the second night of a back-to-back, Kings rested (2 days). Tired teams fade late, which helps our side.",
+   "start": "2026-10-31T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909901": {
+   "text": "NBA 🏀\n\nTimberwolves ML (+390)\n\nThe Timberwolves are 5-1 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-10-31T20:00-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909902": {
+   "text": "NBA 🏀\n\nThunder ML (+140)\n\nRockets have been leaking 110.0 points per game over their last five; Thunder are holding teams to 104.6. That defensive gap is worth paying for.",
+   "start": "2026-10-31T20:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909902": {
+   "text": "NBA 🏀\n\nThunder +2.5 (-105)\n\nMatchup history: Thunder 5-3 vs the Rockets since 2024. They've had their number.",
+   "start": "2026-10-31T20:30-04:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873024": {
+   "text": "NFL 🏈\n\nCardinals ML (+380)\n\nAt +380 the Cardinals only need to win 21% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-01T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892625": {
+   "text": "NHL 🏒\n\nWild ML (-102)\n\nThe Wild have owned 57% of shots in their last 10 games compared with 51% for the Capitals. Process favors them tonight.",
+   "start": "2026-11-01T15:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909903": {
+   "text": "NBA 🏀\n\nMagic ML (+210)\n\nAt +210 the Magic only need to win 32% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-01T15:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892626|total|over": {
+   "text": "NHL 🏒\n\nMammoth/Flyers o5.5 (-130)\n\nBlend these two teams' season scoring environments and you get about 6.3 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-11-01T16:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909905": {
+   "text": "NBA 🏀\n\nClippers ML (+110)\n\nThe Clippers have won 7 of the last 8 meetings with the Warriors. This matchup has consistently gone their way.",
+   "start": "2026-11-01T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909906": {
+   "text": "NBA 🏀\n\nRaptors +3.5 (-108)\n\nRecords say Lakers, scoring says Raptors: Raptors are +10.60 per game on the season vs +5.17 for Lakers. Buying the team the underlying numbers like.",
+   "start": "2026-11-01T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892630|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Panthers o5.5 (-130)\n\nRed Wings games are averaging 6.4 total goals this season and Panthers games 6.4. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-11-02T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909909": {
+   "text": "NBA 🏀\n\nPacers ML (+240)\n\nHawks are 1-4 in their last five. Struggling teams get priced on reputation; we'd rather back the Pacers here.",
+   "start": "2026-11-02T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909912": {
+   "text": "NBA 🏀\n\nBulls +10.5 (-108)\n\nMatchup history: Bulls 4-3 vs the 76ers since 2024. They've had their number.",
+   "start": "2026-11-02T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909914": {
+   "text": "NBA 🏀\n\nPelicans ML (+205)\n\nThe Pelicans are 4-2 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-02T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909913": {
+   "text": "NBA 🏀\n\nKings ML (+310)\n\nAt +310 the Kings only need to win 24% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-02T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892631|total|over": {
+   "text": "NHL 🏒\n\nAvalanche/Blackhawks o5.5 (-135)\n\nOver the last five games the Blackhawks have allowed 3.4 goals a night and the Avalanche 3.4. Bad defense on both sides is how overs cash.",
+   "start": "2026-11-02T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909915": {
+   "text": "NBA 🏀\n\nTimberwolves -11.5 (-114)\n\nThe Timberwolves attack (120.0 per game, last 10) runs into a Bucks defense giving up 126.2. That's a mismatch the line doesn't fully price.",
+   "start": "2026-11-02T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892634|total|over": {
+   "text": "NHL 🏒\n\nJets/Canadiens o5.5 (-135)\n\nThe over 5.5 would have hit in 6 of the Jets' last 10 games and 6 of the Canadiens' last 10. Both teams keep landing on this side of the number.",
+   "start": "2026-11-03T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892638|total|over": {
+   "text": "NHL 🏒\n\nWild/Flyers o5.5 (-135)\n\nOffenses are rolling: Flyers scoring 3.6 a game over their last five, Wild 4.0. Put those together and 5.5 looks short.",
+   "start": "2026-11-03T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892640|total|over": {
+   "text": "NHL 🏒\n\nStars/Capitals o5.5 (-130)\n\nNeither defense is holding up: Capitals allowing 3.6 a game over their last five, Stars 3.2. Two leaky back ends make this total too low.",
+   "start": "2026-11-03T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909922": {
+   "text": "NBA 🏀\n\nPistons -2.5 (-114)\n\nThe Pistons are 6-1 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-04T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892645|total|over": {
+   "text": "NHL 🏒\n\nBlackhawks/Panthers o5.5 (-130)\n\nTrend check: Blackhawks games have gone over 5.5 5 of their last 10; Panthers games 7 of 10. Two teams pointing the same way.",
+   "start": "2026-11-04T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909927": {
+   "text": "NBA 🏀\n\nPacers ML (+212)\n\nAt +212 the Pacers only need to win 32% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-04T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909930": {
+   "text": "NBA 🏀\n\nTimberwolves ML (+279)\n\nAt +279 the market prices the Timberwolves at about 26%, yet they've won 62% of their games this season. That's a cheap price.",
+   "start": "2026-11-04T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909930": {
+   "text": "NBA 🏀\n\nTimberwolves +7.5 (-116)\n\nMatchup history: Timberwolves 4-3 vs the Rockets since 2024. They've had their number.",
+   "start": "2026-11-04T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909931": {
+   "text": "NBA 🏀\n\nRaptors +4.5 (-107)\n\nThe Raptors attack (119.1 per game, last 10) runs into a Nuggets defense giving up 115.7. That's a mismatch the line doesn't fully price.",
+   "start": "2026-11-04T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892653": {
+   "text": "NHL 🏒\n\nFlyers ML (+140)\n\nThe Rangers have dropped 4 of their last 5 and are scoring 3.0 a game in that stretch. Fading a team in a slide.",
+   "start": "2026-11-05T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892649|total|over": {
+   "text": "NHL 🏒\n\nGolden Knights/Red Wings o5.5 (-135)\n\nAgainst their own closing totals, Golden Knights games are 9-5 to the over this season and Red Wings games 9-5. Books keep misjudging both.",
+   "start": "2026-11-05T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892651|total|over": {
+   "text": "NHL 🏒\n\nBlues/Devils o5.5 (-112)\n\nThe over 5.5 would have hit in 5 of the Blues' last 10 games and 8 of the Devils' last 10. Both teams keep landing on this side of the number.",
+   "start": "2026-11-05T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892652|total|over": {
+   "text": "NHL 🏒\n\nHurricanes/Islanders o5.5 (-122)\n\nBlend these two teams' season scoring environments and you get about 6.2 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-11-05T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892653|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Rangers u6.5 (-135)\n\nFlyers and Rangers games over the last 10 have produced 52.9 total shots a night. That kind of grind keeps scoring down, which is why we're on the under 6.5.",
+   "start": "2026-11-05T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892661": {
+   "text": "NHL 🏒\n\nDucks ML (-105)\n\nThe Ducks are 5-3 on the road this season, a much better team in this spot than their overall record shows.",
+   "start": "2026-11-06T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909290": {
+   "text": "NBA 🏀\n\nJazz ML (+208)\n\nSchedule spot: Mavericks on the second night of a back-to-back, Jazz rested (2 days). Tired teams fade late, which helps our side.",
+   "start": "2026-11-06T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892667|total|over": {
+   "text": "NHL 🏒\n\nDevils/Islanders o5.5 (-108)\n\nOffenses are rolling: Islanders scoring 2.8 a game over their last five, Devils 4.2. Put those together and 5.5 looks short.",
+   "start": "2026-11-07T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892669|total|under": {
+   "text": "NHL 🏒\n\nSharks/Stars u6.5 (-125)\n\nAgainst their own closing totals, Sharks games are 9-6 to the under this season and Stars games 9-4. Books keep misjudging both.",
+   "start": "2026-11-07T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892675": {
+   "text": "NHL 🏒\n\nSabres ML (-108)\n\nGolden Knights have banked a 4-2 mark in one-score games. Close-game wins tend to even out, which makes the Sabres side worth a look.",
+   "start": "2026-11-08T15:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892678|total|over": {
+   "text": "NHL 🏒\n\nFlyers/Flames o5.5 (-125)\n\nIn 3 of the last 4 Flyers-Flames games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-11-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909947": {
+   "text": "NBA 🏀\n\nTimberwolves -12.5 (-108)\n\nThe Timberwolves are 9-1 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909948": {
+   "text": "NBA 🏀\n\nNets ML (+263)\n\nAt +263 the Nets only need to win 28% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-08T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892679": {
+   "text": "NHL 🏒\n\nPenguins ML (+114)\n\nThe Penguins already have 2 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-11-08T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401909950": {
+   "text": "NBA 🏀\n\nClippers ML (+101)\n\nAt +101 the Clippers only need to win 50% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-08T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909951": {
+   "text": "NBA 🏀\n\nKings ML (+245)\n\nAt +245 the Kings only need to win 29% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-08T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909953": {
+   "text": "NBA 🏀\n\nHornets +8.5 (-112)\n\nThe Cavaliers played last night and are on a back-to-back; the Hornets come in with 3 days off. Fresh legs vs a tired team is a real edge.",
+   "start": "2026-11-09T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892681|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Canucks u6.5 (-122)\n\nEvent rate is the angle: 52.1 combined shots per game in recent Flyers and Canucks contests. Low-event hockey rarely clears 6.5.",
+   "start": "2026-11-09T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892688|total|over": {
+   "text": "NHL 🏒\n\nDevils/Jets o5.5 (-112)\n\nOffenses are rolling: Jets scoring 3.4 a game over their last five, Devils 4.6. Put those together and 5.5 looks short.",
+   "start": "2026-11-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892687|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Blues o5.5 (-125)\n\nKeeping the puck out has been a problem for both: Red Wings have given up 3.6 per game in their last five, Blues 3.2. 5.5 is a low bar for these two.",
+   "start": "2026-11-10T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909963": {
+   "text": "NBA 🏀\n\nJazz ML (+285)\n\nDefense is the edge: the Jazz have allowed 115.6 points a game over their last five, the Heat 121.4. The steadier team is the one getting this number.",
+   "start": "2026-11-10T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909962": {
+   "text": "NBA 🏀\n\nClippers +3.5 (-108)\n\nThe Suns are playing their 5th game in eight days; the Clippers have played 2. Heavier schedules wear teams down, and this price doesn't account for it.",
+   "start": "2026-11-10T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909963": {
+   "text": "NBA 🏀\n\nJazz +8.5 (-116)\n\nThe Jazz have been better than their 1-9 record in spots like this, and the Heat at 4-6 are being priced on reputation. Value side of a matchup the market has set too wide.",
+   "start": "2026-11-10T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892689|total|over": {
+   "text": "NHL 🏒\n\nPredators/Kings o5.5 (-135)\n\nBlend these two teams' season scoring environments and you get about 6.1 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-11-10T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892691|total|over": {
+   "text": "NHL 🏒\n\nRangers/Flames o5.5 (-125)\n\nThe Rangers are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-11-11T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892692|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Oilers u6.5 (-122)\n\nFlyers and Oilers games over the last 10 have produced 51.5 total shots a night. That kind of grind keeps scoring down, which is why we're on the under 6.5.",
+   "start": "2026-11-11T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892700": {
+   "text": "NHL 🏒\n\nCapitals ML (+130)\n\nThe Devils are 5-0 in games decided by 1 or fewer this season. That kind of close-game record rarely holds, and their price is built on it.",
+   "start": "2026-11-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909976": {
+   "text": "NBA 🏀\n\nRaptors ML (+341)\n\nAt +341 the market prices the Raptors at about 23%, yet they've won 45% of their games this season. That's a cheap price.",
+   "start": "2026-11-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892700|total|over": {
+   "text": "NHL 🏒\n\nCapitals/Devils o5.5 (-122)\n\nIn 6 of the last 9 Capitals-Devils games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-11-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909976": {
+   "text": "NBA 🏀\n\nRaptors +7.5 (-115)\n\nRecords say 76ers, scoring says Raptors: Raptors are +2.55 per game on the season vs +1.00 for 76ers. Buying the team the underlying numbers like.",
+   "start": "2026-11-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909977": {
+   "text": "NBA 🏀\n\nPistons -10.5 (-103)\n\nLast-five point differential tells the story: Pistons +9.8, Wizards -17.0. The better-playing team is getting a fair price.",
+   "start": "2026-11-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892699|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Panthers o5.5 (-135)\n\nRed Wings games are averaging 6.1 total goals this season and Panthers games 6.4. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-11-12T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892703|total|over": {
+   "text": "NHL 🏒\n\nJets/Stars o5.5 (-125)\n\nTrend check: Jets games have gone over 5.5 8 of their last 10; Stars games 5 of 10. Two teams pointing the same way.",
+   "start": "2026-11-12T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909978": {
+   "text": "NBA 🏀\n\nTimberwolves -5.5 (-114)\n\nThe Timberwolves are 10-1 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-12T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909979": {
+   "text": "NBA 🏀\n\nHornets ML (+206)\n\nThe Suns are playing their 5th game in eight days; the Hornets have played 2. Heavier schedules wear teams down, and this price doesn't account for it.",
+   "start": "2026-11-12T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909979": {
+   "text": "NBA 🏀\n\nHornets +6.5 (-112)\n\nThe Hornets have been better than their 4-7 record in spots like this, and the Suns at 4-6 are being priced on reputation. Value side of a matchup the market has set too wide.",
+   "start": "2026-11-12T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892705|total|over": {
+   "text": "NHL 🏒\n\nIslanders/Kings o5.5 (-112)\n\nKeeping the puck out has been a problem for both: Islanders have given up 4.0 per game in their last five, Kings 3.6. 5.5 is a low bar for these two.",
+   "start": "2026-11-12T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909297": {
+   "text": "NBA 🏀\n\nBucks ML (+257)\n\nMatchup history: Bucks 4-3 vs the Magic since 2024. They've had their number.",
+   "start": "2026-11-13T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892706|total|under": {
+   "text": "NHL 🏒\n\nRangers/Canucks u6.5 (-130)\n\nEvent rate is the angle: 53.0 combined shots per game in recent Rangers and Canucks contests. Low-event hockey rarely clears 6.5.",
+   "start": "2026-11-13T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909302": {
+   "text": "NBA 🏀\n\nWarriors ML (+390)\n\nAt +390 the market prices the Warriors at about 20%, yet they've won 67% of their games this season. That's a cheap price.",
+   "start": "2026-11-13T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892707|total|under": {
+   "text": "NHL 🏒\n\nPredators/Golden Knights u6.5 (-125)\n\nGoals against are the story: Golden Knights have conceded 2.0 per game over their last five and Predators 1.2. Two stingy teams make the under the play.",
+   "start": "2026-11-13T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892708|total|over": {
+   "text": "NHL 🏒\n\nJets/Blackhawks o5.5 (-135)\n\nOffenses are rolling: Blackhawks scoring 2.2 a game over their last five, Jets 5.4. Put those together and 5.5 looks short.",
+   "start": "2026-11-14T15:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892711": {
+   "text": "NHL 🏒\n\nAvalanche ML (-102)\n\nShot share over the last 10: Avalanche 52%, Canadiens 48%. The Avalanche are controlling play more and should drive this game.",
+   "start": "2026-11-14T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892720|total|over": {
+   "text": "NHL 🏒\n\nFlames/Kings o5.5 (-118)\n\nNeither defense is holding up: Kings allowing 3.6 a game over their last five, Flames 2.8. Two leaky back ends make this total too low.",
+   "start": "2026-11-14T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873059": {
+   "text": "NFL 🏈\n\nDolphins ML (+235)\n\nThe Colts have dropped 5 of their last 5 and are scoring 16.4 a game in that stretch. Fading a team in a slide.",
+   "start": "2026-11-15T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909986": {
+   "text": "NBA 🏀\n\nLakers -3.5 (-108)\n\nThe Lakers are 8-2 over their last 10 while the Suns have gone 5-5. Form is clearly on our side and this price doesn't reflect it.",
+   "start": "2026-11-15T16:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892721|total|under": {
+   "text": "NHL 🏒\n\nOilers/Flyers u6.5 (-112)\n\nOilers and Flyers games over the last 10 have produced 51.2 total shots a night. That kind of grind keeps scoring down, which is why we're on the under 6.5.",
+   "start": "2026-11-15T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909992": {
+   "text": "NBA 🏀\n\nBucks ML (+220)\n\nAt +220 the Bucks only need to win 31% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-15T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892722|total|over": {
+   "text": "NHL 🏒\n\nPanthers/Stars o5.5 (-142)\n\nTrend check: Panthers games have gone over 5.5 6 of their last 10; Stars games 6 of 10. Two teams pointing the same way.",
+   "start": "2026-11-15T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892726|total|under": {
+   "text": "NHL 🏒\n\nCanadiens/Rangers u6.5 (-135)\n\nBoth teams are locking things down: Rangers allowing 2.0 per game over their last five, Canadiens 2.8. That's a tight game, so the under has the edge.",
+   "start": "2026-11-16T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910000": {
+   "text": "NBA 🏀\n\nWarriors -3.5 (-111)\n\nPelicans have been leaking 136.0 points per game over their last five; Warriors are holding teams to 108.8. That defensive gap is worth paying for.",
+   "start": "2026-11-16T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910001": {
+   "text": "NBA 🏀\n\nSuns +9.5 (-106)\n\nThe Suns already have 2 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-11-16T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892727": {
+   "text": "NHL 🏒\n\nCanucks ML (+285)\n\nMammoth are 0-5 in their last five. Struggling teams get priced on reputation; we'd rather back the Canucks here.",
+   "start": "2026-11-16T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892731|total|under": {
+   "text": "NHL 🏒\n\nBlue Jackets/Islanders u6.5 (-125)\n\nBlue Jackets games are averaging 5.6 total goals this season and Islanders games 6.3. A 6.5 line sits on the wrong side of both, so we're on the under.",
+   "start": "2026-11-17T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892732|total|under": {
+   "text": "NHL 🏒\n\nSabres/Flyers u6.5 (-135)\n\nSeason U/O records: Sabres 10-8, Flyers 10-9 to the under. Both teams have consistently beaten the number this way.",
+   "start": "2026-11-17T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910004": {
+   "text": "NBA 🏀\n\nPistons ML (+277)\n\nImplied odds at +277: 27%. Actual Pistons win rate this season: 67%. The gap is the value.",
+   "start": "2026-11-17T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892737|total|over": {
+   "text": "NHL 🏒\n\nStars/Golden Knights o5.5 (-125)\n\nLeague-wide, 29 of 49 NHL games this past week landed over 5.5 (avg 6.4 goals). Stars-Golden Knights fits the current scoring climate, so we'll ride it.",
+   "start": "2026-11-17T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910007": {
+   "text": "NBA 🏀\n\nGrizzlies +4.5 (-107)\n\nThe Grizzlies are 10-4 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-18T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892740": {
+   "text": "NHL 🏒\n\nCanadiens ML (+130)\n\nDevils have banked a 5-0 mark in one-score games. Close-game wins tend to even out, which makes the Canadiens side worth a look.",
+   "start": "2026-11-18T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910012": {
+   "text": "NBA 🏀\n\nWizards ML (+226)\n\nThe Raptors have dropped 5 of their last 5 and are scoring 103.4 a game in that stretch. Fading a team in a slide.",
+   "start": "2026-11-18T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892739|total|under": {
+   "text": "NHL 🏒\n\nBruins/Red Wings u6.5 (-118)\n\nIn 6 of the last 7 Bruins-Red Wings games, the total landed under 6.5. History in this matchup backs the play.",
+   "start": "2026-11-18T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910016": {
+   "text": "NBA 🏀\n\nWarriors +5.5 (-118)\n\nTrending teams win: Warriors 7-3 in the last 10, Mavericks just 5-5 in theirs. Recent form gap makes this number worth backing.",
+   "start": "2026-11-18T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892746": {
+   "text": "NHL 🏒\n\nSabres ML (+120)\n\nCapitals have banked a 5-1 mark in one-score games. Close-game wins tend to even out, which makes the Sabres side worth a look.",
+   "start": "2026-11-19T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892747": {
+   "text": "NHL 🏒\n\nCanadiens ML (+215)\n\nImplied odds at +215: 32%. Actual Canadiens win rate this season: 60%. The gap is the value.",
+   "start": "2026-11-19T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910019": {
+   "text": "NBA 🏀\n\nWarriors ML (+268)\n\nDefense is the edge: the Warriors have allowed 111.2 points a game over their last five, the Grizzlies 117.0. The steadier team is the one getting this number.",
+   "start": "2026-11-19T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892748|total|over": {
+   "text": "NHL 🏒\n\nBlue Jackets/Blackhawks o5.5 (-135)\n\nNeither defense is holding up: Blackhawks allowing 4.6 a game over their last five, Blue Jackets 4.2. Two leaky back ends make this total too low.",
+   "start": "2026-11-19T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910019": {
+   "text": "NBA 🏀\n\nWarriors +5.5 (-112)\n\nMatchup history: Warriors 6-2 vs the Grizzlies since 2024. They've had their number.",
+   "start": "2026-11-19T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892753|total|over": {
+   "text": "NHL 🏒\n\nStars/Golden Knights o5.5 (-135)\n\nOffenses are rolling: Golden Knights scoring 3.4 a game over their last five, Stars 3.0. Put those together and 5.5 looks short.",
+   "start": "2026-11-19T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892754|total|under": {
+   "text": "NHL 🏒\n\nOilers/Hurricanes u6.5 (-115)\n\nShot volume points under: these teams' recent games average 51.5 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-11-21T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892755|total|over": {
+   "text": "NHL 🏒\n\nBlackhawks/Flames o5.5 (-130)\n\nTrend check: Blackhawks games have gone over 5.5 7 of their last 10; Flames games 5 of 10. Two teams pointing the same way.",
+   "start": "2026-11-21T15:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892756": {
+   "text": "NHL 🏒\n\nSabres ML (+130)\n\nThe Panthers are 4-2 in games decided by 1 or fewer this season. That kind of close-game record rarely holds, and their price is built on it.",
+   "start": "2026-11-21T18:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892760|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Canadiens u6.5 (-130)\n\nFlyers games are averaging 6.0 total goals this season and Canadiens games 6.0. A 6.5 line sits on the wrong side of both, so we're on the under.",
+   "start": "2026-11-21T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892761|total|over": {
+   "text": "NHL 🏒\n\nKings/Senators o5.5 (-125)\n\nLeague-wide, 27 of 41 NHL games this past week landed over 5.5 (avg 6.6 goals). Kings-Senators fits the current scoring climate, so we'll ride it.",
+   "start": "2026-11-21T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892762|total|over": {
+   "text": "NHL 🏒\n\nIslanders/Red Wings o5.5 (-130)\n\nSeason O/U records: Islanders 11-8, Red Wings 10-10 to the over. Both teams have consistently beaten the number this way.",
+   "start": "2026-11-21T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873073": {
+   "text": "NFL 🏈\n\nTitans ML (+235)\n\nAt +235 the Titans only need to win 30% of the time to turn a profit. Single games are noisy enough that a number this long is worth taking.",
+   "start": "2026-11-22T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873074": {
+   "text": "NFL 🏈\n\nJets ML (+340)\n\nThe Chargers have dropped 4 of their last 5 and are scoring 15.4 a game in that stretch. Fading a team in a slide.",
+   "start": "2026-11-22T16:05-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892770|total|under": {
+   "text": "NHL 🏒\n\nOilers/Blues u6.5 (-120)\n\nIn 5 of the last 6 Oilers-Blues games, the total landed under 6.5. History in this matchup backs the play.",
+   "start": "2026-11-22T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910039": {
+   "text": "NBA 🏀\n\nBucks ML (+368)\n\nThe Raptors have dropped 4 of their last 5 and are scoring 105.2 a game in that stretch. Fading a team in a slide.",
+   "start": "2026-11-23T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892774|total|under": {
+   "text": "NHL 🏒\n\nKings/Canadiens u6.5 (-125)\n\nBoth attacks have gone quiet: Canadiens at 2.0 per game across their last five, Kings at 2.6. Hard to see this clearing 6.5.",
+   "start": "2026-11-23T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892775|total|over": {
+   "text": "NHL 🏒\n\nFlames/Senators o5.5 (-122)\n\nBlend these two teams' season scoring environments and you get about 6.1 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-11-23T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892778": {
+   "text": "NHL 🏒\n\nDucks ML (-105)\n\nThe Ducks attack (3.8 per game, last 10) runs into a Kraken defense giving up 3.7. That's a mismatch the line doesn't fully price.",
+   "start": "2026-11-23T21:40-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909316": {
+   "text": "NBA 🏀\n\nMavericks +7.5 (-107)\n\nNuggets have been leaking 119.0 points per game over their last five; Mavericks are holding teams to 113.2. That defensive gap is worth paying for.",
+   "start": "2026-11-24T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892785|total|over": {
+   "text": "NHL 🏒\n\nBlues/Islanders o5.5 (-122)\n\nOffenses are rolling: Islanders scoring 3.8 a game over their last five, Blues 5.6. Put those together and 5.5 looks short.",
+   "start": "2026-11-25T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909320": {
+   "text": "NBA 🏀\n\nTimberwolves ML (+275)\n\nThe Timberwolves are 14-4 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-25T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909320": {
+   "text": "NBA 🏀\n\nTimberwolves +2.5 (-111)\n\nThe Timberwolves are 8-2 over their last 10 while the Thunder have gone 4-6. Form is clearly on our side and this price doesn't reflect it.",
+   "start": "2026-11-25T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909321": {
+   "text": "NBA 🏀\n\nClippers ML (+226)\n\nThe Clippers have won 4 of the last 7 meetings with the Grizzlies. This matchup has consistently gone their way.",
+   "start": "2026-11-25T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892790|total|over": {
+   "text": "NHL 🏒\n\nPredators/Stars o5.5 (-122)\n\nPredators games are averaging 6.3 total goals this season and Stars games 5.5. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-11-25T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909323": {
+   "text": "NBA 🏀\n\nSuns ML (+294)\n\nImplied odds at +294: 25%. Actual Suns win rate this season: 56%. The gap is the value.",
+   "start": "2026-11-25T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909323": {
+   "text": "NBA 🏀\n\nSuns +8.5 (-105)\n\nLocation matters here: Suns 4-3 on the road. The price is set off a full-season record that undersells them in this setting.",
+   "start": "2026-11-25T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909325": {
+   "text": "NBA 🏀\n\nTrail Blazers +3.5 (-110)\n\nThe Trail Blazers already have 7 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-11-25T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892798|total|over": {
+   "text": "NHL 🏒\n\nStars/Blues o5.5 (-122)\n\nOffenses are rolling: Blues scoring 5.8 a game over their last five, Stars 2.4. Put those together and 5.5 looks short.",
+   "start": "2026-11-27T14:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892799|total|over": {
+   "text": "NHL 🏒\n\nSenators/Lightning o5.5 (-135)\n\nIn 6 of the last 7 Senators-Lightning games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-11-27T15:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892802|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Blue Jackets o5.5 (-122)\n\nThe Blue Jackets and Red Wings are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-11-27T15:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892803": {
+   "text": "NHL 🏒\n\nAvalanche ML (+105)\n\nThe Wild are playing their 4th game in eight days; the Avalanche have played 1. Heavier schedules wear teams down, and this price doesn't account for it.",
+   "start": "2026-11-27T16:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892807": {
+   "text": "NHL 🏒\n\nJets ML (+114)\n\nThe Jets are 8-2 over their last 10 while the Islanders have gone 5-5. Form is clearly on our side and this price doesn't reflect it.",
+   "start": "2026-11-27T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909329": {
+   "text": "NBA 🏀\n\nNets ML (+268)\n\nRaptors are 1-4 in their last five. Struggling teams get priced on reputation; we'd rather back the Nets here.",
+   "start": "2026-11-27T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909330": {
+   "text": "NBA 🏀\n\nHawks ML (+288)\n\nImplied odds at +288: 26%. Actual Hawks win rate this season: 65%. The gap is the value.",
+   "start": "2026-11-27T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401909333": {
+   "text": "NBA 🏀\n\nLakers ML (+230)\n\nThe Lakers are 11-7 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-27T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909333": {
+   "text": "NBA 🏀\n\nLakers +6.5 (-105)\n\nLocation matters here: Lakers 7-1 on the road. The price is set off a full-season record that undersells them in this setting.",
+   "start": "2026-11-27T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892811|total|under": {
+   "text": "NHL 🏒\n\nLightning/Panthers u6.5 (-118)\n\nIn 9 of the last 13 Lightning-Panthers games, the total landed under 6.5. History in this matchup backs the play.",
+   "start": "2026-11-28T18:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892812|total|under": {
+   "text": "NHL 🏒\n\nPredators/Red Wings u6.5 (-130)\n\nThe under 6.5 would have hit in 7 of the Predators' last 10 games and 9 of the Red Wings' last 10. Both teams keep landing on this side of the number.",
+   "start": "2026-11-28T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892818": {
+   "text": "NHL 🏒\n\nFlyers ML (-108)\n\nLast-five point differential tells the story: Flyers +0.4, Islanders -0.6. The better-playing team is getting a fair price.",
+   "start": "2026-11-28T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892818|total|under": {
+   "text": "NHL 🏒\n\nIslanders/Flyers u6.5 (-135)\n\nShot volume points under: these teams' recent games average 54.4 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-11-28T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910050": {
+   "text": "NBA 🏀\n\n76ers ML (+373)\n\nImplied odds at +373: 21%. Actual 76ers win rate this season: 80%. The gap is the value.",
+   "start": "2026-11-28T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892821|total|under": {
+   "text": "NHL 🏒\n\nDucks/Kings u6.5 (-122)\n\nBoth teams are locking things down: Kings allowing 2.2 per game over their last five, Ducks 3.0. That's a tight game, so the under has the edge.",
+   "start": "2026-11-28T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892822|total|under": {
+   "text": "NHL 🏒\n\nOilers/Kraken u6.5 (-108)\n\nBoth attacks have gone quiet: Kraken at 3.2 per game across their last five, Oilers at 2.8. Hard to see this clearing 6.5.",
+   "start": "2026-11-28T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910056": {
+   "text": "NBA 🏀\n\nHawks ML (+203)\n\nImplied odds at +203: 33%. Actual Hawks win rate this season: 67%. The gap is the value.",
+   "start": "2026-11-29T18:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910058": {
+   "text": "NBA 🏀\n\nTrail Blazers -12.5 (-108)\n\nThe Trail Blazers are 13-6 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-11-29T18:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910060": {
+   "text": "NBA 🏀\n\nTimberwolves -9.5 (-111)\n\nTrending teams win: Timberwolves 7-3 in the last 10, Kings just 1-9 in theirs. Recent form gap makes this number worth backing.",
+   "start": "2026-11-29T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910064": {
+   "text": "NBA 🏀\n\nLakers ML (+241)\n\nAt +241 the market prices the Lakers at about 29%, yet they've won 80% of their games this season. That's a cheap price.",
+   "start": "2026-11-30T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892829": {
+   "text": "NHL 🏒\n\nBlackhawks ML (+250)\n\nThe Blackhawks already have 2 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-11-30T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892828|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Maple Leafs u6.5 (-130)\n\nShot volume points under: these teams' recent games average 51.7 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-11-30T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892829|total|under": {
+   "text": "NHL 🏒\n\nBlackhawks/Jets u6.5 (-125)\n\nGoals against are the story: Jets have conceded 2.4 per game over their last five and Blackhawks 2.0. Two stingy teams make the under the play.",
+   "start": "2026-11-30T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892831|total": {
+   "text": "NHL 🏒\n\nFlames/Red Wings o5.5 (-115)\n\nBlend these two teams' season scoring environments and you get about 5.8 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-12-01T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892833|total": {
+   "text": "NHL 🏒\n\nPanthers/Islanders o5.5 (-118)\n\nIn 5 of the last 6 Panthers-Islanders games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-12-01T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910069": {
+   "text": "NBA 🏀\n\nGrizzlies +3.5 (-106)\n\nThe Grizzlies are 15-6 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-12-01T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910071": {
+   "text": "NBA 🏀\n\nBulls +8.5 (-115)\n\nThe Bulls already have 2 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-12-01T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892837|total": {
+   "text": "NHL 🏒\n\nStars/Kraken o5.5 (-122)\n\nLast time Stars and Kraken met, the game finished 1-4. A 5.5 line gives plenty of room for a different script, and the price on the over is fair.",
+   "start": "2026-12-01T21:40-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910076": {
+   "text": "NBA 🏀\n\nGrizzlies ML (+212)\n\nThe Grizzlies are 15-7 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-12-02T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892840|total": {
+   "text": "NHL 🏒\n\nLightning/Canadiens u6.5 (-135)\n\nBoth attacks have gone quiet: Canadiens at 1.2 per game across their last five, Lightning at 2.0. Hard to see this clearing 6.5.",
+   "start": "2026-12-02T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910083": {
+   "text": "NBA 🏀\n\nKings ML (+315)\n\nThe Suns have dropped 4 of their last 5 and are scoring 107.0 a game in that stretch. Fading a team in a slide.",
+   "start": "2026-12-02T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892847|total": {
+   "text": "NHL 🏒\n\nIslanders/Flyers o5.5 (-135)\n\nTrend check: Islanders games have gone over 5.5 6 of their last 10; Flyers games 7 of 10. Two teams pointing the same way.",
+   "start": "2026-12-03T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892852|total": {
+   "text": "NHL 🏒\n\nStars/Kraken o5.5 (-130)\n\nBlend these two teams' season scoring environments and you get about 6.2 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-12-03T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892854|total": {
+   "text": "NHL 🏒\n\nWild/Kings o5.5 (-130)\n\nOffenses are rolling: Kings scoring 3.6 a game over their last five, Wild 3.6. Put those together and 5.5 looks short.",
+   "start": "2026-12-03T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401909450": {
+   "text": "NBA 🏀\n\nHawks +1.5 (-115)\n\nThe 76ers are 5-0 in games decided by 5 or fewer this season. That kind of close-game record rarely holds, and their price is built on it.",
+   "start": "2026-12-04T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892859|total": {
+   "text": "NHL 🏒\n\nRed Wings/Bruins o5.5 (-130)\n\nThe Red Wings are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-05T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892860|total": {
+   "text": "NHL 🏒\n\nPanthers/Canadiens o5.5 (-130)\n\nBlend these two teams' season scoring environments and you get about 5.9 goals, which is above the 5.5 posted. That gap is our edge.",
+   "start": "2026-12-05T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892864|total": {
+   "text": "NHL 🏒\n\nLightning/Senators o5.5 (-122)\n\nThese two have gone over 5.5 in 7 of their last 8 meetings. The matchup keeps producing goals.",
+   "start": "2026-12-05T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892870|total": {
+   "text": "NHL 🏒\n\nStars/Canucks u6.5 (-135)\n\nStars and Canucks games over the last 10 have produced 53.2 total shots a night. That kind of grind keeps scoring down, which is why we're on the under 6.5.",
+   "start": "2026-12-05T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873095": {
+   "text": "NFL 🏈\n\nGiants ML (+290)\n\nImplied odds at +290: 26%. Actual Giants win rate this season: 64%. The gap is the value.",
+   "start": "2026-12-06T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873101": {
+   "text": "NFL 🏈\n\nChargers ML (+233)\n\nThis line opened at -125 and we got +233. Buying the Chargers after the market moved the wrong way gives us the better number.",
+   "start": "2026-12-06T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873105": {
+   "text": "NFL 🏈\n\nPatriots ML (+358)\n\nLocation matters here: Patriots 3-1 at home. The price is set off a full-season record that undersells them in this setting.",
+   "start": "2026-12-06T16:25-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892874|total": {
+   "text": "NHL 🏒\n\nOilers/Blackhawks u6.5 (-130)\n\nSeason U/O records: Oilers 15-13, Blackhawks 14-13 to the under. Both teams have consistently beaten the number this way.",
+   "start": "2026-12-06T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892881|total|under": {
+   "text": "NHL 🏒\n\nGolden Knights/Canadiens u6.5 (-135)\n\nShot volume points under: these teams' recent games average 53.0 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-12-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892881|total|under|2026-12-07T14:50-05:00": {
+   "text": "NHL 🏒\n\nGolden Knights/Canadiens u6.5 (-135)\n\nGoals against are the story: Canadiens have conceded 2.6 per game over their last five and Golden Knights 2.6. Two stingy teams make the under the play.",
+   "start": "2026-12-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892882|total|under": {
+   "text": "NHL 🏒\n\nDucks/Senators u6.5 (-115)\n\nLeague-wide, 26 of 47 NHL games this past week landed under 6.5 (avg 6.6 goals). Ducks-Senators fits the current scoring climate, so we'll ride it.",
+   "start": "2026-12-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892883|total|over": {
+   "text": "NHL 🏒\n\nBruins/Panthers o5.5 (-122)\n\nTrend check: Bruins games have gone over 5.5 7 of their last 10; Panthers games 5 of 10. Two teams pointing the same way.",
+   "start": "2026-12-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892885|total|under": {
+   "text": "NHL 🏒\n\nRangers/Hurricanes u6.5 (-130)\n\nIn 7 of the last 10 Rangers-Hurricanes games, the total landed under 6.5. History in this matchup backs the play.",
+   "start": "2026-12-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892887|total|over": {
+   "text": "NHL 🏒\n\nFlyers/Jets o5.5 (-130)\n\nThe Jets are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-08T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892884|total|under": {
+   "text": "NHL 🏒\n\nBlackhawks/Penguins u6.5 (-115)\n\nBoth attacks have gone quiet: Penguins at 3.2 per game across their last five, Blackhawks at 1.6. Hard to see this clearing 6.5.",
+   "start": "2026-12-08T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892886|total|under": {
+   "text": "NHL 🏒\n\nAvalanche/Blues u6.5 (-125)\n\nLeague-wide, 26 of 50 NHL games this past week landed under 6.5 (avg 6.7 goals). Avalanche-Blues fits the current scoring climate, so we'll ride it.",
+   "start": "2026-12-08T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892888|total|over": {
+   "text": "NHL 🏒\n\nPredators/Flames o5.5 (-122)\n\nPredators games are averaging 6.3 total goals this season and Flames games 6.0. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-12-08T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892888|total|over|2026-12-07T16:26-05:00": {
+   "text": "NHL 🏒\n\nPredators/Flames o5.5 (-122)\n\nLeague-wide, 32 of 50 NHL games this past week landed over 5.5 (avg 6.7 goals). Predators-Flames fits the current scoring climate, so we'll ride it.",
+   "start": "2026-12-08T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892889|total|under": {
+   "text": "NHL 🏒\n\nOilers/Wild u6.5 (-142)\n\nLeague-wide, 26 of 50 NHL games this past week landed under 6.5 (avg 6.7 goals). Oilers-Wild fits the current scoring climate, so we'll ride it.",
+   "start": "2026-12-08T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401937080": {
+   "text": "NBA 🏀\n\nGrizzlies ML (+283)\n\nImplied odds at +283: 26%. Actual Grizzlies win rate this season: 67%. The gap is the value.",
+   "start": "2026-12-08T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892891|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Devils o5.5 (-135)\n\nIn 6 of the last 7 Red Wings-Devils games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-12-09T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892892|total|over": {
+   "text": "NHL 🏒\n\nMaple Leafs/Stars o5.5 (-142)\n\nSeason O/U records: Maple Leafs 16-12, Stars 13-13 to the over. Both teams have consistently beaten the number this way.",
+   "start": "2026-12-09T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892893|total|under": {
+   "text": "NHL 🏒\n\nSharks/Kings u6.5 (-135)\n\nBlend these two teams' season scoring environments and you get about 6.2 goals, which is below the 6.5 posted. That gap is our edge.",
+   "start": "2026-12-09T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401938680": {
+   "text": "NBA 🏀\n\nPistons ML (+164)\n\nThe 76ers are 5-0 in games decided by 5 or fewer this season. That kind of close-game record rarely holds, and their price is built on it.",
+   "start": "2026-12-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892896": {
+   "text": "NHL 🏒\n\nGolden Knights ML (+105)\n\nRecords say Senators, scoring says Golden Knights: Golden Knights are +0.59 per game on the season vs +0.45 for Senators. Buying the team the underlying numbers like.",
+   "start": "2026-12-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892896|total|over": {
+   "text": "NHL 🏒\n\nGolden Knights/Senators o5.5 (-130)\n\nAgainst their own closing totals, Golden Knights games are 19-10 to the over this season and Senators games 14-17. Books keep misjudging both.",
+   "start": "2026-12-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892899|total|over": {
+   "text": "NHL 🏒\n\nFlames/Islanders o5.5 (-125)\n\nThe Flames are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892900|total|over": {
+   "text": "NHL 🏒\n\nWild/Blue Jackets o5.5 (-125)\n\nWild games are averaging 6.1 total goals this season and Blue Jackets games 5.4. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-12-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401937112": {
+   "text": "NBA 🏀\n\nBucks ML (+227)\n\nThe Bucks have won 5 of the last 9 meetings with the Raptors. This matchup has consistently gone their way.",
+   "start": "2026-12-10T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892905|total|over": {
+   "text": "NHL 🏒\n\nRangers/Red Wings o5.5 (-130)\n\nOver the last five games the Red Wings have allowed 4.6 goals a night and the Rangers 5.4. Bad defense on both sides is how overs cash.",
+   "start": "2026-12-11T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892906|total|over": {
+   "text": "NHL 🏒\n\nFlames/Flyers o5.5 (-135)\n\nThe Flames are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-11T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892910|total|over": {
+   "text": "NHL 🏒\n\nCanadiens/Blue Jackets o5.5 (-130)\n\nThe Blue Jackets and Canadiens are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-12T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401910091": {
+   "text": "NBA 🏀\n\nHornets ML (-101)\n\nThe Wizards are 5-2 in games decided by 5 or fewer this season. That kind of close-game record rarely holds, and their price is built on it.",
+   "start": "2026-12-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892915|total|over": {
+   "text": "NHL 🏒\n\nOilers/Senators o5.5 (-130)\n\nThe over 5.5 would have hit in 7 of the Oilers' last 10 games and 5 of the Senators' last 10. Both teams keep landing on this side of the number.",
+   "start": "2026-12-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892916|total|over": {
+   "text": "NHL 🏒\n\nPanthers/Red Wings o5.5 (-118)\n\nOver the last five games the Red Wings have allowed 5.0 goals a night and the Panthers 2.2. Bad defense on both sides is how overs cash.",
+   "start": "2026-12-12T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892918|total|over": {
+   "text": "NHL 🏒\n\nBlues/Stars o5.5 (-135)\n\nOffenses are rolling: Stars scoring 4.4 a game over their last five, Blues 3.2. Put those together and 5.5 looks short.",
+   "start": "2026-12-12T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401910094": {
+   "text": "NBA 🏀\n\nKnicks ML (+115)\n\nRecords say Heat, scoring says Knicks: Knicks are +3.33 per game on the season vs +2.26 for Heat. Buying the team the underlying numbers like.",
+   "start": "2026-12-12T20:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910096": {
+   "text": "NBA 🏀\n\nJazz +5.5 (-105)\n\nOver the last five, the Jazz are +6.0 per game while the Nuggets sit at -10.8. That's a real gap in how these teams are playing right now.",
+   "start": "2026-12-12T21:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892920": {
+   "text": "NHL 🏒\n\nCanucks ML (+215)\n\nThe Canucks already have 3 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-12-12T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873115": {
+   "text": "NFL 🏈\n\nSaints ML (+211)\n\nThe Saints have won 3 of the last 5 meetings with the Panthers. This matchup has consistently gone their way.",
+   "start": "2026-12-13T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892922": {
+   "text": "NHL 🏒\n\nBruins ML (+310)\n\nImplied odds at +310: 24%. Actual Bruins win rate this season: 59%. The gap is the value.",
+   "start": "2026-12-13T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873121": {
+   "text": "NFL 🏈\n\nGiants ML (+361)\n\nThe Giants are 8-4 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-12-13T16:25-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892925|total|over": {
+   "text": "NHL 🏒\n\nLightning/Blues o5.5 (-142)\n\nThe Blues and Lightning are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-13T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401910106": {
+   "text": "NBA 🏀\n\nMagic ML (+114)\n\n76ers have banked a 5-0 mark in one-score games. Close-game wins tend to even out, which makes the Magic side worth a look.",
+   "start": "2026-12-14T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892927|total|over": {
+   "text": "NHL 🏒\n\nPanthers/Flyers o5.5 (-130)\n\nThese two have gone over 5.5 in 5 of their last 6 meetings. The matchup keeps producing goals.",
+   "start": "2026-12-14T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892928|total|under": {
+   "text": "NHL 🏒\n\nOilers/Canadiens u6.5 (-110)\n\nThe under 6.5 would have hit in 8 of the Oilers' last 10 games and 6 of the Canadiens' last 10. Both teams keep landing on this side of the number.",
+   "start": "2026-12-14T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910109": {
+   "text": "NBA 🏀\n\nBucks ML (+228)\n\nThis line opened at +208 and we got +228. Buying the Bucks after the market moved the wrong way gives us the better number.",
+   "start": "2026-12-14T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873123": {
+   "text": "NFL 🏈\n\nSteelers ML (+222)\n\nAt +222 the market prices the Steelers at about 31%, yet they've won 67% of their games this season. That's a cheap price.",
+   "start": "2026-12-14T20:15-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910114": {
+   "text": "NBA 🏀\n\nLakers -7.5 (-110)\n\nThe Lakers are 15-9 against the spread this season. The market keeps underrating them, and this number looks like more of the same.",
+   "start": "2026-12-14T22:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892933|total|over": {
+   "text": "NHL 🏒\n\nKings/Red Wings o5.5 (-118)\n\nNeither defense is holding up: Red Wings allowing 5.4 a game over their last five, Kings 3.4. Two leaky back ends make this total too low.",
+   "start": "2026-12-15T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892942|total|over": {
+   "text": "NHL 🏒\n\nRangers/Flyers o5.5 (-135)\n\nThe Rangers are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-16T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892944": {
+   "text": "NHL 🏒\n\nCanucks ML (+215)\n\nThe Canucks have won 7 of the last 10 meetings with the Ducks. This matchup has consistently gone their way.",
+   "start": "2026-12-16T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401910131": {
+   "text": "NBA 🏀\n\nMavericks ML (+243)\n\nOver the last five, the Mavericks are +8.0 per game while the 76ers sit at -12.0. That's a real gap in how these teams are playing right now.",
+   "start": "2026-12-17T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401891810|total|over": {
+   "text": "NHL 🏒\n\nBlackhawks/Senators o5.5 (-125)\n\nBlackhawks games are averaging 6.3 total goals this season and Senators games 6.0. A 5.5 line sits on the wrong side of both, so we're on the over.",
+   "start": "2026-12-18T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892956|total|over": {
+   "text": "NHL 🏒\n\nRed Wings/Flyers o5.5 (-130)\n\nThe Flyers and Red Wings are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-18T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892957|total|under": {
+   "text": "NHL 🏒\n\nKraken/Penguins u6.5 (-105)\n\nShot volume points under: these teams' recent games average 53.9 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-12-18T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892954": {
+   "text": "NHL 🏒\n\nSabres ML (-102)\n\nTrending teams win: Sabres 6-4 in the last 10, Canadiens just 3-7 in theirs. Recent form gap makes this number worth backing.",
+   "start": "2026-12-18T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892954|total|under": {
+   "text": "NHL 🏒\n\nCanadiens/Sabres u6.5 (-115)\n\nGoals against are the story: Sabres have conceded 3.2 per game over their last five and Canadiens 2.8. Two stingy teams make the under the play.",
+   "start": "2026-12-18T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910143": {
+   "text": "NBA 🏀\n\nKings ML (+268)\n\nPelicans are 1-4 in their last five. Struggling teams get priced on reputation; we'd rather back the Kings here.",
+   "start": "2026-12-18T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892963|total|under": {
+   "text": "NHL 🏒\n\nMammoth/Oilers u6.5 (-118)\n\nThe under 6.5 would have hit in 6 of the Mammoth' last 10 games and 10 of the Oilers' last 10. Both teams keep landing on this side of the number.",
+   "start": "2026-12-19T15:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892964|total|under": {
+   "text": "NHL 🏒\n\nLightning/Maple Leafs u6.5 (-122)\n\nShot volume points under: these teams' recent games average 51.5 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-12-19T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892966|total|over": {
+   "text": "NHL 🏒\n\nKings/Blue Jackets o5.5 (-130)\n\nNeither defense is holding up: Blue Jackets allowing 4.4 a game over their last five, Kings 3.2. Two leaky back ends make this total too low.",
+   "start": "2026-12-19T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892967|total|over": {
+   "text": "NHL 🏒\n\nCanadiens/Wild o5.5 (-135)\n\nSeason O/U records: Canadiens 18-16, Wild 18-17 to the over. Both teams have consistently beaten the number this way.",
+   "start": "2026-12-19T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892968|total|over": {
+   "text": "NHL 🏒\n\nStars/Jets o5.5 (-115)\n\nOffenses are rolling: Jets scoring 3.0 a game over their last five, Stars 3.6. Put those together and 5.5 looks short.",
+   "start": "2026-12-19T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401891811|total|over": {
+   "text": "NHL 🏒\n\nSenators/Blackhawks o5.5 (-130)\n\nAgainst their own closing totals, Senators games are 17-18 to the over this season and Blackhawks games 18-14. Books keep misjudging both.",
+   "start": "2026-12-20T08:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873134": {
+   "text": "NFL 🏈\n\nSaints ML (+263)\n\nThis line opened at +170 and we got +263. Buying the Saints after the market moved the wrong way gives us the better number.",
+   "start": "2026-12-20T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873127": {
+   "text": "NFL 🏈\n\nFalcons ML (+208)\n\nThis line opened at +154 and we got +208. Buying the Falcons after the market moved the wrong way gives us the better number.",
+   "start": "2026-12-20T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892970|total|under": {
+   "text": "NHL 🏒\n\nFlyers/Bruins u6.5 (-130)\n\nThese two have gone under 6.5 in 5 of their last 7 meetings. The matchup keeps producing low totals.",
+   "start": "2026-12-20T13:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873135": {
+   "text": "NFL 🏈\n\nCardinals ML (+205)\n\nThis line opened at +100 and we got +205. Buying the Cardinals after the market moved the wrong way gives us the better number.",
+   "start": "2026-12-20T16:05-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892971|total|over": {
+   "text": "NHL 🏒\n\nLightning/Red Wings o5.5 (-130)\n\nOffenses are rolling: Red Wings scoring 3.4 a game over their last five, Lightning 3.8. Put those together and 5.5 looks short.",
+   "start": "2026-12-20T17:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892973|total|over": {
+   "text": "NHL 🏒\n\nStars/Jets o5.5 (-120)\n\nTrend check: Stars games have gone over 5.5 8 of their last 10; Jets games 5 of 10. Two teams pointing the same way.",
+   "start": "2026-12-20T17:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910152": {
+   "text": "NBA 🏀\n\nJazz ML (+233)\n\nMatchup edge: the Jazz are scoring 116.1 a game over their last 10 and the Cavaliers are allowing 119.3. Both are above the league average of 112.6.",
+   "start": "2026-12-20T18:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892975|total|over": {
+   "text": "NHL 🏒\n\nRangers/Islanders o5.5 (-125)\n\nThe Islanders are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-20T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892976|total|under": {
+   "text": "NHL 🏒\n\nDucks/Oilers u6.5 (-105)\n\nDucks and Oilers games over the last 10 have produced 51.9 total shots a night. That kind of grind keeps scoring down, which is why we're on the under 6.5.",
+   "start": "2026-12-20T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910156": {
+   "text": "NBA 🏀\n\nPistons ML (+241)\n\nAt +241 the market prices the Pistons at about 29%, yet they've won 59% of their games this season. That's a cheap price.",
+   "start": "2026-12-20T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892980": {
+   "text": "NHL 🏒\n\nFlyers ML (-105)\n\nBlue Jackets have been leaking 4.6 goals per game over their last five; Flyers are holding teams to 1.6. That defensive gap is worth paying for.",
+   "start": "2026-12-21T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892980|total|over": {
+   "text": "NHL 🏒\n\nBlue Jackets/Flyers o5.5 (-135)\n\nOffenses are rolling: Flyers scoring 4.2 a game over their last five, Blue Jackets 3.0. Put those together and 5.5 looks short.",
+   "start": "2026-12-21T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910164": {
+   "text": "NBA 🏀\n\nSuns ML (+271)\n\nOver the last five, the Suns are +6.6 per game while the Timberwolves sit at -1.0. That's a real gap in how these teams are playing right now.",
+   "start": "2026-12-21T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nfl|401873139": {
+   "text": "NFL 🏈\n\nPatriots ML (+449)\n\nAt +449 the market prices the Patriots at about 18%, yet they've won 54% of their games this season. That's a cheap price.",
+   "start": "2026-12-21T20:15-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892981": {
+   "text": "NHL 🏒\n\nCanucks ML (+225)\n\nThe Mammoth are 12-6 in games decided by 1 or fewer this season. That kind of close-game record rarely holds, and their price is built on it.",
+   "start": "2026-12-21T21:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910168": {
+   "text": "NBA 🏀\n\nClippers ML (+269)\n\nThe Clippers already have 2 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-12-21T22:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nhl|401892983": {
+   "text": "NHL 🏒\n\nBlues ML (+200)\n\nRecords say Lightning, scoring says Blues: Blues are +0.14 per game on the season vs +0.12 for Lightning. Buying the team the underlying numbers like.",
+   "start": "2026-12-22T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892987|total|under": {
+   "text": "NHL 🏒\n\nCanadiens/Blue Jackets u6.5 (-135)\n\nShot volume points under: these teams' recent games average 54.4 combined shots. Low event hockey usually stays under 6.5.",
+   "start": "2026-12-22T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892988|total|over": {
+   "text": "NHL 🏒\n\nMaple Leafs/Red Wings o5.5 (-142)\n\nThe Maple Leafs are on a back-to-back. Tired legs mean sloppier defense, and that tends to push totals up.",
+   "start": "2026-12-22T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892989|total|over": {
+   "text": "NHL 🏒\n\nJets/Predators o5.5 (-142)\n\nTrend check: Jets games have gone over 5.5 6 of their last 10; Predators games 6 of 10. Two teams pointing the same way.",
+   "start": "2026-12-22T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892990|total|over": {
+   "text": "NHL 🏒\n\nFlames/Stars o5.5 (-118)\n\nNeither defense is holding up: Stars allowing 3.8 a game over their last five, Flames 3.6. Two leaky back ends make this total too low.",
+   "start": "2026-12-22T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cukey|nhl|401892991|total|over": {
+   "text": "NHL 🏒\n\nKings/Wild o5.5 (-130)\n\nIn 5 of the last 7 Kings-Wild games, the total landed over 5.5. History in this matchup backs the play.",
+   "start": "2026-12-22T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nhl|401892992": {
+   "text": "NHL 🏒\n\nKraken ML (+102)\n\nThe Kraken attack (4.1 per game, last 10) runs into a Sharks defense giving up 3.8. That's a mismatch the line doesn't fully price.",
+   "start": "2026-12-22T21:40-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "dawgz|nba|401910172": {
+   "text": "NBA 🏀\n\nPistons ML (+106)\n\nRecords say Hawks, scoring says Pistons: Pistons are +3.97 per game on the season vs +1.93 for Hawks. Buying the team the underlying numbers like.",
+   "start": "2026-12-23T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910174": {
+   "text": "NBA 🏀\n\nWizards ML (+250)\n\nImplied odds at +250: 29%. Actual Wizards win rate this season: 37%. The gap is the value.",
+   "start": "2026-12-23T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910175": {
+   "text": "NBA 🏀\n\nTrail Blazers ML (+317)\n\nThe Trail Blazers are 10-6 on the road this season, a much better team in this spot than their overall record shows.",
+   "start": "2026-12-23T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "ats|401910179": {
+   "text": "NBA 🏀\n\nRockets -5.5 (-116)\n\nOver the last five, the Rockets are +4.4 per game while the 76ers sit at -15.0. That's a real gap in how these teams are playing right now.",
+   "start": "2026-12-23T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "median|nba|401910180": {
+   "text": "NBA 🏀\n\nRaptors ML (+217)\n\nThe Raptors already have 5 wins over teams with winning records this season. They can play with good teams, and this price gives them little credit for it.",
+   "start": "2026-12-23T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  }
+ }
+}
