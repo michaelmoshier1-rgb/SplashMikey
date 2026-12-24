@@ -390,10 +390,13 @@ function results() {
   let h = `<div class="hero"><div class="big2"><span id="hv"></span><span class="roi" id="hr"></span></div><div class="chg" id="hc"></div><div id="c1"></div>
     <div class="rng2">${RANGES.map(r => `<button data-r2="${r}" class="${r === RANGE ? 'on' : ''}">${r}</button>`).join('')}</div></div>
     <div class="kpis">${tile('All time', S, dayStreak(all))}${tile('Today', T)}</div>`;
-  h += `<div class="panel"><table class="spt"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th class="l">Model</th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th></tr>` +
-    (groups.length ? groups.map(({k, s}) => { const g = s.w + s.l + s.pu;
+  const sptTable = (head, gs) => `<div class="panel"><table class="spt"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th class="l">${head}</th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th></tr>` +
+    (gs.length ? gs.map(({k, s}) => { const g = s.w + s.l + s.pu;
       return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u, 1) + 'u' : '0.0u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
       : '<tr><td class="l" colspan="5">No plays yet.</td></tr>') + `</table></div>`;
+  h += sptTable('Model', groups);
+  const sports = [...new Set(all.map(b => b.sport))].map(sp => ({k: LAB[sp] || sp.toUpperCase(), s: stats(all.filter(b => b.sport === sp))})).sort((a, b) => b.s.u - a.s.u);
+  h += sptTable('Sport', sports);
   h += `<div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map(d => dayMenu(d, all.filter(b => b.date === d), !!DOPEN['r' + d], true).replace('data-d="' + d + '"', 'data-d="r' + d + '"')).join('')}`;
   return h;
 }
