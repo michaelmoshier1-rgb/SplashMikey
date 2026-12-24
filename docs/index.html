@@ -400,6 +400,9 @@ function results() {
   const ltype = b => (b.player || '').includes(' @ ') || b.mname ? ({spread: 'Spreads', total: 'Totals', ml: 'Moneylines'}[b.market] || b.market) : 'Props';
   const types = [...new Set(all.map(ltype))].map(k => ({k, s: stats(all.filter(b => ltype(b) === k))})).sort((a, b) => b.s.u - a.s.u);
   h += sptTable('Line type', types);
+  const sl = b => `${LAB[b.sport] || b.sport.toUpperCase()} ${ltype(b)}`;
+  const combos = [...new Set(all.map(sl))].map(k => ({k, s: stats(all.filter(b => sl(b) === k))})).sort((a, b) => b.s.u - a.s.u);
+  h += sptTable('Sport + line', combos);
   h += `<div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map(d => dayMenu(d, all.filter(b => b.date === d), !!DOPEN['r' + d], true).replace('data-d="' + d + '"', 'data-d="r' + d + '"')).join('')}`;
   return h;
 }
