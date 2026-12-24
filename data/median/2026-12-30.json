@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-30",
+ "bets": [
+  {
+   "key": "median|ncaaf|401874427",
+   "date": "2026-12-30",
+   "sport": "ncaaf",
+   "game": "401874427",
+   "start": "2026-12-30T11:30-05:00",
+   "side": "under",
+   "price": 220.0,
+   "ml_home": -270.0,
+   "ml_away": 220.0,
+   "player": "LOU @ AUB",
+   "pick": "LOU ML",
+   "team": "AUB",
+   "opp": "LOU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png"
+   ],
+   "tv": null,
+   "elo": [
+    1610,
+    1498
+   ],
+   "elo_median": 1480,
+   "zone": "green",
+   "at": "2026-12-24T09:16-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0127
+  }
+ ]
+}

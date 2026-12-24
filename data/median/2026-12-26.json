@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-26",
+ "bets": [
+  {
+   "key": "median|ncaaf|401874419",
+   "date": "2026-12-26",
+   "sport": "ncaaf",
+   "game": "401874419",
+   "start": "2026-12-26T15:30-05:00",
+   "side": "under",
+   "price": 205.0,
+   "ml_home": -250.0,
+   "ml_away": 205.0,
+   "player": "ILL @ UNC",
+   "pick": "ILL ML",
+   "team": "UNC",
+   "opp": "ILL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+   ],
+   "tv": null,
+   "elo": [
+    1522,
+    1562
+   ],
+   "elo_median": 1480,
+   "zone": "green",
+   "at": "2026-12-24T09:16-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0133
+  }
+ ]
+}

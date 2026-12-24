@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-27",
+ "bets": [
+  {
+   "key": "median|nfl|401873148",
+   "date": "2026-12-27",
+   "sport": "nfl",
+   "game": "401873148",
+   "start": "2026-12-27T13:00-05:00",
+   "side": "under",
+   "price": 227.0,
+   "ml_home": -277.0,
+   "ml_away": 227.0,
+   "player": "ARI @ NO",
+   "pick": "ARI ML",
+   "team": "NO",
+   "opp": "ARI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+   ],
+   "tv": null,
+   "elo": [
+    1307,
+    1377
+   ],
+   "elo_median": 1498.5,
+   "zone": "red",
+   "at": "2026-12-24T09:16-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0119
+  }
+ ]
+}
