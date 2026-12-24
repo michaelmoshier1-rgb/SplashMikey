@@ -21,7 +21,8 @@ OUT = os.path.join(C.DOCS, "dawgz.json")
 VARIANTS = {"dawgz": (DIR, OUT), "median": (os.path.join(C.DATA, "median"), os.path.join(C.DOCS, "median.json"))}
 BIG_MIN = 200
 MIN_GAMES = {"nfl": 8, "ncaaf": 3, "nba": 10, "ncaab": 3, "nhl": 20, "atp": 20, "wta": 20}   # same lists as the Elo tab
-MEDIAN_SPORTS = SPORTS + ["atp", "wta"]                       # +Median covers tennis too
+MEDIAN_SPORTS = ["nfl", "nba", "nhl"]                        # +Median: pro leagues only (no college, no tennis)
+FAV_MAX = -199                                                # +Median favorites: -199 or shorter (-188, -150, ...)
 
 
 def pkey(name):
@@ -287,14 +288,19 @@ def scan_median(now):
             full = (lines._get(f"data/games/{sp}/{g['start'][:7]}.json") or {}).get(str(g["id"])) or {}
             hm, aw = full.get("home") or g.get("home") or {}, full.get("away") or g.get("away") or {}
             h, a = ((pkey(hm.get("name")), pkey(aw.get("name"))) if tennis else (str(hm.get("id")), str(aw.get("id"))))
-            if h not in el or a not in el or not ((el[h] > med and el[a] > med) or (el[h] < med and el[a] < med)):
+            if h not in el or a not in el:
                 continue
             qh, qa = am_to_prob(ml[0]), am_to_prob(ml[1])
             if qh == qa:
                 continue
-            side = "home" if qh < qa else "away"
-            price = ml[0] if side == "home" else ml[1]
-            if price < BIG_MIN:
+            dog, fav = ("home", "away") if qh < qa else ("away", "home")
+            e_dog, e_fav = (el[h], el[a]) if dog == "home" else (el[a], el[h])
+            p_dog, p_fav = (ml[0], ml[1]) if dog == "home" else (ml[1], ml[0])
+            if ((e_dog > med and e_fav > med) or (e_dog < med and e_fav < med)) and p_dog >= BIG_MIN:
+                side, price, rule = dog, p_dog, "dog"           # same tier, the dog at +200 or longer
+            elif e_fav > med > e_dog and FAV_MAX <= p_fav < 0:
+                side, price, rule = fav, p_fav, "fav"           # above-median favorite vs below-median dog, -199 or shorter
+            else:
                 continue
             team = hm if side == "home" else aw
             ab = (lambda t: t.get("short") or t.get("abbr")) if tennis else (lambda t: t.get("abbr"))
@@ -304,7 +310,7 @@ def scan_median(now):
                  "player": f"{ab(aw)} @ {ab(hm)}", "pick": f"{ab(team)} ML", "team": ab(hm), "opp": ab(aw), "home": side == "home",
                  "logos": [team.get("logo")] if team.get("logo") else [], "tv": g.get("tv"),
                  "elo": [round(el[h]), round(el[a])] if side == "home" else [round(el[a]), round(el[h])],
-                 "elo_median": round(med, 1), "zone": "green" if el[h] > med else "red",
+                 "elo_median": round(med, 1), "zone": "split" if rule == "fav" else ("green" if el[h] > med else "red"), "rule": rule,
                  "at": now.isoformat(timespec="minutes"), "src": "median", "market": "ml"}
             p = os.path.join(DIR_, f"{date}.json")
             lk = _load(p, {"date": date, "bets": []})
