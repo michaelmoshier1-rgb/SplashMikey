@@ -131,7 +131,10 @@
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
    ],
    "min": -108,
-   "tv": "NBA League Pass"
+   "tv": "NBA League Pass",
+   "res": "loss",
+   "profit": -1.0,
+   "actual": 11.0
   }
  ],
  "at": "2026-12-23T07:23-05:00"
