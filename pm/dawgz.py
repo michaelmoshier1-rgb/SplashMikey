@@ -224,7 +224,7 @@ def pick_big(date, now=None):
     return out
 
 
-def notify(bets, title):
+def notify(bets, title, tag="dog"):
     """ntfy push (repo secret NTFY_TOPIC)."""
     import urllib.request
     topic = os.environ.get("NTFY_TOPIC", "").strip()
@@ -234,7 +234,7 @@ def notify(bets, title):
     body = "\n".join(f"{lab.get(b['sport'], b['sport'].upper())} {b['player']}: {b['pick']} {'+' if b['price'] > 0 else ''}{b['price']:g}"
                      for b in sorted(bets, key=lambda b: b["start"]))
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), method="POST",
-                                 headers={"Title": title, "Tags": "dog", "Priority": "high",
+                                 headers={"Title": title, "Tags": tag, "Priority": "high",
                                           "Click": "https://michaelmoshier1-rgb.github.io/SplashMikey/"})
     try:
         urllib.request.urlopen(req, timeout=15)
@@ -330,6 +330,8 @@ def lock(date, now, v="dawgz"):
     bets = pick_big(date, now) if v == "median" else pick_games(date, now)
     _save(p, {"date": date, "locked_at": now.isoformat(timespec="minutes"), "bets": bets})
     print(f"{v}: {len(bets)} plays locked for {date}")
+    if v == "dawgz" and bets:
+        notify(bets, f"+Dawgz - {len(bets)} play{'s' if len(bets) != 1 else ''} locked", tag="wolf")
     return True
 
 
