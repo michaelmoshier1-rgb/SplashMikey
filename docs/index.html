@@ -520,7 +520,7 @@ function eloTab() {
   if (!E || !E.sports) return '<div class="emptymsg">Loading Elo…</div>';
   if (!E.sports[ESP]) ESP = 'nba';
   const tennis = ESP === 'atp' || ESP === 'wta', all = E.sports[ESP] || [];
-  const es = all.map(t => t.elo).sort((x, y) => x - y), med = es.length ? (es.length % 2 ? es[(es.length - 1) / 2] : (es[es.length / 2 - 1] + es[es.length / 2]) / 2) : 0;
+  const med = all.length ? all.reduce((x, t) => x + t.elo, 0) / all.length : 0;   // league average Elo
   const q = EQ.trim().toLowerCase();
   const rows = all.map((t, i) => [i + 1, t]).filter(([, t]) => !q || (t.name || '').toLowerCase().includes(q) || (t.abbr || '').toLowerCase().includes(q));
   const chg = c => c == null ? '<span style="color:var(--muted)">–</span>' : c === 0 ? '<span style="color:var(--muted)">0</span>' : `<span style="color:${c > 0 ? 'var(--green)' : 'var(--red)'}">${c > 0 ? '+' : '−'}${Math.abs(c)}</span>`;
