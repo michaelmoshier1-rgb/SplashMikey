@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-17",
+ "locked_at": "2026-11-17T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401925012",
+   "date": "2026-11-17",
+   "sport": "ncaab",
+   "game": "401925012",
+   "start": "2026-11-17T20:00-05:00",
+   "side": "over",
+   "price": 114.0,
+   "ml_home": 114.0,
+   "ml_away": -135.0,
+   "player": "LAM @ OMA",
+   "pick": "OMA ML",
+   "team": "OMA",
+   "opp": "LAM",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png"
+   ],
+   "tv": null,
+   "elo": [
+    1550,
+    1515
+   ],
+   "rec": [
+    "3-2",
+    "2-1"
+   ],
+   "at": "2026-11-17T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.037,
+   "close": -112.0
+  }
+ ]
+}

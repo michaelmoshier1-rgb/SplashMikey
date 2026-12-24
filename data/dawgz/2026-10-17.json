@@ -1,0 +1,44 @@
+{
+ "date": "2026-10-17",
+ "locked_at": "2026-10-17T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaaf|401858494",
+   "date": "2026-10-17",
+   "sport": "ncaaf",
+   "game": "401858494",
+   "start": "2026-10-17T19:30-04:00",
+   "side": "under",
+   "price": 130.0,
+   "ml_home": -155.0,
+   "ml_away": 130.0,
+   "player": "WIS @ UCLA",
+   "pick": "WIS ML",
+   "team": "UCLA",
+   "opp": "WIS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png"
+   ],
+   "tv": null,
+   "elo": [
+    1530,
+    1509
+   ],
+   "rec": [
+    "2-1",
+    "1-0"
+   ],
+   "at": "2026-10-17T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0391,
+   "close": 102.0
+  }
+ ]
+}

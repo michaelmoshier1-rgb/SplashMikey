@@ -1,0 +1,81 @@
+{
+ "date": "2026-11-01",
+ "locked_at": "2026-11-01T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nhl|401892625",
+   "date": "2026-11-01",
+   "sport": "nhl",
+   "game": "401892625",
+   "start": "2026-11-01T15:30-05:00",
+   "side": "under",
+   "price": -102.0,
+   "ml_home": -118.0,
+   "ml_away": -102.0,
+   "player": "MIN @ WSH",
+   "pick": "MIN ML",
+   "team": "WSH",
+   "opp": "MIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "elo": [
+    1537,
+    1527
+   ],
+   "rec": [
+    "7-6",
+    "7-3"
+   ],
+   "at": "2026-11-01T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.98,
+   "clv": 0.0211,
+   "close": -122.0
+  },
+  {
+   "key": "dawgz|nba|401909905",
+   "date": "2026-11-01",
+   "sport": "nba",
+   "game": "401909905",
+   "start": "2026-11-01T20:30-05:00",
+   "side": "under",
+   "price": 110.0,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "player": "LAC @ GS",
+   "pick": "LAC ML",
+   "team": "GS",
+   "opp": "LAC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "tv": null,
+   "elo": [
+    1486,
+    1463
+   ],
+   "rec": [
+    "1-4",
+    "3-3"
+   ],
+   "at": "2026-11-01T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0189,
+   "close": 110.0
+  }
+ ]
+}

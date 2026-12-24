@@ -1,0 +1,44 @@
+{
+ "date": "2026-10-13",
+ "locked_at": "2026-10-13T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nhl|401892498",
+   "date": "2026-10-13",
+   "sport": "nhl",
+   "game": "401892498",
+   "start": "2026-10-13T20:45-04:00",
+   "side": "under",
+   "price": -108.0,
+   "ml_home": -112.0,
+   "ml_away": -108.0,
+   "player": "COL @ DAL",
+   "pick": "COL ML",
+   "team": "DAL",
+   "opp": "COL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+   ],
+   "tv": null,
+   "elo": [
+    1562,
+    1539
+   ],
+   "rec": [
+    "1-2",
+    "1-1"
+   ],
+   "at": "2026-10-13T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.926,
+   "clv": -0.0301,
+   "close": -105.0
+  }
+ ]
+}

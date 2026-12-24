@@ -1,0 +1,81 @@
+{
+ "date": "2026-10-27",
+ "locked_at": "2026-10-27T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nhl|401892585",
+   "date": "2026-10-27",
+   "sport": "nhl",
+   "game": "401892585",
+   "start": "2026-10-27T19:00-04:00",
+   "side": "over",
+   "price": -105.0,
+   "ml_home": -105.0,
+   "ml_away": -115.0,
+   "player": "CBJ @ PHI",
+   "pick": "PHI ML",
+   "team": "PHI",
+   "opp": "CBJ",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+   ],
+   "tv": null,
+   "elo": [
+    1492,
+    1491
+   ],
+   "rec": [
+    "3-6",
+    "3-4"
+   ],
+   "at": "2026-10-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0339,
+   "close": 100.0
+  },
+  {
+   "key": "dawgz|nhl|401892592",
+   "date": "2026-10-27",
+   "sport": "nhl",
+   "game": "401892592",
+   "start": "2026-10-27T21:00-04:00",
+   "side": "under",
+   "price": 110.0,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "player": "MIN @ UTA",
+   "pick": "MIN ML",
+   "team": "UTA",
+   "opp": "MIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "elo": [
+    1536,
+    1512
+   ],
+   "rec": [
+    "6-5",
+    "6-3"
+   ],
+   "at": "2026-10-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.1,
+   "clv": 0.0064,
+   "close": -102.0
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "date": "2026-10-20",
+ "locked_at": "2026-10-20T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nhl|401892546",
+   "date": "2026-10-20",
+   "sport": "nhl",
+   "game": "401892546",
+   "start": "2026-10-20T21:00-04:00",
+   "side": "under",
+   "price": 102.0,
+   "ml_home": -122.0,
+   "ml_away": 102.0,
+   "player": "MIN @ EDM",
+   "pick": "MIN ML",
+   "team": "EDM",
+   "opp": "MIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "elo": [
+    1532,
+    1526
+   ],
+   "rec": [
+    "4-3",
+    "4-1"
+   ],
+   "at": "2026-10-20T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0275,
+   "close": 105.0
+  },
+  {
+   "key": "dawgz|nhl|401892549",
+   "date": "2026-10-20",
+   "sport": "nhl",
+   "game": "401892549",
+   "start": "2026-10-20T22:45-04:00",
+   "side": "under",
+   "price": -108.0,
+   "ml_home": -112.0,
+   "ml_away": -108.0,
+   "player": "TB @ VGK",
+   "pick": "TB ML",
+   "team": "VGK",
+   "opp": "TB",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+   ],
+   "tv": null,
+   "elo": [
+    1551,
+    1550
+   ],
+   "rec": [
+    "4-1",
+    "6-1"
+   ],
+   "at": "2026-10-20T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.926,
+   "clv": -0.0192,
+   "close": -110.0
+  }
+ ]
+}

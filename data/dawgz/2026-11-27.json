@@ -1,0 +1,229 @@
+{
+ "date": "2026-11-27",
+ "locked_at": "2026-11-27T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaaf|401862840",
+   "date": "2026-11-27",
+   "sport": "ncaaf",
+   "game": "401862840",
+   "start": "2026-11-27T12:00-05:00",
+   "side": "under",
+   "price": 110.0,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "player": "TLSA @ UTSA",
+   "pick": "TLSA ML",
+   "team": "UTSA",
+   "opp": "TLSA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png"
+   ],
+   "tv": null,
+   "elo": [
+    1521,
+    1510
+   ],
+   "rec": [
+    "1-2",
+    "2-2"
+   ],
+   "at": "2026-11-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0412,
+   "close": -118.0
+  },
+  {
+   "key": "dawgz|ncaab|401921224",
+   "date": "2026-11-27",
+   "sport": "ncaab",
+   "game": "401921224",
+   "start": "2026-11-27T14:00-05:00",
+   "side": "under",
+   "price": 195.0,
+   "ml_home": -238.0,
+   "ml_away": 195.0,
+   "player": "NAVY @ FAIR",
+   "pick": "NAVY ML",
+   "team": "FAIR",
+   "opp": "NAVY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png"
+   ],
+   "tv": null,
+   "elo": [
+    1587,
+    1561
+   ],
+   "rec": [
+    "5-3",
+    "4-2"
+   ],
+   "at": "2026-11-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0026,
+   "close": 185.0
+  },
+  {
+   "key": "dawgz|ncaaf|401856759",
+   "date": "2026-11-27",
+   "sport": "ncaaf",
+   "game": "401856759",
+   "start": "2026-11-27T15:30-05:00",
+   "side": "over",
+   "price": 180.0,
+   "ml_home": 180.0,
+   "ml_away": -218.0,
+   "player": "FLA @ FSU",
+   "pick": "FSU ML",
+   "team": "FSU",
+   "opp": "FLA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png"
+   ],
+   "tv": null,
+   "elo": [
+    1516,
+    1501
+   ],
+   "rec": [
+    "3-4",
+    "4-4"
+   ],
+   "at": "2026-11-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0479,
+   "close": 210.0
+  },
+  {
+   "key": "dawgz|nhl|401892803",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892803",
+   "start": "2026-11-27T16:00-05:00",
+   "side": "under",
+   "price": 105.0,
+   "ml_home": -125.0,
+   "ml_away": 105.0,
+   "player": "COL @ MIN",
+   "pick": "COL ML",
+   "team": "MIN",
+   "opp": "COL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+   ],
+   "tv": null,
+   "elo": [
+    1573,
+    1567
+   ],
+   "rec": [
+    "12-10",
+    "16-9"
+   ],
+   "at": "2026-11-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.05,
+   "clv": -0.0052,
+   "close": -102.0
+  },
+  {
+   "key": "dawgz|ncaab|401921718",
+   "date": "2026-11-27",
+   "sport": "ncaab",
+   "game": "401921718",
+   "start": "2026-11-27T17:00-05:00",
+   "side": "over",
+   "price": 275.0,
+   "ml_home": 275.0,
+   "ml_away": -345.0,
+   "player": "TEX @ SMC",
+   "pick": "SMC ML",
+   "team": "SMC",
+   "opp": "TEX",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2608.png"
+   ],
+   "tv": null,
+   "elo": [
+    1786,
+    1708
+   ],
+   "rec": [
+    "7-1",
+    "7-0"
+   ],
+   "at": "2026-11-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0107,
+   "close": 275.0
+  },
+  {
+   "key": "dawgz|nhl|401892807",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892807",
+   "start": "2026-11-27T19:30-05:00",
+   "side": "under",
+   "price": 114.0,
+   "ml_home": -135.0,
+   "ml_away": 114.0,
+   "player": "WPG @ NYI",
+   "pick": "WPG ML",
+   "team": "NYI",
+   "opp": "WPG",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+   ],
+   "tv": null,
+   "elo": [
+    1492,
+    1489
+   ],
+   "rec": [
+    "11-12",
+    "11-11"
+   ],
+   "at": "2026-11-27T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.14,
+   "clv": 0.0153,
+   "close": -102.0
+  }
+ ]
+}

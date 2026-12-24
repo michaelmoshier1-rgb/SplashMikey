@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-28",
+ "locked_at": "2026-11-28T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401928848",
+   "date": "2026-11-28",
+   "sport": "ncaab",
+   "game": "401928848",
+   "start": "2026-11-28T15:00-05:00",
+   "side": "under",
+   "price": 136.0,
+   "ml_home": -162.0,
+   "ml_away": 136.0,
+   "player": "TOL @ VAL",
+   "pick": "TOL ML",
+   "team": "VAL",
+   "opp": "TOL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
+   ],
+   "tv": null,
+   "elo": [
+    1602,
+    1569
+   ],
+   "rec": [
+    "3-3",
+    "4-2"
+   ],
+   "at": "2026-11-28T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0606,
+   "close": 164.0
+  },
+  {
+   "key": "dawgz|ncaab|401911312",
+   "date": "2026-11-28",
+   "sport": "ncaab",
+   "game": "401911312",
+   "start": "2026-11-28T15:00-05:00",
+   "side": "under",
+   "price": 110.0,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "player": "BRWN @ AF",
+   "pick": "BRWN ML",
+   "team": "AF",
+   "opp": "BRWN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png"
+   ],
+   "tv": null,
+   "elo": [
+    1468,
+    1419
+   ],
+   "rec": [
+    "3-5",
+    "4-3"
+   ],
+   "at": "2026-11-28T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0592,
+   "close": 130.0
+  },
+  {
+   "key": "dawgz|ncaab|401927367",
+   "date": "2026-11-28",
+   "sport": "ncaab",
+   "game": "401927367",
+   "start": "2026-11-28T18:00-05:00",
+   "side": "over",
+   "price": 195.0,
+   "ml_home": 195.0,
+   "ml_away": -238.0,
+   "player": "DRKE @ NDSU",
+   "pick": "NDSU ML",
+   "team": "NDSU",
+   "opp": "DRKE",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png"
+   ],
+   "tv": null,
+   "elo": [
+    1544,
+    1541
+   ],
+   "rec": [
+    "3-6",
+    "4-3"
+   ],
+   "at": "2026-11-28T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0163,
+   "close": 170.0
+  },
+  {
+   "key": "dawgz|nhl|401892818",
+   "date": "2026-11-28",
+   "sport": "nhl",
+   "game": "401892818",
+   "start": "2026-11-28T19:30-05:00",
+   "side": "over",
+   "price": -108.0,
+   "ml_home": -108.0,
+   "ml_away": -112.0,
+   "player": "NYI @ PHI",
+   "pick": "PHI ML",
+   "team": "PHI",
+   "opp": "NYI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+   ],
+   "tv": null,
+   "elo": [
+    1487,
+    1484
+   ],
+   "rec": [
+    "10-14",
+    "11-12"
+   ],
+   "at": "2026-11-28T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.062,
+   "close": 110.0
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-02",
+ "locked_at": "2026-11-02T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401909914",
+   "date": "2026-11-02",
+   "sport": "nba",
+   "game": "401909914",
+   "start": "2026-11-02T20:00-05:00",
+   "side": "under",
+   "price": 205.0,
+   "ml_home": -250.0,
+   "ml_away": 205.0,
+   "player": "NO @ MEM",
+   "pick": "NO ML",
+   "team": "MEM",
+   "opp": "NO",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+   ],
+   "tv": null,
+   "elo": [
+    1415,
+    1408
+   ],
+   "rec": [
+    "2-4",
+    "6-0"
+   ],
+   "at": "2026-11-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.05,
+   "clv": 0.0176,
+   "close": 178.0
+  }
+ ]
+}

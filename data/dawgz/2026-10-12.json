@@ -1,0 +1,44 @@
+{
+ "date": "2026-10-12",
+ "locked_at": "2026-10-12T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nhl|401892485",
+   "date": "2026-10-12",
+   "sport": "nhl",
+   "game": "401892485",
+   "start": "2026-10-12T13:00-04:00",
+   "side": "over",
+   "price": -108.0,
+   "ml_home": -108.0,
+   "ml_away": -112.0,
+   "player": "FLA @ BUF",
+   "pick": "BUF ML",
+   "team": "BUF",
+   "opp": "FLA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+   ],
+   "tv": null,
+   "elo": [
+    1532,
+    1500
+   ],
+   "rec": [
+    "1-2",
+    "1-1"
+   ],
+   "at": "2026-10-12T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.926,
+   "clv": -0.0084,
+   "close": -115.0
+  }
+ ]
+}

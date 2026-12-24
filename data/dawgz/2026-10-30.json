@@ -1,0 +1,81 @@
+{
+ "date": "2026-10-30",
+ "locked_at": "2026-10-30T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401909280",
+   "date": "2026-10-30",
+   "sport": "nba",
+   "game": "401909280",
+   "start": "2026-10-30T19:30-04:00",
+   "side": "under",
+   "price": 105.0,
+   "ml_home": -125.0,
+   "ml_away": 105.0,
+   "player": "NY @ PHI",
+   "pick": "NY ML",
+   "team": "PHI",
+   "opp": "NY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+   ],
+   "tv": null,
+   "elo": [
+    1736,
+    1578
+   ],
+   "rec": [
+    "2-3",
+    "4-1"
+   ],
+   "at": "2026-10-30T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0952,
+   "close": -155.0
+  },
+  {
+   "key": "dawgz|nhl|401892613",
+   "date": "2026-10-30",
+   "sport": "nhl",
+   "game": "401892613",
+   "start": "2026-10-30T20:00-04:00",
+   "side": "over",
+   "price": 102.0,
+   "ml_home": 102.0,
+   "ml_away": -122.0,
+   "player": "SEA @ CGY",
+   "pick": "CGY ML",
+   "team": "CGY",
+   "opp": "SEA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+   ],
+   "tv": null,
+   "elo": [
+    1472,
+    1466
+   ],
+   "rec": [
+    "5-4",
+    "6-4"
+   ],
+   "at": "2026-10-30T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.02,
+   "clv": -0.0059,
+   "close": -105.0
+  }
+ ]
+}

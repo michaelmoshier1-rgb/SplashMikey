@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-10",
+ "locked_at": "2026-12-10T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401938680",
+   "date": "2026-12-10",
+   "sport": "nba",
+   "game": "401938680",
+   "start": "2026-12-10T19:00-05:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -197.0,
+   "ml_away": 164.0,
+   "player": "DET @ PHI",
+   "pick": "DET ML",
+   "team": "PHI",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+   ],
+   "tv": null,
+   "elo": [
+    1626,
+    1608
+   ],
+   "rec": [
+    "14-8",
+    "18-6"
+   ],
+   "at": "2026-12-10T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.64,
+   "clv": -0.008,
+   "close": 159.0
+  },
+  {
+   "key": "dawgz|nhl|401892896",
+   "date": "2026-12-10",
+   "sport": "nhl",
+   "game": "401892896",
+   "start": "2026-12-10T19:00-05:00",
+   "side": "under",
+   "price": 105.0,
+   "ml_home": -125.0,
+   "ml_away": 105.0,
+   "player": "VGK @ OTT",
+   "pick": "VGK ML",
+   "team": "OTT",
+   "opp": "VGK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1543,
+    1541
+   ],
+   "rec": [
+    "17-12",
+    "19-12"
+   ],
+   "at": "2026-12-10T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0392,
+   "close": 114.0
+  }
+ ]
+}

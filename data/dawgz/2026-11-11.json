@@ -1,0 +1,192 @@
+{
+ "date": "2026-11-11",
+ "locked_at": "2026-11-11T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401921005",
+   "date": "2026-11-11",
+   "sport": "ncaab",
+   "game": "401921005",
+   "start": "2026-11-11T12:00-05:00",
+   "side": "over",
+   "price": 215.0,
+   "ml_home": 215.0,
+   "ml_away": -265.0,
+   "player": "KC @ FAMU",
+   "pick": "FAMU ML",
+   "team": "FAMU",
+   "opp": "KC",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png"
+   ],
+   "tv": null,
+   "elo": [
+    1433,
+    1356
+   ],
+   "rec": [
+    "0-3",
+    "1-2"
+   ],
+   "at": "2026-11-11T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0615,
+   "close": 275.0
+  },
+  {
+   "key": "dawgz|ncaab|401926202",
+   "date": "2026-11-11",
+   "sport": "ncaab",
+   "game": "401926202",
+   "start": "2026-11-11T18:00-05:00",
+   "side": "under",
+   "price": 215.0,
+   "ml_home": -265.0,
+   "ml_away": 215.0,
+   "player": "NCCU @ VMI",
+   "pick": "NCCU ML",
+   "team": "VMI",
+   "opp": "NCCU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2428.png"
+   ],
+   "tv": null,
+   "elo": [
+    1437,
+    1369
+   ],
+   "rec": [
+    "0-2",
+    "1-2"
+   ],
+   "at": "2026-11-11T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0683,
+   "close": 285.0
+  },
+  {
+   "key": "dawgz|ncaab|401926868",
+   "date": "2026-11-11",
+   "sport": "ncaab",
+   "game": "401926868",
+   "start": "2026-11-11T19:00-05:00",
+   "side": "under",
+   "price": 180.0,
+   "ml_home": -218.0,
+   "ml_away": 180.0,
+   "player": "MILW @ INST",
+   "pick": "MILW ML",
+   "team": "INST",
+   "opp": "MILW",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png"
+   ],
+   "tv": null,
+   "elo": [
+    1476,
+    1475
+   ],
+   "rec": [
+    "1-2",
+    "1-1"
+   ],
+   "at": "2026-11-11T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.8,
+   "clv": -0.0019,
+   "close": 170.0
+  },
+  {
+   "key": "dawgz|ncaab|401924735",
+   "date": "2026-11-11",
+   "sport": "ncaab",
+   "game": "401924735",
+   "start": "2026-11-11T19:00-05:00",
+   "side": "under",
+   "price": 160.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
+   "player": "STBK @ PRIN",
+   "pick": "STBK ML",
+   "team": "PRIN",
+   "opp": "STBK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png"
+   ],
+   "tv": null,
+   "elo": [
+    1508,
+    1506
+   ],
+   "rec": [
+    "1-1",
+    "2-1"
+   ],
+   "at": "2026-11-11T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0421,
+   "close": 180.0
+  },
+  {
+   "key": "dawgz|ncaab|401918054",
+   "date": "2026-11-11",
+   "sport": "ncaab",
+   "game": "401918054",
+   "start": "2026-11-11T23:00-05:00",
+   "side": "over",
+   "price": 235.0,
+   "ml_home": 235.0,
+   "ml_away": -290.0,
+   "player": "USC @ CAL",
+   "pick": "CAL ML",
+   "team": "CAL",
+   "opp": "USC",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png"
+   ],
+   "tv": null,
+   "elo": [
+    1580,
+    1573
+   ],
+   "rec": [
+    "2-1",
+    "2-0"
+   ],
+   "at": "2026-11-11T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0394,
+   "close": 270.0
+  }
+ ]
+}

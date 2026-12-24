@@ -1,0 +1,192 @@
+{
+ "date": "2026-11-23",
+ "locked_at": "2026-11-23T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401921700",
+   "date": "2026-11-23",
+   "sport": "ncaab",
+   "game": "401921700",
+   "start": "2026-11-23T11:00-05:00",
+   "side": "under",
+   "price": 185.0,
+   "ml_home": -225.0,
+   "ml_away": 185.0,
+   "player": "UNI @ DAV",
+   "pick": "UNI ML",
+   "team": "DAV",
+   "opp": "UNI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png"
+   ],
+   "tv": null,
+   "elo": [
+    1609,
+    1566
+   ],
+   "rec": [
+    "3-3",
+    "3-2"
+   ],
+   "at": "2026-11-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0466,
+   "close": 215.0
+  },
+  {
+   "key": "dawgz|ncaab|401921658",
+   "date": "2026-11-23",
+   "sport": "ncaab",
+   "game": "401921658",
+   "start": "2026-11-23T14:00-05:00",
+   "side": "under",
+   "price": 240.0,
+   "ml_home": -298.0,
+   "ml_away": 240.0,
+   "player": "TLSA @ ORST",
+   "pick": "TLSA ML",
+   "team": "ORST",
+   "opp": "TLSA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png"
+   ],
+   "tv": null,
+   "elo": [
+    1648,
+    1647
+   ],
+   "rec": [
+    "4-1",
+    "6-0"
+   ],
+   "at": "2026-11-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0422,
+   "close": 185.0
+  },
+  {
+   "key": "dawgz|ncaab|401918076",
+   "date": "2026-11-23",
+   "sport": "ncaab",
+   "game": "401918076",
+   "start": "2026-11-23T14:30-05:00",
+   "side": "over",
+   "price": 200.0,
+   "ml_home": 200.0,
+   "ml_away": -245.0,
+   "player": "MISS @ CLEM",
+   "pick": "CLEM ML",
+   "team": "CLEM",
+   "opp": "MISS",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png"
+   ],
+   "tv": null,
+   "elo": [
+    1638,
+    1621
+   ],
+   "rec": [
+    "4-1",
+    "4-0"
+   ],
+   "at": "2026-11-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.003,
+   "close": 185.0
+  },
+  {
+   "key": "dawgz|ncaab|401909536",
+   "date": "2026-11-23",
+   "sport": "ncaab",
+   "game": "401909536",
+   "start": "2026-11-23T21:00-05:00",
+   "side": "under",
+   "price": -105.0,
+   "ml_home": -115.0,
+   "ml_away": -105.0,
+   "player": "VCU @ PROV",
+   "pick": "VCU ML",
+   "team": "PROV",
+   "opp": "VCU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png"
+   ],
+   "tv": null,
+   "elo": [
+    1713,
+    1593
+   ],
+   "rec": [
+    "3-1",
+    "4-1"
+   ],
+   "at": "2026-11-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0636,
+   "close": 114.0
+  },
+  {
+   "key": "dawgz|nhl|401892778",
+   "date": "2026-11-23",
+   "sport": "nhl",
+   "game": "401892778",
+   "start": "2026-11-23T21:40-05:00",
+   "side": "under",
+   "price": -105.0,
+   "ml_home": -115.0,
+   "ml_away": -105.0,
+   "player": "ANA @ SEA",
+   "pick": "ANA ML",
+   "team": "SEA",
+   "opp": "ANA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+   ],
+   "tv": null,
+   "elo": [
+    1469,
+    1455
+   ],
+   "rec": [
+    "9-13",
+    "8-9"
+   ],
+   "at": "2026-11-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0296,
+   "close": -102.0
+  }
+ ]
+}

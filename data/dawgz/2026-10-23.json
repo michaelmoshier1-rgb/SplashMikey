@@ -1,0 +1,44 @@
+{
+ "date": "2026-10-23",
+ "locked_at": "2026-10-23T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401909844",
+   "date": "2026-10-23",
+   "sport": "nba",
+   "game": "401909844",
+   "start": "2026-10-23T19:00-04:00",
+   "side": "under",
+   "price": 170.0,
+   "ml_home": -205.0,
+   "ml_away": 170.0,
+   "player": "DAL @ IND",
+   "pick": "DAL ML",
+   "team": "IND",
+   "opp": "DAL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+   ],
+   "tv": null,
+   "elo": [
+    1348,
+    1346
+   ],
+   "rec": [
+    "0-1",
+    "1-0"
+   ],
+   "at": "2026-10-23T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.7,
+   "clv": -0.0661,
+   "close": 215.0
+  }
+ ]
+}

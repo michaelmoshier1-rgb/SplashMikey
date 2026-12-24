@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-08",
+ "locked_at": "2026-12-08T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401909721",
+   "date": "2026-12-08",
+   "sport": "ncaab",
+   "game": "401909721",
+   "start": "2026-12-08T19:00-05:00",
+   "side": "under",
+   "price": 700.0,
+   "ml_home": -1100.0,
+   "ml_away": 700.0,
+   "player": "COLG @ SYR",
+   "pick": "COLG ML",
+   "team": "SYR",
+   "opp": "COLG",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png"
+   ],
+   "tv": "ACCNX",
+   "elo": [
+    1634,
+    1601
+   ],
+   "rec": [
+    "6-4",
+    "6-2"
+   ],
+   "at": "2026-12-08T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.005,
+   "close": 700.0
+  }
+ ]
+}

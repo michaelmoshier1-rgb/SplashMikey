@@ -1,0 +1,155 @@
+{
+ "date": "2026-11-24",
+ "locked_at": "2026-11-24T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401925014",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401925014",
+   "start": "2026-11-24T18:30-05:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -198.0,
+   "ml_away": 164.0,
+   "player": "RMU @ LAM",
+   "pick": "RMU ML",
+   "team": "LAM",
+   "opp": "RMU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+   ],
+   "tv": null,
+   "elo": [
+    1559,
+    1543
+   ],
+   "rec": [
+    "2-4",
+    "3-2"
+   ],
+   "at": "2026-11-24T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0492,
+   "close": 124.0
+  },
+  {
+   "key": "dawgz|ncaab|401920309",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401920309",
+   "start": "2026-11-24T19:00-05:00",
+   "side": "under",
+   "price": 390.0,
+   "ml_home": -520.0,
+   "ml_away": 390.0,
+   "player": "SAM @ GT",
+   "pick": "SAM ML",
+   "team": "GT",
+   "opp": "SAM",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png"
+   ],
+   "tv": null,
+   "elo": [
+    1569,
+    1524
+   ],
+   "rec": [
+    "3-2",
+    "5-1"
+   ],
+   "at": "2026-11-24T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 3.9,
+   "clv": -0.0122,
+   "close": 400.0
+  },
+  {
+   "key": "dawgz|ncaab|401911338",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401911338",
+   "start": "2026-11-24T20:00-05:00",
+   "side": "under",
+   "price": 142.0,
+   "ml_home": -170.0,
+   "ml_away": 142.0,
+   "player": "ARMY @ AF",
+   "pick": "ARMY ML",
+   "team": "AF",
+   "opp": "ARMY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png"
+   ],
+   "tv": null,
+   "elo": [
+    1397,
+    1394
+   ],
+   "rec": [
+    "2-4",
+    "3-3"
+   ],
+   "at": "2026-11-24T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.017,
+   "close": 142.0
+  },
+  {
+   "key": "dawgz|ncaab|401911253",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401911253",
+   "start": "2026-11-24T21:55-05:00",
+   "side": "under",
+   "price": 110.0,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "player": "SLU @ GCU",
+   "pick": "SLU ML",
+   "team": "GCU",
+   "opp": "SLU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png"
+   ],
+   "tv": null,
+   "elo": [
+    1657,
+    1655
+   ],
+   "rec": [
+    "3-2",
+    "4-0"
+   ],
+   "at": "2026-11-24T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0397,
+   "close": 120.0
+  }
+ ]
+}

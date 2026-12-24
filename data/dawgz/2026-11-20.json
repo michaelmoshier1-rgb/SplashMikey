@@ -1,0 +1,81 @@
+{
+ "date": "2026-11-20",
+ "locked_at": "2026-11-20T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401921419",
+   "date": "2026-11-20",
+   "sport": "ncaab",
+   "game": "401921419",
+   "start": "2026-11-20T17:30-05:00",
+   "side": "under",
+   "price": 100.0,
+   "ml_home": -120.0,
+   "ml_away": 100.0,
+   "player": "DAY @ UTAH",
+   "pick": "DAY ML",
+   "team": "UTAH",
+   "opp": "DAY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png"
+   ],
+   "tv": null,
+   "elo": [
+    1582,
+    1492
+   ],
+   "rec": [
+    "2-3",
+    "3-1"
+   ],
+   "at": "2026-11-20T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.0,
+   "clv": -0.0174,
+   "close": -102.0
+  },
+  {
+   "key": "dawgz|ncaab|401924736",
+   "date": "2026-11-20",
+   "sport": "ncaab",
+   "game": "401924736",
+   "start": "2026-11-20T19:00-05:00",
+   "side": "under",
+   "price": 145.0,
+   "ml_home": -175.0,
+   "ml_away": 145.0,
+   "player": "MONM @ PRIN",
+   "pick": "MONM ML",
+   "team": "PRIN",
+   "opp": "MONM",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png"
+   ],
+   "tv": null,
+   "elo": [
+    1532,
+    1512
+   ],
+   "rec": [
+    "1-3",
+    "3-2"
+   ],
+   "at": "2026-11-20T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0306,
+   "close": 154.0
+  }
+ ]
+}

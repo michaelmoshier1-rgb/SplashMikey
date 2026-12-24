@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-05",
+ "locked_at": "2026-12-05T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401929278",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401929278",
+   "start": "2026-12-05T14:00-05:00",
+   "side": "over",
+   "price": -105.0,
+   "ml_home": -105.0,
+   "ml_away": -115.0,
+   "player": "LAS @ DREX",
+   "pick": "DREX ML",
+   "team": "DREX",
+   "opp": "LAS",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png"
+   ],
+   "tv": "NBC Sports Phil",
+   "elo": [
+    1537,
+    1493
+   ],
+   "rec": [
+    "4-4",
+    "5-4"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0296,
+   "close": -102.0
+  },
+  {
+   "key": "dawgz|ncaab|401925712",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401925712",
+   "start": "2026-12-05T15:00-05:00",
+   "side": "under",
+   "price": 154.0,
+   "ml_home": -185.0,
+   "ml_away": 154.0,
+   "player": "WIN @ CCU",
+   "pick": "WIN ML",
+   "team": "CCU",
+   "opp": "WIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1510,
+    1471
+   ],
+   "rec": [
+    "2-7",
+    "3-6"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0162,
+   "close": 154.0
+  },
+  {
+   "key": "dawgz|ncaab|401911536",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401911536",
+   "start": "2026-12-05T16:00-05:00",
+   "side": "under",
+   "price": 600.0,
+   "ml_home": -900.0,
+   "ml_away": 600.0,
+   "player": "UND @ UTEP",
+   "pick": "UND ML",
+   "team": "UTEP",
+   "opp": "UND",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png"
+   ],
+   "tv": "MW+",
+   "elo": [
+    1574,
+    1566
+   ],
+   "rec": [
+    "6-4",
+    "6-2"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 6.0,
+   "clv": -0.0008,
+   "close": 575.0
+  },
+  {
+   "key": "dawgz|ncaab|401917385",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401917385",
+   "start": "2026-12-05T17:00-05:00",
+   "side": "under",
+   "price": -105.0,
+   "ml_home": -115.0,
+   "ml_away": -105.0,
+   "player": "CSUN @ CSUB",
+   "pick": "CSUN ML",
+   "team": "CSUB",
+   "opp": "CSUN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1538,
+    1483
+   ],
+   "rec": [
+    "3-4",
+    "5-3"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.952,
+   "clv": 0.0139,
+   "close": -122.0
+  },
+  {
+   "key": "dawgz|ncaab|401921067",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401921067",
+   "start": "2026-12-05T19:00-05:00",
+   "side": "under",
+   "price": 300.0,
+   "ml_home": -380.0,
+   "ml_away": 300.0,
+   "player": "SDAK @ SF",
+   "pick": "SDAK ML",
+   "team": "SF",
+   "opp": "SDAK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/233.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1524,
+    1504
+   ],
+   "rec": [
+    "6-6",
+    "5-4"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0159,
+   "close": 310.0
+  },
+  {
+   "key": "dawgz|ncaab|401917559",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401917559",
+   "start": "2026-12-05T20:00-05:00",
+   "side": "under",
+   "price": 370.0,
+   "ml_home": -485.0,
+   "ml_away": 370.0,
+   "player": "FGCU @ PEPP",
+   "pick": "FGCU ML",
+   "team": "PEPP",
+   "opp": "FGCU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1532,
+    1525
+   ],
+   "rec": [
+    "4-5",
+    "6-4"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0085,
+   "close": 370.0
+  },
+  {
+   "key": "dawgz|ncaab|401911350",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401911350",
+   "start": "2026-12-05T20:00-05:00",
+   "side": "under",
+   "price": 260.0,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "player": "SCU @ GCU",
+   "pick": "SCU ML",
+   "team": "GCU",
+   "opp": "SCU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png"
+   ],
+   "tv": "MW+",
+   "elo": [
+    1695,
+    1662
+   ],
+   "rec": [
+    "8-2",
+    "7-1"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0113,
+   "close": 260.0
+  },
+  {
+   "key": "dawgz|ncaab|401917383",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401917383",
+   "start": "2026-12-05T21:00-05:00",
+   "side": "under",
+   "price": 250.0,
+   "ml_home": -310.0,
+   "ml_away": 250.0,
+   "player": "CBU @ UCR",
+   "pick": "CBU ML",
+   "team": "UCR",
+   "opp": "CBU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1510,
+    1474
+   ],
+   "rec": [
+    "3-5",
+    "4-4"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.5,
+   "clv": -0.0193,
+   "close": 260.0
+  },
+  {
+   "key": "dawgz|ncaab|401926138",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401926138",
+   "start": "2026-12-05T23:30-05:00",
+   "side": "under",
+   "price": 102.0,
+   "ml_home": -122.0,
+   "ml_away": 102.0,
+   "player": "GONZ @ UCLA",
+   "pick": "GONZ ML",
+   "team": "UCLA",
+   "opp": "GONZ",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png"
+   ],
+   "tv": "Fox",
+   "elo": [
+    1754,
+    1728
+   ],
+   "rec": [
+    "6-2",
+    "8-1"
+   ],
+   "at": "2026-12-05T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0378,
+   "close": 110.0
+  }
+ ]
+}

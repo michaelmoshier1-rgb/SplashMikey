@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-19",
+ "locked_at": "2026-11-19T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nhl|401892746",
+   "date": "2026-11-19",
+   "sport": "nhl",
+   "game": "401892746",
+   "start": "2026-11-19T19:00-05:00",
+   "side": "under",
+   "price": 120.0,
+   "ml_home": -142.0,
+   "ml_away": 120.0,
+   "player": "BUF @ WSH",
+   "pick": "BUF ML",
+   "team": "WSH",
+   "opp": "BUF",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+   ],
+   "tv": null,
+   "elo": [
+    1512,
+    1508
+   ],
+   "rec": [
+    "7-12",
+    "9-8"
+   ],
+   "at": "2026-11-19T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.2,
+   "clv": -0.018,
+   "close": 120.0
+  }
+ ]
+}

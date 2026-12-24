@@ -1,0 +1,155 @@
+{
+ "date": "2026-10-31",
+ "locked_at": "2026-10-31T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaaf|401871096",
+   "date": "2026-10-31",
+   "sport": "ncaaf",
+   "game": "401871096",
+   "start": "2026-10-31T13:00-04:00",
+   "side": "over",
+   "price": 110.0,
+   "ml_home": 110.0,
+   "ml_away": -130.0,
+   "player": "MRSH @ ODU",
+   "pick": "ODU ML",
+   "team": "ODU",
+   "opp": "MRSH",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png"
+   ],
+   "tv": null,
+   "elo": [
+    1490,
+    1469
+   ],
+   "rec": [
+    "1-2",
+    "1-1"
+   ],
+   "at": "2026-10-31T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0397,
+   "close": 120.0
+  },
+  {
+   "key": "dawgz|nhl|401892615",
+   "date": "2026-10-31",
+   "sport": "nhl",
+   "game": "401892615",
+   "start": "2026-10-31T13:00-04:00",
+   "side": "under",
+   "price": -102.0,
+   "ml_home": -118.0,
+   "ml_away": -102.0,
+   "player": "STL @ DET",
+   "pick": "STL ML",
+   "team": "DET",
+   "opp": "STL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+   ],
+   "tv": null,
+   "elo": [
+    1504,
+    1489
+   ],
+   "rec": [
+    "5-6",
+    "6-5"
+   ],
+   "at": "2026-10-31T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.98,
+   "clv": -0.0223,
+   "close": -102.0
+  },
+  {
+   "key": "dawgz|ncaaf|401856847",
+   "date": "2026-10-31",
+   "sport": "ncaaf",
+   "game": "401856847",
+   "start": "2026-10-31T19:00-04:00",
+   "side": "over",
+   "price": 280.0,
+   "ml_home": 280.0,
+   "ml_away": -355.0,
+   "player": "OKST @ ISU",
+   "pick": "ISU ML",
+   "team": "ISU",
+   "opp": "OKST",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png"
+   ],
+   "tv": null,
+   "elo": [
+    1495,
+    1481
+   ],
+   "rec": [
+    "2-4",
+    "2-1"
+   ],
+   "at": "2026-10-31T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.8,
+   "clv": -0.0203,
+   "close": 295.0
+  },
+  {
+   "key": "dawgz|nba|401909902",
+   "date": "2026-10-31",
+   "sport": "nba",
+   "game": "401909902",
+   "start": "2026-10-31T20:30-04:00",
+   "side": "under",
+   "price": 140.0,
+   "ml_home": -166.0,
+   "ml_away": 140.0,
+   "player": "OKC @ HOU",
+   "pick": "OKC ML",
+   "team": "HOU",
+   "opp": "OKC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+   ],
+   "tv": null,
+   "elo": [
+    1742,
+    1635
+   ],
+   "rec": [
+    "4-1",
+    "5-1"
+   ],
+   "at": "2026-10-31T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0198,
+   "close": 120.0
+  }
+ ]
+}

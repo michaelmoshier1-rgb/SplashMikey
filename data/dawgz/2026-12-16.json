@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-16",
+ "locked_at": "2026-12-16T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401917180",
+   "date": "2026-12-16",
+   "sport": "ncaab",
+   "game": "401917180",
+   "start": "2026-12-16T18:30-05:00",
+   "side": "under",
+   "price": 324.0,
+   "ml_home": -412.0,
+   "ml_away": 324.0,
+   "player": "UTM @ PSU",
+   "pick": "UTM ML",
+   "team": "PSU",
+   "opp": "UTM",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png"
+   ],
+   "tv": "B1G+",
+   "elo": [
+    1616,
+    1517
+   ],
+   "rec": [
+    "8-5",
+    "7-4"
+   ],
+   "at": "2026-12-16T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0207,
+   "close": 347.0
+  },
+  {
+   "key": "dawgz|ncaab|401911385",
+   "date": "2026-12-16",
+   "sport": "ncaab",
+   "game": "401911385",
+   "start": "2026-12-16T19:00-05:00",
+   "side": "under",
+   "price": 137.0,
+   "ml_home": -166.0,
+   "ml_away": 137.0,
+   "player": "CHSO @ UNF",
+   "pick": "CHSO ML",
+   "team": "UNF",
+   "opp": "CHSO",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1534,
+    1513
+   ],
+   "rec": [
+    "6-6",
+    "7-5"
+   ],
+   "at": "2026-12-16T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.027,
+   "close": 113.0
+  }
+ ]
+}

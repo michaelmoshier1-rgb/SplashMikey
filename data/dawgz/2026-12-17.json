@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-17",
+ "locked_at": "2026-12-17T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401910131",
+   "date": "2026-12-17",
+   "sport": "nba",
+   "game": "401910131",
+   "start": "2026-12-17T19:00-05:00",
+   "side": "under",
+   "price": 243.0,
+   "ml_home": -299.0,
+   "ml_away": 243.0,
+   "player": "DAL @ PHI",
+   "pick": "DAL ML",
+   "team": "PHI",
+   "opp": "DAL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+   ],
+   "tv": "NBA TV",
+   "elo": [
+    1526,
+    1522
+   ],
+   "rec": [
+    "15-10",
+    "18-9"
+   ],
+   "at": "2026-12-17T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.017,
+   "close": 250.0
+  },
+  {
+   "key": "dawgz|ncaab|401928809",
+   "date": "2026-12-17",
+   "sport": "ncaab",
+   "game": "401928809",
+   "start": "2026-12-17T20:00-05:00",
+   "side": "under",
+   "price": -106.0,
+   "ml_home": -114.0,
+   "ml_away": -106.0,
+   "player": "GB @ UND",
+   "pick": "GB ML",
+   "team": "UND",
+   "opp": "GB",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png"
+   ],
+   "tv": "Summit League Network",
+   "elo": [
+    1557,
+    1546
+   ],
+   "rec": [
+    "6-6",
+    "7-6"
+   ],
+   "at": "2026-12-17T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0297,
+   "close": -103.0
+  }
+ ]
+}

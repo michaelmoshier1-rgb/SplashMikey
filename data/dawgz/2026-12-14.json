@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-14",
+ "locked_at": "2026-12-14T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401910106",
+   "date": "2026-12-14",
+   "sport": "nba",
+   "game": "401910106",
+   "start": "2026-12-14T19:00-05:00",
+   "side": "over",
+   "price": 114.0,
+   "ml_home": 114.0,
+   "ml_away": -135.0,
+   "player": "PHI @ ORL",
+   "pick": "ORL ML",
+   "team": "ORL",
+   "opp": "PHI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+   ],
+   "tv": "NBCSN",
+   "elo": [
+    1561,
+    1545
+   ],
+   "rec": [
+    "12-11",
+    "18-8"
+   ],
+   "at": "2026-12-14T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.14,
+   "clv": -0.008,
+   "close": 109.0
+  },
+  {
+   "key": "dawgz|ncaab|401911527",
+   "date": "2026-12-14",
+   "sport": "ncaab",
+   "game": "401911527",
+   "start": "2026-12-14T21:00-05:00",
+   "side": "under",
+   "price": 128.0,
+   "ml_home": -155.0,
+   "ml_away": 128.0,
+   "player": "CBU @ UCD",
+   "pick": "CBU ML",
+   "team": "UCD",
+   "opp": "CBU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png"
+   ],
+   "tv": "MW+",
+   "elo": [
+    1556,
+    1533
+   ],
+   "rec": [
+    "5-5",
+    "6-4"
+   ],
+   "at": "2026-12-14T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0113,
+   "close": 124.0
+  }
+ ]
+}

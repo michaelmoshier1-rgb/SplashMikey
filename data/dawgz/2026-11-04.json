@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-04",
+ "locked_at": "2026-11-04T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaaf|401866456",
+   "date": "2026-11-04",
+   "sport": "ncaaf",
+   "game": "401866456",
+   "start": "2026-11-04T19:30-05:00",
+   "side": "under",
+   "price": -102.0,
+   "ml_home": -118.0,
+   "ml_away": -102.0,
+   "player": "CMU @ EMU",
+   "pick": "CMU ML",
+   "team": "EMU",
+   "opp": "CMU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png"
+   ],
+   "tv": null,
+   "elo": [
+    1468,
+    1467
+   ],
+   "rec": [
+    "0-2",
+    "1-1"
+   ],
+   "at": "2026-11-04T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 0.98,
+   "clv": 0.0585,
+   "close": -142.0
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-12",
+ "locked_at": "2026-12-12T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401909520",
+   "date": "2026-12-12",
+   "sport": "ncaab",
+   "game": "401909520",
+   "start": "2026-12-12T12:00-05:00",
+   "side": "under",
+   "price": 102.0,
+   "ml_home": -123.0,
+   "ml_away": 102.0,
+   "player": "UNC @ GTWN",
+   "pick": "UNC ML",
+   "team": "GTWN",
+   "opp": "UNC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png"
+   ],
+   "tv": "Peacock",
+   "elo": [
+    1649,
+    1627
+   ],
+   "rec": [
+    "6-3",
+    "8-2"
+   ],
+   "at": "2026-12-12T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.02,
+   "clv": -0.0461,
+   "close": 113.0
+  },
+  {
+   "key": "dawgz|ncaab|401911050",
+   "date": "2026-12-12",
+   "sport": "ncaab",
+   "game": "401911050",
+   "start": "2026-12-12T14:00-05:00",
+   "side": "under",
+   "price": 132.0,
+   "ml_home": -160.0,
+   "ml_away": 132.0,
+   "player": "TOL @ WMU",
+   "pick": "TOL ML",
+   "team": "WMU",
+   "opp": "TOL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1578,
+    1576
+   ],
+   "rec": [
+    "5-5",
+    "7-3"
+   ],
+   "at": "2026-12-12T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0191,
+   "close": 132.0
+  },
+  {
+   "key": "dawgz|nba|401910091",
+   "date": "2026-12-12",
+   "sport": "nba",
+   "game": "401910091",
+   "start": "2026-12-12T19:00-05:00",
+   "side": "under",
+   "price": -101.0,
+   "ml_home": -117.0,
+   "ml_away": -101.0,
+   "player": "CHA @ WSH",
+   "pick": "CHA ML",
+   "team": "WSH",
+   "opp": "CHA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   ],
+   "tv": "MNMT",
+   "elo": [
+    1378,
+    1307
+   ],
+   "rec": [
+    "5-17",
+    "9-15"
+   ],
+   "at": "2026-12-12T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 0.99,
+   "clv": 0.0205,
+   "close": -120.0
+  },
+  {
+   "key": "dawgz|nba|401910094",
+   "date": "2026-12-12",
+   "sport": "nba",
+   "game": "401910094",
+   "start": "2026-12-12T20:30-05:00",
+   "side": "under",
+   "price": 115.0,
+   "ml_home": -136.0,
+   "ml_away": 115.0,
+   "player": "NY @ MIA",
+   "pick": "NY ML",
+   "team": "MIA",
+   "opp": "NY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+   ],
+   "tv": "ABC",
+   "elo": [
+    1620,
+    1604
+   ],
+   "rec": [
+    "13-11",
+    "15-8"
+   ],
+   "at": "2026-12-12T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0024,
+   "close": 105.0
+  }
+ ]
+}

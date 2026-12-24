@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-19",
+ "locked_at": "2026-12-19T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401917909",
+   "date": "2026-12-19",
+   "sport": "ncaab",
+   "game": "401917909",
+   "start": "2026-12-19T14:00-05:00",
+   "side": "under",
+   "price": 155.0,
+   "ml_home": -188.0,
+   "ml_away": 155.0,
+   "player": "UWF @ WGA",
+   "pick": "UWF ML",
+   "team": "WGA",
+   "opp": "UWF",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1478,
+    1466
+   ],
+   "rec": [
+    "4-9",
+    "4-8"
+   ],
+   "at": "2026-12-19T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0832,
+   "close": 210.0
+  },
+  {
+   "key": "dawgz|ncaab|401921015",
+   "date": "2026-12-19",
+   "sport": "ncaab",
+   "game": "401921015",
+   "start": "2026-12-19T15:00-05:00",
+   "side": "under",
+   "price": 206.0,
+   "ml_home": -254.0,
+   "ml_away": 206.0,
+   "player": "LIN @ KC",
+   "pick": "LIN ML",
+   "team": "KC",
+   "opp": "LIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png"
+   ],
+   "tv": "Summit League Network",
+   "elo": [
+    1564,
+    1472
+   ],
+   "rec": [
+    "6-7",
+    "7-7"
+   ],
+   "at": "2026-12-19T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0023,
+   "close": 191.0
+  },
+  {
+   "key": "dawgz|ncaab|401921761",
+   "date": "2026-12-19",
+   "sport": "ncaab",
+   "game": "401921761",
+   "start": "2026-12-19T19:00-05:00",
+   "side": "under",
+   "price": 166.0,
+   "ml_home": -202.0,
+   "ml_away": 166.0,
+   "player": "SHSU @ UTAH",
+   "pick": "SHSU ML",
+   "team": "UTAH",
+   "opp": "SHSU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1603,
+    1492
+   ],
+   "rec": [
+    "6-6",
+    "6-5"
+   ],
+   "at": "2026-12-19T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.66,
+   "clv": -0.0326,
+   "close": 179.0
+  }
+ ]
+}

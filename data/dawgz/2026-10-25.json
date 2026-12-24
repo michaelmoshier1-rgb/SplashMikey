@@ -1,0 +1,44 @@
+{
+ "date": "2026-10-25",
+ "locked_at": "2026-10-25T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|nba|401909867",
+   "date": "2026-10-25",
+   "sport": "nba",
+   "game": "401909867",
+   "start": "2026-10-25T21:00-04:00",
+   "side": "over",
+   "price": 136.0,
+   "ml_home": 136.0,
+   "ml_away": -162.0,
+   "player": "MEM @ SAC",
+   "pick": "SAC ML",
+   "team": "SAC",
+   "opp": "MEM",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+   ],
+   "tv": null,
+   "elo": [
+    1328,
+    1308
+   ],
+   "rec": [
+    "0-2",
+    "2-0"
+   ],
+   "at": "2026-10-25T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0402,
+   "close": 150.0
+  }
+ ]
+}

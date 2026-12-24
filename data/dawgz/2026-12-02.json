@@ -1,0 +1,229 @@
+{
+ "date": "2026-12-02",
+ "locked_at": "2026-12-02T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401912233",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401912233",
+   "start": "2026-12-02T11:00-05:00",
+   "side": "under",
+   "price": 150.0,
+   "ml_home": -180.0,
+   "ml_away": 150.0,
+   "player": "UMBC @ ARMY",
+   "pick": "UMBC ML",
+   "team": "ARMY",
+   "opp": "UMBC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2378.png"
+   ],
+   "tv": null,
+   "elo": [
+    1529,
+    1419
+   ],
+   "rec": [
+    "4-6",
+    "4-5"
+   ],
+   "at": "2026-12-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.5,
+   "clv": 0.0279,
+   "close": 124.0
+  },
+  {
+   "key": "dawgz|ncaab|401919205",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401919205",
+   "start": "2026-12-02T18:30-05:00",
+   "side": "under",
+   "price": 136.0,
+   "ml_home": -155.0,
+   "ml_away": 136.0,
+   "player": "RMU @ IUIN",
+   "pick": "RMU ML",
+   "team": "IUIN",
+   "opp": "RMU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png"
+   ],
+   "tv": null,
+   "elo": [
+    1502,
+    1443
+   ],
+   "rec": [
+    "2-6",
+    "4-4"
+   ],
+   "at": "2026-12-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0067,
+   "close": 130.0
+  },
+  {
+   "key": "dawgz|ncaab|401911037",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401911037",
+   "start": "2026-12-02T18:30-05:00",
+   "side": "under",
+   "price": 110.0,
+   "ml_home": -130.0,
+   "ml_away": 110.0,
+   "player": "MASS @ EMU",
+   "pick": "MASS ML",
+   "team": "EMU",
+   "opp": "MASS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/113.png"
+   ],
+   "tv": null,
+   "elo": [
+    1546,
+    1511
+   ],
+   "rec": [
+    "4-2",
+    "5-2"
+   ],
+   "at": "2026-12-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0189,
+   "close": 110.0
+  },
+  {
+   "key": "dawgz|ncaab|401926146",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401926146",
+   "start": "2026-12-02T19:00-05:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -185.0,
+   "ml_away": 164.0,
+   "player": "SIUE @ INST",
+   "pick": "SIUE ML",
+   "team": "INST",
+   "opp": "SIUE",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png"
+   ],
+   "tv": null,
+   "elo": [
+    1536,
+    1493
+   ],
+   "rec": [
+    "4-5",
+    "4-4"
+   ],
+   "at": "2026-12-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0235,
+   "close": 170.0
+  },
+  {
+   "key": "dawgz|ncaab|401911038",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401911038",
+   "start": "2026-12-02T19:00-05:00",
+   "side": "under",
+   "price": 180.0,
+   "ml_home": -218.0,
+   "ml_away": 180.0,
+   "player": "TOL @ OHIO",
+   "pick": "TOL ML",
+   "team": "OHIO",
+   "opp": "TOL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png"
+   ],
+   "tv": null,
+   "elo": [
+    1580,
+    1541
+   ],
+   "rec": [
+    "3-4",
+    "4-2"
+   ],
+   "at": "2026-12-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.8,
+   "clv": 0.0794,
+   "close": 120.0
+  },
+  {
+   "key": "dawgz|ncaab|401906763",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401906763",
+   "start": "2026-12-02T21:15-05:00",
+   "side": "under",
+   "price": 245.0,
+   "ml_home": -305.0,
+   "ml_away": 245.0,
+   "player": "ALA @ MIA",
+   "pick": "ALA ML",
+   "team": "MIA",
+   "opp": "ALA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png"
+   ],
+   "tv": null,
+   "elo": [
+    1719,
+    1716
+   ],
+   "rec": [
+    "6-2",
+    "7-2"
+   ],
+   "at": "2026-12-02T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0527,
+   "close": 180.0
+  }
+ ]
+}

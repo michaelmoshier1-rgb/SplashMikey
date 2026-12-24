@@ -1,0 +1,44 @@
+{
+ "date": "2026-11-16",
+ "locked_at": "2026-11-16T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "dawgz|ncaab|401909798",
+   "date": "2026-11-16",
+   "sport": "ncaab",
+   "game": "401909798",
+   "start": "2026-11-16T20:00-05:00",
+   "side": "under",
+   "price": 700.0,
+   "ml_home": -1100.0,
+   "ml_away": 700.0,
+   "player": "MONT @ KSU",
+   "pick": "MONT ML",
+   "team": "KSU",
+   "opp": "MONT",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png"
+   ],
+   "tv": null,
+   "elo": [
+    1551,
+    1525
+   ],
+   "rec": [
+    "2-2",
+    "2-1"
+   ],
+   "at": "2026-11-16T08:00-05:00",
+   "src": "dawgz",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0333,
+   "close": 950.0
+  }
+ ]
+}
