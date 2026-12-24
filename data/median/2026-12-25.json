@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-25",
+ "bets": [
+  {
+   "key": "median|nba|401909099",
+   "date": "2026-12-25",
+   "sport": "nba",
+   "game": "401909099",
+   "start": "2026-12-25T17:00-05:00",
+   "side": "over",
+   "price": -149.0,
+   "ml_home": -149.0,
+   "ml_away": 125.0,
+   "player": "PHI @ LAL",
+   "pick": "LAL ML",
+   "team": "LAL",
+   "opp": "PHI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+   ],
+   "tv": null,
+   "elo": [
+    1688,
+    1488
+   ],
+   "elo_median": 1512.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0246
+  },
+  {
+   "key": "median|nba|401909101",
+   "date": "2026-12-25",
+   "sport": "nba",
+   "game": "401909101",
+   "start": "2026-12-25T22:30-05:00",
+   "side": "under",
+   "price": -137.0,
+   "ml_home": 115.0,
+   "ml_away": -137.0,
+   "player": "DEN @ GS",
+   "pick": "DEN ML",
+   "team": "GS",
+   "opp": "DEN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+   ],
+   "tv": null,
+   "elo": [
+    1576,
+    1421
+   ],
+   "elo_median": 1512.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0239
+  }
+ ]
+}

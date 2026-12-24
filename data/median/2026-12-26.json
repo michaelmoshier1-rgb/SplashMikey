@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-26",
+ "bets": [
+  {
+   "key": "median|nhl|401892995",
+   "date": "2026-12-26",
+   "sport": "nhl",
+   "game": "401892995",
+   "start": "2026-12-26T19:00-05:00",
+   "side": "over",
+   "price": -125.0,
+   "ml_home": -125.0,
+   "ml_away": 105.0,
+   "player": "NYI @ BOS",
+   "pick": "BOS ML",
+   "team": "BOS",
+   "opp": "NYI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+   ],
+   "tv": null,
+   "elo": [
+    1500,
+    1486
+   ],
+   "elo_median": 1497.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0231
+  },
+  {
+   "key": "median|nhl|401892997",
+   "date": "2026-12-26",
+   "sport": "nhl",
+   "game": "401892997",
+   "start": "2026-12-26T19:00-05:00",
+   "side": "over",
+   "price": -192.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
+   "player": "TOR @ MTL",
+   "pick": "MTL ML",
+   "team": "MTL",
+   "opp": "TOR",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+   ],
+   "tv": null,
+   "elo": [
+    1521,
+    1432
+   ],
+   "elo_median": 1497.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0266
+  },
+  {
+   "key": "median|nhl|401893000",
+   "date": "2026-12-26",
+   "sport": "nhl",
+   "game": "401893000",
+   "start": "2026-12-26T19:00-05:00",
+   "side": "over",
+   "price": -162.0,
+   "ml_home": -162.0,
+   "ml_away": 136.0,
+   "player": "DET @ NSH",
+   "pick": "NSH ML",
+   "team": "NSH",
+   "opp": "DET",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+   ],
+   "tv": null,
+   "elo": [
+    1501,
+    1474
+   ],
+   "elo_median": 1497.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.025
+  },
+  {
+   "key": "median|nhl|401893001",
+   "date": "2026-12-26",
+   "sport": "nhl",
+   "game": "401893001",
+   "start": "2026-12-26T19:00-05:00",
+   "side": "over",
+   "price": -198.0,
+   "ml_home": -198.0,
+   "ml_away": 164.0,
+   "player": "WPG @ MIN",
+   "pick": "MIN ML",
+   "team": "MIN",
+   "opp": "WPG",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "elo": [
+    1549,
+    1494
+   ],
+   "elo_median": 1497.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0275
+  },
+  {
+   "key": "median|nhl|401892998",
+   "date": "2026-12-26",
+   "sport": "nhl",
+   "game": "401892998",
+   "start": "2026-12-26T20:00-05:00",
+   "side": "over",
+   "price": -192.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
+   "player": "CBJ @ WSH",
+   "pick": "WSH ML",
+   "team": "WSH",
+   "opp": "CBJ",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+   ],
+   "tv": null,
+   "elo": [
+    1524,
+    1493
+   ],
+   "elo_median": 1497.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0266
+  },
+  {
+   "key": "median|nhl|401893004",
+   "date": "2026-12-26",
+   "sport": "nhl",
+   "game": "401893004",
+   "start": "2026-12-26T22:00-05:00",
+   "side": "under",
+   "price": -166.0,
+   "ml_home": 140.0,
+   "ml_away": -166.0,
+   "player": "VGK @ SJ",
+   "pick": "VGK ML",
+   "team": "SJ",
+   "opp": "VGK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+   ],
+   "tv": null,
+   "elo": [
+    1530,
+    1441
+   ],
+   "elo_median": 1497.0,
+   "zone": "split",
+   "rule": "fav",
+   "at": "2026-12-24T09:31-05:00",
+   "src": "median",
+   "market": "ml",
+   "live_clv": -0.0244
+  }
+ ]
+}
