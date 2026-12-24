@@ -36,3 +36,9 @@ Dropped against news: Vucevic U18.5 P+R (7.2%, but he starts at C with Banchero/
 - 2026-12-23 | nba|eCOHBUxOB8HEtSGHj81l|BRANDIN_PODZIEMSKI_1_NBA|pra | over | 0.56 | injury usage bump (board edge) | edge 6.2%; Butler/Moody/Porzingis out, Curry/Green/Horford/Melton pending; GS B2B
 - 2026-12-23 | nba|LZdQtAbSzjQnvbttNKw4|DEMAR_DEROZAN_1_NBA|pra | over | 0.57 | line below baseline (board edge) | edge 4.7%; 14.7 season / 15.4 L10 vs 10.5
 - 2026-12-23 | nba|oPMLiuzHc6v93hXysPz0|ISAIAH_HARTENSTEIN_1_NBA|reb | over | 0.53 | injury usage bump (board edge) | edge 4.0% at +106; 12.0 L10; OKC B2B
+
+## 2026-12-24
+
+Record before today: 12 Claude picks, 7-5 (+ about 1.4u). Closing CLV is only graded on the 7 college game lines from 12-22 (average -2.4%, only one positive). The NBA prop locks carry no clv field yet. Average p was 0.58 against a 58% hit rate, so p looks reasonable but 12 picks is too few to judge. No angle has 30 closed picks, so nothing new is retired under rule 8 ("two-model consensus" stays retired). Lock files still don't store "angle".
+Board: the 7 AM scan hadn't run (scanned_at null, empty board), so the force scan was dispatched at 07:23 ET. It returned 53 rows: HOU @ PHI NFL props plus GB @ CHI game lines. No NBA/NHL/NCAA games on Christmas Eve.
+No plays. HOU @ PHI skipped under rule 4: Bigsby unders at 17-22% edge are a role error (Saquon out, model still uses his backup usage). The McKee unders (patt 7.9%, pyd/pry ~4.8%, ptd 4.1%) use a projection averaging in relief games (8 and 6 attempts). In his 3 full starts he threw 45, 35 and 34 attempts. His start was announced 12-22 and the opening lines already priced it. GB @ CHI: all edges negative, and Caleb Williams and Jordan Love both play. Lesson: NFL backup-QB/RB role changes break the prop model's per-game averages. Treat 'role'-status rows and QB rows with relief games in their logs as suspect.

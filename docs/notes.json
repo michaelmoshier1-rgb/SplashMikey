@@ -1,10 +1,6 @@
 {
- "date": "2026-12-23",
- "written_at": "2026-12-23T07:32-05:00",
- "summary": "NBA-only board (15 games, no NHL/NFL rows; one NCAAB ML flagged at an 11% edge and skipped per rule 4). Three props clear the edge bar with nothing in the news against them: Podziemski PRA with Butler, Moody and Porzingis out and Curry/Green/Horford/Melton pending; DeRozan PRA where the line sits well under his 15 PRA season form; Hartenstein rebounds. The biggest edge, Vucevic P+R under, was dropped because Orlando starts him at center with Banchero, Wagner and Bitadze out, a role the model's minutes miss; Bona and Achiuwa unders were dropped for the same reason (Embiid/LeBron and Murray out).",
- "picks": [
-  {"key": "nba|eCOHBUxOB8HEtSGHj81l|BRANDIN_PODZIEMSKI_1_NBA|pra", "side": "over", "p": 0.56, "angle": "injury usage bump (board edge)", "why": "Board edge 6.2%; Butler, Moody, Porzingis out, Curry/Green/Horford/Melton pending; 29 L10 PRA, 29-11 last night. Risk: Curry return, GS on B2B"},
-  {"key": "nba|LZdQtAbSzjQnvbttNKw4|DEMAR_DEROZAN_1_NBA|pra", "side": "over", "p": 0.57, "angle": "line below baseline (board edge)", "why": "Board edge 4.7%; 14.7 season / 15.4 L10 PRA vs 10.5 line, no injury news on him"},
-  {"key": "nba|oPMLiuzHc6v93hXysPz0|ISAIAH_HARTENSTEIN_1_NBA|reb", "side": "over", "p": 0.53, "angle": "injury usage bump (board edge)", "why": "Board edge 4.0% at +106; 12.0 L10 reb, Jaylin Williams/Caruso/Mitchell out; risk: OKC B2B after his back spasms"}
- ]
+ "date": "2026-12-24",
+ "written_at": "2026-12-24T07:24-05:00",
+ "summary": "Christmas Eve board is only 53 rows: HOU @ PHI props (Thu night) plus the GB @ CHI Christmas game lines. No NBA, NHL or college games. Every HOU @ PHI edge comes from model errors, so the game is skipped under rule 4. Tank Bigsby shows 17-22% unders because the model still treats him as a backup with Saquon Barkley out. The flagged Tanner McKee unders (4-8%) lean on his short relief outings; his full starts went 45, 35 and 34 attempts, and his start was announced Tuesday, so it is priced. Every GB @ CHI line is below 0% edge with no news, so no plays today.",
+ "picks": []
 }
