@@ -162,6 +162,7 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 .post .ptxt{white-space:pre-wrap;word-break:break-word;font:15px/1.45 inherit;color:#f2f2f4;margin:0}
 .post .pmeta{color:var(--muted);font-size:11px;text-align:right;margin-top:8px}
 .cpy{appearance:none;-webkit-appearance:none;border:1px solid rgba(255,214,10,.4);background:rgba(255,214,10,.12);color:var(--gold);font:600 13px inherit;border-radius:999px;padding:6px 14px}
+.post.recap{border-color:rgba(255,214,10,.35)}
 </style>
 </head>
 <body>
@@ -593,7 +594,33 @@ function bindElo() {
   if (i) i.oninput = () => { EQ = i.value; const pos = i.selectionStart; render(); const j = document.getElementById('eq'); if (j) { j.focus(); j.setSelectionRange(pos, pos); } };
 }
 
+function recap() {                     // prior day's Cukey_ results (plays with a write-up); rolls over at 6 AM ET
+  const W = (WU && WU.posts) || {}, by = {};
+  ((DA && DA.bets) || []).forEach(b => { if (W[b.key]) by[b.key] = b; });
+  const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
+  const day = et(Date.now() - 6 * 36e5 - 864e5);
+  const ps = Object.values(by).filter(b => et(b.start) === day);
+  const g = ps.filter(b => b.res), pend = ps.length - g.length;
+  const u1 = x => (x > 0 ? '+' : x < 0 ? '-' : '') + Math.abs(x).toFixed(1) + 'u';
+  const em = x => x > 0.0001 ? '✅' : x < -0.0001 ? '❌' : '➖';
+  const tally = bs => ({w: bs.filter(b => b.res === 'win').length, l: bs.filter(b => b.res === 'loss').length,
+    p: bs.filter(b => b.res === 'push').length, u: bs.reduce((a, b) => a + (b.profit || 0), 0)});
+  const t = tally(g), wl = x => `${x.w}-${x.l}${x.p ? '-' + x.p : ''}`;
+  const sp = {}; g.forEach(b => (sp[b.sport] = sp[b.sport] || []).push(b));
+  const rows = Object.entries(sp).map(([k, bs]) => [k, tally(bs)]).sort((a, b) => b[1].u - a[1].u);
+  const lbl = new Date(day + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
+  const text = g.length ? `${lbl}\n\n${wl(t)} | ${u1(t.u)} ${em(t.u)}\n_____\n` + rows.map(([k, x]) => `${k.toUpperCase()} ${wl(x)} ${u1(x.u)} ${em(x.u)}`).join('\n') : '';
+  return {text, day, lbl, pend, n: ps.length};
+}
 function postsTab() {
+  const R = recap(); RECAP = R.text;
+  const rbox = `<div class="panel post recap"><div class="ph"><span>Yesterday's results · ${R.lbl}</span>${R.text ? '<button class="cpy" data-k="__recap">Copy</button>' : ''}</div>
+    ${R.text ? `<pre class="ptxt">${R.text}</pre><div class="pmeta">${R.pend ? R.pend + ' still pending · ' : ''}${[...R.text].length}/280</div>`
+      : `<div class="ptxt" style="color:var(--muted)">${R.n ? 'Results not graded yet.' : 'No Cukey_ plays that day.'}</div>`}</div>`;
+  return rbox + postsList();
+}
+let RECAP = '';
+function postsList() {
   const now = Date.now(), W = (WU && WU.posts) || {};
   const open = ((DA && DA.bets) || []).filter(b => !b.res && new Date(b.start).getTime() > now).sort((a, b) => a.start.localeCompare(b.start));
   if (!open.length) return '<div class="emptymsg">No open plays right now. Write-ups post at 9 AM for every open play, and each one disappears at tip-off.</div>';
@@ -604,7 +631,7 @@ function postsTab() {
 }
 function bindPosts() {
   document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
-    const w = ((WU && WU.posts) || {})[btn.dataset.k]; if (!w) return;
+    const w = btn.dataset.k === '__recap' ? {text: RECAP} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
     try { await navigator.clipboard.writeText(w.text); }
     catch (e) { const t = document.createElement('textarea'); t.value = w.text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
     btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
