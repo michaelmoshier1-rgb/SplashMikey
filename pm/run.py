@@ -934,8 +934,7 @@ def main():
         save(STATE, state)
         try:                                             # +Dawgz rides the same 15-minute loop: lock at 8 AM, then grade / CLV
             if now.hour >= dawgz.LOCK_HOUR:
-                dawgz.lock(today, now)
-                dawgz.scan_median(now)
+                dawgz.lock(today, now)              # both rules lock once, at 8 AM
             dawgz.refresh(now)
         except Exception:
             traceback.print_exc()
@@ -954,7 +953,6 @@ def main():
         d_ = sys.argv[sys.argv.index("--dawgz") + 1] if len(sys.argv) > sys.argv.index("--dawgz") + 1 and sys.argv[sys.argv.index("--dawgz") + 1][:2] == "20" else None
         if d_ or now.hour >= dawgz.LOCK_HOUR:
             dawgz.lock(d_ or today, now)
-            dawgz.scan_median(now)
         dawgz.refresh(now)
         return
     if "--elo" in sys.argv:

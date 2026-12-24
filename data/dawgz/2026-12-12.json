@@ -100,16 +100,16 @@
    "tv": "ESPN+",
    "elo": [
     1356,
-    1485
+    1479
    ],
    "elo_median": 1497.8,
    "zone": "red",
    "rule": "median",
-   "at": "2026-12-11T11:30-05:00",
+   "at": "2026-12-12T08:00-05:00",
    "src": "median",
    "market": "ml",
    "backfill": true,
-   "price_src": "scan",
+   "price_src": "8am",
    "res": "win",
    "profit": 2.15,
    "clv": -0.0083,

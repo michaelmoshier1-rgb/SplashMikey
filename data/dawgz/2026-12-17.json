@@ -40,42 +40,6 @@
    "clv": -0.017,
    "close": 250.0,
    "rule": "dawgz"
-  },
-  {
-   "key": "median|nba|401910132",
-   "date": "2026-12-17",
-   "sport": "nba",
-   "game": "401910132",
-   "start": "2026-12-17T21:00-05:00",
-   "side": "under",
-   "price": 200.0,
-   "ml_home": -242.0,
-   "ml_away": 200.0,
-   "player": "ATL @ DEN",
-   "pick": "ATL ML",
-   "team": "DEN",
-   "opp": "ATL",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-   ],
-   "tv": null,
-   "elo": [
-    1562,
-    1546
-   ],
-   "elo_median": 1517.4,
-   "zone": "green",
-   "rule": "median",
-   "at": "2026-12-16T20:45-05:00",
-   "src": "median",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "scan",
-   "res": "win",
-   "profit": 2.0,
-   "clv": 0.0521,
-   "close": 149.0
   }
  ]
 }

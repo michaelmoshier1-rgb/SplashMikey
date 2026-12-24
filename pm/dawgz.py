@@ -187,14 +187,12 @@ def pick_big(date, now=None):
     cd = lines._get("docs/data.json") or {}
     lock_t = f"{date}T{LOCK_HOUR:02d}:00-05:00"
     out = []
+    meds = median_elos(cd)                      # every rated team (Cukey's full list)
     for sp in MEDIAN_SPORTS:
         tennis = sp in ("atp", "wta")
-        teams = [t for t in (cd.get("teams") or {}).get(sp) or [] if t.get("elo") is not None and (t.get("games") or 0) >= MIN_GAMES.get(sp, 1)]
-        if not teams:
+        if sp not in meds:
             continue
-        elo = {(pkey(t.get("name")) if tennis else str(t["id"])): t["elo"] for t in teams}
-        es = sorted(elo.values()); n = len(es)
-        avg = es[n // 2] if n % 2 else (es[n // 2 - 1] + es[n // 2]) / 2      # league median Elo
+        elo, avg = meds[sp]                         # avg = the league median Elo
         for g in games(sp, SEASON[sp], date).values():
             if (g.get("start") or "")[:10] != date or g.get("start") <= lock_t:
                 continue
@@ -330,9 +328,14 @@ def lock(date, now, v="dawgz"):
     if lk.get("locked_at"):
         return False
     have = {(b["sport"], str(b["game"])) for b in lk["bets"]}
-    bets = [b for b in pick_games(date, now) if (b["sport"], str(b["game"])) not in have]
-    for b in bets:
-        b["rule"] = "dawgz"
+    bets = []
+    for rule, picks in (("dawgz", pick_games(date, now)), ("median", pick_big(date, now))):   # Dec 24: both rules at 8 AM
+        for b in picks:
+            if (b["sport"], str(b["game"])) in have:
+                continue
+            b["rule"] = rule
+            have.add((b["sport"], str(b["game"])))
+            bets.append(b)
     lk["bets"] += bets
     lk["locked_at"] = now.isoformat(timespec="minutes")
     _save(p, lk)
