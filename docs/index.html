@@ -144,6 +144,14 @@ details.day[data-d="open"]>summary{align-items:center;gap:10px}
 details.day[data-d="open"]>summary>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;text-align:right}
 @media (max-width:440px){details.day[data-d="open"]>summary{font-size:13px;padding:12px 12px;gap:8px}.obh{gap:6px}.cdb{font-size:10.5px!important;padding:3px 7px!important}}
 .cdb{font:600 11.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--gold);background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.35);border-radius:999px;padding:4px 9px;font-variant-numeric:tabular-nums}
+details.mdet{margin:0 0 10px;background:var(--panel,#141416);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+details.mdet>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 16px;cursor:pointer}
+details.mdet>summary::-webkit-details-marker{display:none}
+details.mdet .mst{display:flex;flex-direction:column;font-weight:700;font-size:15px}
+details.mdet .msr{display:flex;flex-direction:column;align-items:flex-end;font-size:18px}
+details.mdet .msb2{font-size:12px;font-weight:500;color:var(--muted);margin-top:2px}
+details.mdet>.panel{margin:0;border:0;border-top:1px solid var(--line);border-radius:0}
+details.mdet .mhd{display:none}
 </style>
 </head>
 <body>
@@ -508,15 +516,26 @@ function drawConf(id, bs) {
   g += `<text x="${L}" y="${H - 6}">${dn(t0)}</text><text x="${W - R}" y="${H - 6}" text-anchor="end">${dn(t1)}</text>`;
   el.innerHTML = `<svg width="${W}" height="${H}" style="display:block;max-width:100%">${g}</svg>`;
 }
+let MOPEN = {};                       // Model tab: which boxes are open (all closed until tapped)
+function mbox(id, title, bs) {
+  const E = confData(bs), arr = E.p == null || E.prev == null || E.p === E.prev ? '' : E.p > E.prev ? '▲' : '▼';
+  return `<details class="mdet" data-m="${id}" ${MOPEN[id] ? 'open' : ''}><summary><span class="mst">${title}<span class="msb2">${E.n.toLocaleString()} bets</span></span>
+    <span class="msr"><b style="color:${confCol(E.p)}">${E.p == null ? '—' : Math.round(E.p * 100) + '%'}${arr ? ' ' + arr : ''}</b><span class="msb2">CLV <span class="${cls(E.clv)}">${E.clv == null ? '—' : sg(E.clv * 100, 2) + '%'}</span></span></span></summary>
+    ${confPanel(id, title, bs)}</details>`;
+}
 function model() {
-  const bets = D.bets || [], sps = SPS.filter(sp => bets.some(b => b.sport === sp));
-  return confPanel('all', 'Model confidence', bets) + sps.map(sp => confPanel(sp, `${LAB[sp]} confidence`, bets.filter(b => b.sport === sp))).join('') +
+  const bets = D.bets || [];
+  const sps = SPS.filter(sp => bets.some(b => b.sport === sp))
+    .map(sp => [sp, confData(bets.filter(b => b.sport === sp)).p]).sort((a, b) => (b[1] == null ? -1 : b[1]) - (a[1] == null ? -1 : a[1])).map(x => x[0]);
+  return mbox('all', 'Overall', bets) + sps.map(sp => mbox(sp, LAB[sp], bets.filter(b => b.sport === sp))).join('') +
     `<div class="legend">Confidence = the chance the card's true CLV (after vig) is above zero, from every pick with a closing line. 95% = proven. The blue band projects the next 30 days in units at the current pace and CLV.</div>`;
 }
 function drawModel() {
-  const bets = D.bets || [];
-  drawConf('all', bets);
-  SPS.forEach(sp => drawConf(sp, bets.filter(b => b.sport === sp)));
+  const bets = D.bets || [], forId = id => id === 'all' ? bets : bets.filter(b => b.sport === id);
+  document.querySelectorAll('details.mdet').forEach(d => {
+    if (d.open) drawConf(d.dataset.m, forId(d.dataset.m));
+    d.ontoggle = () => { MOPEN[d.dataset.m] = d.open; if (d.open) drawConf(d.dataset.m, forId(d.dataset.m)); };
+  });
 }
 
 const ESPORTS = [['nfl', 'NFL'], ['ncaaf', 'NCAAF'], ['nba', 'NBA'], ['ncaab', 'NCAAB'], ['nhl', 'NHL'], ['atp', 'ATP'], ['wta', 'WTA']];
