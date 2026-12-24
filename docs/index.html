@@ -600,7 +600,7 @@ function postsTab() {
   return open.map(b => { const w = W[b.key];
     return `<div class="panel post"><div class="ph"><span>${tm(b.start)} · ${b.mname}</span>${w ? `<button class="cpy" data-k="${b.key}">Copy</button>` : ''}</div>
       ${w ? `<pre class="ptxt" id="pt-${b.key.replace(/\W/g, '')}">${w.text.replace(/</g, '&lt;')}</pre><div class="pmeta">${w.text.length}/280</div>`
-          : `<div class="ptxt" style="color:var(--muted)">${betText(b)} · write-up posts at the next 9 AM run</div>`}</div>`; }).join('');
+          : `<div class="ptxt" style="color:var(--muted)">${betText(b)} · write-up posts at 9 AM on game day</div>`}</div>`; }).join('');
 }
 function bindPosts() {
   document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
