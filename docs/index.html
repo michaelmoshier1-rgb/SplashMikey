@@ -609,7 +609,7 @@ function recap() {                     // prior day's Cukey_ results (plays with
   const sp = {}; g.forEach(b => (sp[b.sport] = sp[b.sport] || []).push(b));
   const rows = Object.entries(sp).map(([k, bs]) => [k, tally(bs)]).sort((a, b) => b[1].u - a[1].u);
   const lbl = new Date(day + 'T12:00:00').toLocaleDateString('en-US', {month: 'short', day: 'numeric'});
-  const text = g.length ? `${lbl}\n\n${wl(t)} | ${u1(t.u)} ${em(t.u)}\n_____\n` + rows.map(([k, x]) => `${k.toUpperCase()} ${wl(x)} ${u1(x.u)} ${em(x.u)}`).join('\n') : '';
+  const text = g.length ? `${lbl}\n\n${wl(t)} | ${u1(t.u)} ${em(t.u)}\n--------\n` + rows.map(([k, x]) => `${k.toUpperCase()} ${wl(x)} ${u1(x.u)} ${em(x.u)}`).join('\n') : '';
   return {text, day, lbl, pend, n: ps.length};
 }
 function postsTab() {
