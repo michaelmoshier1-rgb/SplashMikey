@@ -1,0 +1,77 @@
+{
+ "date": "2026-08-29",
+ "locked_at": "2026-08-29T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|ncaaf|401864577",
+   "date": "2026-08-29",
+   "sport": "ncaaf",
+   "game": "401864577",
+   "start": "2026-08-29T17:30-04:00",
+   "side": "under",
+   "price": 260.0,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "player": "JXST @ NDSU",
+   "pick": "JXST ML",
+   "team": "NDSU",
+   "opp": "JXST",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png"
+   ],
+   "tv": null,
+   "elo": [
+    1581,
+    1599
+   ],
+   "elo_median": 1477.3,
+   "zone": "green",
+   "at": "2026-08-29T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0127,
+   "close": 230.0
+  },
+  {
+   "key": "median|ncaaf|401866408",
+   "date": "2026-08-29",
+   "sport": "ncaaf",
+   "game": "401866408",
+   "start": "2026-08-29T18:30-04:00",
+   "side": "under",
+   "price": 260.0,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "player": "SAC @ EMU",
+   "pick": "SAC ML",
+   "team": "EMU",
+   "opp": "SAC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png"
+   ],
+   "tv": null,
+   "elo": [
+    1461,
+    1439
+   ],
+   "elo_median": 1477.3,
+   "zone": "red",
+   "at": "2026-08-29T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0256,
+   "close": 280.0
+  }
+ ]
+}

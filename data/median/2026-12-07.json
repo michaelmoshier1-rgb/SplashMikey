@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-07",
+ "locked_at": "2026-12-07T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|ncaab|401911205",
+   "date": "2026-12-07",
+   "sport": "ncaab",
+   "game": "401911205",
+   "start": "2026-12-07T19:00-05:00",
+   "side": "under",
+   "price": 900.0,
+   "ml_home": -1600.0,
+   "ml_away": 900.0,
+   "player": "FDU @ FOR",
+   "pick": "FDU ML",
+   "team": "FOR",
+   "opp": "FDU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/161.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1547,
+    1649
+   ],
+   "elo_median": 1475.4,
+   "zone": "green",
+   "at": "2026-12-06T23:45-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0197,
+   "close": 1100.0
+  },
+  {
+   "key": "median|ncaab|401906796",
+   "date": "2026-12-07",
+   "sport": "ncaab",
+   "game": "401906796",
+   "start": "2026-12-07T19:00-05:00",
+   "side": "under",
+   "price": 3000.0,
+   "ml_home": -10000.0,
+   "ml_away": 3000.0,
+   "player": "AAMU @ MSST",
+   "pick": "AAMU ML",
+   "team": "MSST",
+   "opp": "AAMU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png"
+   ],
+   "tv": "SEC Network",
+   "elo": [
+    1556,
+    1567
+   ],
+   "elo_median": 1475.4,
+   "zone": "green",
+   "at": "2026-12-06T22:15-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0052,
+   "close": 2500.0
+  },
+  {
+   "key": "median|nba|401937104",
+   "date": "2026-12-07",
+   "sport": "nba",
+   "game": "401937104",
+   "start": "2026-12-07T19:30-05:00",
+   "side": "under",
+   "price": 205.0,
+   "ml_home": -249.0,
+   "ml_away": 205.0,
+   "player": "CHA @ TOR",
+   "pick": "CHA ML",
+   "team": "TOR",
+   "opp": "CHA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1401,
+    1470
+   ],
+   "elo_median": 1501.4,
+   "zone": "red",
+   "at": "2026-12-07T14:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.008,
+   "close": 186.0
+  },
+  {
+   "key": "median|ncaab|401917562",
+   "date": "2026-12-07",
+   "sport": "ncaab",
+   "game": "401917562",
+   "start": "2026-12-07T19:30-05:00",
+   "side": "under",
+   "price": 350.0,
+   "ml_home": -455.0,
+   "ml_away": 350.0,
+   "player": "FGCU @ LMU",
+   "pick": "FGCU ML",
+   "team": "LMU",
+   "opp": "FGCU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1513,
+    1518
+   ],
+   "elo_median": 1475.4,
+   "zone": "green",
+   "at": "2026-12-06T21:15-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.052,
+   "close": 250.0
+  },
+  {
+   "key": "median|ncaab|401918458",
+   "date": "2026-12-07",
+   "sport": "ncaab",
+   "game": "401918458",
+   "start": "2026-12-07T20:00-05:00",
+   "side": "under",
+   "price": 1800.0,
+   "ml_home": -5000.0,
+   "ml_away": 1800.0,
+   "player": "W&M @ MISS",
+   "pick": "W&M ML",
+   "team": "MISS",
+   "opp": "W&M",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png"
+   ],
+   "tv": "SECN+",
+   "elo": [
+    1640,
+    1695
+   ],
+   "elo_median": 1475.4,
+   "zone": "green",
+   "at": "2026-12-06T21:15-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0065,
+   "close": 2000.0
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "date": "2026-02-24",
+ "locked_at": "2026-02-24T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26FEB24YUASRA",
+   "date": "2026-02-24",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26FEB24YUASRA",
+   "start": "2026-02-24T19:30-05:00",
+   "side": "under",
+   "price": 317.0,
+   "ml_home": -355.0,
+   "ml_away": 317.0,
+   "player": "Yuan @ Sramkova",
+   "pick": "Yuan ML",
+   "team": "Sramkova",
+   "opp": "Yuan",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1720,
+    1715
+   ],
+   "elo_median": 1636.1,
+   "zone": "green",
+   "at": "2026-02-24T18:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 3.17
+  }
+ ]
+}

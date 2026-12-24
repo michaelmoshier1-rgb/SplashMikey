@@ -1,0 +1,73 @@
+{
+ "date": "2026-03-18",
+ "locked_at": "2026-03-18T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26MAR18GOLSTE",
+   "date": "2026-03-18",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR18GOLSTE",
+   "start": "2026-03-18T14:00-04:00",
+   "side": "over",
+   "price": 212.0,
+   "ml_home": 212.0,
+   "ml_away": -233.0,
+   "player": "Stearns @ Golubic",
+   "pick": "Golubic ML",
+   "team": "Golubic",
+   "opp": "Stearns",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1701,
+    1780
+   ],
+   "elo_median": 1635.6,
+   "zone": "green",
+   "at": "2026-03-18T08:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0431,
+   "close": 257.0
+  },
+  {
+   "key": "median|wta|KXWTAMATCH-26MAR18SIERAK",
+   "date": "2026-03-18",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR18SIERAK",
+   "start": "2026-03-18T14:00-04:00",
+   "side": "under",
+   "price": 223.0,
+   "ml_home": -245.0,
+   "ml_away": 223.0,
+   "player": "Sierra @ Rakhimova",
+   "pick": "Sierra ML",
+   "team": "Rakhimova",
+   "opp": "Sierra",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1643,
+    1691
+   ],
+   "elo_median": 1635.6,
+   "zone": "green",
+   "at": "2026-03-18T10:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.006,
+   "close": 223.0
+  }
+ ]
+}

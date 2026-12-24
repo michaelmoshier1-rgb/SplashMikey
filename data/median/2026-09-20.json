@@ -1,0 +1,110 @@
+{
+ "date": "2026-09-20",
+ "locked_at": "2026-09-20T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26SEP20IBRSAI",
+   "date": "2026-09-20",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP20IBRSAI",
+   "start": "2026-09-20T03:30-04:00",
+   "side": "under",
+   "price": 223.0,
+   "ml_home": -300.0,
+   "ml_away": 223.0,
+   "player": "Saito @ Ibragimova",
+   "pick": "Saito ML",
+   "team": "Ibragimova",
+   "opp": "Saito",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1439,
+    1557
+   ],
+   "elo_median": 1624.4,
+   "zone": "red",
+   "at": "2026-09-19T10:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0322,
+   "close": 257.0
+  },
+  {
+   "key": "median|nfl|401872935",
+   "date": "2026-09-20",
+   "sport": "nfl",
+   "game": "401872935",
+   "start": "2026-09-20T13:00-04:00",
+   "side": "under",
+   "price": 200.0,
+   "ml_home": -245.0,
+   "ml_away": 200.0,
+   "player": "CLE @ TB",
+   "pick": "CLE ML",
+   "team": "TB",
+   "opp": "CLE",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+   ],
+   "tv": null,
+   "elo": [
+    1398,
+    1465
+   ],
+   "elo_median": 1498.7,
+   "zone": "red",
+   "at": "2026-09-20T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.0,
+   "clv": -0.1102,
+   "close": 330.0
+  },
+  {
+   "key": "median|nfl|401872941",
+   "date": "2026-09-20",
+   "sport": "nfl",
+   "game": "401872941",
+   "start": "2026-09-20T16:05-04:00",
+   "side": "under",
+   "price": 330.0,
+   "ml_home": -425.0,
+   "ml_away": 330.0,
+   "player": "LV @ LAC",
+   "pick": "LV ML",
+   "team": "LAC",
+   "opp": "LV",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+   ],
+   "tv": null,
+   "elo": [
+    1378,
+    1491
+   ],
+   "elo_median": 1498.7,
+   "zone": "red",
+   "at": "2026-09-20T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 3.3,
+   "clv": 0.0339,
+   "close": 260.0
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-07-20",
+ "locked_at": "2026-07-20T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26JUL20QUEKAL",
+   "date": "2026-07-20",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL20QUEKAL",
+   "start": "2026-07-20T07:00-04:00",
+   "side": "under",
+   "price": 203.0,
+   "ml_home": -223.0,
+   "ml_away": 203.0,
+   "player": "Quevedo @ Kalinina",
+   "pick": "Quevedo ML",
+   "team": "Kalinina",
+   "opp": "Quevedo",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1682,
+    1732
+   ],
+   "elo_median": 1627.0,
+   "zone": "green",
+   "at": "2026-07-19T14:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0137,
+   "close": 213.0
+  },
+  {
+   "key": "median|wta|KXWTAMATCH-26JUL20BOUBOU2",
+   "date": "2026-07-20",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL20BOUBOU2",
+   "start": "2026-07-20T07:00-04:00",
+   "side": "under",
+   "price": 223.0,
+   "ml_home": -233.0,
+   "ml_away": 223.0,
+   "player": "Maneiro @ Bouzkova",
+   "pick": "Maneiro ML",
+   "team": "Bouzkova",
+   "opp": "Maneiro",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1722,
+    1869
+   ],
+   "elo_median": 1627.0,
+   "zone": "green",
+   "at": "2026-07-19T09:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0421,
+   "close": 270.0
+  }
+ ]
+}

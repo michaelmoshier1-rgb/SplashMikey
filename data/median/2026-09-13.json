@@ -1,0 +1,40 @@
+{
+ "date": "2026-09-13",
+ "locked_at": "2026-09-13T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26SEP13MARTOW",
+   "date": "2026-09-13",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP13MARTOW",
+   "start": "2026-09-13T15:00-04:00",
+   "side": "over",
+   "price": 223.0,
+   "ml_home": 223.0,
+   "ml_away": -245.0,
+   "player": "Townsend @ Maria",
+   "pick": "Maria ML",
+   "team": "Maria",
+   "opp": "Townsend",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1727,
+    1882
+   ],
+   "elo_median": 1624.1,
+   "zone": "green",
+   "at": "2026-09-12T13:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0152,
+   "close": 233.0
+  }
+ ]
+}

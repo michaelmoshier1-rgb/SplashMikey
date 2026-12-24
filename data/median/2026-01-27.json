@@ -1,0 +1,40 @@
+{
+ "date": "2026-01-27",
+ "locked_at": "2026-01-27T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|atp|KXATPMATCH-26JAN27SHESIN",
+   "date": "2026-01-27",
+   "sport": "atp",
+   "game": "KXATPMATCH-26JAN27SHESIN",
+   "start": "2026-01-27T22:30-05:00",
+   "side": "over",
+   "price": 1011.0,
+   "ml_home": 1011.0,
+   "ml_away": -1329.0,
+   "player": "Sinner @ Shelton",
+   "pick": "Shelton ML",
+   "team": "Shelton",
+   "opp": "Sinner",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1914,
+    2298
+   ],
+   "elo_median": 1610.8,
+   "zone": "green",
+   "at": "2026-01-26T09:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0189,
+   "close": 809.0
+  }
+ ]
+}

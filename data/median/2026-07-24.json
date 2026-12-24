@@ -1,0 +1,73 @@
+{
+ "date": "2026-07-24",
+ "locked_at": "2026-07-24T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26JUL24KORKAL",
+   "date": "2026-07-24",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL24KORKAL",
+   "start": "2026-07-24T08:00-04:00",
+   "side": "under",
+   "price": 317.0,
+   "ml_home": -335.0,
+   "ml_away": 317.0,
+   "player": "Korpatsch @ Kalinina",
+   "pick": "Korpatsch ML",
+   "team": "Kalinina",
+   "opp": "Korpatsch",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1675,
+    1756
+   ],
+   "elo_median": 1628.6,
+   "zone": "green",
+   "at": "2026-07-23T08:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 3.17,
+   "clv": 0.0077,
+   "close": 300.0
+  },
+  {
+   "key": "median|atp|KXATPMATCH-26JUL24FARDAR",
+   "date": "2026-07-24",
+   "sport": "atp",
+   "game": "KXATPMATCH-26JUL24FARDAR",
+   "start": "2026-07-24T16:10-04:00",
+   "side": "under",
+   "price": 203.0,
+   "ml_home": -213.0,
+   "ml_away": 203.0,
+   "player": "Faria @ Darderi",
+   "pick": "Faria ML",
+   "team": "Darderi",
+   "opp": "Faria",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1776,
+    1786
+   ],
+   "elo_median": 1602.3,
+   "zone": "green",
+   "at": "2026-07-23T21:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0163,
+   "close": 186.0
+  }
+ ]
+}

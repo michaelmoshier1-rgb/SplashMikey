@@ -1,0 +1,40 @@
+{
+ "date": "2026-06-05",
+ "locked_at": "2026-06-05T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|atp|KXATPMATCH-26JUN05MENZVE",
+   "date": "2026-06-05",
+   "sport": "atp",
+   "game": "KXATPMATCH-26JUN05MENZVE",
+   "start": "2026-06-05T11:30-04:00",
+   "side": "over",
+   "price": 285.0,
+   "ml_home": 285.0,
+   "ml_away": -300.0,
+   "player": "Zverev @ Mensik",
+   "pick": "Mensik ML",
+   "team": "Mensik",
+   "opp": "Zverev",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1899,
+    2055
+   ],
+   "elo_median": 1608.4,
+   "zone": "green",
+   "at": "2026-06-02T18:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0322,
+   "close": 335.0
+  }
+ ]
+}

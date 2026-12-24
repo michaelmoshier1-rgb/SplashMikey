@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-11",
+ "locked_at": "2026-12-11T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|ncaab|401909803",
+   "date": "2026-12-11",
+   "sport": "ncaab",
+   "game": "401909803",
+   "start": "2026-12-11T20:30-05:00",
+   "side": "over",
+   "price": 264.0,
+   "ml_home": 264.0,
+   "ml_away": -330.0,
+   "player": "WICH @ KSU",
+   "pick": "KSU ML",
+   "team": "KSU",
+   "opp": "WICH",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png"
+   ],
+   "tv": "TNT",
+   "elo": [
+    1494,
+    1749
+   ],
+   "elo_median": 1473.4,
+   "zone": "green",
+   "at": "2026-12-10T16:45-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 2.64,
+   "clv": 0.0186,
+   "close": 227.0
+  },
+  {
+   "key": "median|ncaab|401925016",
+   "date": "2026-12-11",
+   "sport": "ncaab",
+   "game": "401925016",
+   "start": "2026-12-11T21:30-05:00",
+   "side": "under",
+   "price": 780.0,
+   "ml_home": -1140.0,
+   "ml_away": 780.0,
+   "player": "LAM @ ORST",
+   "pick": "LAM ML",
+   "team": "ORST",
+   "opp": "LAM",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png"
+   ],
+   "tv": "YouTube",
+   "elo": [
+    1563,
+    1699
+   ],
+   "elo_median": 1473.6,
+   "zone": "green",
+   "at": "2026-12-11T09:15-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0204,
+   "close": 940.0
+  },
+  {
+   "key": "median|ncaab|401917566",
+   "date": "2026-12-11",
+   "sport": "ncaab",
+   "game": "401917566",
+   "start": "2026-12-11T21:30-05:00",
+   "side": "under",
+   "price": 1540.0,
+   "ml_home": -2900.0,
+   "ml_away": 1540.0,
+   "player": "PV @ USD",
+   "pick": "PV ML",
+   "team": "USD",
+   "opp": "PV",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2504.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1488,
+    1571
+   ],
+   "elo_median": 1473.6,
+   "zone": "green",
+   "at": "2026-12-11T09:15-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0117,
+   "close": 1880.0
+  },
+  {
+   "key": "median|ncaab|401927391",
+   "date": "2026-12-11",
+   "sport": "ncaab",
+   "game": "401927391",
+   "start": "2026-12-11T22:00-05:00",
+   "side": "under",
+   "price": 515.0,
+   "ml_home": -690.0,
+   "ml_away": 515.0,
+   "player": "UNI @ UCI",
+   "pick": "UNI ML",
+   "team": "UCI",
+   "opp": "UNI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png"
+   ],
+   "tv": "ESPN+",
+   "elo": [
+    1568,
+    1633
+   ],
+   "elo_median": 1473.4,
+   "zone": "green",
+   "at": "2026-12-10T22:30-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0147,
+   "close": 553.0
+  },
+  {
+   "key": "median|ncaab|401925883",
+   "date": "2026-12-11",
+   "sport": "ncaab",
+   "game": "401925883",
+   "start": "2026-12-11T22:00-05:00",
+   "side": "under",
+   "price": 810.0,
+   "ml_home": -1200.0,
+   "ml_away": 810.0,
+   "player": "MTST @ SDSU",
+   "pick": "MTST ML",
+   "team": "SDSU",
+   "opp": "MTST",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png"
+   ],
+   "tv": "YouTube",
+   "elo": [
+    1575,
+    1688
+   ],
+   "elo_median": 1473.4,
+   "zone": "green",
+   "at": "2026-12-10T22:45-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0023,
+   "close": 800.0
+  }
+ ]
+}

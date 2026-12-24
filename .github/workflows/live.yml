@@ -27,6 +27,7 @@ jobs:
         env:
           TZ: America/New_York
           SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           git config user.name "splashmikey-bot"
           git config user.email "splashmikey-bot@users.noreply.github.com"

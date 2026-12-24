@@ -276,11 +276,13 @@ function dayMenu(d, bs, open, units) {
 }
 function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
-  const bs = last ? bets.filter(b => b.date === last) : [];   // the latest card stays up until the next one posts
+  const today_ = D.card_day || ymd(new Date());
+  const bs = MODEL === 'median' ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
+    : last ? bets.filter(b => b.date === last) : [];   // the latest card stays up until the next one posts
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL !== 'claude' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets<span class="cdb" id="cdb">${cdText()}</span></span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'median' ? 'Locks when a dog hits +200' : MODEL !== 'claude' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
     ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
 }
 
@@ -591,6 +593,10 @@ async function load() {
 function nextScan() {               // the scans: 7 AM card, 11 AM and 5 PM news rescans (ET)
   const now = new Date();
   const et = new Date(now.toLocaleString('en-US', {timeZone: 'America/New_York'}));
+  if (MODEL === 'median') {           // scans every 15 minutes, 8 AM to midnight ET
+    if (et.getHours() >= 8) { const t = new Date(et); t.setMinutes(Math.floor(et.getMinutes() / 15) * 15 + 16, 0, 0); return t - et; }
+    const t = new Date(et); t.setHours(8, 1, 0, 0); return t - et;
+  }
   const hrs = (D && D.scan_hours) || [7, 11, 17];
   for (const h of hrs) { const t = new Date(et); t.setHours(h, 0, 0, 0); if (t > et) return t - et; }
   const t = new Date(et); t.setDate(t.getDate() + 1); t.setHours(hrs[0], 0, 0, 0);

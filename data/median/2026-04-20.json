@@ -1,0 +1,73 @@
+{
+ "date": "2026-04-20",
+ "locked_at": "2026-04-20T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|atp|KXATPMATCH-26APR20PRIOCO",
+   "date": "2026-04-20",
+   "sport": "atp",
+   "game": "KXATPMATCH-26APR20PRIOCO",
+   "start": "2026-04-20T07:00-04:00",
+   "side": "over",
+   "price": 300.0,
+   "ml_home": 300.0,
+   "ml_away": -355.0,
+   "player": "Prizmic @ O'Connell",
+   "pick": "O'Connell ML",
+   "team": "O'Connell",
+   "opp": "Prizmic",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1617,
+    1648
+   ],
+   "elo_median": 1610.8,
+   "zone": "green",
+   "at": "2026-04-19T14:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.052,
+   "close": 400.0
+  },
+  {
+   "key": "median|wta|KXWTAMATCH-26APR20TREKRA",
+   "date": "2026-04-20",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26APR20TREKRA",
+   "start": "2026-04-20T07:00-04:00",
+   "side": "under",
+   "price": 285.0,
+   "ml_home": -335.0,
+   "ml_away": 285.0,
+   "player": "Trevisan @ Kraus",
+   "pick": "Trevisan ML",
+   "team": "Kraus",
+   "opp": "Trevisan",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1521,
+    1568
+   ],
+   "elo_median": 1631.3,
+   "zone": "red",
+   "at": "2026-04-19T15:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0051,
+   "close": 285.0
+  }
+ ]
+}

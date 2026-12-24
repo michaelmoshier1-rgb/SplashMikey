@@ -1,0 +1,40 @@
+{
+ "date": "2026-03-03",
+ "locked_at": "2026-03-03T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26MAR03BOUJIM",
+   "date": "2026-03-03",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR03BOUJIM",
+   "start": "2026-03-03T19:30-05:00",
+   "side": "under",
+   "price": 355.0,
+   "ml_home": -400.0,
+   "ml_away": 355.0,
+   "player": "Kasintseva @ Boulter",
+   "pick": "Kasintseva ML",
+   "team": "Boulter",
+   "opp": "Kasintseva",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1681,
+    1821
+   ],
+   "elo_median": 1636.1,
+   "zone": "green",
+   "at": "2026-03-03T09:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 3.55,
+   "clv": -0.0118,
+   "close": 376.0
+  }
+ ]
+}

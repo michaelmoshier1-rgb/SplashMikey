@@ -1,0 +1,40 @@
+{
+ "date": "2026-06-02",
+ "locked_at": "2026-06-02T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|atp|KXATPMATCH-26JUN02JODZVE",
+   "date": "2026-06-02",
+   "sport": "atp",
+   "game": "KXATPMATCH-26JUN02JODZVE",
+   "start": "2026-06-02T08:00-04:00",
+   "side": "over",
+   "price": 212.0,
+   "ml_home": 212.0,
+   "ml_away": -257.0,
+   "player": "Zverev @ Jodar",
+   "pick": "Jodar ML",
+   "team": "Jodar",
+   "opp": "Zverev",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1980,
+    2053
+   ],
+   "elo_median": 1608.4,
+   "zone": "green",
+   "at": "2026-05-31T13:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.1125,
+   "close": 376.0
+  }
+ ]
+}

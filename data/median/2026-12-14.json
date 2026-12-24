@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-14",
+ "locked_at": "2026-12-14T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|nba|401910109",
+   "date": "2026-12-14",
+   "sport": "nba",
+   "game": "401910109",
+   "start": "2026-12-14T20:00-05:00",
+   "side": "under",
+   "price": 208.0,
+   "ml_home": -253.0,
+   "ml_away": 208.0,
+   "player": "MIL @ DAL",
+   "pick": "MIL ML",
+   "team": "DAL",
+   "opp": "MIL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+   ],
+   "tv": "KFAA-TV",
+   "elo": [
+    1282,
+    1506
+   ],
+   "elo_median": 1513.0,
+   "zone": "red",
+   "at": "2026-12-13T22:30-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0414,
+   "close": 239.0
+  },
+  {
+   "key": "median|nfl|401873123",
+   "date": "2026-12-14",
+   "sport": "nfl",
+   "game": "401873123",
+   "start": "2026-12-14T20:15-05:00",
+   "side": "under",
+   "price": 251.0,
+   "ml_home": -309.0,
+   "ml_away": 251.0,
+   "player": "PIT @ JAX",
+   "pick": "PIT ML",
+   "team": "JAX",
+   "opp": "PIT",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+   ],
+   "tv": "ESPN",
+   "elo": [
+    1566,
+    1629
+   ],
+   "elo_median": 1485.0,
+   "zone": "green",
+   "at": "2026-12-06T12:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.022,
+   "close": 213.0
+  },
+  {
+   "key": "median|ncaab|401924924",
+   "date": "2026-12-14",
+   "sport": "ncaab",
+   "game": "401924924",
+   "start": "2026-12-14T20:30-05:00",
+   "side": "under",
+   "price": 1700.0,
+   "ml_home": -3300.0,
+   "ml_away": 1700.0,
+   "player": "WIN @ WYO",
+   "pick": "WIN ML",
+   "team": "WYO",
+   "opp": "WIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png"
+   ],
+   "tv": "MW+",
+   "elo": [
+    1500,
+    1653
+   ],
+   "elo_median": 1474.1,
+   "zone": "green",
+   "at": "2026-12-13T19:30-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0058,
+   "close": 1860.0
+  },
+  {
+   "key": "median|ncaab|401921730",
+   "date": "2026-12-14",
+   "sport": "ncaab",
+   "game": "401921730",
+   "start": "2026-12-14T22:00-05:00",
+   "side": "under",
+   "price": 2200.0,
+   "ml_home": -5200.0,
+   "ml_away": 2200.0,
+   "player": "UNCO @ STAN",
+   "pick": "UNCO ML",
+   "team": "STAN",
+   "opp": "UNCO",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png"
+   ],
+   "tv": "ACCNX",
+   "elo": [
+    1540,
+    1622
+   ],
+   "elo_median": 1474.1,
+   "zone": "green",
+   "at": "2026-12-13T19:30-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0029,
+   "close": 2000.0
+  }
+ ]
+}

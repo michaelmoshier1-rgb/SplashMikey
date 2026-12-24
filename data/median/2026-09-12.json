@@ -1,0 +1,182 @@
+{
+ "date": "2026-09-12",
+ "locked_at": "2026-09-12T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|ncaaf|401856683",
+   "date": "2026-09-12",
+   "sport": "ncaaf",
+   "game": "401856683",
+   "start": "2026-09-12T12:00-04:00",
+   "side": "under",
+   "price": 470.0,
+   "ml_home": -650.0,
+   "ml_away": 470.0,
+   "player": "ASU @ TA&M",
+   "pick": "ASU ML",
+   "team": "TA&M",
+   "opp": "ASU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png"
+   ],
+   "tv": null,
+   "elo": [
+    1520,
+    1618
+   ],
+   "elo_median": 1486.3,
+   "zone": "green",
+   "at": "2026-09-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0279,
+   "close": 550.0
+  },
+  {
+   "key": "median|ncaaf|401856674",
+   "date": "2026-09-12",
+   "sport": "ncaaf",
+   "game": "401856674",
+   "start": "2026-09-12T15:30-04:00",
+   "side": "over",
+   "price": 320.0,
+   "ml_home": 320.0,
+   "ml_away": -410.0,
+   "player": "ALA @ UK",
+   "pick": "UK ML",
+   "team": "UK",
+   "opp": "ALA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png"
+   ],
+   "tv": null,
+   "elo": [
+    1491,
+    1625
+   ],
+   "elo_median": 1486.3,
+   "zone": "green",
+   "at": "2026-09-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0019,
+   "close": 300.0
+  },
+  {
+   "key": "median|ncaaf|401856810",
+   "date": "2026-09-12",
+   "sport": "ncaaf",
+   "game": "401856810",
+   "start": "2026-09-12T15:30-04:00",
+   "side": "under",
+   "price": 240.0,
+   "ml_home": -298.0,
+   "ml_away": 240.0,
+   "player": "ARIZ @ BYU",
+   "pick": "ARIZ ML",
+   "team": "BYU",
+   "opp": "ARIZ",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png"
+   ],
+   "tv": null,
+   "elo": [
+    1533,
+    1612
+   ],
+   "elo_median": 1486.3,
+   "zone": "green",
+   "at": "2026-09-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0151,
+   "close": 210.0
+  },
+  {
+   "key": "median|ncaaf|401856681",
+   "date": "2026-09-12",
+   "sport": "ncaaf",
+   "game": "401856681",
+   "start": "2026-09-12T19:00-04:00",
+   "side": "over",
+   "price": 350.0,
+   "ml_home": 350.0,
+   "ml_away": -455.0,
+   "player": "TENN @ GT",
+   "pick": "GT ML",
+   "team": "GT",
+   "opp": "TENN",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png"
+   ],
+   "tv": null,
+   "elo": [
+    1513,
+    1583
+   ],
+   "elo_median": 1486.3,
+   "zone": "green",
+   "at": "2026-09-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.018,
+   "close": 370.0
+  },
+  {
+   "key": "median|ncaaf|401856788",
+   "date": "2026-09-12",
+   "sport": "ncaaf",
+   "game": "401856788",
+   "start": "2026-09-12T19:30-04:00",
+   "side": "under",
+   "price": 470.0,
+   "ml_home": -650.0,
+   "ml_away": 470.0,
+   "player": "ISU @ IOWA",
+   "pick": "ISU ML",
+   "team": "IOWA",
+   "opp": "ISU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/66.png"
+   ],
+   "tv": null,
+   "elo": [
+    1537,
+    1574
+   ],
+   "elo_median": 1486.3,
+   "zone": "green",
+   "at": "2026-09-12T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0071,
+   "close": 470.0
+  }
+ ]
+}

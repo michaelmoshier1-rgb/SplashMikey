@@ -1,0 +1,73 @@
+{
+ "date": "2026-09-08",
+ "locked_at": "2026-09-08T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26SEP08SABNOS",
+   "date": "2026-09-08",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP08SABNOS",
+   "start": "2026-09-08T14:30-04:00",
+   "side": "over",
+   "price": 223.0,
+   "ml_home": 223.0,
+   "ml_away": -233.0,
+   "player": "Sabalenka @ Noskova",
+   "pick": "Noskova ML",
+   "team": "Noskova",
+   "opp": "Sabalenka",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2005,
+    2180
+   ],
+   "elo_median": 1624.1,
+   "zone": "green",
+   "at": "2026-09-06T18:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0225,
+   "close": 245.0
+  },
+  {
+   "key": "median|wta|KXWTAMATCH-26SEP08PEGNAV",
+   "date": "2026-09-08",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP08PEGNAV",
+   "start": "2026-09-08T22:30-04:00",
+   "side": "over",
+   "price": 355.0,
+   "ml_home": 355.0,
+   "ml_away": -376.0,
+   "player": "Pegula @ Navarro",
+   "pick": "Navarro ML",
+   "team": "Navarro",
+   "opp": "Pegula",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1912,
+    2147
+   ],
+   "elo_median": 1624.1,
+   "zone": "green",
+   "at": "2026-09-07T10:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0078,
+   "close": 335.0
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-03-15",
+ "locked_at": "2026-03-15T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26MAR15BIRTOM",
+   "date": "2026-03-15",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR15BIRTOM",
+   "start": "2026-03-15T13:00-04:00",
+   "side": "under",
+   "price": 233.0,
+   "ml_home": -285.0,
+   "ml_away": 233.0,
+   "player": "Tomova @ Birrell",
+   "pick": "Tomova ML",
+   "team": "Birrell",
+   "opp": "Tomova",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1646,
+    1809
+   ],
+   "elo_median": 1644.0,
+   "zone": "green",
+   "at": "2026-03-14T23:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0431,
+   "close": 285.0
+  },
+  {
+   "key": "median|wta|KXWTAMATCH-26MAR15ZARTRE",
+   "date": "2026-03-15",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR15ZARTRE",
+   "start": "2026-03-15T13:00-04:00",
+   "side": "over",
+   "price": 335.0,
+   "ml_home": 335.0,
+   "ml_away": -400.0,
+   "player": "Zarazua @ Trevisan",
+   "pick": "Trevisan ML",
+   "team": "Trevisan",
+   "opp": "Zarazua",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1536,
+    1612
+   ],
+   "elo_median": 1644.0,
+   "zone": "red",
+   "at": "2026-03-14T23:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0219,
+   "close": 376.0
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-03",
+ "locked_at": "2026-12-03T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|ncaab|401928626",
+   "date": "2026-12-03",
+   "sport": "ncaab",
+   "game": "401928626",
+   "start": "2026-12-03T20:00-05:00",
+   "side": "under",
+   "price": 370.0,
+   "ml_home": -485.0,
+   "ml_away": 370.0,
+   "player": "MOST @ ARST",
+   "pick": "MOST ML",
+   "team": "ARST",
+   "opp": "MOST",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png"
+   ],
+   "tv": null,
+   "elo": [
+    1535,
+    1630
+   ],
+   "elo_median": 1475.7,
+   "zone": "green",
+   "at": "2026-12-03T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.03,
+   "close": 425.0
+  },
+  {
+   "key": "median|ncaab|401928391",
+   "date": "2026-12-03",
+   "sport": "ncaab",
+   "game": "401928391",
+   "start": "2026-12-03T20:00-05:00",
+   "side": "under",
+   "price": 350.0,
+   "ml_home": -455.0,
+   "ml_away": 350.0,
+   "player": "GRAM @ HOW",
+   "pick": "GRAM ML",
+   "team": "HOW",
+   "opp": "GRAM",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png"
+   ],
+   "tv": null,
+   "elo": [
+    1488,
+    1586
+   ],
+   "elo_median": 1475.7,
+   "zone": "green",
+   "at": "2026-12-03T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.009,
+   "close": 350.0
+  },
+  {
+   "key": "median|ncaab|401917376",
+   "date": "2026-12-03",
+   "sport": "ncaab",
+   "game": "401917376",
+   "start": "2026-12-03T22:00-05:00",
+   "side": "under",
+   "price": 500.0,
+   "ml_home": -700.0,
+   "ml_away": 500.0,
+   "player": "UCR @ UCI",
+   "pick": "UCR ML",
+   "team": "UCI",
+   "opp": "UCR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png"
+   ],
+   "tv": null,
+   "elo": [
+    1486,
+    1605
+   ],
+   "elo_median": 1475.7,
+   "zone": "green",
+   "at": "2026-12-03T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0252,
+   "close": 400.0
+  },
+  {
+   "key": "median|ncaab|401917377",
+   "date": "2026-12-03",
+   "sport": "ncaab",
+   "game": "401917377",
+   "start": "2026-12-03T22:30-05:00",
+   "side": "under",
+   "price": 650.0,
+   "ml_home": -1000.0,
+   "ml_away": 650.0,
+   "player": "CBU @ UCSD",
+   "pick": "CBU ML",
+   "team": "UCSD",
+   "opp": "CBU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png"
+   ],
+   "tv": null,
+   "elo": [
+    1482,
+    1550
+   ],
+   "elo_median": 1475.7,
+   "zone": "green",
+   "at": "2026-12-03T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 6.5,
+   "clv": 0.0037,
+   "close": 600.0
+  }
+ ]
+}

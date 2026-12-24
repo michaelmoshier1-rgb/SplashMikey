@@ -1,0 +1,73 @@
+{
+ "date": "2026-05-15",
+ "locked_at": "2026-05-15T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|atp|KXATPMATCH-26MAY15RUUDAR",
+   "date": "2026-05-15",
+   "sport": "atp",
+   "game": "KXATPMATCH-26MAY15RUUDAR",
+   "start": "2026-05-15T10:30-04:00",
+   "side": "over",
+   "price": 257.0,
+   "ml_home": 257.0,
+   "ml_away": -285.0,
+   "player": "Ruud @ Darderi",
+   "pick": "Darderi ML",
+   "team": "Darderi",
+   "opp": "Ruud",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1790,
+    1905
+   ],
+   "elo_median": 1618.6,
+   "zone": "green",
+   "at": "2026-05-14T08:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0369,
+   "close": 212.0
+  },
+  {
+   "key": "median|atp|KXATPMATCH-26MAY15SINMED",
+   "date": "2026-05-15",
+   "sport": "atp",
+   "game": "KXATPMATCH-26MAY15SINMED",
+   "start": "2026-05-15T16:00-04:00",
+   "side": "over",
+   "price": 900.0,
+   "ml_home": 900.0,
+   "ml_away": -1011.0,
+   "player": "Sinner @ Medvedev",
+   "pick": "Medvedev ML",
+   "team": "Medvedev",
+   "opp": "Sinner",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1961,
+    2323
+   ],
+   "elo_median": 1618.6,
+   "zone": "green",
+   "at": "2026-05-14T17:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0781,
+   "close": 456.0
+  }
+ ]
+}

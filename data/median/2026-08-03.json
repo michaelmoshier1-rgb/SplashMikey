@@ -1,0 +1,40 @@
+{
+ "date": "2026-08-03",
+ "locked_at": "2026-08-03T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26AUG02PEGEAL",
+   "date": "2026-08-03",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG02PEGEAL",
+   "start": "2026-08-03T13:00-04:00",
+   "side": "over",
+   "price": 426.0,
+   "ml_home": 426.0,
+   "ml_away": -456.0,
+   "player": "Pegula @ Eala",
+   "pick": "Eala ML",
+   "team": "Eala",
+   "opp": "Pegula",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1947,
+    2142
+   ],
+   "elo_median": 1629.1,
+   "zone": "green",
+   "at": "2026-08-02T16:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 4.26,
+   "clv": 0.0179,
+   "close": 376.0
+  }
+ ]
+}

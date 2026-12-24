@@ -1,0 +1,40 @@
+{
+ "date": "2026-10-13",
+ "locked_at": "2026-10-13T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|wta|KXWTAMATCH-26OCT12KARBEN",
+   "date": "2026-10-13",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26OCT12KARBEN",
+   "start": "2026-10-13T02:00-04:00",
+   "side": "under",
+   "price": 213.0,
+   "ml_home": -223.0,
+   "ml_away": 213.0,
+   "player": "Kartal @ Bencic",
+   "pick": "Kartal ML",
+   "team": "Bencic",
+   "opp": "Kartal",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1883,
+    1943
+   ],
+   "elo_median": 1624.1,
+   "zone": "green",
+   "at": "2026-10-12T13:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "win",
+   "profit": 2.13,
+   "clv": 0.0039,
+   "close": 203.0
+  }
+ ]
+}

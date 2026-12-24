@@ -1,0 +1,40 @@
+{
+ "date": "2026-04-29",
+ "locked_at": "2026-04-29T08:00-05:00",
+ "backfill": true,
+ "bets": [
+  {
+   "key": "median|atp|KXATPMATCH-26APR29SINJOD",
+   "date": "2026-04-29",
+   "sport": "atp",
+   "game": "KXATPMATCH-26APR29SINJOD",
+   "start": "2026-04-29T13:00-04:00",
+   "side": "over",
+   "price": 614.0,
+   "ml_home": 614.0,
+   "ml_away": -733.0,
+   "player": "Sinner @ Jodar",
+   "pick": "Jodar ML",
+   "team": "Jodar",
+   "opp": "Sinner",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1958,
+    2307
+   ],
+   "elo_median": 1611.3,
+   "zone": "green",
+   "at": "2026-04-28T13:00-04:00",
+   "src": "median",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "scan",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0084,
+   "close": 567.0
+  }
+ ]
+}

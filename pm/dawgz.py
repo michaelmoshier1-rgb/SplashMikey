@@ -20,7 +20,15 @@ OUT = os.path.join(C.DOCS, "dawgz.json")
 # +Median: underdogs of +200 or longer, only when both teams are on the same side of their league's median Elo. Same 8 AM lock, sports, prices and grading as +Dawgz.
 VARIANTS = {"dawgz": (DIR, OUT), "median": (os.path.join(C.DATA, "median"), os.path.join(C.DOCS, "median.json"))}
 BIG_MIN = 200
-MIN_GAMES = {"nfl": 8, "ncaaf": 3, "nba": 10, "ncaab": 3, "nhl": 20}    # same team lists as the Elo tab
+MIN_GAMES = {"nfl": 8, "ncaaf": 3, "nba": 10, "ncaab": 3, "nhl": 20, "atp": 20, "wta": 20}   # same lists as the Elo tab
+MEDIAN_SPORTS = SPORTS + ["atp", "wta"]                       # +Median covers tennis too
+
+
+def pkey(name):
+    """Tennis player key, the way Cukey's ratings name players."""
+    import unicodedata
+    n = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    return " ".join("".join(ch if ch.isalpha() else " " for ch in n).split())
 LABEL = {"nba": "NBA", "nhl": "NHL", "nfl": "NFL", "ncaaf": "NCAAF", "ncaab": "NCAAB", "atp": "ATP", "wta": "WTA"}
 
 
@@ -178,17 +186,18 @@ def pick_big(date, now=None):
     cd = lines._get("docs/data.json") or {}
     lock_t = f"{date}T{LOCK_HOUR:02d}:00-05:00"
     out = []
-    for sp in SPORTS:
+    for sp in MEDIAN_SPORTS:
+        tennis = sp in ("atp", "wta")
         teams = [t for t in (cd.get("teams") or {}).get(sp) or [] if t.get("elo") is not None and (t.get("games") or 0) >= MIN_GAMES.get(sp, 1)]
         if not teams:
             continue
-        elo = {tkey(sp, t): t["elo"] for t in teams}
+        elo = {(pkey(t.get("name")) if tennis else str(t["id"])): t["elo"] for t in teams}
         es = sorted(elo.values()); n = len(es)
         avg = es[n // 2] if n % 2 else (es[n // 2 - 1] + es[n // 2]) / 2      # league median Elo
         for g in games(sp, SEASON[sp], date).values():
             if (g.get("start") or "")[:10] != date or g.get("start") <= lock_t:
                 continue
-            h, a = tkey(sp, g["home"]), tkey(sp, g["away"])
+            h, a = ((pkey(g["home"].get("name")), pkey(g["away"].get("name"))) if tennis else (str(g["home"]["id"]), str(g["away"]["id"])))
             if h not in elo or a not in elo:
                 continue
             eh, ea = round(elo[h]), round(elo[a])
@@ -212,6 +221,102 @@ def pick_big(date, now=None):
                         "elo": [eh, ea] if side == "home" else [ea, eh], "elo_median": round(avg, 1), "zone": "green" if elo[h] > avg else "red",
                         "at": lock_t, "src": "median", "market": "ml"})
     return out
+
+
+def notify(bets, title):
+    """ntfy push (repo secret NTFY_TOPIC)."""
+    import urllib.request
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic or not bets:
+        return False
+    lab = {"nba": "NBA", "nhl": "NHL", "nfl": "NFL", "ncaaf": "NCAAF", "ncaab": "NCAAB", "atp": "ATP", "wta": "WTA"}
+    body = "\n".join(f"{lab.get(b['sport'], b['sport'].upper())} {b['player']}: {b['pick']} {'+' if b['price'] > 0 else ''}{b['price']:g}"
+                     for b in sorted(bets, key=lambda b: b["start"]))
+    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), method="POST",
+                                 headers={"Title": title, "Tags": "dog", "Priority": "high",
+                                          "Click": "https://michaelmoshier1-rgb.github.io/SplashMikey/"})
+    try:
+        urllib.request.urlopen(req, timeout=15)
+        return True
+    except Exception as e:
+        print("notify failed:", e)
+        return False
+
+
+def median_elos(cd):
+    """{sport: (elo by team key, league median)} from Cukey's full ratings list."""
+    out = {}
+    full = cd.get("elo_all") or {}
+    for sp in MEDIAN_SPORTS:
+        tennis = sp in ("atp", "wta")
+        if full.get(sp):
+            el = {k: e for k, (e, n) in full[sp].items() if e is not None and (n or 0) >= MIN_GAMES[sp]}
+        else:                                       # fallback: the published (top-400) table
+            el = {(pkey(t.get("name")) if tennis else str(t["id"])): t["elo"] for t in (cd.get("teams") or {}).get(sp) or []
+                  if t.get("elo") is not None and (t.get("games") or 0) >= MIN_GAMES[sp]}
+        if el:
+            es = sorted(el.values()); n = len(es)
+            out[sp] = (el, es[n // 2] if n % 2 else (es[n // 2 - 1] + es[n // 2]) / 2)
+    return out
+
+
+def scan_median(now):
+    """+Median, every 15 minutes outside midnight-8 AM ET: lock a game's underdog the first time it is +200 or longer
+    while both teams sit on the same side of the league median Elo. One bet per game, at the price seen then."""
+    if now.hour < LOCK_HOUR:
+        return []
+    DIR_ = VARIANTS["median"][0]
+    cd = lines._get("docs/data.json") or {}
+    meds = median_elos(cd)
+    have = set()
+    for p in glob.glob(os.path.join(DIR_, "2*.json")):
+        have |= {b["key"] for b in _load(p, {}).get("bets", [])}
+    new = []
+    for sp in MEDIAN_SPORTS:
+        if sp not in meds:
+            continue
+        el, med = meds[sp]
+        tennis = sp in ("atp", "wta")
+        for g in (cd.get("lines") or {}).get(sp) or []:
+            key = f"median|{sp}|{g['id']}"
+            if key in have or g.get("state") != "pre" or not g.get("start") or datetime.fromisoformat(g["start"]) <= now:
+                continue
+            ml = (g.get("cur") or {}).get("ml")
+            if not ml or ml[0] is None or ml[1] is None:
+                continue
+            full = (lines._get(f"data/games/{sp}/{g['start'][:7]}.json") or {}).get(str(g["id"])) or {}
+            hm, aw = full.get("home") or g.get("home") or {}, full.get("away") or g.get("away") or {}
+            h, a = ((pkey(hm.get("name")), pkey(aw.get("name"))) if tennis else (str(hm.get("id")), str(aw.get("id"))))
+            if h not in el or a not in el or not ((el[h] > med and el[a] > med) or (el[h] < med and el[a] < med)):
+                continue
+            qh, qa = am_to_prob(ml[0]), am_to_prob(ml[1])
+            if qh == qa:
+                continue
+            side = "home" if qh < qa else "away"
+            price = ml[0] if side == "home" else ml[1]
+            if price < BIG_MIN:
+                continue
+            team = hm if side == "home" else aw
+            ab = (lambda t: t.get("short") or t.get("abbr")) if tennis else (lambda t: t.get("abbr"))
+            date = datetime.fromisoformat(g["start"]).strftime("%Y-%m-%d")
+            b = {"key": key, "date": date, "sport": sp, "game": g["id"], "start": g["start"],
+                 "side": "over" if side == "home" else "under", "price": price, "ml_home": ml[0], "ml_away": ml[1],
+                 "player": f"{ab(aw)} @ {ab(hm)}", "pick": f"{ab(team)} ML", "team": ab(hm), "opp": ab(aw), "home": side == "home",
+                 "logos": [team.get("logo")] if team.get("logo") else [], "tv": g.get("tv"),
+                 "elo": [round(el[h]), round(el[a])] if side == "home" else [round(el[a]), round(el[h])],
+                 "elo_median": round(med, 1), "zone": "green" if el[h] > med else "red",
+                 "at": now.isoformat(timespec="minutes"), "src": "median", "market": "ml"}
+            p = os.path.join(DIR_, f"{date}.json")
+            lk = _load(p, {"date": date, "bets": []})
+            lk["bets"].append(b)
+            _save(p, lk)
+            have.add(key)
+            new.append(b)
+            print("median lock:", sp, b["player"], b["pick"], price)
+    if new:
+        notify(new, f"+Median: {len(new)} play{'s' if len(new) != 1 else ''} locked")
+        print(f"median: locked {len(new)}")
+    return new
 
 
 def lock(date, now, v="dawgz"):
