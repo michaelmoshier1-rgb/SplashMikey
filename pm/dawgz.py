@@ -318,7 +318,7 @@ def scan_median(now):
             new.append(b)
             print("median lock:", sp, b["player"], b["pick"], price)
     if new:
-        notify(new, f"+Median: {len(new)} play{'s' if len(new) != 1 else ''} locked")
+        notify(new, f"{len(new)} play{'s' if len(new) != 1 else ''} locked")
         print(f"median: locked {len(new)}")
     return new
 
