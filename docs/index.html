@@ -107,10 +107,10 @@ main{padding:6px 12px 0;max-width:900px;margin:0 auto}
 .kpi .ln .lb{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.3px}.kpi .nil{color:var(--muted)}
 .kpi .pd{color:var(--muted);font-size:12px;margin-top:5px}
 .spt{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
-.spt col.c1{width:33%}.spt col.c2{width:18%}.spt col.c3{width:15%}.spt col.c4{width:18%}.spt col.c5{width:16%}.spt th{font-size:11px;font-weight:600;color:var(--muted);text-align:right;padding:0 0 8px;white-space:nowrap}
+.spt col.c1{width:28%}.spt col.c2{width:18%}.spt col.c3{width:21%}.spt col.c4{width:17%}.spt col.c5{width:16%}.spt td+td,.spt th+th{padding-left:6px}.spt th{font-size:11px;font-weight:600;color:var(--muted);text-align:right;padding:0 0 8px;white-space:nowrap}
 .spt td{font-size:14px;font-weight:700;text-align:right;padding:12px 0;border-top:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.spt th.l,.spt td.l{text-align:left}.spt td.l{color:var(--muted);font-weight:600;font-size:13.5px}.spt td.w{color:var(--text)}
-@media(max-width:380px){.spt td{font-size:12.5px}.spt td.l{font-size:12px}}
+.spt th.l,.spt td.l{text-align:left}.spt td.l{color:var(--muted);font-weight:600;font-size:13.5px;white-space:normal;overflow:visible;line-height:1.2;overflow-wrap:anywhere}.spt td.w{color:var(--text)}
+@media(max-width:440px){.spt td{font-size:13px}.spt td.l{font-size:12.5px}}@media(max-width:380px){.spt td{font-size:12px}.spt td.l{font-size:11.5px}}
 details.day{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
 details.day>summary{list-style:none;cursor:pointer;padding:13px 14px;display:flex;justify-content:space-between;font-weight:650;font-size:14px}
 details.day>summary::-webkit-details-marker{display:none}
@@ -392,7 +392,7 @@ function results() {
     <div class="kpis">${tile('All time', S, dayStreak(all))}${tile('Today', T)}</div>`;
   h += `<div class="panel"><table class="spt"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th class="l">Model</th><th>Units</th><th>Record</th><th>ROI</th><th>CLV</th></tr>` +
     (groups.length ? groups.map(({k, s}) => { const g = s.w + s.l + s.pu;
-      return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u) + 'u' : '0.00u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
+      return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u, 1) + 'u' : '0.0u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
       : '<tr><td class="l" colspan="5">No plays yet.</td></tr>') + `</table></div>`;
   h += `<div class="sec" style="margin:14px 2px 6px">Bet log</div>${days.slice().reverse().map(d => dayMenu(d, all.filter(b => b.date === d), !!DOPEN['r' + d], true).replace('data-d="' + d + '"', 'data-d="r' + d + '"')).join('')}`;
   return h;
