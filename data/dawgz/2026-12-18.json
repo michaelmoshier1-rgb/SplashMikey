@@ -4,43 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "dawgz|ncaab|401911246",
-   "date": "2026-12-18",
-   "sport": "ncaab",
-   "game": "401911246",
-   "start": "2026-12-18T19:00-05:00",
-   "side": "under",
-   "price": 231.0,
-   "ml_home": -286.0,
-   "ml_away": 231.0,
-   "player": "W&M @ RICH",
-   "pick": "W&M ML",
-   "team": "RICH",
-   "opp": "W&M",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png"
-   ],
-   "tv": "ESPN+",
-   "elo": [
-    1590,
-    1588
-   ],
-   "rec": [
-    "7-5",
-    "8-4"
-   ],
-   "at": "2026-12-18T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "8am",
-   "res": "win",
-   "profit": 2.31,
-   "clv": -0.0016,
-   "close": 219.0
-  },
-  {
    "key": "dawgz|nhl|401892954",
    "date": "2026-12-18",
    "sport": "nhl",

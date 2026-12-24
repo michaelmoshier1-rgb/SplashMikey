@@ -4,43 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "dawgz|ncaab|401917177",
-   "date": "2026-11-05",
-   "sport": "ncaab",
-   "game": "401917177",
-   "start": "2026-11-05T18:00-05:00",
-   "side": "under",
-   "price": 800.0,
-   "ml_home": -1350.0,
-   "ml_away": 800.0,
-   "player": "UTC @ PSU",
-   "pick": "UTC ML",
-   "team": "PSU",
-   "opp": "UTC",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png"
-   ],
-   "tv": null,
-   "elo": [
-    1478,
-    1475
-   ],
-   "rec": [
-    "0-1",
-    "1-0"
-   ],
-   "at": "2026-11-05T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.0212,
-   "close": 625.0
-  },
-  {
    "key": "dawgz|nhl|401892653",
    "date": "2026-11-05",
    "sport": "nhl",
@@ -76,43 +39,6 @@
    "profit": -1.0,
    "clv": 0.0113,
    "close": 124.0
-  },
-  {
-   "key": "dawgz|ncaab|401921698",
-   "date": "2026-11-05",
-   "sport": "ncaab",
-   "game": "401921698",
-   "start": "2026-11-05T21:00-05:00",
-   "side": "under",
-   "price": 370.0,
-   "ml_home": -485.0,
-   "ml_away": 370.0,
-   "player": "TOW @ UTAH",
-   "pick": "TOW ML",
-   "team": "UTAH",
-   "opp": "TOW",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/ncaa/500/119.png"
-   ],
-   "tv": null,
-   "elo": [
-    1564,
-    1462
-   ],
-   "rec": [
-    "0-1",
-    "1-0"
-   ],
-   "at": "2026-11-05T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.0005,
-   "close": 350.0
   }
  ]
 }

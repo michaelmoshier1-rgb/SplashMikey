@@ -4,43 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "dawgz|ncaab|401917176",
-   "date": "2026-11-12",
-   "sport": "ncaab",
-   "game": "401917176",
-   "start": "2026-11-12T18:30-05:00",
-   "side": "under",
-   "price": 1600.0,
-   "ml_home": -4000.0,
-   "ml_away": 1600.0,
-   "player": "MERC @ PSU",
-   "pick": "MERC ML",
-   "team": "PSU",
-   "opp": "MERC",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/ncaa/500/2385.png"
-   ],
-   "tv": null,
-   "elo": [
-    1489,
-    1471
-   ],
-   "rec": [
-    "1-2",
-    "2-1"
-   ],
-   "at": "2026-11-12T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0079,
-   "close": 1800.0
-  },
-  {
    "key": "dawgz|nhl|401892700",
    "date": "2026-11-12",
    "sport": "nhl",
@@ -76,43 +39,6 @@
    "profit": -1.0,
    "clv": -0.0178,
    "close": 130.0
-  },
-  {
-   "key": "dawgz|ncaab|401928818",
-   "date": "2026-11-12",
-   "sport": "ncaab",
-   "game": "401928818",
-   "start": "2026-11-12T19:00-05:00",
-   "side": "over",
-   "price": -110.0,
-   "ml_home": -110.0,
-   "ml_away": -120.0,
-   "player": "WMU @ PFW",
-   "pick": "PFW ML",
-   "team": "PFW",
-   "opp": "WMU",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png"
-   ],
-   "tv": null,
-   "elo": [
-    1521,
-    1505
-   ],
-   "rec": [
-    "1-1",
-    "2-1"
-   ],
-   "at": "2026-11-12T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0666,
-   "close": 110.0
   }
  ]
 }

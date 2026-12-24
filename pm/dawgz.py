@@ -12,7 +12,7 @@ from . import config as C, lines
 from .util import am_to_prob, devig
 
 LOCK_HOUR = 8
-SPORTS = ["nfl", "ncaaf", "nba", "ncaab", "nhl"]            # no tennis
+SPORTS = ["nfl", "nba", "nhl"]                              # +Dawgz: pro leagues only (no college, no tennis)
 SEASON = {"nfl": "2026-08-01", "ncaaf": "2026-08-01", "nba": "2026-10-01", "nhl": "2026-10-01", "ncaab": "2026-11-01",
           "atp": "2026-01-01", "wta": "2026-01-01"}
 DIR = os.path.join(C.DATA, "dawgz")
