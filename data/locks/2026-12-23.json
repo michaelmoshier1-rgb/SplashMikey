@@ -87,7 +87,10 @@
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
    ],
    "min": -127,
-   "tv": "Prime Video"
+   "tv": "Prime Video",
+   "res": "loss",
+   "profit": -1.0,
+   "actual": 2.0
   },
   {
    "key": "nba|oPMLiuzHc6v93hXysPz0|ISAIAH_HARTENSTEIN_1_NBA|reb",
