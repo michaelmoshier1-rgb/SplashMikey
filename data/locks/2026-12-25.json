@@ -1,5 +1,50 @@
 {
  "date": "2026-12-25",
- "bets": [],
+ "bets": [
+  {
+   "key": "nba|4CTIQY2R6xun4PpbpEpR|DERRICK_JONES_JR_1_NBA|reb",
+   "src": "claude",
+   "sport": "nba",
+   "date": "2026-12-25",
+   "game": "401909101",
+   "sgo_id": "4CTIQY2R6xun4PpbpEpR",
+   "sgo_player": "DERRICK_JONES_JR_1_NBA",
+   "player": "Derrick Jones Jr.",
+   "pid": "3936099",
+   "team": "DEN",
+   "opp": "GS",
+   "start": "2026-12-25T22:30:00-05:00",
+   "market": "reb",
+   "side": "over",
+   "line": 3.5,
+   "price": 102,
+   "book": "fanduel",
+   "p": 0.55,
+   "edge": 0.0431,
+   "p_side": 0.6682,
+   "ladder": {
+    "-3": 0.9892,
+    "-2": 0.9409,
+    "-1.5": 0.9343,
+    "-1": 0.8404,
+    "-0.5": 0.8121,
+    "0": 0.69,
+    "0.5": 0.6314,
+    "1": 0.531,
+    "1.5": 0.4383,
+    "2": 0.3659,
+    "3": 0.236
+   },
+   "units": 1.0,
+   "why": "edge 4.3% at +102; 5.3 L10, 4.6 season, 7/10 over; 28 mpg, DEN fully healthy, GS without Butler/Moody/Melton/Porzingis and Curry questionable",
+   "pick": null,
+   "at": "2026-12-25T07:52-05:00",
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+   ],
+   "min": -117,
+   "tv": ""
+  }
+ ],
  "at": "2026-12-25T07:23-05:00"
 }
