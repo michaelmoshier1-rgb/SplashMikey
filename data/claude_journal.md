@@ -42,3 +42,20 @@ Dropped against news: Vucevic U18.5 P+R (7.2%, but he starts at C with Banchero/
 Record before today: 12 Claude picks, 7-5 (+ about 1.4u). Closing CLV is only graded on the 7 college game lines from 12-22 (average -2.4%, only one positive). The NBA prop locks carry no clv field yet. Average p was 0.58 against a 58% hit rate, so p looks reasonable but 12 picks is too few to judge. No angle has 30 closed picks, so nothing new is retired under rule 8 ("two-model consensus" stays retired). Lock files still don't store "angle".
 Board: the 7 AM scan hadn't run (scanned_at null, empty board), so the force scan was dispatched at 07:23 ET. It returned 53 rows: HOU @ PHI NFL props plus GB @ CHI game lines. No NBA/NHL/NCAA games on Christmas Eve.
 No plays. HOU @ PHI skipped under rule 4: Bigsby unders at 17-22% edge are a role error (Saquon out, model still uses his backup usage). The McKee unders (patt 7.9%, pyd/pry ~4.8%, ptd 4.1%) use a projection averaging in relief games (8 and 6 attempts). In his 3 full starts he threw 45, 35 and 34 attempts. His start was announced 12-22 and the opening lines already priced it. GB @ CHI: all edges negative, and Caleb Williams and Jordan Love both play. Lesson: NFL backup-QB/RB role changes break the prop model's per-game averages. Treat 'role'-status rows and QB rows with relief games in their logs as suspect.
+
+## 2026-12-25
+
+Record before today: 12 Claude picks, 7-5 (no 12-24 picks). Closing CLV is still graded only on the 7 college game lines from 12-22 (average -2.4%). Average p 0.58 vs 58% hit rate. No angle has 30 closed picks, so nothing new is retired under rule 8 ("two-model consensus" stays retired).
+Board: the 7 AM scan hadn't run (scanned_at null), so the force scan was dispatched at 07:22 ET and finished with 603 rows: 5 NBA, 3 NFL, Pinstripe-type bowl UVA @ NU.
+Skipped:
+- OKC +5.5/ML (6.9%): OKC is without J. Williams, Holmgren, Wallace and Mitchell; MIN is without Edwards. The market moved MIN from +136 to -205 on roster health, and the model doesn't model those absences.
+- PHI @ LAL side, LAL ML/-1.5 (4.2%) and Sexton/Grimes unders (3.4-5.4%): Luka out (quad), Grimes starts, Embiid out, LeBron probable. The lines rose because of Luka's absence, and the model averages assume he plays.
+- NY ML +180: SA moved from pick'em to -5.5 with no explanation found; skipped.
+- Bona unders: probable, and he starts at C with Embiid/Hukporti out.
+- Kyren Williams ratt/ryd overs: role rows, turf toe, Corum now lead back.
+- Mumpfield recyd under: Adams out, so his target share rises.
+- Horton, Roush and Coleman overs: role rows.
+- Swift ratt over (+110, 4.4%): model 74% on carries but negative edge on his yards; Monangai healthy, split backfield.
+- E. Wilson ratt under: Charbonnet OUT, so Wilson is RB1.
+- 2026-12-25 | nba|4CTIQY2R6xun4PpbpEpR|DERRICK_JONES_JR_1_NBA|reb | over | 0.55 | line below baseline (board edge) | edge 4.3% at +102; 5.3 L10, 7/10 over; DEN fully healthy; GS short-handed, Curry questionable
+Lesson: holiday slates with heavy injury lists turn most board edges into stale-average errors. When the market has moved a line 3+ points (or flipped a favorite) since open, treat the row as priced news unless research shows otherwise.
