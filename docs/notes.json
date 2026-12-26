@@ -1,14 +1,14 @@
 {
- "date": "2026-12-25",
- "written_at": "2026-12-25T07:52-05:00",
- "summary": "Christmas board: 5 NBA games, 3 NFL games, 1 bowl (603 rows). Most flagged edges come from the model's per-game averages missing injuries the market has already priced. OKC +5.5/ML: OKC is without J. Williams, Holmgren, Wallace and Mitchell. LAL ML/-1.5 and the Sexton/Grimes unders: Luka is out, so Grimes starts and the lines rose for that reason. NY ML: market flip unexplained. The NFL rows are mostly 'role' rows (Kyren Williams behind Corum, Mumpfield with Adams out), and the Swift carries over disagrees with the model's own yards line. One play: Derrick Jones Jr. over 3.5 rebounds. It clears the bar, Denver is fully healthy, and he's averaged 5.3 over his last 10.",
+ "date": "2026-12-26",
+ "written_at": "2026-12-26T07:41-05:00",
+ "summary": "Boxing Day board: 8 NBA, 11 NHL, 2 NFL (1495 rows, force scan at 07:23 ET). Most flagged edges are stale-average errors. Vucevic is starting with Banchero, Wagner and Bitadze out (25-33 min lately), so his unders are skipped. The CIN @ IND and WSH @ MIN prop games are out under rule 4 (Richardson and R. White edges of 10-15%). The NE @ NYJ ML flipped from NE -285 to NYJ -152, which is priced news. POR @ WSH under 223.5 clears the bar, but Morant and A. Davis are day-to-day, so p doesn't clear rule 3. One play: Cameron Boozer over 9.5 R+A, in his third game back from an ankle sprain with his minutes ramping.",
  "picks": [
   {
-   "key": "nba|4CTIQY2R6xun4PpbpEpR|DERRICK_JONES_JR_1_NBA|reb",
+   "key": "nba|xBXSORN8zK1RRxDRyEVt|CAMERON_BOOZER_1_NBA|ra",
    "side": "over",
    "p": 0.55,
    "angle": "line below baseline (board edge)",
-   "why": "edge 4.3% at +102; 5.3 L10, 4.6 season, 7/10 over; 28 mpg, DEN fully healthy, GS without Butler/Moody/Melton/Porzingis and Curry questionable"
+   "why": "edge 5.3% at +100; back from ankle sprain 12-21 (20 and 21 min, 8 and 11 R+A); ~0.47 R+A/min, so ~23 min clears 9.5; blowout risk vs 6-23 LAC caps p"
   }
  ]
 }

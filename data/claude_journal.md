@@ -59,3 +59,15 @@ Skipped:
 - E. Wilson ratt under: Charbonnet OUT, so Wilson is RB1.
 - 2026-12-25 | nba|4CTIQY2R6xun4PpbpEpR|DERRICK_JONES_JR_1_NBA|reb | over | 0.55 | line below baseline (board edge) | edge 4.3% at +102; 5.3 L10, 7/10 over; DEN fully healthy; GS short-handed, Curry questionable
 Lesson: holiday slates with heavy injury lists turn most board edges into stale-average errors. When the market has moved a line 3+ points (or flipped a favorite) since open, treat the row as priced news unless research shows otherwise.
+
+## 2026-12-26
+
+Record before today: 13 Claude picks, 7-5 graded (DJJ 12-25 ungraded). CLV is graded only on the 7 college lines from 12-22 (avg -2.4%). NBA prop locks still carry no clv. Average p 0.58 vs 58% hit rate. No angle has 30 closed picks, so nothing new is retired under rule 8 ("two-model consensus" stays retired).
+Board: the 7 AM scan hadn't run (scanned_at null), so the force scan was dispatched at 07:22 ET. It returned 1495 rows: 8 NBA, 11 NHL, CIN @ IND and WSH @ MIN NFL, plus NE @ NYJ (12-27) lines. No college or EPL rows.
+Skipped:
+- CIN @ IND and WSH @ MIN props (rule 4): Richardson patt/pcmp unders at 10-14% and R. White ryd/rry overs at 12-15% ('role'). Burrow pcmp under (4.2%) and Iosivas are in the same game.
+- Vucevic PR under 18.5 (3.7%): starts with Banchero, Wagner and Bitadze out; 25-33 min and 17/12/25/24 PR in his last 4. The season average is stale.
+- NE ML +128 (4.0%): the line flipped from NE -285 to NYJ -152, which is priced news.
+- POR @ WSH U223.5 (3.9%): Morant (POR) and A. Davis (WSH) are day-to-day and the line rose 1 point. My p of 0.54 fails rule 3 (0.558 needed).
+- 2026-12-26 | nba|xBXSORN8zK1RRxDRyEVt|CAMERON_BOOZER_1_NBA|ra | over | 0.55 | line below baseline (board edge) | edge 5.3% at +100; back from ankle sprain 12-21 (20 and 21 min, 8 and 11 R+A); ~0.47 R+A/min, so ~23 min clears 9.5; blowout risk vs 6-23 LAC caps p
+Lesson: the model's mu_min uses the season average for players returning from injury (Boozer 27.8 vs 20-21 actual). Discount those projections to the ramp minutes.
