@@ -1,5 +1,5 @@
 {
- "updated": null,
+ "updated": "2026-12-26T09:10:23-05:00",
  "posts": {
   "median|nfl|401872935": {
    "text": "NFL 🏈\n\nBrowns ML (+200)\n\nBreak-even at +200 is 33%. Elo has the Browns (1398) vs Buccaneers (1465) close enough that a single-game upset rate near that level makes the plus-money side playable.",
@@ -1806,6 +1806,11 @@
    "start": "2026-12-23T20:00-05:00",
    "written_at": null,
    "backfill": true
+  },
+  "dawgz|nhl|401892994": {
+   "text": "NHL 🏒\n\nLightning ML (+105)\n\nTampa's Elo (1532) tops Florida's (1525), both above the 1500 league average, yet +105 asks only a 48.8% break-even. Projected starter Vasilevskiy's 2.39 GAA beats Markstrom's 2.63 (neither confirmed). TB won 2-1 in Sunrise on Nov 28.",
+   "start": "2026-12-26T18:00-05:00",
+   "written_at": "2026-12-26T09:10:23-05:00"
   }
  }
 }
