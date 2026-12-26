@@ -597,34 +597,21 @@ function bindElo() {
 
 const WINTXT = {};
 const C = x => x.charAt(0).toUpperCase() + x.slice(1);
-const CHEERS = [
-  t => `Never a doubt. ${C(t)} take care of business and the pickle stays crunchy. 🥒`,
-  t => `Cukey always knows. ${C(t)} cash and we move.`,
-  t => `Called it this morning, cashed it tonight. ${C(t)} come through. 🥒`,
-  t => `Pickled to perfection. ${C(t)} get it done.`,
-  t => `The numbers said ${t}, and the numbers don't lie. Cash it.`,
-  t => `${C(t)} with the W. Cukey doesn't miss on this kind of spot. 🥒`,
-  t => `Brine time. ${C(t)} hit and the bag gets a little heavier.`,
-  t => `Exactly how we drew it up. ${C(t)} deliver. 🥒`,
-  t => `Another one in the jar. ${C(t)} cash for the Cukey crew.`,
-  t => `Sweat-free? Maybe not. Winner? Absolutely. ${C(t)} come through.`,
-  t => `Trust the pickle. ${C(t)} cover and we collect. 🥒`,
-  t => `Data over vibes, every time. ${C(t)} cash.`,
-  t => `${C(t)} said thank you for the respect. Ticket cashed. 🥒`,
-  t => `Cukey saw it before the market did. ${C(t)} get there.`,
-  t => `Green on the board. ${C(t)} take it home. 🥒`,
-  t => `Value found, value cashed. ${C(t)} come through for us.`,
-  t => `They doubted, we didn't. ${C(t)} win and we're paid. 🥒`,
-  t => `The pickle never panics. ${C(t)} close it out.`,
-  t => `Dill with it. ${C(t)} cash. 🥒`,
-  t => `Edge in the morning, profit at night. ${C(t)} deliver.`,
-  t => `Another Cukey special. ${C(t)} take care of it. 🥒`,
-  t => `Right side, right price. ${C(t)} cash the ticket.`,
-  t => `Cukey knew. Cukey always knows. ${C(t)} with the win. 🥒`,
-  t => `Crunch time and ${t} crunched. Winner.`,
-];
+const OPEN = ['Never a doubt.', 'Cukey always knows. 🥒', 'Pickled to perfection.', 'Dill with it.', 'Brine time. 🥒',
+  'Trust the pickle.', 'Called it.', 'Data over vibes.', 'The pickle never panics. 🥒', 'Exactly how we drew it up.',
+  'Right side, right price.', 'Value found, value cashed.', "They doubted. We didn't. 🥒", 'Crunch time.', 'Another Cukey special.',
+  'Green on the board.', 'Edge in the morning, profit at night.', 'Cukey saw it first. 🥒', 'Easy money.', 'Kosher dill, kosher win.',
+  'Big dill.', 'Sweet relish.', 'Stay salty, keep winning. 🥒', "Numbers don't lie.", 'In a pickle? Not us.'];
+const CLOSE = [t => `Ticket cashed on ${t}.`, t => `${C(t)}, cashed and counted.`, t => `Put ${t} in the win column.`,
+  t => `Another W courtesy of ${t}.`, t => `Green check next to ${t}.`, t => `${C(t)} paid the bills tonight.`,
+  t => `${C(t)} got it done.`, t => `${C(t)} came through when it mattered.`, t => `${C(t)} delivered right on schedule.`,
+  t => `Collecting on ${t}.`, t => `${C(t)} never let it get scary.`, t => `Cash it: ${t}.`, t => `${C(t)} closed it out.`,
+  t => `Bag secured with ${t}.`, t => `Pay the man. ${C(t)} hit.`, t => `${C(t)} rewarded the faith.`, t => `${C(t)} handled business.`,
+  t => `That's money on ${t}.`, t => `${C(t)} did exactly what the numbers said.`, t => `One more in the jar thanks to ${t}.`];
+const CHEERS = [];                       // 25 openers x 20 closers = 500 lines
+CLOSE.forEach(c => OPEN.forEach(o => CHEERS.push(t => `${o} ${c(t)}`)));
 function winPosts() {                   // graded WINS from Cukey_ plays, today's card + yesterday's (6 AM rollover)
-  const W = (WU && WU.posts) || {}, out = [], used = new Set();
+  const W = (WU && WU.posts) || {}, out = [], used = new Set(), usedO = new Set(), usedC = new Set();
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
   const today = et(Date.now() - 6 * 36e5), yday = et(Date.now() - 6 * 36e5 - 864e5);
   ((DA && DA.bets) || []).filter(b => W[b.key] && b.res === 'win' && [today, yday].includes(et(b.start)))
@@ -634,7 +621,9 @@ function winPosts() {                   // graded WINS from Cukey_ plays, today'
       const nick = play.replace(/\s+(ML|[+-]\d.*|[ou]\d.*)$/, '').replace(/\s+\(.*$/, '').trim();
       const tname = b.market === 'total' ? `the ${b.side === 'over' ? 'over' : 'under'} on ${nick}` : `the ${nick}`;
       let h = 0; for (const c of b.key) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-      let i = h % CHEERS.length; while (used.has(i) && used.size < CHEERS.length) i = (i + 1) % CHEERS.length; used.add(i);
+      let i = h % CHEERS.length, tries = 0;      // no repeat line, and no repeat opener or closer, among today's posts
+      while ((used.has(i) || usedO.has(i % OPEN.length) || usedC.has(Math.floor(i / OPEN.length))) && tries++ < CHEERS.length) i = (i + 7) % CHEERS.length;
+      used.add(i); usedO.add(i % OPEN.length); usedC.add(Math.floor(i / OPEN.length));
       const u = (b.profit || 0), txt = `${play} | +${u.toFixed(1)}u ✅\n——————\n${CHEERS[i](tname)}`;
       WINTXT[b.key] = [...txt].length <= 280 ? txt : txt.slice(0, 277) + '…';
       out.push(`<div class="panel post winpost"><div class="ph"><span>Winner · ${b.sport.toUpperCase()} · ${b.mname || ''}</span><button class="cpy" data-k="__win|${b.key}">Copy</button></div><pre class="ptxt">${WINTXT[b.key]}</pre><div class="pmeta">${[...WINTXT[b.key]].length}/280</div></div>`);
