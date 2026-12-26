@@ -163,6 +163,7 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 .post .pmeta{color:var(--muted);font-size:11px;text-align:right;margin-top:8px}
 .cpy{appearance:none;-webkit-appearance:none;border:1px solid rgba(255,214,10,.4);background:rgba(255,214,10,.12);color:var(--gold);font:600 13px inherit;border-radius:999px;padding:6px 14px}
 .post.recap{border-color:rgba(255,214,10,.35)}
+.post.winpost{border:1.5px solid #30d158;box-shadow:0 0 0 1px rgba(48,209,88,.15)}
 </style>
 </head>
 <body>
@@ -594,6 +595,52 @@ function bindElo() {
   if (i) i.oninput = () => { EQ = i.value; const pos = i.selectionStart; render(); const j = document.getElementById('eq'); if (j) { j.focus(); j.setSelectionRange(pos, pos); } };
 }
 
+const WINTXT = {};
+const C = x => x.charAt(0).toUpperCase() + x.slice(1);
+const CHEERS = [
+  t => `Never a doubt. ${C(t)} take care of business and the pickle stays crunchy. 🥒`,
+  t => `Cukey always knows. ${C(t)} cash and we move.`,
+  t => `Called it this morning, cashed it tonight. ${C(t)} come through. 🥒`,
+  t => `Pickled to perfection. ${C(t)} get it done.`,
+  t => `The numbers said ${t}, and the numbers don't lie. Cash it.`,
+  t => `${C(t)} with the W. Cukey doesn't miss on this kind of spot. 🥒`,
+  t => `Brine time. ${C(t)} hit and the bag gets a little heavier.`,
+  t => `Exactly how we drew it up. ${C(t)} deliver. 🥒`,
+  t => `Another one in the jar. ${C(t)} cash for the Cukey crew.`,
+  t => `Sweat-free? Maybe not. Winner? Absolutely. ${C(t)} come through.`,
+  t => `Trust the pickle. ${C(t)} cover and we collect. 🥒`,
+  t => `Data over vibes, every time. ${C(t)} cash.`,
+  t => `${C(t)} said thank you for the respect. Ticket cashed. 🥒`,
+  t => `Cukey saw it before the market did. ${C(t)} get there.`,
+  t => `Green on the board. ${C(t)} take it home. 🥒`,
+  t => `Value found, value cashed. ${C(t)} come through for us.`,
+  t => `They doubted, we didn't. ${C(t)} win and we're paid. 🥒`,
+  t => `The pickle never panics. ${C(t)} close it out.`,
+  t => `Dill with it. ${C(t)} cash. 🥒`,
+  t => `Edge in the morning, profit at night. ${C(t)} deliver.`,
+  t => `Another Cukey special. ${C(t)} take care of it. 🥒`,
+  t => `Right side, right price. ${C(t)} cash the ticket.`,
+  t => `Cukey knew. Cukey always knows. ${C(t)} with the win. 🥒`,
+  t => `Crunch time and ${t} crunched. Winner.`,
+];
+function winPosts() {                   // graded WINS from Cukey_ plays, today's card + yesterday's (6 AM rollover)
+  const W = (WU && WU.posts) || {}, out = [], used = new Set();
+  const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
+  const today = et(Date.now() - 6 * 36e5), yday = et(Date.now() - 6 * 36e5 - 864e5);
+  ((DA && DA.bets) || []).filter(b => W[b.key] && b.res === 'win' && [today, yday].includes(et(b.start)))
+    .sort((a, b) => b.start.localeCompare(a.start)).forEach(b => {
+      const parts = W[b.key].text.split(/\n\s*\n/), play = (parts[1] || '').trim();
+      if (!play) return;
+      const nick = play.replace(/\s+(ML|[+-]\d.*|[ou]\d.*)$/, '').replace(/\s+\(.*$/, '').trim();
+      const tname = b.market === 'total' ? `the ${b.side === 'over' ? 'over' : 'under'} on ${nick}` : `the ${nick}`;
+      let h = 0; for (const c of b.key) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+      let i = h % CHEERS.length; while (used.has(i) && used.size < CHEERS.length) i = (i + 1) % CHEERS.length; used.add(i);
+      const u = (b.profit || 0), txt = `${play} | +${u.toFixed(1)}u ✅\n——————\n${CHEERS[i](tname)}`;
+      WINTXT[b.key] = [...txt].length <= 280 ? txt : txt.slice(0, 277) + '…';
+      out.push(`<div class="panel post winpost"><div class="ph"><span>Winner · ${b.sport.toUpperCase()} · ${b.mname || ''}</span><button class="cpy" data-k="__win|${b.key}">Copy</button></div><pre class="ptxt">${WINTXT[b.key]}</pre><div class="pmeta">${[...WINTXT[b.key]].length}/280</div></div>`);
+    });
+  return out.join('');
+}
 function recap() {                     // prior day's Cukey_ results (plays with a write-up); rolls over at 6 AM ET
   const W = (WU && WU.posts) || {}, by = {};
   ((DA && DA.bets) || []).forEach(b => { if (W[b.key]) by[b.key] = b; });
@@ -620,7 +667,7 @@ function postsTab() {
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'}), td = et(Date.now());
   const none = !((DA && DA.bets) || []).some(b => et(b.start) === td);
   const nbox = none ? `<div class="panel post"><div class="ph"><span>Today · no plays</span><button class="cpy" data-k="__none">Copy</button></div><pre class="ptxt">No Plays Today</pre></div>` : '';
-  return rbox + nbox + postsList(none);
+  return rbox + winPosts() + nbox + postsList(none);
 }
 let RECAP = '';
 function postsList(none) {
@@ -634,7 +681,7 @@ function postsList(none) {
 }
 function bindPosts() {
   document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
-    const w = btn.dataset.k === '__none' ? {text: 'No Plays Today'} : btn.dataset.k === '__recap' ? {text: RECAP} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
+    const w = btn.dataset.k.startsWith('__win|') ? {text: WINTXT[btn.dataset.k.slice(6)]} : btn.dataset.k === '__none' ? {text: 'No Plays Today'} : btn.dataset.k === '__recap' ? {text: RECAP} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
     try { await navigator.clipboard.writeText(w.text); }
     catch (e) { const t = document.createElement('textarea'); t.value = w.text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
     btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
