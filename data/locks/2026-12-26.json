@@ -1,5 +1,50 @@
 {
  "date": "2026-12-26",
- "bets": [],
+ "bets": [
+  {
+   "key": "nba|xBXSORN8zK1RRxDRyEVt|CAMERON_BOOZER_1_NBA|ra",
+   "src": "claude",
+   "sport": "nba",
+   "date": "2026-12-26",
+   "game": "401910194",
+   "sgo_id": "xBXSORN8zK1RRxDRyEVt",
+   "sgo_player": "CAMERON_BOOZER_1_NBA",
+   "player": "Cameron Boozer",
+   "pid": "5041935",
+   "team": "MEM",
+   "opp": "LAC",
+   "start": "2026-12-26T22:30:00-05:00",
+   "market": "ra",
+   "side": "over",
+   "line": 9.5,
+   "price": 100,
+   "book": "fanduel",
+   "p": 0.55,
+   "edge": 0.0529,
+   "p_side": 0.7465,
+   "ladder": {
+    "-3": 0.9391,
+    "-2": 0.8943,
+    "-1.5": 0.8873,
+    "-1": 0.8323,
+    "-0.5": 0.8184,
+    "0": 0.7558,
+    "0.5": 0.731,
+    "1": 0.6636,
+    "1.5": 0.628,
+    "2": 0.5679,
+    "3": 0.4758
+   },
+   "units": 1.0,
+   "why": "edge 5.3% at +100; back from ankle sprain 12-21 (20 and 21 min, 8 and 11 R+A); ~0.47 R+A/min, so ~23 min clears 9.5; blowout risk vs 6-23 LAC caps p",
+   "pick": null,
+   "at": "2026-12-26T07:41-05:00",
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+   ],
+   "min": -117,
+   "tv": "NBA League Pass"
+  }
+ ],
  "at": "2026-12-26T07:23-05:00"
 }
