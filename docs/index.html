@@ -426,8 +426,10 @@ function drawPL() {
   const all = D.bets || [], day = D.card_day || ymd(new Date()), T = stats(all.filter(b => b.date === day));
   const el = document.getElementById('c1'), hv = document.getElementById('hv'), hc = document.getElementById('hc'), hr_ = document.getElementById('hr'); if (!el) return;
   const endT = b => b.start ? new Date(b.start).getTime() + 3 * 36e5 : new Date(b.date + 'T23:00').getTime();
-  const ev = all.filter(b => ['win', 'loss', 'push'].includes(b.res)).map(b => ({t: endT(b), u: b.profit || 0, r: b.res === 'push' ? 0 : (b.stake || 1)})).sort((a, b) => a.t - b.t);
-  const now = Date.now(), DAY = 864e5, mid = new Date(day + 'T05:00').getTime();
+  const now = Date.now(), DAY = 864e5;
+  // a graded bet is finished: place it at start + 3h, but never later than now (games often end sooner), so it shows right away
+  const ev = all.filter(b => ['win', 'loss', 'push'].includes(b.res)).map(b => ({t: Math.min(endT(b), now - 1), u: b.profit || 0, r: b.res === 'push' ? 0 : (b.stake || 1)})).sort((a, b) => a.t - b.t);
+  const mid = new Date(day + 'T05:00').getTime();
   const first = Math.min(ev.length ? ev[0].t : now, ...all.map(b => new Date(b.date + 'T07:00').getTime()));
   const start = {'1D': mid, '1W': now - 7 * DAY, '1M': now - 30 * DAY, '3M': now - 91 * DAY, 'YTD': new Date(day.slice(0, 4) + '-01-01T00:00').getTime(), 'ALL': Math.min(first, now - DAY)}[RANGE] || Math.min(first, now - DAY);
   const base = ev.filter(e => e.t < start).reduce((a, e) => a + e.u, 0), inR = ev.filter(e => e.t >= start && e.t <= now);
