@@ -630,11 +630,14 @@ const KICK = ['On to the next one. 🥒', 'Cukey nation eats tonight.', 'Stay tu
   'Never chase, always cash.', 'Cheers from the Cukey jar.', 'More where that came from.'];
 const CHEERS = [];                       // 25 openers x 20 closers = 500 lines, plus a rotating sign-off
 CLOSE.forEach(c => OPEN.forEach(o => CHEERS.push(t => `${o} ${c(t)}`)));
+function shown(w, b) {                 // was this play on Cukey_ Today's Plays that day? (posted by the 9 AM run before the game)
+  return !!(w && w.written_at && !w.backfill && new Date(w.written_at) < new Date(b.start));
+}
 function winPosts() {                   // graded WINS from Cukey_ plays, today's card + yesterday's (6 AM rollover)
   const W = (WU && WU.posts) || {}, out = [], used = new Set(), usedO = new Set(), usedC = new Set(), usedK = new Set();
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
   const today = et(Date.now() - 6 * 36e5), yday = et(Date.now() - 6 * 36e5 - 864e5);
-  ((DA && DA.bets) || []).filter(b => W[b.key] && b.res === 'win' && [today, yday].includes(et(b.start)))
+  ((DA && DA.bets) || []).filter(b => shown(W[b.key], b) && b.res === 'win' && [today, yday].includes(et(b.start)))
     .sort((a, b) => b.start.localeCompare(a.start)).forEach(b => {
       const parts = W[b.key].text.split(/\n\s*\n/), play = (parts[1] || '').trim();
       if (!play) return;
@@ -655,7 +658,7 @@ function winPosts() {                   // graded WINS from Cukey_ plays, today'
 }
 function recap() {                     // prior day's Cukey_ results (plays with a write-up); rolls over at 6 AM ET
   const W = (WU && WU.posts) || {}, by = {};
-  ((DA && DA.bets) || []).forEach(b => { if (W[b.key]) by[b.key] = b; });
+  ((DA && DA.bets) || []).forEach(b => { if (shown(W[b.key], b)) by[b.key] = b; });
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
   const day = et(Date.now() - 6 * 36e5 - 864e5);
   const ps = Object.values(by).filter(b => et(b.start) === day);
