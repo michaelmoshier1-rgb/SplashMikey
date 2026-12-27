@@ -1,0 +1,365 @@
+{
+ "date": "2026-10-30",
+ "bets": [
+  {
+   "key": "over|nba|401909277",
+   "date": "2026-10-30",
+   "sport": "nba",
+   "game": "401909277",
+   "start": "2026-10-30T19:00-04:00",
+   "market": "spread",
+   "side": "under",
+   "line": -1.5,
+   "price": -102.0,
+   "stake": 12.5,
+   "player": "CHA @ WSH",
+   "team": "WSH",
+   "opp": "CHA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   ],
+   "tv": null,
+   "metric": [
+    3.0,
+    -9.5
+   ],
+   "elo_rank": [
+    9,
+    28
+   ],
+   "wp_rank": [
+    12.0,
+    18.5
+   ],
+   "elo": [
+    1588.5,
+    1253.0
+   ],
+   "wp": [
+    0.6,
+    0.4
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T19:00-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -12.5
+  },
+  {
+   "key": "over|nba|401909280",
+   "date": "2026-10-30",
+   "sport": "nba",
+   "game": "401909280",
+   "start": "2026-10-30T19:30-04:00",
+   "market": "spread",
+   "side": "under",
+   "line": -3.5,
+   "price": -105.0,
+   "stake": 24.0,
+   "player": "NY @ PHI",
+   "team": "PHI",
+   "opp": "NY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+   ],
+   "tv": null,
+   "metric": [
+    16.5,
+    -7.5
+   ],
+   "elo_rank": [
+    2,
+    12
+   ],
+   "wp_rank": [
+    18.5,
+    4.5
+   ],
+   "elo": [
+    1736.4,
+    1578.2
+   ],
+   "wp": [
+    0.4,
+    0.8
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T19:30-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -24.0
+  },
+  {
+   "key": "over|nba|401909282",
+   "date": "2026-10-30",
+   "sport": "nba",
+   "game": "401909282",
+   "start": "2026-10-30T20:00-04:00",
+   "market": "spread",
+   "side": "over",
+   "line": 8.5,
+   "price": -110.0,
+   "stake": 12.5,
+   "player": "IND @ MIA",
+   "team": "MIA",
+   "opp": "IND",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+   ],
+   "tv": null,
+   "metric": [
+    7.0,
+    -5.5
+   ],
+   "elo_rank": [
+    19,
+    24
+   ],
+   "wp_rank": [
+    26.0,
+    18.5
+   ],
+   "elo": [
+    1474.6,
+    1322.1
+   ],
+   "wp": [
+    0.2,
+    0.4
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T20:00-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 11.364
+  },
+  {
+   "key": "over|nba|401909283",
+   "date": "2026-10-30",
+   "sport": "nba",
+   "game": "401909283",
+   "start": "2026-10-30T20:00-04:00",
+   "market": "spread",
+   "side": "under",
+   "line": -5.5,
+   "price": -105.0,
+   "stake": 4.5,
+   "player": "HOU @ DAL",
+   "team": "DAL",
+   "opp": "HOU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+   ],
+   "tv": null,
+   "metric": [
+    -3.5,
+    -8.0
+   ],
+   "elo_rank": [
+    5,
+    20
+   ],
+   "wp_rank": [
+    1.5,
+    12.0
+   ],
+   "elo": [
+    1656.4,
+    1432.7
+   ],
+   "wp": [
+    1.0,
+    0.6
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T20:00-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -4.5
+  },
+  {
+   "key": "over|nba|401909285",
+   "date": "2026-10-30",
+   "sport": "nba",
+   "game": "401909285",
+   "start": "2026-10-30T22:00-04:00",
+   "market": "spread",
+   "side": "over",
+   "line": -2.5,
+   "price": -108.0,
+   "stake": 1.0,
+   "player": "LAL @ GS",
+   "team": "GS",
+   "opp": "LAL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   ],
+   "tv": null,
+   "metric": [
+    -2.5,
+    -3.5
+   ],
+   "elo_rank": [
+    21,
+    8
+   ],
+   "wp_rank": [
+    18.5,
+    4.5
+   ],
+   "elo": [
+    1429.7,
+    1621.9
+   ],
+   "wp": [
+    0.4,
+    0.8
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T22:00-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 0.926
+  },
+  {
+   "key": "over|nhl|401892611",
+   "date": "2026-10-30",
+   "sport": "nhl",
+   "game": "401892611",
+   "start": "2026-10-30T18:00-04:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -115.0,
+   "stake": 10.0,
+   "player": "NJ @ VGK",
+   "team": "VGK",
+   "opp": "NJ",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.5,
+    -8.5
+   ],
+   "elo_rank": [
+    6,
+    16
+   ],
+   "wp_rank": [
+    7.5,
+    7.5
+   ],
+   "elo": [
+    1537.9,
+    1503.8
+   ],
+   "wp": [
+    0.636,
+    0.636
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T18:00-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -10.0
+  },
+  {
+   "key": "over|nhl|401892612",
+   "date": "2026-10-30",
+   "sport": "nhl",
+   "game": "401892612",
+   "start": "2026-10-30T19:00-04:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 180.0,
+   "stake": 7.0,
+   "player": "WPG @ FLA",
+   "team": "FLA",
+   "opp": "WPG",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+   ],
+   "tv": null,
+   "metric": [
+    4.0,
+    -3.0
+   ],
+   "elo_rank": [
+    27,
+    14
+   ],
+   "wp_rank": [
+    31.0,
+    11.0
+   ],
+   "elo": [
+    1467.1,
+    1507.9
+   ],
+   "wp": [
+    0.2,
+    0.6
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T19:00-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -7.0
+  },
+  {
+   "key": "over|nhl|401892613",
+   "date": "2026-10-30",
+   "sport": "nhl",
+   "game": "401892613",
+   "start": "2026-10-30T20:00-04:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -105.0,
+   "stake": 4.0,
+   "player": "SEA @ CGY",
+   "team": "CGY",
+   "opp": "SEA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+   ],
+   "tv": null,
+   "metric": [
+    -13.0,
+    -17.0
+   ],
+   "elo_rank": [
+    26,
+    28
+   ],
+   "wp_rank": [
+    13.0,
+    11.0
+   ],
+   "elo": [
+    1471.7,
+    1465.9
+   ],
+   "wp": [
+    0.556,
+    0.6
+   ],
+   "src": "overrate",
+   "at": "2026-10-30T20:00-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 3.81
+  }
+ ]
+}

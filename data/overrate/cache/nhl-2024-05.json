@@ -1,0 +1,2480 @@
+{
+ "401655562": {
+  "id": "401655562",
+  "start": "2024-05-01T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401655588": {
+  "id": "401655588",
+  "start": "2024-05-01T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401655578": {
+  "id": "401655578",
+  "start": "2024-05-02T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -240.0,
+    190.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -240.0,
+    190.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "TBS"
+ },
+ "401655575": {
+  "id": "401655575",
+  "start": "2024-05-03T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401655563": {
+  "id": "401655563",
+  "start": "2024-05-03T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    240.0,
+    -350.0
+   ],
+   "total": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    240.0,
+    -350.0
+   ],
+   "total": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401655579": {
+  "id": "401655579",
+  "start": "2024-05-04T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    125.0,
+    -160.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    125.0,
+    -160.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401657417": {
+  "id": "401657417",
+  "start": "2024-05-05T16:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -325.0,
+    220.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -325.0,
+    220.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401655564": {
+  "id": "401655564",
+  "start": "2024-05-05T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    130.0,
+    -150.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    130.0,
+    -150.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "tv": "TBS"
+ },
+ "401658379": {
+  "id": "401658379",
+  "start": "2024-05-06T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    160.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    160.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658386": {
+  "id": "401658386",
+  "start": "2024-05-07T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -275.0,
+    200.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -275.0,
+    200.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658446": {
+  "id": "401658446",
+  "start": "2024-05-07T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    200.0,
+    -275.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    200.0,
+    -275.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658380": {
+  "id": "401658380",
+  "start": "2024-05-08T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658456": {
+  "id": "401658456",
+  "start": "2024-05-08T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658387": {
+  "id": "401658387",
+  "start": "2024-05-09T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    165.0,
+    -195.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    165.0,
+    -195.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658447": {
+  "id": "401658447",
+  "start": "2024-05-09T21:52-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -235.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -235.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658381": {
+  "id": "401658381",
+  "start": "2024-05-10T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658457": {
+  "id": "401658457",
+  "start": "2024-05-10T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -200.0,
+    160.0
+   ],
+   "total": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -200.0,
+    160.0
+   ],
+   "total": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658388": {
+  "id": "401658388",
+  "start": "2024-05-11T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658448": {
+  "id": "401658448",
+  "start": "2024-05-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -235.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -235.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658382": {
+  "id": "401658382",
+  "start": "2024-05-12T18:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -190.0,
+    160.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    140.0,
+    -165.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -190.0,
+    160.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    140.0,
+    -165.0
+   ]
+  },
+  "tv": "TBS"
+ },
+ "401658458": {
+  "id": "401658458",
+  "start": "2024-05-12T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "TBS"
+ },
+ "401658389": {
+  "id": "401658389",
+  "start": "2024-05-13T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    240.0,
+    -350.0
+   ],
+   "total": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    240.0,
+    -350.0
+   ],
+   "total": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658449": {
+  "id": "401658449",
+  "start": "2024-05-13T21:52-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    210.0,
+    -270.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    210.0,
+    -270.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658383": {
+  "id": "401658383",
+  "start": "2024-05-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -220.0,
+    185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -220.0,
+    185.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658459": {
+  "id": "401658459",
+  "start": "2024-05-14T21:52-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    125.0,
+    -145.0
+   ],
+   "total": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658450": {
+  "id": "401658450",
+  "start": "2024-05-15T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -145.0,
+    125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -145.0,
+    125.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658390": {
+  "id": "401658390",
+  "start": "2024-05-16T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658460": {
+  "id": "401658460",
+  "start": "2024-05-16T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    120.0,
+    -140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    120.0,
+    -140.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658384": {
+  "id": "401658384",
+  "start": "2024-05-17T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    5.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    120.0,
+    -140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -250.0,
+    185.0
+   ],
+   "total": [
+    5.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    120.0,
+    -140.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658451": {
+  "id": "401658451",
+  "start": "2024-05-17T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    210.0,
+    -300.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    210.0,
+    -300.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401658461": {
+  "id": "401658461",
+  "start": "2024-05-18T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    135.0,
+    -160.0
+   ],
+   "total": [
+    6.5,
+    115.0,
+    -135.0
+   ],
+   "ml": [
+    -190.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    135.0,
+    -160.0
+   ],
+   "total": [
+    6.5,
+    115.0,
+    -135.0
+   ],
+   "ml": [
+    -190.0,
+    160.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401658462": {
+  "id": "401658462",
+  "start": "2024-05-20T21:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401672876": {
+  "id": "401672876",
+  "start": "2024-05-22T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    215.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    215.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401672983": {
+  "id": "401672983",
+  "start": "2024-05-23T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    185.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    185.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401672877": {
+  "id": "401672877",
+  "start": "2024-05-24T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -350.0,
+    240.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -350.0,
+    240.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401672984": {
+  "id": "401672984",
+  "start": "2024-05-25T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -140.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -140.0,
+    120.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401672878": {
+  "id": "401672878",
+  "start": "2024-05-26T15:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    175.0,
+    -225.0
+   ],
+   "total": [
+    5.5,
+    120.0,
+    -140.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    175.0,
+    -225.0
+   ],
+   "total": [
+    5.5,
+    120.0,
+    -140.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401672985": {
+  "id": "401672985",
+  "start": "2024-05-27T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    185.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    185.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401672879": {
+  "id": "401672879",
+  "start": "2024-05-28T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    160.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    160.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401672986": {
+  "id": "401672986",
+  "start": "2024-05-29T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -235.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -235.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401672880": {
+  "id": "401672880",
+  "start": "2024-05-30T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -300.0,
+    210.0
+   ],
+   "total": [
+    5.5,
+    120.0,
+    -140.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -300.0,
+    210.0
+   ],
+   "total": [
+    5.5,
+    120.0,
+    -140.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401672987": {
+  "id": "401672987",
+  "start": "2024-05-31T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "TNT"
+ }
+}

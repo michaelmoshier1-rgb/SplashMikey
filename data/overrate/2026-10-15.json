@@ -1,0 +1,50 @@
+{
+ "date": "2026-10-15",
+ "bets": [
+  {
+   "key": "over|nfl|401872995",
+   "date": "2026-10-15",
+   "sport": "nfl",
+   "game": "401872995",
+   "start": "2026-10-15T20:15-04:00",
+   "market": "spread",
+   "side": "under",
+   "line": -3.0,
+   "price": 100.0,
+   "stake": 6.0,
+   "player": "SEA @ DEN",
+   "team": "DEN",
+   "opp": "SEA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+   ],
+   "tv": null,
+   "metric": [
+    11.5,
+    5.5
+   ],
+   "elo_rank": [
+    1,
+    7
+   ],
+   "wp_rank": [
+    12.5,
+    12.5
+   ],
+   "elo": [
+    1666.7,
+    1599.0
+   ],
+   "wp": [
+    0.6,
+    0.6
+   ],
+   "src": "overrate",
+   "at": "2026-10-15T20:15-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -6.0
+  }
+ ]
+}

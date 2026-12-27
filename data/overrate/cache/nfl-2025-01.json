@@ -1,0 +1,1654 @@
+{
+ "401671834": {
+  "id": "401671834",
+  "start": "2025-01-04T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 35.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -20.5,
+    102.0,
+    -125.0
+   ],
+   "total": [
+    41.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2500.0,
+    1100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -20.5,
+    102.0,
+    -125.0
+   ],
+   "total": [
+    41.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2500.0,
+    1100.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401671836": {
+  "id": "401671836",
+  "start": "2025-01-04T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 19.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    120.0,
+    -140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    120.0,
+    -140.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401671827": {
+  "id": "401671827",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 38.0,
+   "as": 44.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671840": {
+  "id": "401671840",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 19.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    43.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    250.0,
+    -300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    43.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    250.0,
+    -300.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671844": {
+  "id": "401671844",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 22.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    41.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    41.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671826": {
+  "id": "401671826",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 14.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+  },
+  "away": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    36.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    36.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671837": {
+  "id": "401671837",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 26.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671831": {
+  "id": "401671831",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 23.0,
+   "as": 16.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    36.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    145.0,
+    -170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    36.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    145.0,
+    -170.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671841": {
+  "id": "401671841",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 13.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -130.0,
+    105.0
+   ],
+   "total": [
+    35.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -130.0,
+    105.0
+   ],
+   "total": [
+    35.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671828": {
+  "id": "401671828",
+  "start": "2025-01-05T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 27.0,
+   "as": 19.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    44.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -1400.0,
+    750.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    44.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -1400.0,
+    750.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671838": {
+  "id": "401671838",
+  "start": "2025-01-05T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 38.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    40.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -700.0,
+    450.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    40.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -700.0,
+    450.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671839": {
+  "id": "401671839",
+  "start": "2025-01-05T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 34.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    41.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    250.0,
+    -300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    41.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    250.0,
+    -300.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671830": {
+  "id": "401671830",
+  "start": "2025-01-05T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 25.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    38.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    38.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671833": {
+  "id": "401671833",
+  "start": "2025-01-05T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 32.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    39.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    39.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -135.0,
+    115.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671845": {
+  "id": "401671845",
+  "start": "2025-01-05T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 47.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    42.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    42.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671843": {
+  "id": "401671843",
+  "start": "2025-01-05T20:20-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 9.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    56.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -160.0,
+    137.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    56.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -160.0,
+    137.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401671878": {
+  "id": "401671878",
+  "start": "2025-01-11T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 32.0,
+   "as": 12.0
+  },
+  "home": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    41.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    138.0,
+    -162.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    41.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    138.0,
+    -162.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671879": {
+  "id": "401671879",
+  "start": "2025-01-11T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 28.0,
+   "as": 14.0
+  },
+  "home": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    44.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    44.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "tv": "Prime Video"
+ },
+ "401671881": {
+  "id": "401671881",
+  "start": "2025-01-12T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 7.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    48.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -425.0,
+    320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    48.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -425.0,
+    320.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671880": {
+  "id": "401671880",
+  "start": "2025-01-12T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 22.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671883": {
+  "id": "401671883",
+  "start": "2025-01-12T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    51.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    51.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401671882": {
+  "id": "401671882",
+  "start": "2025-01-13T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 27.0,
+   "as": 9.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    47.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    47.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401671884": {
+  "id": "401671884",
+  "start": "2025-01-18T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 23.0,
+   "as": 14.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "away": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401671885": {
+  "id": "401671885",
+  "start": "2025-01-18T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 45.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    55.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    55.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671937": {
+  "id": "401671937",
+  "start": "2025-01-19T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 28.0,
+   "as": 22.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    43.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    43.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401671886": {
+  "id": "401671886",
+  "start": "2025-01-19T18:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 27.0,
+   "as": 25.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    51.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    51.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401671888": {
+  "id": "401671888",
+  "start": "2025-01-26T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 55.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    47.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -280.0,
+    230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    47.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -280.0,
+    230.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401671887": {
+  "id": "401671887",
+  "start": "2025-01-26T18:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 32.0,
+   "as": 29.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    49.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -116.0,
+    -104.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    49.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -116.0,
+    -104.0
+   ]
+  },
+  "tv": "CBS"
+ }
+}

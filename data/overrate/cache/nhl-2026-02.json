@@ -1,0 +1,4368 @@
+{
+ "401803225": {
+  "id": "401803225",
+  "start": "2026-02-01T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    142.0,
+    -170.0
+   ],
+   "total": [
+    5.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    142.0,
+    -170.0
+   ],
+   "total": [
+    5.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803224": {
+  "id": "401803224",
+  "start": "2026-02-01T18:30-05:00",
+  "state": "final",
+  "neutral": true,
+  "result": {
+   "hs": 6.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    124.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    124.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401803226": {
+  "id": "401803226",
+  "start": "2026-02-01T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    210.0,
+    -258.0
+   ],
+   "total": [
+    6.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -118.0,
+    -102.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    210.0,
+    -258.0
+   ],
+   "total": [
+    6.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -118.0,
+    -102.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401803227": {
+  "id": "401803227",
+  "start": "2026-02-02T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    205.0,
+    -250.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    205.0,
+    -250.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803228": {
+  "id": "401803228",
+  "start": "2026-02-02T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -245.0,
+    200.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -245.0,
+    200.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803229": {
+  "id": "401803229",
+  "start": "2026-02-02T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    6.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    6.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803230": {
+  "id": "401803230",
+  "start": "2026-02-02T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803231": {
+  "id": "401803231",
+  "start": "2026-02-02T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803232": {
+  "id": "401803232",
+  "start": "2026-02-02T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -258.0,
+    210.0
+   ],
+   "total": [
+    6.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -258.0,
+    210.0
+   ],
+   "total": [
+    6.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803233": {
+  "id": "401803233",
+  "start": "2026-02-02T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803234": {
+  "id": "401803234",
+  "start": "2026-02-02T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803235": {
+  "id": "401803235",
+  "start": "2026-02-02T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "129764",
+   "abbr": "UTA",
+   "name": "Utah Mammoth",
+   "short": "Mammoth",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -290.0,
+    235.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -290.0,
+    235.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803236": {
+  "id": "401803236",
+  "start": "2026-02-02T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -245.0,
+    200.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    102.0,
+    -122.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -245.0,
+    200.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    102.0,
+    -122.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803238": {
+  "id": "401803238",
+  "start": "2026-02-03T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    220.0,
+    -270.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -108.0,
+    -112.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    220.0,
+    -270.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -108.0,
+    -112.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803240": {
+  "id": "401803240",
+  "start": "2026-02-03T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803241": {
+  "id": "401803241",
+  "start": "2026-02-03T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    136.0,
+    -162.0
+   ],
+   "total": [
+    6.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    136.0,
+    -162.0
+   ],
+   "total": [
+    6.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803237": {
+  "id": "401803237",
+  "start": "2026-02-03T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -205.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -205.0,
+    170.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803239": {
+  "id": "401803239",
+  "start": "2026-02-03T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -270.0,
+    220.0
+   ],
+   "total": [
+    5.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -270.0,
+    220.0
+   ],
+   "total": [
+    5.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401803242": {
+  "id": "401803242",
+  "start": "2026-02-03T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    124.0,
+    -148.0
+   ],
+   "total": [
+    6.5,
+    -162.0,
+    136.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    124.0,
+    -148.0
+   ],
+   "total": [
+    6.5,
+    -162.0,
+    136.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803243": {
+  "id": "401803243",
+  "start": "2026-02-03T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401803244": {
+  "id": "401803244",
+  "start": "2026-02-04T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401803245": {
+  "id": "401803245",
+  "start": "2026-02-04T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    5.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    5.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803246": {
+  "id": "401803246",
+  "start": "2026-02-04T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803247": {
+  "id": "401803247",
+  "start": "2026-02-04T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -230.0,
+    190.0
+   ],
+   "total": [
+    6.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -230.0,
+    190.0
+   ],
+   "total": [
+    6.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803248": {
+  "id": "401803248",
+  "start": "2026-02-04T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    6.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -298.0,
+    240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    6.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -298.0,
+    240.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803249": {
+  "id": "401803249",
+  "start": "2026-02-04T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "129764",
+   "abbr": "UTA",
+   "name": "Utah Mammoth",
+   "short": "Mammoth",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -135.0,
+    114.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -135.0,
+    114.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803250": {
+  "id": "401803250",
+  "start": "2026-02-04T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401803251": {
+  "id": "401803251",
+  "start": "2026-02-04T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -205.0,
+    170.0
+   ],
+   "total": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    124.0,
+    -148.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -205.0,
+    170.0
+   ],
+   "total": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    124.0,
+    -148.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803252": {
+  "id": "401803252",
+  "start": "2026-02-04T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -118.0,
+    -102.0
+   ],
+   "total": [
+    6.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -310.0,
+    250.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -118.0,
+    -102.0
+   ],
+   "total": [
+    6.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -310.0,
+    250.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803253": {
+  "id": "401803253",
+  "start": "2026-02-04T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    142.0,
+    -170.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    142.0,
+    -170.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803254": {
+  "id": "401803254",
+  "start": "2026-02-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    6.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    6.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803256": {
+  "id": "401803256",
+  "start": "2026-02-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    230.0,
+    -285.0
+   ],
+   "total": [
+    5.5,
+    114.0,
+    -135.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    230.0,
+    -285.0
+   ],
+   "total": [
+    5.5,
+    114.0,
+    -135.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803257": {
+  "id": "401803257",
+  "start": "2026-02-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -125.0,
+    105.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    185.0,
+    -225.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -125.0,
+    105.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    185.0,
+    -225.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803258": {
+  "id": "401803258",
+  "start": "2026-02-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -218.0,
+    180.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -218.0,
+    180.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803259": {
+  "id": "401803259",
+  "start": "2026-02-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    145.0,
+    -175.0
+   ],
+   "total": [
+    6.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    145.0,
+    -175.0
+   ],
+   "total": [
+    6.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803255": {
+  "id": "401803255",
+  "start": "2026-02-05T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    5.5,
+    -122.0,
+    102.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    5.5,
+    -122.0,
+    102.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803260": {
+  "id": "401803260",
+  "start": "2026-02-05T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803261": {
+  "id": "401803261",
+  "start": "2026-02-25T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    220.0,
+    -270.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    -112.0,
+    -108.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    220.0,
+    -270.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    -112.0,
+    -108.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803262": {
+  "id": "401803262",
+  "start": "2026-02-25T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803263": {
+  "id": "401803263",
+  "start": "2026-02-25T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    6.5,
+    114.0,
+    -135.0
+   ],
+   "ml": [
+    -225.0,
+    185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    120.0,
+    -142.0
+   ],
+   "total": [
+    6.5,
+    114.0,
+    -135.0
+   ],
+   "ml": [
+    -225.0,
+    185.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401803264": {
+  "id": "401803264",
+  "start": "2026-02-25T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    5.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -170.0,
+    142.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    5.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -170.0,
+    142.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803265": {
+  "id": "401803265",
+  "start": "2026-02-25T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "129764",
+   "abbr": "UTA",
+   "name": "Utah Mammoth",
+   "short": "Mammoth",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -250.0,
+    205.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -250.0,
+    205.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803266": {
+  "id": "401803266",
+  "start": "2026-02-25T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -238.0,
+    195.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -238.0,
+    195.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803267": {
+  "id": "401803267",
+  "start": "2026-02-25T22:20-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401803268": {
+  "id": "401803268",
+  "start": "2026-02-25T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -218.0,
+    180.0
+   ],
+   "total": [
+    6.5,
+    -155.0,
+    130.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -218.0,
+    180.0
+   ],
+   "total": [
+    6.5,
+    -155.0,
+    130.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803269": {
+  "id": "401803269",
+  "start": "2026-02-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    210.0,
+    -258.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    210.0,
+    -258.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803270": {
+  "id": "401803270",
+  "start": "2026-02-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803271": {
+  "id": "401803271",
+  "start": "2026-02-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    160.0,
+    -192.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    160.0,
+    -192.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803272": {
+  "id": "401803272",
+  "start": "2026-02-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803273": {
+  "id": "401803273",
+  "start": "2026-02-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803274": {
+  "id": "401803274",
+  "start": "2026-02-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803275": {
+  "id": "401803275",
+  "start": "2026-02-26T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401803276": {
+  "id": "401803276",
+  "start": "2026-02-26T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    180.0,
+    -218.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803277": {
+  "id": "401803277",
+  "start": "2026-02-26T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    145.0,
+    -175.0
+   ],
+   "total": [
+    6.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    145.0,
+    -175.0
+   ],
+   "total": [
+    6.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803278": {
+  "id": "401803278",
+  "start": "2026-02-26T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803279": {
+  "id": "401803279",
+  "start": "2026-02-26T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803280": {
+  "id": "401803280",
+  "start": "2026-02-26T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 8.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -250.0,
+    205.0
+   ],
+   "total": [
+    6.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -250.0,
+    205.0
+   ],
+   "total": [
+    6.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401803281": {
+  "id": "401803281",
+  "start": "2026-02-27T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    210.0,
+    -258.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    210.0,
+    -258.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803282": {
+  "id": "401803282",
+  "start": "2026-02-27T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    220.0,
+    -270.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    220.0,
+    -270.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401803283": {
+  "id": "401803283",
+  "start": "2026-02-27T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "129764",
+   "abbr": "UTA",
+   "name": "Utah Mammoth",
+   "short": "Mammoth",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    185.0,
+    -225.0
+   ],
+   "total": [
+    6.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    185.0,
+    -225.0
+   ],
+   "total": [
+    6.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803284": {
+  "id": "401803284",
+  "start": "2026-02-27T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -135.0,
+    114.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    190.0,
+    -230.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    -135.0,
+    114.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803285": {
+  "id": "401803285",
+  "start": "2026-02-28T12:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -238.0,
+    195.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -238.0,
+    195.0
+   ],
+   "total": [
+    5.5,
+    -135.0,
+    114.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401803286": {
+  "id": "401803286",
+  "start": "2026-02-28T15:20-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    205.0,
+    -250.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    205.0,
+    -250.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401803287": {
+  "id": "401803287",
+  "start": "2026-02-28T16:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -192.0,
+    160.0
+   ],
+   "total": [
+    6.5,
+    -155.0,
+    130.0
+   ],
+   "ml": [
+    136.0,
+    -162.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -192.0,
+    160.0
+   ],
+   "total": [
+    6.5,
+    -155.0,
+    130.0
+   ],
+   "ml": [
+    136.0,
+    -162.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803294": {
+  "id": "401803294",
+  "start": "2026-02-28T17:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -278.0,
+    225.0
+   ],
+   "total": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -102.0,
+    -118.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -278.0,
+    225.0
+   ],
+   "total": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -102.0,
+    -118.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803288": {
+  "id": "401803288",
+  "start": "2026-02-28T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    185.0,
+    -225.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    185.0,
+    -225.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803289": {
+  "id": "401803289",
+  "start": "2026-02-28T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -130.0,
+    110.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -360.0,
+    285.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -130.0,
+    110.0
+   ],
+   "total": [
+    6.5,
+    102.0,
+    -122.0
+   ],
+   "ml": [
+    -360.0,
+    285.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803290": {
+  "id": "401803290",
+  "start": "2026-02-28T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -230.0,
+    190.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    114.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -230.0,
+    190.0
+   ],
+   "total": [
+    6.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    114.0,
+    -135.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803291": {
+  "id": "401803291",
+  "start": "2026-02-28T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    -122.0,
+    102.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    -122.0,
+    102.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803292": {
+  "id": "401803292",
+  "start": "2026-02-28T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -245.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -245.0,
+    200.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803293": {
+  "id": "401803293",
+  "start": "2026-02-28T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    130.0,
+    -155.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    130.0,
+    -155.0
+   ],
+   "total": [
+    6.5,
+    105.0,
+    -125.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803295": {
+  "id": "401803295",
+  "start": "2026-02-28T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    170.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "tv": "FanDuel SN West"
+ },
+ "401803296": {
+  "id": "401803296",
+  "start": "2026-02-28T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    164.0,
+    -198.0
+   ],
+   "total": [
+    6.5,
+    110.0,
+    -130.0
+   ],
+   "ml": [
+    -148.0,
+    124.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401803297": {
+  "id": "401803297",
+  "start": "2026-02-28T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    114.0,
+    -135.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    154.0,
+    -185.0
+   ],
+   "total": [
+    6.5,
+    114.0,
+    -135.0
+   ],
+   "ml": [
+    -162.0,
+    136.0
+   ]
+  },
+  "tv": "ESPN+"
+ }
+}

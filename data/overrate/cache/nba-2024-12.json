@@ -1,0 +1,11330 @@
+{
+ "401704871": {
+  "id": "401704871",
+  "start": "2024-12-01T15:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 92.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    206.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    220.0,
+    -270.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    206.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    220.0,
+    -270.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704872": {
+  "id": "401704872",
+  "start": "2024-12-01T15:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 136.0,
+   "as": 121.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -125.0,
+    100.0
+   ],
+   "total": [
+    243.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -235.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -125.0,
+    100.0
+   ],
+   "total": [
+    243.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -235.0,
+    190.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704873": {
+  "id": "401704873",
+  "start": "2024-12-01T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704874": {
+  "id": "401704874",
+  "start": "2024-12-01T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 85.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704875": {
+  "id": "401704875",
+  "start": "2024-12-01T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    222.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    222.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704876": {
+  "id": "401704876",
+  "start": "2024-12-01T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704877": {
+  "id": "401704877",
+  "start": "2024-12-01T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704878": {
+  "id": "401704878",
+  "start": "2024-12-01T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 131.0,
+   "as": 137.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    170.0,
+    -200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    170.0,
+    -200.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704879": {
+  "id": "401704879",
+  "start": "2024-12-01T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 127.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -245.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -245.0,
+    200.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704880": {
+  "id": "401704880",
+  "start": "2024-12-01T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    125.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    125.0,
+    -150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704881": {
+  "id": "401704881",
+  "start": "2024-12-02T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -420.0,
+    330.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -420.0,
+    330.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704882": {
+  "id": "401704882",
+  "start": "2024-12-02T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 89.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    220.5,
+    -130.0,
+    105.0
+   ],
+   "ml": [
+    -425.0,
+    320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    220.5,
+    -130.0,
+    105.0
+   ],
+   "ml": [
+    -425.0,
+    320.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704883": {
+  "id": "401704883",
+  "start": "2024-12-02T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 128.0,
+   "as": 102.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704884": {
+  "id": "401704884",
+  "start": "2024-12-02T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 80.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    219.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -300.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    219.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -300.0,
+    245.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401703419": {
+  "id": "401703419",
+  "start": "2024-12-03T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    210.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    155.0,
+    -185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    210.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    155.0,
+    -185.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401703420": {
+  "id": "401703420",
+  "start": "2024-12-03T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 87.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1800.0,
+    900.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1800.0,
+    900.0
+   ]
+  },
+  "tv": "MNMT2"
+ },
+ "401703421": {
+  "id": "401703421",
+  "start": "2024-12-03T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 107.0,
+   "as": 128.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401703422": {
+  "id": "401703422",
+  "start": "2024-12-03T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401703423": {
+  "id": "401703423",
+  "start": "2024-12-03T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 122.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    130.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    130.0,
+    -150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401703424": {
+  "id": "401703424",
+  "start": "2024-12-03T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 133.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    650.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    650.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401703425": {
+  "id": "401703425",
+  "start": "2024-12-03T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    244.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -190.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    244.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -190.0,
+    160.0
+   ]
+  },
+  "tv": "KFAA-TV"
+ },
+ "401703426": {
+  "id": "401703426",
+  "start": "2024-12-03T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 93.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -280.0,
+    230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -280.0,
+    230.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401703427": {
+  "id": "401703427",
+  "start": "2024-12-03T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 115.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    236.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    236.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401703428": {
+  "id": "401703428",
+  "start": "2024-12-03T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    229.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    229.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401703429": {
+  "id": "401703429",
+  "start": "2024-12-03T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 127.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -380.0,
+    290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -380.0,
+    290.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704885": {
+  "id": "401704885",
+  "start": "2024-12-04T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 130.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704886": {
+  "id": "401704886",
+  "start": "2024-12-04T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 90.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -125.0,
+    100.0
+   ],
+   "ml": [
+    135.0,
+    -155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -125.0,
+    100.0
+   ],
+   "ml": [
+    135.0,
+    -155.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704887": {
+  "id": "401704887",
+  "start": "2024-12-04T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 134.0,
+   "as": 93.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    218.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    218.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704888": {
+  "id": "401704888",
+  "start": "2024-12-04T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    195.0,
+    -230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    195.0,
+    -230.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704889": {
+  "id": "401704889",
+  "start": "2024-12-04T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 119.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    236.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    236.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704890": {
+  "id": "401704890",
+  "start": "2024-12-04T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 80.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    212.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    212.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704891": {
+  "id": "401704891",
+  "start": "2024-12-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704892": {
+  "id": "401704892",
+  "start": "2024-12-05T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 101.0,
+   "as": 137.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704893": {
+  "id": "401704893",
+  "start": "2024-12-05T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1600.0,
+    800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1600.0,
+    800.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704894": {
+  "id": "401704894",
+  "start": "2024-12-05T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 92.0,
+   "as": 129.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    400.0,
+    -600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    400.0,
+    -600.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704895": {
+  "id": "401704895",
+  "start": "2024-12-05T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    242.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    242.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704896": {
+  "id": "401704896",
+  "start": "2024-12-05T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704897": {
+  "id": "401704897",
+  "start": "2024-12-05T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 139.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704898": {
+  "id": "401704898",
+  "start": "2024-12-05T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 93.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    219.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    150.0,
+    -185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    219.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    150.0,
+    -185.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704899": {
+  "id": "401704899",
+  "start": "2024-12-06T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 94.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704900": {
+  "id": "401704900",
+  "start": "2024-12-06T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 134.0,
+   "as": 132.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704901": {
+  "id": "401704901",
+  "start": "2024-12-06T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -340.0,
+    270.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -340.0,
+    270.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401704902": {
+  "id": "401704902",
+  "start": "2024-12-06T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 132.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    247.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    140.0,
+    -165.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    247.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    140.0,
+    -165.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704903": {
+  "id": "401704903",
+  "start": "2024-12-06T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 140.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    210.0,
+    -255.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    210.0,
+    -255.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704904": {
+  "id": "401704904",
+  "start": "2024-12-06T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 90.0,
+   "as": 107.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    219.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    219.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    100.0,
+    -120.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401704905": {
+  "id": "401704905",
+  "start": "2024-12-06T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 141.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704906": {
+  "id": "401704906",
+  "start": "2024-12-07T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    700.0,
+    -1200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    700.0,
+    -1200.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704907": {
+  "id": "401704907",
+  "start": "2024-12-07T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 122.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    235.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    510.0,
+    -750.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    235.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    510.0,
+    -750.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704908": {
+  "id": "401704908",
+  "start": "2024-12-07T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 119.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    265.0,
+    -340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    265.0,
+    -340.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704909": {
+  "id": "401704909",
+  "start": "2024-12-07T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    -330.0,
+    260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    -330.0,
+    260.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704910": {
+  "id": "401704910",
+  "start": "2024-12-07T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    250.0,
+    -320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    250.0,
+    -320.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704911": {
+  "id": "401704911",
+  "start": "2024-12-07T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 127.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    237.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    237.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704912": {
+  "id": "401704912",
+  "start": "2024-12-07T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704913": {
+  "id": "401704913",
+  "start": "2024-12-08T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    120.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    120.0,
+    -145.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704914": {
+  "id": "401704914",
+  "start": "2024-12-08T15:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    215.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    195.0,
+    -235.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    215.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    195.0,
+    -235.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704915": {
+  "id": "401704915",
+  "start": "2024-12-08T17:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704916": {
+  "id": "401704916",
+  "start": "2024-12-08T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 141.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    242.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    242.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704917": {
+  "id": "401704917",
+  "start": "2024-12-08T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 122.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    120.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    120.0,
+    -145.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704918": {
+  "id": "401704918",
+  "start": "2024-12-08T18:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704919": {
+  "id": "401704919",
+  "start": "2024-12-08T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 140.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    10.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    235.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    340.0,
+    -450.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    10.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    235.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    340.0,
+    -450.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704920": {
+  "id": "401704920",
+  "start": "2024-12-08T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -280.0,
+    230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -280.0,
+    230.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704921": {
+  "id": "401704921",
+  "start": "2024-12-08T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -120.0,
+    100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -120.0,
+    100.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704922": {
+  "id": "401704922",
+  "start": "2024-12-08T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 106.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    214.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    130.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    214.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    130.0,
+    -150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704923": {
+  "id": "401704923",
+  "start": "2024-12-08T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 141.0,
+   "as": 97.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -700.0,
+    450.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -700.0,
+    450.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704924": {
+  "id": "401704924",
+  "start": "2024-12-08T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 107.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -290.0,
+    240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -290.0,
+    240.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704925": {
+  "id": "401704925",
+  "start": "2024-12-09T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    250.0,
+    -310.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    250.0,
+    -310.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401734902": {
+  "id": "401734902",
+  "start": "2024-12-10T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -360.0,
+    280.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -360.0,
+    280.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401734903": {
+  "id": "401734903",
+  "start": "2024-12-10T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401734904": {
+  "id": "401734904",
+  "start": "2024-12-11T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    237.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -360.0,
+    280.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    237.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -360.0,
+    280.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401734905": {
+  "id": "401734905",
+  "start": "2024-12-11T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 91.0,
+   "as": 90.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401736799": {
+  "id": "401736799",
+  "start": "2024-12-12T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 99.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401736800": {
+  "id": "401736800",
+  "start": "2024-12-12T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    224.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    224.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736801": {
+  "id": "401736801",
+  "start": "2024-12-12T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736802": {
+  "id": "401736802",
+  "start": "2024-12-13T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -17.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2000.0,
+    1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -17.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2000.0,
+    1000.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401736803": {
+  "id": "401736803",
+  "start": "2024-12-13T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 107.0,
+   "as": 121.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736804": {
+  "id": "401736804",
+  "start": "2024-12-13T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 97.0,
+   "as": 87.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -380.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -380.0,
+    300.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736805": {
+  "id": "401736805",
+  "start": "2024-12-13T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 135.0,
+   "as": 119.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -550.0,
+    380.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -550.0,
+    380.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736806": {
+  "id": "401736806",
+  "start": "2024-12-13T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 95.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -215.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -215.0,
+    180.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736807": {
+  "id": "401736807",
+  "start": "2024-12-13T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -290.0,
+    240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -290.0,
+    240.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401736808": {
+  "id": "401736808",
+  "start": "2024-12-13T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 134.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    225.0,
+    -275.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    225.0,
+    -275.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736809": {
+  "id": "401736809",
+  "start": "2024-12-13T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401734906": {
+  "id": "401734906",
+  "start": "2024-12-14T16:30-05:00",
+  "state": "final",
+  "neutral": true,
+  "result": {
+   "hs": 110.0,
+   "as": 102.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    233.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    233.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401734907": {
+  "id": "401734907",
+  "start": "2024-12-14T20:30-05:00",
+  "state": "final",
+  "neutral": true,
+  "result": {
+   "hs": 111.0,
+   "as": 96.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -225.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -225.0,
+    190.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401736810": {
+  "id": "401736810",
+  "start": "2024-12-15T17:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736811": {
+  "id": "401736811",
+  "start": "2024-12-15T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 98.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    17.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    233.5,
+    -130.0,
+    105.0
+   ],
+   "ml": [
+    1000.0,
+    -2000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    17.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    233.5,
+    -130.0,
+    105.0
+   ],
+   "ml": [
+    1000.0,
+    -2000.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401737902": {
+  "id": "401737902",
+  "start": "2024-12-15T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 91.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    150.0,
+    -175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    150.0,
+    -175.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736812": {
+  "id": "401736812",
+  "start": "2024-12-15T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 92.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    155.0,
+    -185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    155.0,
+    -185.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736813": {
+  "id": "401736813",
+  "start": "2024-12-15T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -700.0,
+    450.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -700.0,
+    450.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401737912": {
+  "id": "401737912",
+  "start": "2024-12-15T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 133.0,
+   "as": 143.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401736814": {
+  "id": "401736814",
+  "start": "2024-12-15T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736815": {
+  "id": "401736815",
+  "start": "2024-12-16T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 121.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    219.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    219.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736816": {
+  "id": "401736816",
+  "start": "2024-12-16T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736817": {
+  "id": "401736817",
+  "start": "2024-12-16T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    239.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    239.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736818": {
+  "id": "401736818",
+  "start": "2024-12-16T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 101.0,
+   "as": 130.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    215.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    380.0,
+    -550.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    215.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    380.0,
+    -550.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736819": {
+  "id": "401736819",
+  "start": "2024-12-16T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 129.0,
+   "as": 130.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    237.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    237.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401736820": {
+  "id": "401736820",
+  "start": "2024-12-16T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 144.0,
+   "as": 107.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -300.0,
+    250.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -300.0,
+    250.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401734908": {
+  "id": "401734908",
+  "start": "2024-12-17T20:30-05:00",
+  "state": "final",
+  "neutral": true,
+  "result": {
+   "hs": 81.0,
+   "as": 97.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401704926": {
+  "id": "401704926",
+  "start": "2024-12-19T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -185.0,
+    155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -185.0,
+    155.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704927": {
+  "id": "401704927",
+  "start": "2024-12-19T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    208.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    210.0,
+    -260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    208.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    210.0,
+    -260.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401704928": {
+  "id": "401704928",
+  "start": "2024-12-19T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    135.0,
+    -165.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    135.0,
+    -165.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704929": {
+  "id": "401704929",
+  "start": "2024-12-19T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    241.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -1300.0,
+    750.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    241.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -1300.0,
+    750.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704930": {
+  "id": "401704930",
+  "start": "2024-12-19T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 94.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704931": {
+  "id": "401704931",
+  "start": "2024-12-19T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 133.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -410.0,
+    315.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -410.0,
+    315.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704932": {
+  "id": "401704932",
+  "start": "2024-12-19T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 144.0,
+   "as": 93.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704936": {
+  "id": "401704936",
+  "start": "2024-12-19T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 133.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    233.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    233.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704934": {
+  "id": "401704934",
+  "start": "2024-12-19T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 95.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -120.0,
+    100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -120.0,
+    100.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704935": {
+  "id": "401704935",
+  "start": "2024-12-19T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -240.0,
+    195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -240.0,
+    195.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704933": {
+  "id": "401704933",
+  "start": "2024-12-19T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 107.0,
+   "as": 133.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401704937": {
+  "id": "401704937",
+  "start": "2024-12-19T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    280.0,
+    -360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    280.0,
+    -360.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704938": {
+  "id": "401704938",
+  "start": "2024-12-19T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -195.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -195.0,
+    160.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704939": {
+  "id": "401704939",
+  "start": "2024-12-20T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    212.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    212.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704940": {
+  "id": "401704940",
+  "start": "2024-12-20T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -380.0,
+    290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -380.0,
+    290.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704941": {
+  "id": "401704941",
+  "start": "2024-12-20T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 97.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704942": {
+  "id": "401704942",
+  "start": "2024-12-21T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 103.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    140.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704943": {
+  "id": "401704943",
+  "start": "2024-12-21T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    206.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    206.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704944": {
+  "id": "401704944",
+  "start": "2024-12-21T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 128.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704945": {
+  "id": "401704945",
+  "start": "2024-12-21T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 94.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704946": {
+  "id": "401704946",
+  "start": "2024-12-21T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 99.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -415.0,
+    320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -415.0,
+    320.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704947": {
+  "id": "401704947",
+  "start": "2024-12-21T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 98.0,
+   "as": 123.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    239.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    475.0,
+    -675.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    239.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    475.0,
+    -675.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704948": {
+  "id": "401704948",
+  "start": "2024-12-21T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -380.0,
+    290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -380.0,
+    290.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704949": {
+  "id": "401704949",
+  "start": "2024-12-21T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704950": {
+  "id": "401704950",
+  "start": "2024-12-21T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 93.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    260.0,
+    -325.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    260.0,
+    -325.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704951": {
+  "id": "401704951",
+  "start": "2024-12-21T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 97.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704952": {
+  "id": "401704952",
+  "start": "2024-12-21T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 94.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -275.0,
+    225.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704953": {
+  "id": "401704953",
+  "start": "2024-12-21T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 133.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -240.0,
+    195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -240.0,
+    195.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704954": {
+  "id": "401704954",
+  "start": "2024-12-22T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    300.0,
+    -390.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    300.0,
+    -390.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704955": {
+  "id": "401704955",
+  "start": "2024-12-22T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 95.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -140.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -140.0,
+    120.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704956": {
+  "id": "401704956",
+  "start": "2024-12-22T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 129.0,
+   "as": 132.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704957": {
+  "id": "401704957",
+  "start": "2024-12-23T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 101.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    185.0,
+    -230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    185.0,
+    -230.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704958": {
+  "id": "401704958",
+  "start": "2024-12-23T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704959": {
+  "id": "401704959",
+  "start": "2024-12-23T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    295.0,
+    -385.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    213.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    295.0,
+    -385.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704960": {
+  "id": "401704960",
+  "start": "2024-12-23T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -225.0,
+    185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -225.0,
+    185.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704961": {
+  "id": "401704961",
+  "start": "2024-12-23T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704962": {
+  "id": "401704962",
+  "start": "2024-12-23T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 95.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    210.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    210.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704963": {
+  "id": "401704963",
+  "start": "2024-12-23T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 139.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704964": {
+  "id": "401704964",
+  "start": "2024-12-23T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 91.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -140.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -140.0,
+    115.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704965": {
+  "id": "401704965",
+  "start": "2024-12-23T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -240.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    105.0,
+    -130.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -240.0,
+    200.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704966": {
+  "id": "401704966",
+  "start": "2024-12-23T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -17.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -2500.0,
+    1100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -17.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -2500.0,
+    1100.0
+   ]
+  },
+  "tv": "MNMT2"
+ },
+ "401704967": {
+  "id": "401704967",
+  "start": "2024-12-23T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 132.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704968": {
+  "id": "401704968",
+  "start": "2024-12-23T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 90.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704969": {
+  "id": "401704969",
+  "start": "2024-12-23T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -215.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -215.0,
+    180.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704970": {
+  "id": "401704970",
+  "start": "2024-12-23T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -260.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    221.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -260.0,
+    210.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704971": {
+  "id": "401704971",
+  "start": "2024-12-25T12:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -370.0,
+    290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -370.0,
+    290.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401704972": {
+  "id": "401704972",
+  "start": "2024-12-25T14:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401704973": {
+  "id": "401704973",
+  "start": "2024-12-25T17:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401704974": {
+  "id": "401704974",
+  "start": "2024-12-25T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 115.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401704975": {
+  "id": "401704975",
+  "start": "2024-12-25T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    100.0,
+    -125.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401704976": {
+  "id": "401704976",
+  "start": "2024-12-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    227.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    180.0,
+    -220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    227.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    180.0,
+    -220.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704977": {
+  "id": "401704977",
+  "start": "2024-12-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 88.0,
+   "as": 89.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -125.0,
+    100.0
+   ],
+   "total": [
+    208.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -125.0,
+    100.0
+   ],
+   "total": [
+    208.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704978": {
+  "id": "401704978",
+  "start": "2024-12-26T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704979": {
+  "id": "401704979",
+  "start": "2024-12-26T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 141.0,
+   "as": 133.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    241.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -205.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    241.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -205.0,
+    170.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704980": {
+  "id": "401704980",
+  "start": "2024-12-26T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 155.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    241.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    241.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704981": {
+  "id": "401704981",
+  "start": "2024-12-26T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    205.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -260.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    205.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -260.0,
+    210.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704982": {
+  "id": "401704982",
+  "start": "2024-12-26T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 128.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    230.0,
+    -285.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    230.0,
+    -285.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704983": {
+  "id": "401704983",
+  "start": "2024-12-26T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 122.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704984": {
+  "id": "401704984",
+  "start": "2024-12-26T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -125.0,
+    100.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -200.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -125.0,
+    100.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -200.0,
+    160.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704985": {
+  "id": "401704985",
+  "start": "2024-12-27T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 85.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704986": {
+  "id": "401704986",
+  "start": "2024-12-27T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 142.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -650.0,
+    425.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -650.0,
+    425.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704987": {
+  "id": "401704987",
+  "start": "2024-12-27T19:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 87.0,
+   "as": 96.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704988": {
+  "id": "401704988",
+  "start": "2024-12-27T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704989": {
+  "id": "401704989",
+  "start": "2024-12-27T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 132.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    230.0,
+    -280.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    230.0,
+    -280.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704990": {
+  "id": "401704990",
+  "start": "2024-12-27T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 135.0,
+   "as": 149.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704991": {
+  "id": "401704991",
+  "start": "2024-12-27T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 89.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704992": {
+  "id": "401704992",
+  "start": "2024-12-27T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 92.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    212.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    212.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704993": {
+  "id": "401704993",
+  "start": "2024-12-28T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704994": {
+  "id": "401704994",
+  "start": "2024-12-28T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 94.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    700.0,
+    -1200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    214.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    700.0,
+    -1200.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704995": {
+  "id": "401704995",
+  "start": "2024-12-28T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 132.0,
+   "as": 136.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401704996": {
+  "id": "401704996",
+  "start": "2024-12-28T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704997": {
+  "id": "401704997",
+  "start": "2024-12-28T20:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -240.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -240.0,
+    200.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401704998": {
+  "id": "401704998",
+  "start": "2024-12-28T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 134.0,
+   "as": 121.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401704999": {
+  "id": "401704999",
+  "start": "2024-12-28T21:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    250.0,
+    -300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    250.0,
+    -300.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705000": {
+  "id": "401705000",
+  "start": "2024-12-28T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    130.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    130.0,
+    -150.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705001": {
+  "id": "401705001",
+  "start": "2024-12-28T22:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 132.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    220.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    135.0,
+    -165.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    220.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    135.0,
+    -165.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705002": {
+  "id": "401705002",
+  "start": "2024-12-29T15:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    202.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -350.0,
+    275.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    202.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -350.0,
+    275.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705003": {
+  "id": "401705003",
+  "start": "2024-12-29T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 123.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -525.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -525.0,
+    400.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705004": {
+  "id": "401705004",
+  "start": "2024-12-29T18:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 107.0,
+   "as": 136.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    240.5,
+    -135.0,
+    110.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    240.5,
+    -135.0,
+    110.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705005": {
+  "id": "401705005",
+  "start": "2024-12-29T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    216.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -340.0,
+    270.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    216.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -340.0,
+    270.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705006": {
+  "id": "401705006",
+  "start": "2024-12-29T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 130.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    235.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -300.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    235.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -300.0,
+    245.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705007": {
+  "id": "401705007",
+  "start": "2024-12-29T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -230.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -230.0,
+    190.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705008": {
+  "id": "401705008",
+  "start": "2024-12-30T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 115.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    150.0,
+    -175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    100.0,
+    -120.0
+   ],
+   "ml": [
+    150.0,
+    -175.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705009": {
+  "id": "401705009",
+  "start": "2024-12-30T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 106.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    12.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    550.0,
+    -900.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    12.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    550.0,
+    -900.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705010": {
+  "id": "401705010",
+  "start": "2024-12-30T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    219.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    155.0,
+    -185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    219.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    155.0,
+    -185.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705011": {
+  "id": "401705011",
+  "start": "2024-12-30T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 132.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    240.0,
+    -300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    240.0,
+    -300.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705012": {
+  "id": "401705012",
+  "start": "2024-12-30T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 95.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    233.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    135.0,
+    -155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    233.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    135.0,
+    -155.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705013": {
+  "id": "401705013",
+  "start": "2024-12-30T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    235.0,
+    -290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    235.0,
+    -290.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705014": {
+  "id": "401705014",
+  "start": "2024-12-30T22:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -330.0,
+    260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -330.0,
+    260.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705015": {
+  "id": "401705015",
+  "start": "2024-12-31T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 71.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -16.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    231.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2000.0,
+    1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -16.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    231.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2000.0,
+    1000.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705016": {
+  "id": "401705016",
+  "start": "2024-12-31T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705017": {
+  "id": "401705017",
+  "start": "2024-12-31T19:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 122.0,
+   "as": 86.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705018": {
+  "id": "401705018",
+  "start": "2024-12-31T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -260.0,
+    215.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -260.0,
+    215.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705019": {
+  "id": "401705019",
+  "start": "2024-12-31T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    239.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -220.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    239.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -220.0,
+    180.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ },
+ "401705020": {
+  "id": "401705020",
+  "start": "2024-12-31T21:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    150.0,
+    -180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    150.0,
+    -180.0
+   ]
+  },
+  "tv": "NBA League Pass"
+ }
+}

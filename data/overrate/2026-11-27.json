@@ -1,0 +1,1220 @@
+{
+ "date": "2026-11-27",
+ "bets": [
+  {
+   "key": "over|nfl|401873083",
+   "date": "2026-11-27",
+   "sport": "nfl",
+   "game": "401873083",
+   "start": "2026-11-27T15:00-05:00",
+   "market": "spread",
+   "side": "under",
+   "line": -4.5,
+   "price": -115.0,
+   "stake": 3.0,
+   "player": "DEN @ PIT",
+   "team": "PIT",
+   "opp": "DEN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.0,
+    -2.0
+   ],
+   "elo_rank": [
+    3,
+    15
+   ],
+   "wp_rank": [
+    4.0,
+    13.0
+   ],
+   "elo": [
+    1653.5,
+    1528.3
+   ],
+   "wp": [
+    0.8,
+    0.6
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T15:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -3.0
+  },
+  {
+   "key": "over|nba|401909326",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909326",
+   "start": "2026-11-27T19:00-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 2.5,
+   "price": -108.0,
+   "stake": 4.0,
+   "player": "MIA @ NY",
+   "team": "NY",
+   "opp": "MIA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+   ],
+   "tv": null,
+   "metric": [
+    6.0,
+    2.0
+   ],
+   "elo_rank": [
+    2,
+    12
+   ],
+   "wp_rank": [
+    8.0,
+    14.0
+   ],
+   "elo": [
+    1744.2,
+    1580.1
+   ],
+   "wp": [
+    0.667,
+    0.588
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T19:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -4.0
+  },
+  {
+   "key": "over|nba|401909327",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909327",
+   "start": "2026-11-27T19:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 9.5,
+   "price": -112.0,
+   "stake": 2.5,
+   "player": "MIL @ DET",
+   "team": "DET",
+   "opp": "MIL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+   ],
+   "tv": null,
+   "metric": [
+    3.5,
+    1.0
+   ],
+   "elo_rank": [
+    7,
+    29
+   ],
+   "wp_rank": [
+    10.5,
+    30.0
+   ],
+   "elo": [
+    1656.0,
+    1243.7
+   ],
+   "wp": [
+    0.647,
+    0.105
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T19:30-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 2.232
+  },
+  {
+   "key": "over|nba|401909328",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909328",
+   "start": "2026-11-27T19:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": -3.5,
+   "price": -105.0,
+   "stake": 5.0,
+   "player": "PHI @ IND",
+   "team": "IND",
+   "opp": "PHI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+   ],
+   "tv": null,
+   "metric": [
+    -1.5,
+    -6.5
+   ],
+   "elo_rank": [
+    24,
+    9
+   ],
+   "wp_rank": [
+    22.5,
+    2.5
+   ],
+   "elo": [
+    1325.6,
+    1614.2
+   ],
+   "wp": [
+    0.333,
+    0.789
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T19:30-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -5.0
+  },
+  {
+   "key": "over|nba|401909329",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909329",
+   "start": "2026-11-27T19:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 9.5,
+   "price": -108.0,
+   "stake": 2.0,
+   "player": "BKN @ TOR",
+   "team": "TOR",
+   "opp": "BKN",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.0,
+    -1.0
+   ],
+   "elo_rank": [
+    20,
+    27
+   ],
+   "wp_rank": [
+    21.0,
+    26.0
+   ],
+   "elo": [
+    1441.2,
+    1276.9
+   ],
+   "wp": [
+    0.353,
+    0.235
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T19:30-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 1.852
+  },
+  {
+   "key": "over|nba|401909330",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909330",
+   "start": "2026-11-27T20:00-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 9.5,
+   "price": -103.0,
+   "stake": 4.5,
+   "player": "ATL @ BOS",
+   "team": "BOS",
+   "opp": "ATL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+   ],
+   "tv": null,
+   "metric": [
+    2.0,
+    -2.5
+   ],
+   "elo_rank": [
+    6,
+    13
+   ],
+   "wp_rank": [
+    8.0,
+    10.5
+   ],
+   "elo": [
+    1657.1,
+    1568.0
+   ],
+   "wp": [
+    0.667,
+    0.647
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T20:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -4.5
+  },
+  {
+   "key": "over|nba|401909331",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909331",
+   "start": "2026-11-27T20:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 2.5,
+   "price": -112.0,
+   "stake": 13.0,
+   "player": "MEM @ MIN",
+   "team": "MIN",
+   "opp": "MEM",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "metric": [
+    2.0,
+    -11.0
+   ],
+   "elo_rank": [
+    3,
+    16
+   ],
+   "wp_rank": [
+    5.0,
+    5.0
+   ],
+   "elo": [
+    1680.5,
+    1521.3
+   ],
+   "wp": [
+    0.737,
+    0.737
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T20:30-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -13.0
+  },
+  {
+   "key": "over|nba|401909332",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909332",
+   "start": "2026-11-27T21:00-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 4.5,
+   "price": -105.0,
+   "stake": 6.0,
+   "player": "DAL @ PHX",
+   "team": "PHX",
+   "opp": "DAL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+   ],
+   "tv": null,
+   "metric": [
+    2.0,
+    -4.0
+   ],
+   "elo_rank": [
+    14,
+    17
+   ],
+   "wp_rank": [
+    16.0,
+    13.0
+   ],
+   "elo": [
+    1537.9,
+    1505.5
+   ],
+   "wp": [
+    0.529,
+    0.611
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T21:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -6.0
+  },
+  {
+   "key": "over|nba|401909333",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909333",
+   "start": "2026-11-27T21:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 6.5,
+   "price": -115.0,
+   "stake": 5.5,
+   "player": "LAL @ SA",
+   "team": "SA",
+   "opp": "LAL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.5,
+    -4.0
+   ],
+   "elo_rank": [
+    1,
+    5
+   ],
+   "wp_rank": [
+    2.5,
+    1.0
+   ],
+   "elo": [
+    1744.5,
+    1663.3
+   ],
+   "wp": [
+    0.789,
+    0.833
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T21:30-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -5.5
+  },
+  {
+   "key": "over|nba|401909334",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909334",
+   "start": "2026-11-27T21:30-05:00",
+   "market": "spread",
+   "side": "under",
+   "line": -9.5,
+   "price": -112.0,
+   "stake": 1.0,
+   "player": "DEN @ UTAH",
+   "team": "UTAH",
+   "opp": "DEN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.0,
+    0.0
+   ],
+   "elo_rank": [
+    11,
+    28
+   ],
+   "wp_rank": [
+    12.0,
+    28.0
+   ],
+   "elo": [
+    1580.6,
+    1257.3
+   ],
+   "wp": [
+    0.625,
+    0.158
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T21:30-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 0.893
+  },
+  {
+   "key": "over|nba|401909335",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909335",
+   "start": "2026-11-27T21:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 1.5,
+   "price": -115.0,
+   "stake": 5.0,
+   "player": "NO @ LAC",
+   "team": "LAC",
+   "opp": "NO",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "tv": null,
+   "metric": [
+    3.0,
+    -2.0
+   ],
+   "elo_rank": [
+    23,
+    26
+   ],
+   "wp_rank": [
+    26.0,
+    24.0
+   ],
+   "elo": [
+    1381.0,
+    1317.2
+   ],
+   "wp": [
+    0.235,
+    0.263
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T21:30-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -5.0
+  },
+  {
+   "key": "over|nba|401909336",
+   "date": "2026-11-27",
+   "sport": "nba",
+   "game": "401909336",
+   "start": "2026-11-27T21:30-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 8.5,
+   "price": -108.0,
+   "stake": 7.0,
+   "player": "GS @ POR",
+   "team": "POR",
+   "opp": "GS",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+   ],
+   "tv": null,
+   "metric": [
+    4.0,
+    -3.0
+   ],
+   "elo_rank": [
+    4,
+    18
+   ],
+   "wp_rank": [
+    8.0,
+    15.0
+   ],
+   "elo": [
+    1664.0,
+    1453.3
+   ],
+   "wp": [
+    0.667,
+    0.556
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T21:30-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 6.481
+  },
+  {
+   "key": "over|nhl|401892795",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892795",
+   "start": "2026-11-27T13:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 130.0,
+   "stake": 5.0,
+   "player": "TOR @ BOS",
+   "team": "BOS",
+   "opp": "TOR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.0,
+    -4.0
+   ],
+   "elo_rank": [
+    29,
+    8
+   ],
+   "wp_rank": [
+    30.0,
+    4.0
+   ],
+   "elo": [
+    1450.5,
+    1529.2
+   ],
+   "wp": [
+    0.348,
+    0.65
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T13:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 6.5
+  },
+  {
+   "key": "over|nhl|401892796",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892796",
+   "start": "2026-11-27T13:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 195.0,
+   "stake": 2.0,
+   "player": "CGY @ NJ",
+   "team": "NJ",
+   "opp": "CGY",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+   ],
+   "tv": null,
+   "metric": [
+    -7.0,
+    -9.0
+   ],
+   "elo_rank": [
+    26,
+    11
+   ],
+   "wp_rank": [
+    19.0,
+    2.0
+   ],
+   "elo": [
+    1465.7,
+    1526.8
+   ],
+   "wp": [
+    0.478,
+    0.696
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T13:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -2.0
+  },
+  {
+   "key": "over|nhl|401892797",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892797",
+   "start": "2026-11-27T13:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -118.0,
+   "stake": 6.5,
+   "player": "UTA @ NSH",
+   "team": "NSH",
+   "opp": "UTA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png"
+   ],
+   "tv": null,
+   "metric": [
+    2.0,
+    -4.5
+   ],
+   "elo_rank": [
+    17,
+    16
+   ],
+   "wp_rank": [
+    19.0,
+    11.5
+   ],
+   "elo": [
+    1496.4,
+    1501.8
+   ],
+   "wp": [
+    0.478,
+    0.545
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T13:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 5.508
+  },
+  {
+   "key": "over|nhl|401892798",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892798",
+   "start": "2026-11-27T14:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": 105.0,
+   "stake": 2.0,
+   "player": "DAL @ STL",
+   "team": "STL",
+   "opp": "DAL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+   ],
+   "tv": null,
+   "metric": [
+    0.0,
+    -2.0
+   ],
+   "elo_rank": [
+    14,
+    5
+   ],
+   "wp_rank": [
+    14.0,
+    3.0
+   ],
+   "elo": [
+    1510.1,
+    1543.9
+   ],
+   "wp": [
+    0.522,
+    0.667
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T14:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 2.1
+  },
+  {
+   "key": "over|nhl|401892799",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892799",
+   "start": "2026-11-27T15:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -125.0,
+   "stake": 6.0,
+   "player": "OTT @ TB",
+   "team": "TB",
+   "opp": "OTT",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+   ],
+   "tv": null,
+   "metric": [
+    3.0,
+    -3.0
+   ],
+   "elo_rank": [
+    4,
+    12
+   ],
+   "wp_rank": [
+    7.0,
+    9.0
+   ],
+   "elo": [
+    1557.0,
+    1525.3
+   ],
+   "wp": [
+    0.619,
+    0.583
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T15:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -6.0
+  },
+  {
+   "key": "over|nhl|401892800",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892800",
+   "start": "2026-11-27T15:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -245.0,
+   "stake": 6.0,
+   "player": "VAN @ PHI",
+   "team": "PHI",
+   "opp": "VAN",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+   ],
+   "tv": null,
+   "metric": [
+    6.0,
+    0.0
+   ],
+   "elo_rank": [
+    21,
+    32
+   ],
+   "wp_rank": [
+    27.0,
+    32.0
+   ],
+   "elo": [
+    1483.8,
+    1375.9
+   ],
+   "wp": [
+    0.391,
+    0.174
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T15:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 2.449
+  },
+  {
+   "key": "over|nhl|401892801",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892801",
+   "start": "2026-11-27T15:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": 100.0,
+   "stake": 6.0,
+   "player": "FLA @ WSH",
+   "team": "WSH",
+   "opp": "FLA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.0,
+    -5.0
+   ],
+   "elo_rank": [
+    15,
+    13
+   ],
+   "wp_rank": [
+    16.0,
+    8.0
+   ],
+   "elo": [
+    1504.2,
+    1516.0
+   ],
+   "wp": [
+    0.5,
+    0.591
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T15:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -6.0
+  },
+  {
+   "key": "over|nhl|401892802",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892802",
+   "start": "2026-11-27T15:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -155.0,
+   "stake": 4.5,
+   "player": "DET @ CBJ",
+   "team": "CBJ",
+   "opp": "DET",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+   ],
+   "tv": null,
+   "metric": [
+    6.0,
+    1.5
+   ],
+   "elo_rank": [
+    22,
+    23
+   ],
+   "wp_rank": [
+    28.0,
+    24.5
+   ],
+   "elo": [
+    1479.0,
+    1477.8
+   ],
+   "wp": [
+    0.381,
+    0.409
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T15:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -4.5
+  },
+  {
+   "key": "over|nhl|401892803",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892803",
+   "start": "2026-11-27T16:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -102.0,
+   "stake": 7.5,
+   "player": "COL @ MIN",
+   "team": "MIN",
+   "opp": "COL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+   ],
+   "tv": null,
+   "metric": [
+    9.5,
+    2.0
+   ],
+   "elo_rank": [
+    2,
+    3
+   ],
+   "wp_rank": [
+    11.5,
+    5.0
+   ],
+   "elo": [
+    1573.1,
+    1567.4
+   ],
+   "wp": [
+    0.545,
+    0.64
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T16:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 7.353
+  },
+  {
+   "key": "over|nhl|401892804",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892804",
+   "start": "2026-11-27T16:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -122.0,
+   "stake": 2.0,
+   "player": "LA @ ANA",
+   "team": "ANA",
+   "opp": "LA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.0,
+    -1.0
+   ],
+   "elo_rank": [
+    25,
+    24
+   ],
+   "wp_rank": [
+    26.0,
+    23.0
+   ],
+   "elo": [
+    1469.3,
+    1473.2
+   ],
+   "wp": [
+    0.4,
+    0.417
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T16:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 1.639
+  },
+  {
+   "key": "over|nhl|401892805",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892805",
+   "start": "2026-11-27T16:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -218.0,
+   "stake": 4.0,
+   "player": "VGK @ SJ",
+   "team": "SJ",
+   "opp": "VGK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+   ],
+   "tv": null,
+   "metric": [
+    3.0,
+    -1.0
+   ],
+   "elo_rank": [
+    7,
+    30
+   ],
+   "wp_rank": [
+    10.0,
+    29.0
+   ],
+   "elo": [
+    1534.5,
+    1424.7
+   ],
+   "wp": [
+    0.565,
+    0.375
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T16:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -4.0
+  },
+  {
+   "key": "over|nhl|401892806",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892806",
+   "start": "2026-11-27T17:30-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -180.0,
+   "stake": 3.0,
+   "player": "NYR @ CHI",
+   "team": "CHI",
+   "opp": "NYR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+   ],
+   "tv": null,
+   "metric": [
+    -3.5,
+    -6.5
+   ],
+   "elo_rank": [
+    20,
+    31
+   ],
+   "wp_rank": [
+    16.5,
+    24.5
+   ],
+   "elo": [
+    1486.6,
+    1424.7
+   ],
+   "wp": [
+    0.5,
+    0.409
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T17:30-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -3.0
+  },
+  {
+   "key": "over|nhl|401892807",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892807",
+   "start": "2026-11-27T19:30-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -102.0,
+   "stake": 3.0,
+   "player": "WPG @ NYI",
+   "team": "NYI",
+   "opp": "WPG",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+   ],
+   "tv": null,
+   "metric": [
+    0.0,
+    -3.0
+   ],
+   "elo_rank": [
+    18,
+    19
+   ],
+   "wp_rank": [
+    18.0,
+    16.0
+   ],
+   "elo": [
+    1492.1,
+    1488.6
+   ],
+   "wp": [
+    0.478,
+    0.5
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T19:30-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 2.941
+  },
+  {
+   "key": "over|nhl|401892808",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892808",
+   "start": "2026-11-27T20:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -130.0,
+   "stake": 7.5,
+   "player": "PIT @ BUF",
+   "team": "BUF",
+   "opp": "PIT",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+   ],
+   "tv": null,
+   "metric": [
+    11.5,
+    4.0
+   ],
+   "elo_rank": [
+    11,
+    27
+   ],
+   "wp_rank": [
+    22.5,
+    31.0
+   ],
+   "elo": [
+    1527.9,
+    1460.7
+   ],
+   "wp": [
+    0.435,
+    0.238
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T20:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -7.5
+  },
+  {
+   "key": "over|nhl|401892809",
+   "date": "2026-11-27",
+   "sport": "nhl",
+   "game": "401892809",
+   "start": "2026-11-27T20:00-05:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -225.0,
+   "stake": 7.0,
+   "player": "SEA @ EDM",
+   "team": "EDM",
+   "opp": "SEA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+   ],
+   "tv": null,
+   "metric": [
+    -2.0,
+    -9.0
+   ],
+   "elo_rank": [
+    6,
+    29
+   ],
+   "wp_rank": [
+    4.0,
+    20.0
+   ],
+   "elo": [
+    1535.2,
+    1452.8
+   ],
+   "wp": [
+    0.625,
+    0.474
+   ],
+   "src": "overrate",
+   "at": "2026-11-27T20:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -7.0
+  }
+ ]
+}

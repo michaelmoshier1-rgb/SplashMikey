@@ -1,0 +1,140 @@
+{
+ "date": "2026-11-26",
+ "bets": [
+  {
+   "key": "over|nfl|401873081",
+   "date": "2026-11-26",
+   "sport": "nfl",
+   "game": "401873081",
+   "start": "2026-11-26T13:00-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": -1.5,
+   "price": -107.0,
+   "stake": 1.0,
+   "player": "CHI @ DET",
+   "team": "DET",
+   "opp": "CHI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+   ],
+   "tv": null,
+   "metric": [
+    -1.5,
+    -2.5
+   ],
+   "elo_rank": [
+    6,
+    7
+   ],
+   "wp_rank": [
+    4.5,
+    4.5
+   ],
+   "elo": [
+    1634.5,
+    1627.9
+   ],
+   "wp": [
+    0.8,
+    0.8
+   ],
+   "src": "overrate",
+   "at": "2026-11-26T13:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -1.0
+  },
+  {
+   "key": "over|nfl|401873080",
+   "date": "2026-11-26",
+   "sport": "nfl",
+   "game": "401873080",
+   "start": "2026-11-26T16:30-05:00",
+   "market": "spread",
+   "side": "under",
+   "line": 9.5,
+   "price": -110.0,
+   "stake": 1.5,
+   "player": "PHI @ DAL",
+   "team": "DAL",
+   "opp": "PHI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+   ],
+   "tv": null,
+   "metric": [
+    1.5,
+    0.0
+   ],
+   "elo_rank": [
+    23,
+    18
+   ],
+   "wp_rank": [
+    24.5,
+    18.0
+   ],
+   "elo": [
+    1425.7,
+    1463.1
+   ],
+   "wp": [
+    0.3,
+    0.455
+   ],
+   "src": "overrate",
+   "at": "2026-11-26T16:30-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 1.364
+  },
+  {
+   "key": "over|nfl|401873082",
+   "date": "2026-11-26",
+   "sport": "nfl",
+   "game": "401873082",
+   "start": "2026-11-26T20:20-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 3.0,
+   "price": -107.0,
+   "stake": 5.0,
+   "player": "KC @ BUF",
+   "team": "BUF",
+   "opp": "KC",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+   ],
+   "tv": null,
+   "metric": [
+    0.5,
+    -4.5
+   ],
+   "elo_rank": [
+    1,
+    9
+   ],
+   "wp_rank": [
+    1.5,
+    4.5
+   ],
+   "elo": [
+    1709.9,
+    1599.4
+   ],
+   "wp": [
+    0.9,
+    0.8
+   ],
+   "src": "overrate",
+   "at": "2026-11-26T20:20-05:00",
+   "backfill": true,
+   "res": "push",
+   "profit": 0.0
+  }
+ ]
+}

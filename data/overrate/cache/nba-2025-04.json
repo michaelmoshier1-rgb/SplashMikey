@@ -1,0 +1,8439 @@
+{
+ "401705663": {
+  "id": "401705663",
+  "start": "2025-04-01T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 127.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    235.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    235.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "FanDuel SN SE"
+ },
+ "401705664": {
+  "id": "401705664",
+  "start": "2025-04-01T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 91.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    219.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -900.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    219.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -900.0,
+    600.0
+   ]
+  },
+  "tv": "MSG"
+ },
+ "401705667": {
+  "id": "401705667",
+  "start": "2025-04-01T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 133.0,
+   "as": 123.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -300.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -300.0,
+    245.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705554": {
+  "id": "401705554",
+  "start": "2025-04-01T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    180.0,
+    -220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    180.0,
+    -220.0
+   ]
+  },
+  "tv": "FanDuel SN SW"
+ },
+ "401705665": {
+  "id": "401705665",
+  "start": "2025-04-01T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 137.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "tv": "CHSN"
+ },
+ "401705666": {
+  "id": "401705666",
+  "start": "2025-04-01T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 134.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "tv": "NBC Sports BA"
+ },
+ "401705668": {
+  "id": "401705668",
+  "start": "2025-04-01T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 139.0,
+   "as": 140.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705669": {
+  "id": "401705669",
+  "start": "2025-04-02T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401705670": {
+  "id": "401705670",
+  "start": "2025-04-02T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "FanDuel SN IN"
+ },
+ "401705671": {
+  "id": "401705671",
+  "start": "2025-04-02T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    231.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    231.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "tv": "MNMT2"
+ },
+ "401705672": {
+  "id": "401705672",
+  "start": "2025-04-02T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    211.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    211.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -500.0,
+    360.0
+   ]
+  },
+  "tv": "NBC Sports BO"
+ },
+ "401705673": {
+  "id": "401705673",
+  "start": "2025-04-02T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 143.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1600.0,
+    800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1600.0,
+    800.0
+   ]
+  },
+  "tv": "Space City Home Network"
+ },
+ "401705675": {
+  "id": "401705675",
+  "start": "2025-04-02T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    240.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    240.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "KFAA-TV"
+ },
+ "401705676": {
+  "id": "401705676",
+  "start": "2025-04-02T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 106.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    229.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    229.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "FanDuel SN SW"
+ },
+ "401705674": {
+  "id": "401705674",
+  "start": "2025-04-02T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 103.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401705677": {
+  "id": "401705677",
+  "start": "2025-04-02T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -18.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2000.0,
+    1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -18.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    218.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2000.0,
+    1000.0
+   ]
+  },
+  "tv": "FanDuel SN SoCal"
+ },
+ "401705678": {
+  "id": "401705678",
+  "start": "2025-04-03T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 97.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    212.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    900.0,
+    -1800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    212.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    900.0,
+    -1800.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401705681": {
+  "id": "401705681",
+  "start": "2025-04-03T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    227.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    425.0,
+    -650.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    227.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    425.0,
+    -650.0
+   ]
+  },
+  "tv": "NBC Sports Phil"
+ },
+ "401705679": {
+  "id": "401705679",
+  "start": "2025-04-03T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 90.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    14.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    750.0,
+    -1400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    14.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    750.0,
+    -1400.0
+   ]
+  },
+  "tv": "YES"
+ },
+ "401705680": {
+  "id": "401705680",
+  "start": "2025-04-03T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    180.0,
+    -215.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    180.0,
+    -215.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705682": {
+  "id": "401705682",
+  "start": "2025-04-03T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    223.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    175.0,
+    -210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    223.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    175.0,
+    -210.0
+   ]
+  },
+  "tv": "TSN"
+ },
+ "401705683": {
+  "id": "401705683",
+  "start": "2025-04-03T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 123.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705684": {
+  "id": "401705684",
+  "start": "2025-04-04T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    450.0,
+    -700.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    450.0,
+    -700.0
+   ]
+  },
+  "tv": "FanDuel SN SE"
+ },
+ "401705685": {
+  "id": "401705685",
+  "start": "2025-04-04T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 140.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -17.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    238.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2500.0,
+    1100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -17.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    238.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -2500.0,
+    1100.0
+   ]
+  },
+  "tv": "FanDuel SN IN"
+ },
+ "401705686": {
+  "id": "401705686",
+  "start": "2025-04-04T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 103.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705687": {
+  "id": "401705687",
+  "start": "2025-04-04T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    375.0,
+    -525.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    226.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    375.0,
+    -525.0
+   ]
+  },
+  "tv": "Sportsnet"
+ },
+ "401705688": {
+  "id": "401705688",
+  "start": "2025-04-04T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "tv": "CHSN+"
+ },
+ "401705689": {
+  "id": "401705689",
+  "start": "2025-04-04T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "tv": "Space City Home Network"
+ },
+ "401705690": {
+  "id": "401705690",
+  "start": "2025-04-04T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    12.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    241.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    500.0,
+    -800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    12.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    241.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    500.0,
+    -800.0
+   ]
+  },
+  "tv": "KENS 5"
+ },
+ "401705691": {
+  "id": "401705691",
+  "start": "2025-04-04T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705692": {
+  "id": "401705692",
+  "start": "2025-04-04T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1800.0,
+    900.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1800.0,
+    900.0
+   ]
+  },
+  "tv": "Spectrum Sports Net"
+ },
+ "401705693": {
+  "id": "401705693",
+  "start": "2025-04-04T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 91.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "tv": "FanDuel SN SoCal"
+ },
+ "401705694": {
+  "id": "401705694",
+  "start": "2025-04-05T15:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 121.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    235.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    235.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "FanDuel SN SE"
+ },
+ "401705695": {
+  "id": "401705695",
+  "start": "2025-04-05T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    238.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    238.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -105.0,
+    -115.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705696": {
+  "id": "401705696",
+  "start": "2025-04-05T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    16.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    800.0,
+    -1600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    16.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    800.0,
+    -1600.0
+   ]
+  },
+  "tv": "NBC Sports Phil +"
+ },
+ "401705697": {
+  "id": "401705697",
+  "start": "2025-04-05T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 121.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "FanDuel SN Sun"
+ },
+ "401705698": {
+  "id": "401705698",
+  "start": "2025-04-05T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 135.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    221.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -400.0,
+    315.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    221.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -400.0,
+    315.0
+   ]
+  },
+  "tv": "KTLA"
+ },
+ "401705699": {
+  "id": "401705699",
+  "start": "2025-04-06T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 131.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    280.0,
+    -360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    280.0,
+    -360.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705700": {
+  "id": "401705700",
+  "start": "2025-04-06T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    217.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "YES"
+ },
+ "401705701": {
+  "id": "401705701",
+  "start": "2025-04-06T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    231.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    231.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705702": {
+  "id": "401705702",
+  "start": "2025-04-06T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 147.0,
+   "as": 134.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    245.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    245.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "FanDuel SN SE"
+ },
+ "401705703": {
+  "id": "401705703",
+  "start": "2025-04-06T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 90.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -19.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -3000.0,
+    1200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -19.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -120.0,
+    100.0
+   ],
+   "ml": [
+    -3000.0,
+    1200.0
+   ]
+  },
+  "tv": "NBC Sports BO"
+ },
+ "401705704": {
+  "id": "401705704",
+  "start": "2025-04-06T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 113.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    237.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705705": {
+  "id": "401705705",
+  "start": "2025-04-06T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "tv": "BlazerVision"
+ },
+ "401705706": {
+  "id": "401705706",
+  "start": "2025-04-06T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -400.0,
+    300.0
+   ]
+  },
+  "tv": "Arizona's Family 3TV"
+ },
+ "401705708": {
+  "id": "401705708",
+  "start": "2025-04-06T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -240.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    238.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -240.0,
+    200.0
+   ]
+  },
+  "tv": "FanDuel SN IN"
+ },
+ "401705709": {
+  "id": "401705709",
+  "start": "2025-04-06T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 96.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -220.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    225.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -220.0,
+    180.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401754706": {
+  "id": "401754706",
+  "start": "2025-04-06T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 107.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    190.0,
+    -230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    190.0,
+    -230.0
+   ]
+  },
+  "tv": "GCSEN"
+ },
+ "401705710": {
+  "id": "401705710",
+  "start": "2025-04-07T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 127.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -190.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -190.0,
+    160.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705711": {
+  "id": "401705711",
+  "start": "2025-04-07T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -525.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -525.0,
+    400.0
+   ]
+  },
+  "tv": "FanDuel SN Sun"
+ },
+ "401705712": {
+  "id": "401705712",
+  "start": "2025-04-08T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    14.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    700.0,
+    -1200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    14.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    700.0,
+    -1200.0
+   ]
+  },
+  "tv": "FanDuel SN SE"
+ },
+ "401705713": {
+  "id": "401705713",
+  "start": "2025-04-08T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 135.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    240.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    240.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "tv": "FanDuel SN OH"
+ },
+ "401705714": {
+  "id": "401705714",
+  "start": "2025-04-08T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -18.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -3000.0,
+    1200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -18.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    236.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -3000.0,
+    1200.0
+   ]
+  },
+  "tv": "FanDuel SN IN"
+ },
+ "401705715": {
+  "id": "401705715",
+  "start": "2025-04-08T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "FanDuel SN FL"
+ },
+ "401705716": {
+  "id": "401705716",
+  "start": "2025-04-08T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "YES"
+ },
+ "401705717": {
+  "id": "401705717",
+  "start": "2025-04-08T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 119.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705718": {
+  "id": "401705718",
+  "start": "2025-04-08T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 103.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    180.0,
+    -220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    180.0,
+    -220.0
+   ]
+  },
+  "tv": "FanDuel SN WI"
+ },
+ "401705719": {
+  "id": "401705719",
+  "start": "2025-04-08T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 136.0,
+   "as": 120.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -400.0,
+    315.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -400.0,
+    315.0
+   ]
+  },
+  "tv": "FanDuel SN OK"
+ },
+ "401705720": {
+  "id": "401705720",
+  "start": "2025-04-08T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 95.0,
+   "as": 133.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    9.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    350.0,
+    -450.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    9.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    350.0,
+    -450.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705721": {
+  "id": "401705721",
+  "start": "2025-04-08T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 122.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    229.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    229.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "tv": "FanDuel SN SoCal"
+ },
+ "401705722": {
+  "id": "401705722",
+  "start": "2025-04-09T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 96.0,
+   "as": 76.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    207.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -325.0,
+    260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    207.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -325.0,
+    260.0
+   ]
+  },
+  "tv": "FanDuel SN FL"
+ },
+ "401705723": {
+  "id": "401705723",
+  "start": "2025-04-09T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    125.0,
+    -145.0
+   ]
+  },
+  "tv": "MNMT"
+ },
+ "401705724": {
+  "id": "401705724",
+  "start": "2025-04-09T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 126.0,
+   "as": 96.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -550.0,
+    380.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -550.0,
+    380.0
+   ]
+  },
+  "tv": "TSN"
+ },
+ "401705725": {
+  "id": "401705725",
+  "start": "2025-04-09T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 97.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    165.0,
+    -200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    165.0,
+    -200.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401705726": {
+  "id": "401705726",
+  "start": "2025-04-09T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    227.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -130.0
+   ]
+  },
+  "tv": "CHSN"
+ },
+ "401705728": {
+  "id": "401705728",
+  "start": "2025-04-09T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 133.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    205.0,
+    -265.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    205.0,
+    -265.0
+   ]
+  },
+  "tv": "KJZZ-TV"
+ },
+ "401705729": {
+  "id": "401705729",
+  "start": "2025-04-09T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -17.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1800.0,
+    900.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -17.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1800.0,
+    900.0
+   ]
+  },
+  "tv": "NBC Sports BA"
+ },
+ "401705730": {
+  "id": "401705730",
+  "start": "2025-04-09T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    220.0,
+    -270.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    220.0,
+    -270.0
+   ]
+  },
+  "tv": "Arizona's Family 3TV"
+ },
+ "401705731": {
+  "id": "401705731",
+  "start": "2025-04-09T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401705732": {
+  "id": "401705732",
+  "start": "2025-04-09T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 134.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "FanDuel SN SoCal"
+ },
+ "401705733": {
+  "id": "401705733",
+  "start": "2025-04-10T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -160.0,
+    135.0
+   ]
+  },
+  "tv": "FanDuel SN DET Ext"
+ },
+ "401705734": {
+  "id": "401705734",
+  "start": "2025-04-10T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 114.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -450.0,
+    340.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705735": {
+  "id": "401705735",
+  "start": "2025-04-10T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 133.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    500.0,
+    -800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    234.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    500.0,
+    -800.0
+   ]
+  },
+  "tv": "YES"
+ },
+ "401705727": {
+  "id": "401705727",
+  "start": "2025-04-10T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 136.0,
+   "as": 111.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -16.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1600.0,
+    800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -16.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    223.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1600.0,
+    800.0
+   ]
+  },
+  "tv": "FanDuel SN WI"
+ },
+ "401705736": {
+  "id": "401705736",
+  "start": "2025-04-10T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 141.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    230.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401705737": {
+  "id": "401705737",
+  "start": "2025-04-11T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 125.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    229.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -165.0,
+    140.0
+   ]
+  },
+  "tv": "FanDuel SN DET"
+ },
+ "401705738": {
+  "id": "401705738",
+  "start": "2025-04-11T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 129.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    212.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    212.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -170.0,
+    145.0
+   ]
+  },
+  "tv": "FanDuel SN IN"
+ },
+ "401705739": {
+  "id": "401705739",
+  "start": "2025-04-11T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 110.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    239.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    475.0,
+    -750.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    11.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    239.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    475.0,
+    -750.0
+   ]
+  },
+  "tv": "NBC Sports Phil"
+ },
+ "401705740": {
+  "id": "401705740",
+  "start": "2025-04-11T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 130.0,
+   "as": 94.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -21.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -4000.0,
+    1300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -21.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    215.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -4000.0,
+    1300.0
+   ]
+  },
+  "tv": "NBC Sports BO"
+ },
+ "401705741": {
+  "id": "401705741",
+  "start": "2025-04-11T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 108.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    135.0
+   ]
+  },
+  "tv": "FanDuel SN OH"
+ },
+ "401705742": {
+  "id": "401705742",
+  "start": "2025-04-11T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 89.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    237.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -900.0,
+    550.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    237.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -900.0,
+    550.0
+   ]
+  },
+  "tv": "CHSN"
+ },
+ "401705743": {
+  "id": "401705743",
+  "start": "2025-04-11T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 153.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    14.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    214.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    14.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    214.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    600.0,
+    -1000.0
+   ]
+  },
+  "tv": "GCSEN"
+ },
+ "401705744": {
+  "id": "401705744",
+  "start": "2025-04-11T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 124.0,
+   "as": 102.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    224.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "KFAA-TV"
+ },
+ "401705745": {
+  "id": "401705745",
+  "start": "2025-04-11T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 91.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -21.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -4000.0,
+    1300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -21.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    220.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -4000.0,
+    1300.0
+   ]
+  },
+  "tv": "FanDuel SN North"
+ },
+ "401705746": {
+  "id": "401705746",
+  "start": "2025-04-11T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    245.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -290.0,
+    240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    245.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -290.0,
+    240.0
+   ]
+  },
+  "tv": "Altitude Sports"
+ },
+ "401705747": {
+  "id": "401705747",
+  "start": "2025-04-11T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 145.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    300.0,
+    -400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    8.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    300.0,
+    -400.0
+   ]
+  },
+  "tv": "KJZZ-TV"
+ },
+ "401705748": {
+  "id": "401705748",
+  "start": "2025-04-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -230.0,
+    195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    232.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -230.0,
+    195.0
+   ]
+  },
+  "tv": "Arizona's Family 3TV"
+ },
+ "401705749": {
+  "id": "401705749",
+  "start": "2025-04-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 86.0,
+   "as": 103.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    750.0,
+    -1400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    15.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    750.0,
+    -1400.0
+   ]
+  },
+  "tv": "BlazerVision"
+ },
+ "401705750": {
+  "id": "401705750",
+  "start": "2025-04-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    225.0,
+    -275.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    224.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    225.0,
+    -275.0
+   ]
+  },
+  "tv": "NBC Sports CA"
+ },
+ "401705751": {
+  "id": "401705751",
+  "start": "2025-04-11T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 140.0,
+   "as": 109.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -1200.0,
+    700.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401705752": {
+  "id": "401705752",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "short": "Hawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    140.0,
+    -170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    216.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    140.0,
+    -170.0
+   ]
+  },
+  "tv": "FanDuel SN SE"
+ },
+ "401705753": {
+  "id": "401705753",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 93.0,
+   "as": 86.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "short": "Hornets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    208.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    208.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -600.0,
+    400.0
+   ]
+  },
+  "tv": "NBC Sports BO"
+ },
+ "401705754": {
+  "id": "401705754",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 105.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "BKN",
+   "name": "Brooklyn Nets",
+   "short": "Nets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    209.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    160.0,
+    -190.0
+   ]
+  },
+  "tv": "MSG"
+ },
+ "401705755": {
+  "id": "401705755",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    6.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    227.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    200.0,
+    -240.0
+   ]
+  },
+  "tv": "FanDuel SN OH"
+ },
+ "401705756": {
+  "id": "401705756",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 119.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "short": "Wizards",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    215.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -360.0,
+    280.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    215.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -360.0,
+    280.0
+   ]
+  },
+  "tv": "FanDuel SN Sun"
+ },
+ "401705757": {
+  "id": "401705757",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 122.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "short": "76ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Bulls",
+   "short": "Bulls",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    236.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    260.0,
+    -320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    236.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    260.0,
+    -320.0
+   ]
+  },
+  "tv": "NBC Sports Phil"
+ },
+ "401705758": {
+  "id": "401705758",
+  "start": "2025-04-13T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 140.0,
+   "as": 133.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    315.0,
+    -400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    222.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    315.0,
+    -400.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401705759": {
+  "id": "401705759",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 111.0,
+   "as": 126.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    195.0,
+    -240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    234.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    195.0,
+    -240.0
+   ]
+  },
+  "tv": "Space City Home Network"
+ },
+ "401705760": {
+  "id": "401705760",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 132.0,
+   "as": 97.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "short": "Mavericks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    228.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    115.0,
+    -135.0
+   ]
+  },
+  "tv": "KFAA-TV"
+ },
+ "401705761": {
+  "id": "401705761",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "UTAH",
+   "name": "Utah Jazz",
+   "short": "Jazz",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -23.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -7500.0,
+    2000.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -23.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    233.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -7500.0,
+    2000.0
+   ]
+  },
+  "tv": "KJZZ-TV"
+ },
+ "401705762": {
+  "id": "401705762",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 100.0,
+   "as": 115.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "short": "Pelicans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    13.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    500.0,
+    -800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    13.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    230.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    500.0,
+    -800.0
+   ]
+  },
+  "tv": "GCSEN"
+ },
+ "401705763": {
+  "id": "401705763",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 125.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "short": "Spurs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "short": "Raptors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    232.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "FanDuel SN SW"
+ },
+ "401705764": {
+  "id": "401705764",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    218.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    140.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401705765": {
+  "id": "401705765",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 81.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "short": "Trail Blazers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    216.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    216.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -210.0,
+    175.0
+   ]
+  },
+  "tv": "Spectrum Sports Net"
+ },
+ "401705766": {
+  "id": "401705766",
+  "start": "2025-04-13T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "short": "Suns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    100.0,
+    -125.0
+   ],
+   "total": [
+    222.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "NBC Sports CA"
+ },
+ "401767817": {
+  "id": "401767817",
+  "start": "2025-04-19T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 98.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    227.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -230.0,
+    195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    227.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -230.0,
+    195.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401767819": {
+  "id": "401767819",
+  "start": "2025-04-19T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 112.0,
+   "as": 110.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    224.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    224.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -150.0,
+    130.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401767820": {
+  "id": "401767820",
+  "start": "2025-04-19T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    220.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    220.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401767821": {
+  "id": "401767821",
+  "start": "2025-04-19T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 95.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    215.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    215.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401767818": {
+  "id": "401767818",
+  "start": "2025-04-20T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 131.0,
+   "as": 80.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -850.0,
+    615.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    231.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -850.0,
+    615.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401767822": {
+  "id": "401767822",
+  "start": "2025-04-20T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 86.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    204.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -900.0,
+    550.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    204.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -900.0,
+    550.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401767816": {
+  "id": "401767816",
+  "start": "2025-04-20T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    216.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    216.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    500.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767823": {
+  "id": "401767823",
+  "start": "2025-04-20T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 85.0,
+   "as": 95.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    213.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -120.0,
+    100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    213.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -120.0,
+    100.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768041": {
+  "id": "401768041",
+  "start": "2025-04-21T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 94.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    221.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    221.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768061": {
+  "id": "401768061",
+  "start": "2025-04-21T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 102.0,
+   "as": 105.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -0.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    217.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -0.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    217.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -110.0,
+    -110.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768047": {
+  "id": "401768047",
+  "start": "2025-04-22T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 123.0,
+   "as": 115.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    228.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    228.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401767903": {
+  "id": "401767903",
+  "start": "2025-04-22T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 118.0,
+   "as": 99.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    229.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    229.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -1000.0,
+    600.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767915": {
+  "id": "401767915",
+  "start": "2025-04-22T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 94.0,
+   "as": 85.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -117.0,
+    102.0
+   ],
+   "total": [
+    212.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -117.0,
+    102.0
+   ],
+   "total": [
+    212.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768029": {
+  "id": "401768029",
+  "start": "2025-04-23T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 100.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    195.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -550.0,
+    380.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    195.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -550.0,
+    380.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768035": {
+  "id": "401768035",
+  "start": "2025-04-23T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 121.0,
+   "as": 112.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    213.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    213.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401767909": {
+  "id": "401767909",
+  "start": "2025-04-23T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 94.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    204.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    204.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768042": {
+  "id": "401768042",
+  "start": "2025-04-24T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    215.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    215.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767904": {
+  "id": "401767904",
+  "start": "2025-04-24T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 108.0,
+   "as": 114.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    9.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    229.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    320.0,
+    -425.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    9.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    229.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    320.0,
+    -425.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768062": {
+  "id": "401768062",
+  "start": "2025-04-24T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 83.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -225.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -107.0,
+    -107.0
+   ],
+   "total": [
+    213.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -225.0,
+    190.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401768030": {
+  "id": "401768030",
+  "start": "2025-04-25T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 95.0,
+   "as": 93.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    200.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    185.0,
+    -230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    200.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    185.0,
+    -230.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401768048": {
+  "id": "401768048",
+  "start": "2025-04-25T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 117.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -115.0,
+    100.0
+   ],
+   "total": [
+    228.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -115.0,
+    100.0
+   ],
+   "total": [
+    228.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "ESPNU"
+ },
+ "401768056": {
+  "id": "401768056",
+  "start": "2025-04-25T21:53-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 104.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    207.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    207.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    -175.0,
+    150.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401768036": {
+  "id": "401768036",
+  "start": "2025-04-26T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 87.0,
+   "as": 124.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    211.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    211.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767905": {
+  "id": "401767905",
+  "start": "2025-04-26T15:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 115.0,
+   "as": 117.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "MEM",
+   "name": "Memphis Grizzlies",
+   "short": "Grizzlies",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "OKC",
+   "name": "Oklahoma City Thunder",
+   "short": "Thunder",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    15.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    223.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    750.0,
+    -1400.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    15.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    223.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    750.0,
+    -1400.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768063": {
+  "id": "401768063",
+  "start": "2025-04-26T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 99.0,
+   "as": 101.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    211.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    211.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -270.0,
+    220.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767910": {
+  "id": "401767910",
+  "start": "2025-04-26T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 104.0,
+   "as": 93.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    204.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    204.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -130.0,
+    110.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401768043": {
+  "id": "401768043",
+  "start": "2025-04-27T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 93.0,
+   "as": 94.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    216.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -140.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    216.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -140.0,
+    120.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401768057": {
+  "id": "401768057",
+  "start": "2025-04-27T15:50-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 116.0,
+   "as": 113.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    208.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -145.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    208.5,
+    -112.0,
+    -102.0
+   ],
+   "ml": [
+    -145.0,
+    120.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401768031": {
+  "id": "401768031",
+  "start": "2025-04-27T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 98.0,
+   "as": 107.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    198.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    260.0,
+    -320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.5,
+    -102.0,
+    -112.0
+   ],
+   "total": [
+    198.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    260.0,
+    -320.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768049": {
+  "id": "401768049",
+  "start": "2025-04-27T21:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 129.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    226.5,
+    -104.0,
+    -110.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768037": {
+  "id": "401768037",
+  "start": "2025-04-28T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 83.0,
+   "as": 138.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "MIA",
+   "name": "Miami Heat",
+   "short": "Heat",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "short": "Cavaliers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    8.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    211.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    8.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    211.5,
+    -110.0,
+    -104.0
+   ],
+   "ml": [
+    270.0,
+    -340.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767911": {
+  "id": "401767911",
+  "start": "2025-04-28T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 109.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    203.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -165.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -104.0
+   ],
+   "total": [
+    203.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -165.0,
+    135.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768050": {
+  "id": "401768050",
+  "start": "2025-04-29T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 119.0,
+   "as": 118.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "short": "Pacers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIL",
+   "name": "Milwaukee Bucks",
+   "short": "Bucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -370.0,
+    295.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    221.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -370.0,
+    295.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401768044": {
+  "id": "401768044",
+  "start": "2025-04-29T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 103.0,
+   "as": 106.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NY",
+   "name": "New York Knicks",
+   "short": "Knicks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Pistons",
+   "short": "Pistons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    215.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    215.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -200.0,
+    170.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768032": {
+  "id": "401768032",
+  "start": "2025-04-29T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 120.0,
+   "as": 89.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "short": "Celtics",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "ORL",
+   "name": "Orlando Magic",
+   "short": "Magic",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -11.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    199.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -11.5,
+    100.0,
+    -115.0
+   ],
+   "total": [
+    199.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    -750.0,
+    475.0
+   ]
+  },
+  "tv": "NBA TV"
+ },
+ "401768064": {
+  "id": "401768064",
+  "start": "2025-04-29T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 131.0,
+   "as": 115.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "short": "Nuggets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "LAC",
+   "name": "LA Clippers",
+   "short": "Clippers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    209.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -112.0,
+    -102.0
+   ],
+   "total": [
+    209.5,
+    -107.0,
+    -107.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401767912": {
+  "id": "401767912",
+  "start": "2025-04-30T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 131.0,
+   "as": 116.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "HOU",
+   "name": "Houston Rockets",
+   "short": "Rockets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GS",
+   "name": "Golden State Warriors",
+   "short": "Warriors",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    202.5,
+    -115.0,
+    100.0
+   ],
+   "ml": [
+    -185.0,
+    155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -104.0,
+    -110.0
+   ],
+   "total": [
+    202.5,
+    -115.0,
+    100.0
+   ],
+   "ml": [
+    -185.0,
+    155.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401768058": {
+  "id": "401768058",
+  "start": "2025-04-30T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 96.0,
+   "as": 103.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LAL",
+   "name": "Los Angeles Lakers",
+   "short": "Lakers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Timberwolves",
+   "short": "Timberwolves",
+   "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -117.0,
+    102.0
+   ],
+   "total": [
+    209.5,
+    -120.0,
+    104.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -117.0,
+    102.0
+   ],
+   "total": [
+    209.5,
+    -120.0,
+    104.0
+   ],
+   "ml": [
+    -250.0,
+    210.0
+   ]
+  },
+  "tv": "TNT"
+ }
+}

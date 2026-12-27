@@ -1,0 +1,185 @@
+{
+ "date": "2026-10-26",
+ "bets": [
+  {
+   "key": "over|nfl|401873009",
+   "date": "2026-10-26",
+   "sport": "nfl",
+   "game": "401873009",
+   "start": "2026-10-26T20:15-04:00",
+   "market": "spread",
+   "side": "over",
+   "line": -4.5,
+   "price": -115.0,
+   "stake": 6.0,
+   "player": "DAL @ PHI",
+   "team": "PHI",
+   "opp": "DAL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+   ],
+   "tv": null,
+   "metric": [
+    4.5,
+    -1.5
+   ],
+   "elo_rank": [
+    17,
+    23
+   ],
+   "wp_rank": [
+    21.5,
+    21.5
+   ],
+   "elo": [
+    1498.0,
+    1427.3
+   ],
+   "wp": [
+    0.333,
+    0.333
+   ],
+   "src": "overrate",
+   "at": "2026-10-26T20:15-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -6.0
+  },
+  {
+   "key": "over|nhl|401892582",
+   "date": "2026-10-26",
+   "sport": "nhl",
+   "game": "401892582",
+   "start": "2026-10-26T19:00-04:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 110.0,
+   "stake": 4.0,
+   "player": "LA @ NYR",
+   "team": "NYR",
+   "opp": "LA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+   ],
+   "tv": null,
+   "metric": [
+    3.0,
+    -1.0
+   ],
+   "elo_rank": [
+    27,
+    20
+   ],
+   "wp_rank": [
+    30.0,
+    19.0
+   ],
+   "elo": [
+    1470.6,
+    1486.5
+   ],
+   "wp": [
+    0.286,
+    0.444
+   ],
+   "src": "overrate",
+   "at": "2026-10-26T19:00-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 4.4
+  },
+  {
+   "key": "over|nhl|401892583",
+   "date": "2026-10-26",
+   "sport": "nhl",
+   "game": "401892583",
+   "start": "2026-10-26T20:30-04:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -135.0,
+   "stake": 3.0,
+   "player": "TOR @ CGY",
+   "team": "CGY",
+   "opp": "TOR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+   ],
+   "tv": null,
+   "metric": [
+    -11.0,
+    -14.0
+   ],
+   "elo_rank": [
+    21,
+    26
+   ],
+   "wp_rank": [
+    10.0,
+    12.0
+   ],
+   "elo": [
+    1485.1,
+    1471.4
+   ],
+   "wp": [
+    0.6,
+    0.571
+   ],
+   "src": "overrate",
+   "at": "2026-10-26T20:30-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -3.0
+  },
+  {
+   "key": "over|nhl|401892584",
+   "date": "2026-10-26",
+   "sport": "nhl",
+   "game": "401892584",
+   "start": "2026-10-26T21:30-04:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 142.0,
+   "stake": 3.5,
+   "player": "DET @ EDM",
+   "team": "EDM",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+   ],
+   "tv": null,
+   "metric": [
+    -3.0,
+    -6.5
+   ],
+   "elo_rank": [
+    22,
+    10
+   ],
+   "wp_rank": [
+    19.0,
+    3.5
+   ],
+   "elo": [
+    1482.0,
+    1523.0
+   ],
+   "wp": [
+    0.444,
+    0.75
+   ],
+   "src": "overrate",
+   "at": "2026-10-26T21:30-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 4.97
+  }
+ ]
+}

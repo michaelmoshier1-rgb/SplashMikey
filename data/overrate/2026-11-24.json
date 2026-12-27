@@ -1,0 +1,185 @@
+{
+ "date": "2026-11-24",
+ "bets": [
+  {
+   "key": "over|nba|401909314",
+   "date": "2026-11-24",
+   "sport": "nba",
+   "game": "401909314",
+   "start": "2026-11-24T19:00-05:00",
+   "market": "spread",
+   "side": "under",
+   "line": 3.5,
+   "price": -114.0,
+   "stake": 3.5,
+   "player": "DET @ ORL",
+   "team": "ORL",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+   ],
+   "tv": null,
+   "metric": [
+    5.5,
+    2.0
+   ],
+   "elo_rank": [
+    7,
+    17
+   ],
+   "wp_rank": [
+    12.5,
+    19.0
+   ],
+   "elo": [
+    1637.7,
+    1471.4
+   ],
+   "wp": [
+    0.625,
+    0.438
+   ],
+   "src": "overrate",
+   "at": "2026-11-24T19:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 3.07
+  },
+  {
+   "key": "over|nba|401909315",
+   "date": "2026-11-24",
+   "sport": "nba",
+   "game": "401909315",
+   "start": "2026-11-24T20:00-05:00",
+   "market": "spread",
+   "side": "under",
+   "line": -10.5,
+   "price": -116.0,
+   "stake": 8.5,
+   "player": "BOS @ WSH",
+   "team": "WSH",
+   "opp": "BOS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+   ],
+   "tv": null,
+   "metric": [
+    4.5,
+    -4.0
+   ],
+   "elo_rank": [
+    5,
+    24
+   ],
+   "wp_rank": [
+    9.5,
+    20.0
+   ],
+   "elo": [
+    1648.7,
+    1326.4
+   ],
+   "wp": [
+    0.647,
+    0.389
+   ],
+   "src": "overrate",
+   "at": "2026-11-24T20:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 7.328
+  },
+  {
+   "key": "over|nba|401909316",
+   "date": "2026-11-24",
+   "sport": "nba",
+   "game": "401909316",
+   "start": "2026-11-24T22:00-05:00",
+   "market": "spread",
+   "side": "over",
+   "line": 7.5,
+   "price": -113.0,
+   "stake": 2.0,
+   "player": "DAL @ DEN",
+   "team": "DEN",
+   "opp": "DAL",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+   ],
+   "tv": null,
+   "metric": [
+    -2.0,
+    -4.0
+   ],
+   "elo_rank": [
+    9,
+    18
+   ],
+   "wp_rank": [
+    7.0,
+    14.0
+   ],
+   "elo": [
+    1618.8,
+    1467.3
+   ],
+   "wp": [
+    0.667,
+    0.588
+   ],
+   "src": "overrate",
+   "at": "2026-11-24T22:00-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -2.0
+  },
+  {
+   "key": "over|nhl|401892780",
+   "date": "2026-11-24",
+   "sport": "nhl",
+   "game": "401892780",
+   "start": "2026-11-24T20:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -120.0,
+   "stake": 2.5,
+   "player": "VGK @ EDM",
+   "team": "EDM",
+   "opp": "VGK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+   ],
+   "tv": null,
+   "metric": [
+    2.5,
+    0.0
+   ],
+   "elo_rank": [
+    9,
+    6
+   ],
+   "wp_rank": [
+    11.5,
+    6.0
+   ],
+   "elo": [
+    1529.7,
+    1540.0
+   ],
+   "wp": [
+    0.545,
+    0.652
+   ],
+   "src": "overrate",
+   "at": "2026-11-24T20:00-05:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 2.083
+  }
+ ]
+}

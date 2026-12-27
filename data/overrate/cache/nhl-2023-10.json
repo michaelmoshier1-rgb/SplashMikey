@@ -1,0 +1,8242 @@
+{
+ "401559236": {
+  "id": "401559236",
+  "start": "2023-10-10T17:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    103.0,
+    155.0,
+    -195.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    -103.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    103.0,
+    155.0,
+    -195.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    -103.0,
+    210.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559237": {
+  "id": "401559237",
+  "start": "2023-10-10T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -150.0,
+    104.0,
+    -125.0
+   ],
+   "total": [
+    5.5,
+    -240.0,
+    175.0
+   ],
+   "ml": [
+    -150.0,
+    325.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -150.0,
+    104.0,
+    -125.0
+   ],
+   "total": [
+    5.5,
+    -240.0,
+    175.0
+   ],
+   "ml": [
+    -150.0,
+    325.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559238": {
+  "id": "401559238",
+  "start": "2023-10-10T23:14-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    103.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    118.0
+   ],
+   "ml": [
+    -103.0,
+    215.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    103.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    118.0
+   ],
+   "ml": [
+    -103.0,
+    215.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559239": {
+  "id": "401559239",
+  "start": "2023-10-11T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -175.0,
+    -110.0,
+    -109.0
+   ],
+   "total": [
+    5.5,
+    -230.0,
+    170.0
+   ],
+   "ml": [
+    -175.0,
+    390.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -175.0,
+    -110.0,
+    -109.0
+   ],
+   "total": [
+    5.5,
+    -230.0,
+    170.0
+   ],
+   "ml": [
+    -175.0,
+    390.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559240": {
+  "id": "401559240",
+  "start": "2023-10-11T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -122.0,
+    125.0,
+    -152.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    -122.0,
+    260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -122.0,
+    125.0,
+    -152.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    -122.0,
+    260.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559241": {
+  "id": "401559241",
+  "start": "2023-10-11T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -195.0,
+    -127.0,
+    105.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    132.0
+   ],
+   "ml": [
+    -195.0,
+    440.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -195.0,
+    -127.0,
+    105.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    132.0
+   ],
+   "ml": [
+    -195.0,
+    440.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401559242": {
+  "id": "401559242",
+  "start": "2023-10-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -117.0,
+    175.0,
+    -220.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    118.0
+   ],
+   "ml": [
+    117.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -117.0,
+    175.0,
+    -220.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    118.0
+   ],
+   "ml": [
+    117.0,
+    180.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559243": {
+  "id": "401559243",
+  "start": "2023-10-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 8.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    103.0,
+    -180.0,
+    148.0
+   ],
+   "total": [
+    5.5,
+    -250.0,
+    175.0
+   ],
+   "ml": [
+    210.0,
+    -103.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    103.0,
+    -180.0,
+    148.0
+   ],
+   "total": [
+    5.5,
+    -250.0,
+    175.0
+   ],
+   "ml": [
+    210.0,
+    -103.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559244": {
+  "id": "401559244",
+  "start": "2023-10-11T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -175.0,
+    260.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    175.0,
+    125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -175.0,
+    260.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    175.0,
+    125.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401559245": {
+  "id": "401559245",
+  "start": "2023-10-12T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -118.0,
+    -225.0,
+    180.0
+   ],
+   "total": [
+    5.5,
+    -186.0,
+    148.0
+   ],
+   "ml": [
+    175.0,
+    118.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -118.0,
+    -225.0,
+    180.0
+   ],
+   "total": [
+    5.5,
+    -186.0,
+    148.0
+   ],
+   "ml": [
+    175.0,
+    118.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559248": {
+  "id": "401559248",
+  "start": "2023-10-12T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -130.0,
+    195.0,
+    -245.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    130.0,
+    163.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -130.0,
+    195.0,
+    -245.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    130.0,
+    163.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559247": {
+  "id": "401559247",
+  "start": "2023-10-12T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -148.0,
+    105.0,
+    -127.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    -148.0,
+    310.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -148.0,
+    105.0,
+    -127.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    -148.0,
+    310.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401559249": {
+  "id": "401559249",
+  "start": "2023-10-12T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -140.0,
+    210.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    140.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -140.0,
+    210.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    140.0,
+    150.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559250": {
+  "id": "401559250",
+  "start": "2023-10-12T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -132.0,
+    115.0,
+    -139.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    -132.0,
+    290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -132.0,
+    115.0,
+    -139.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    -132.0,
+    290.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559251": {
+  "id": "401559251",
+  "start": "2023-10-12T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -118.0,
+    175.0,
+    -220.0
+   ],
+   "total": [
+    5.5,
+    -182.0,
+    148.0
+   ],
+   "ml": [
+    118.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -118.0,
+    175.0,
+    -220.0
+   ],
+   "total": [
+    5.5,
+    -182.0,
+    148.0
+   ],
+   "ml": [
+    118.0,
+    180.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559252": {
+  "id": "401559252",
+  "start": "2023-10-12T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    150.0,
+    -122.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    300.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    150.0,
+    -122.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    300.0,
+    -150.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559253": {
+  "id": "401559253",
+  "start": "2023-10-13T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -150.0,
+    102.0,
+    -124.0
+   ],
+   "total": [
+    5.5,
+    -215.0,
+    160.0
+   ],
+   "ml": [
+    -150.0,
+    310.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -150.0,
+    102.0,
+    -124.0
+   ],
+   "total": [
+    5.5,
+    -215.0,
+    160.0
+   ],
+   "ml": [
+    -150.0,
+    310.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559254": {
+  "id": "401559254",
+  "start": "2023-10-13T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -128.0,
+    -240.0,
+    190.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    163.0,
+    128.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -128.0,
+    -240.0,
+    190.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    163.0,
+    128.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401559255": {
+  "id": "401559255",
+  "start": "2023-10-14T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -118.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -177.0,
+    145.0
+   ],
+   "ml": [
+    -118.0,
+    250.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -118.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -177.0,
+    145.0
+   ],
+   "ml": [
+    -118.0,
+    250.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559256": {
+  "id": "401559256",
+  "start": "2023-10-14T16:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -115.0,
+    175.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    -186.0,
+    150.0
+   ],
+   "ml": [
+    115.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -115.0,
+    175.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    -186.0,
+    150.0
+   ],
+   "ml": [
+    115.0,
+    180.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559257": {
+  "id": "401559257",
+  "start": "2023-10-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -113.0,
+    138.0,
+    -167.0
+   ],
+   "total": [
+    5.5,
+    -120.0,
+    -103.0
+   ],
+   "ml": [
+    -113.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -113.0,
+    138.0,
+    -167.0
+   ],
+   "total": [
+    5.5,
+    -120.0,
+    -103.0
+   ],
+   "ml": [
+    -113.0,
+    245.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559258": {
+  "id": "401559258",
+  "start": "2023-10-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 7.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    138.0,
+    -167.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    -110.0,
+    230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    138.0,
+    -167.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    -110.0,
+    230.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559259": {
+  "id": "401559259",
+  "start": "2023-10-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -102.0,
+    155.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    133.0
+   ],
+   "ml": [
+    102.0,
+    205.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -102.0,
+    155.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    133.0
+   ],
+   "ml": [
+    102.0,
+    205.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559260": {
+  "id": "401559260",
+  "start": "2023-10-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -128.0,
+    -245.0,
+    195.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    165.0,
+    128.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -128.0,
+    -245.0,
+    195.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    165.0,
+    128.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559261": {
+  "id": "401559261",
+  "start": "2023-10-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -145.0,
+    220.0,
+    -278.0
+   ],
+   "total": [
+    5.5,
+    -182.0,
+    148.0
+   ],
+   "ml": [
+    145.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -145.0,
+    220.0,
+    -278.0
+   ],
+   "total": [
+    5.5,
+    -182.0,
+    148.0
+   ],
+   "ml": [
+    145.0,
+    145.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559262": {
+  "id": "401559262",
+  "start": "2023-10-14T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    136.0,
+    -141.0,
+    116.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    295.0,
+    -136.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    136.0,
+    -141.0,
+    116.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    295.0,
+    -136.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559263": {
+  "id": "401559263",
+  "start": "2023-10-14T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -112.0,
+    175.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    130.0
+   ],
+   "ml": [
+    112.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -112.0,
+    175.0,
+    -215.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    130.0
+   ],
+   "ml": [
+    112.0,
+    190.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559264": {
+  "id": "401559264",
+  "start": "2023-10-14T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -143.0,
+    -275.0,
+    215.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    148.0,
+    143.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -143.0,
+    -275.0,
+    215.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    148.0,
+    143.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559265": {
+  "id": "401559265",
+  "start": "2023-10-14T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -137.0,
+    112.0,
+    -136.0
+   ],
+   "total": [
+    5.5,
+    -286.0,
+    190.0
+   ],
+   "ml": [
+    -137.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -137.0,
+    112.0,
+    -136.0
+   ],
+   "total": [
+    5.5,
+    -286.0,
+    190.0
+   ],
+   "ml": [
+    -137.0,
+    300.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559266": {
+  "id": "401559266",
+  "start": "2023-10-14T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -205.0,
+    -136.0,
+    112.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    -205.0,
+    440.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -205.0,
+    -136.0,
+    112.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    -205.0,
+    440.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559267": {
+  "id": "401559267",
+  "start": "2023-10-14T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    175.0,
+    -107.0,
+    -114.0
+   ],
+   "total": [
+    5.5,
+    -182.0,
+    148.0
+   ],
+   "ml": [
+    390.0,
+    -175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    175.0,
+    -107.0,
+    -114.0
+   ],
+   "total": [
+    5.5,
+    -182.0,
+    148.0
+   ],
+   "ml": [
+    390.0,
+    -175.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559268": {
+  "id": "401559268",
+  "start": "2023-10-14T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -120.0,
+    -225.0,
+    180.0
+   ],
+   "total": [
+    5.5,
+    -134.0,
+    110.0
+   ],
+   "ml": [
+    175.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -120.0,
+    -225.0,
+    180.0
+   ],
+   "total": [
+    5.5,
+    -134.0,
+    110.0
+   ],
+   "ml": [
+    175.0,
+    120.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559246": {
+  "id": "401559246",
+  "start": "2023-10-15T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -180.0,
+    -345.0,
+    265.0
+   ],
+   "total": [
+    5.5,
+    -295.0,
+    195.0
+   ],
+   "ml": [
+    118.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -180.0,
+    -345.0,
+    265.0
+   ],
+   "total": [
+    5.5,
+    -295.0,
+    195.0
+   ],
+   "ml": [
+    118.0,
+    180.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559269": {
+  "id": "401559269",
+  "start": "2023-10-15T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    177.0,
+    -107.0,
+    -114.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    380.0,
+    -177.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    177.0,
+    -107.0,
+    -114.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    380.0,
+    -177.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559270": {
+  "id": "401559270",
+  "start": "2023-10-16T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -200.0,
+    -134.0,
+    110.0
+   ],
+   "total": [
+    5.5,
+    -265.0,
+    185.0
+   ],
+   "ml": [
+    -200.0,
+    420.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -200.0,
+    -134.0,
+    110.0
+   ],
+   "total": [
+    5.5,
+    -265.0,
+    185.0
+   ],
+   "ml": [
+    -200.0,
+    420.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559271": {
+  "id": "401559271",
+  "start": "2023-10-16T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -109.0,
+    138.0,
+    -167.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    -109.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -109.0,
+    138.0,
+    -167.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    -109.0,
+    220.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559272": {
+  "id": "401559272",
+  "start": "2023-10-16T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -143.0,
+    106.0,
+    -129.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    -143.0,
+    295.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -143.0,
+    106.0,
+    -129.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    -143.0,
+    295.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559273": {
+  "id": "401559273",
+  "start": "2023-10-16T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -170.0,
+    260.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    170.0,
+    123.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -170.0,
+    260.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    170.0,
+    123.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559274": {
+  "id": "401559274",
+  "start": "2023-10-16T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -180.0,
+    265.0,
+    -345.0
+   ],
+   "total": [
+    5.5,
+    -240.0,
+    170.0
+   ],
+   "ml": [
+    180.0,
+    115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -180.0,
+    265.0,
+    -345.0
+   ],
+   "total": [
+    5.5,
+    -240.0,
+    170.0
+   ],
+   "ml": [
+    180.0,
+    115.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559277": {
+  "id": "401559277",
+  "start": "2023-10-17T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -185.0,
+    275.0,
+    -360.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    185.0,
+    112.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -185.0,
+    275.0,
+    -360.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    185.0,
+    112.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559276": {
+  "id": "401559276",
+  "start": "2023-10-17T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -190.0,
+    285.0,
+    -375.0
+   ],
+   "total": [
+    5.5,
+    -148.0,
+    120.0
+   ],
+   "ml": [
+    190.0,
+    108.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -190.0,
+    285.0,
+    -375.0
+   ],
+   "total": [
+    5.5,
+    -148.0,
+    120.0
+   ],
+   "ml": [
+    190.0,
+    108.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559275": {
+  "id": "401559275",
+  "start": "2023-10-17T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -163.0,
+    -305.0,
+    240.0
+   ],
+   "total": [
+    5.5,
+    -275.0,
+    185.0
+   ],
+   "ml": [
+    128.0,
+    163.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -163.0,
+    -305.0,
+    240.0
+   ],
+   "total": [
+    5.5,
+    -275.0,
+    185.0
+   ],
+   "ml": [
+    128.0,
+    163.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559278": {
+  "id": "401559278",
+  "start": "2023-10-17T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -127.0,
+    120.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    106.0
+   ],
+   "ml": [
+    -127.0,
+    275.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -127.0,
+    120.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    106.0
+   ],
+   "ml": [
+    -127.0,
+    275.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559279": {
+  "id": "401559279",
+  "start": "2023-10-17T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -170.0,
+    250.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -240.0,
+    175.0
+   ],
+   "ml": [
+    170.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -170.0,
+    250.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -240.0,
+    175.0
+   ],
+   "ml": [
+    170.0,
+    120.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559280": {
+  "id": "401559280",
+  "start": "2023-10-17T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -112.0,
+    165.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    128.0
+   ],
+   "ml": [
+    112.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -112.0,
+    165.0,
+    -205.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    128.0
+   ],
+   "ml": [
+    112.0,
+    190.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559281": {
+  "id": "401559281",
+  "start": "2023-10-17T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -100.0,
+    -186.0,
+    150.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    210.0,
+    100.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -100.0,
+    -186.0,
+    150.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    210.0,
+    100.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559282": {
+  "id": "401559282",
+  "start": "2023-10-17T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -148.0,
+    225.0,
+    -286.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    104.0
+   ],
+   "ml": [
+    148.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -148.0,
+    225.0,
+    -286.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    104.0
+   ],
+   "ml": [
+    148.0,
+    145.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559283": {
+  "id": "401559283",
+  "start": "2023-10-17T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    195.0,
+    104.0,
+    -125.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    400.0,
+    -195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    195.0,
+    104.0,
+    -125.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    400.0,
+    -195.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559284": {
+  "id": "401559284",
+  "start": "2023-10-18T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -112.0,
+    135.0,
+    -165.0
+   ],
+   "total": [
+    5.5,
+    -190.0,
+    150.0
+   ],
+   "ml": [
+    -112.0,
+    230.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -112.0,
+    135.0,
+    -165.0
+   ],
+   "total": [
+    5.5,
+    -190.0,
+    150.0
+   ],
+   "ml": [
+    -112.0,
+    230.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559285": {
+  "id": "401559285",
+  "start": "2023-10-18T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -175.0,
+    260.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -245.0,
+    175.0
+   ],
+   "ml": [
+    175.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -175.0,
+    260.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -245.0,
+    175.0
+   ],
+   "ml": [
+    175.0,
+    120.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401559286": {
+  "id": "401559286",
+  "start": "2023-10-19T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -155.0,
+    225.0,
+    -286.0
+   ],
+   "total": [
+    5.5,
+    -205.0,
+    160.0
+   ],
+   "ml": [
+    155.0,
+    132.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -155.0,
+    225.0,
+    -286.0
+   ],
+   "total": [
+    5.5,
+    -205.0,
+    160.0
+   ],
+   "ml": [
+    155.0,
+    132.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559287": {
+  "id": "401559287",
+  "start": "2023-10-19T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -115.0,
+    170.0,
+    -210.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    115.0,
+    175.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -115.0,
+    170.0,
+    -210.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    115.0,
+    175.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559288": {
+  "id": "401559288",
+  "start": "2023-10-19T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -117.0,
+    -220.0,
+    175.0
+   ],
+   "total": [
+    5.5,
+    -275.0,
+    185.0
+   ],
+   "ml": [
+    175.0,
+    117.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -117.0,
+    -220.0,
+    175.0
+   ],
+   "total": [
+    5.5,
+    -275.0,
+    185.0
+   ],
+   "ml": [
+    175.0,
+    117.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559289": {
+  "id": "401559289",
+  "start": "2023-10-19T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -125.0,
+    120.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    -125.0,
+    255.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -125.0,
+    120.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    -125.0,
+    255.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559290": {
+  "id": "401559290",
+  "start": "2023-10-19T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    265.0,
+    380.0,
+    -560.0
+   ],
+   "total": [
+    5.5,
+    -245.0,
+    175.0
+   ],
+   "ml": [
+    265.0,
+    -127.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    265.0,
+    380.0,
+    -560.0
+   ],
+   "total": [
+    5.5,
+    -245.0,
+    175.0
+   ],
+   "ml": [
+    265.0,
+    -127.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401559291": {
+  "id": "401559291",
+  "start": "2023-10-19T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -133.0,
+    195.0,
+    -245.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    133.0,
+    155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -133.0,
+    195.0,
+    -245.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    133.0,
+    155.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559292": {
+  "id": "401559292",
+  "start": "2023-10-19T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 7.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -140.0,
+    205.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    140.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -140.0,
+    205.0,
+    -265.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    140.0,
+    145.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559293": {
+  "id": "401559293",
+  "start": "2023-10-19T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -143.0,
+    -275.0,
+    210.0
+   ],
+   "total": [
+    5.5,
+    -148.0,
+    120.0
+   ],
+   "ml": [
+    148.0,
+    143.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -143.0,
+    -275.0,
+    210.0
+   ],
+   "total": [
+    5.5,
+    -148.0,
+    120.0
+   ],
+   "ml": [
+    148.0,
+    143.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559294": {
+  "id": "401559294",
+  "start": "2023-10-19T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    152.0,
+    -122.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    330.0,
+    -152.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    152.0,
+    -122.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    330.0,
+    -152.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559295": {
+  "id": "401559295",
+  "start": "2023-10-19T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 7.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -116.0,
+    -220.0,
+    175.0
+   ],
+   "total": [
+    5.5,
+    -137.0,
+    112.0
+   ],
+   "ml": [
+    188.0,
+    116.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -116.0,
+    -220.0,
+    175.0
+   ],
+   "total": [
+    5.5,
+    -137.0,
+    112.0
+   ],
+   "ml": [
+    188.0,
+    116.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559296": {
+  "id": "401559296",
+  "start": "2023-10-19T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -215.0,
+    -141.0,
+    115.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    -215.0,
+    475.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -215.0,
+    -141.0,
+    115.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    -215.0,
+    475.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559297": {
+  "id": "401559297",
+  "start": "2023-10-19T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    167.0,
+    -113.0,
+    -108.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    116.0
+   ],
+   "ml": [
+    350.0,
+    -167.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    167.0,
+    -113.0,
+    -108.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    116.0
+   ],
+   "ml": [
+    350.0,
+    -167.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559298": {
+  "id": "401559298",
+  "start": "2023-10-20T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -107.0,
+    -200.0,
+    160.0
+   ],
+   "total": [
+    5.5,
+    -210.0,
+    160.0
+   ],
+   "ml": [
+    195.0,
+    107.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -107.0,
+    -200.0,
+    160.0
+   ],
+   "total": [
+    5.5,
+    -210.0,
+    160.0
+   ],
+   "ml": [
+    195.0,
+    107.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559299": {
+  "id": "401559299",
+  "start": "2023-10-20T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -160.0,
+    240.0,
+    -305.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    160.0,
+    135.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -160.0,
+    240.0,
+    -305.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    160.0,
+    135.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559300": {
+  "id": "401559300",
+  "start": "2023-10-21T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    103.0,
+    148.0,
+    -180.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    -103.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    103.0,
+    148.0,
+    -180.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    -103.0,
+    210.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559301": {
+  "id": "401559301",
+  "start": "2023-10-21T16:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "away": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -120.0,
+    125.0,
+    -152.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    -120.0,
+    250.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -120.0,
+    125.0,
+    -152.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    -120.0,
+    250.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559302": {
+  "id": "401559302",
+  "start": "2023-10-21T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -130.0,
+    195.0,
+    -245.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    130.0,
+    165.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -130.0,
+    195.0,
+    -245.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    130.0,
+    165.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559303": {
+  "id": "401559303",
+  "start": "2023-10-21T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -132.0,
+    -250.0,
+    200.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    160.0,
+    132.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -132.0,
+    -250.0,
+    200.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    160.0,
+    132.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559304": {
+  "id": "401559304",
+  "start": "2023-10-21T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -295.0,
+    195.0
+   ],
+   "ml": [
+    188.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -295.0,
+    195.0
+   ],
+   "ml": [
+    188.0,
+    110.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559305": {
+  "id": "401559305",
+  "start": "2023-10-21T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -225.0,
+    165.0
+   ],
+   "ml": [
+    110.0,
+    185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -225.0,
+    165.0
+   ],
+   "ml": [
+    110.0,
+    185.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559306": {
+  "id": "401559306",
+  "start": "2023-10-21T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    137.0,
+    -136.0,
+    112.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    120.0
+   ],
+   "ml": [
+    290.0,
+    -137.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    137.0,
+    -136.0,
+    112.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    120.0
+   ],
+   "ml": [
+    290.0,
+    -137.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559307": {
+  "id": "401559307",
+  "start": "2023-10-21T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    104.0,
+    -177.0,
+    145.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    220.0,
+    -104.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    104.0,
+    -177.0,
+    145.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    220.0,
+    -104.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559308": {
+  "id": "401559308",
+  "start": "2023-10-21T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -148.0,
+    104.0,
+    -127.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    117.0
+   ],
+   "ml": [
+    -148.0,
+    310.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -148.0,
+    104.0,
+    -127.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    117.0
+   ],
+   "ml": [
+    -148.0,
+    310.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559309": {
+  "id": "401559309",
+  "start": "2023-10-21T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -148.0,
+    104.0,
+    -125.0
+   ],
+   "total": [
+    5.5,
+    -139.0,
+    114.0
+   ],
+   "ml": [
+    -148.0,
+    320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -148.0,
+    104.0,
+    -125.0
+   ],
+   "total": [
+    5.5,
+    -139.0,
+    114.0
+   ],
+   "ml": [
+    -148.0,
+    320.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559310": {
+  "id": "401559310",
+  "start": "2023-10-21T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -139.0,
+    110.0,
+    -132.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    -139.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -139.0,
+    110.0,
+    -132.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    -139.0,
+    300.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559311": {
+  "id": "401559311",
+  "start": "2023-10-21T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    132.0
+   ],
+   "ml": [
+    110.0,
+    195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    132.0
+   ],
+   "ml": [
+    110.0,
+    195.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559312": {
+  "id": "401559312",
+  "start": "2023-10-21T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    104.0,
+    148.0,
+    -180.0
+   ],
+   "total": [
+    5.5,
+    -265.0,
+    185.0
+   ],
+   "ml": [
+    -104.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    104.0,
+    148.0,
+    -180.0
+   ],
+   "total": [
+    5.5,
+    -265.0,
+    185.0
+   ],
+   "ml": [
+    -104.0,
+    220.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559313": {
+  "id": "401559313",
+  "start": "2023-10-21T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -138.0,
+    -250.0,
+    205.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    150.0,
+    138.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -138.0,
+    -250.0,
+    205.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    150.0,
+    138.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559314": {
+  "id": "401559314",
+  "start": "2023-10-21T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -145.0,
+    -278.0,
+    220.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    107.0
+   ],
+   "ml": [
+    145.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -145.0,
+    -278.0,
+    220.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    107.0
+   ],
+   "ml": [
+    145.0,
+    145.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559315": {
+  "id": "401559315",
+  "start": "2023-10-22T17:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    -210.0,
+    170.0
+   ],
+   "total": [
+    5.5,
+    -215.0,
+    163.0
+   ],
+   "ml": [
+    190.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    -210.0,
+    170.0
+   ],
+   "total": [
+    5.5,
+    -215.0,
+    163.0
+   ],
+   "ml": [
+    190.0,
+    110.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559316": {
+  "id": "401559316",
+  "start": "2023-10-22T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    148.0,
+    -125.0,
+    104.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    128.0
+   ],
+   "ml": [
+    310.0,
+    -148.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    148.0,
+    -125.0,
+    104.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    128.0
+   ],
+   "ml": [
+    310.0,
+    -148.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559317": {
+  "id": "401559317",
+  "start": "2023-10-23T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -118.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -220.0,
+    163.0
+   ],
+   "ml": [
+    -118.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -118.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -220.0,
+    163.0
+   ],
+   "ml": [
+    -118.0,
+    245.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559318": {
+  "id": "401559318",
+  "start": "2023-10-24T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    109.0,
+    -165.0,
+    135.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    220.0,
+    -109.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    109.0,
+    -165.0,
+    135.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    220.0,
+    -109.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559320": {
+  "id": "401559320",
+  "start": "2023-10-24T18:45-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -120.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -345.0,
+    210.0
+   ],
+   "ml": [
+    -120.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -120.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -345.0,
+    210.0
+   ],
+   "ml": [
+    -120.0,
+    245.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559321": {
+  "id": "401559321",
+  "start": "2023-10-24T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -125.0,
+    -235.0,
+    185.0
+   ],
+   "total": [
+    5.5,
+    -215.0,
+    160.0
+   ],
+   "ml": [
+    170.0,
+    125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -125.0,
+    -235.0,
+    185.0
+   ],
+   "total": [
+    5.5,
+    -215.0,
+    160.0
+   ],
+   "ml": [
+    170.0,
+    125.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559322": {
+  "id": "401559322",
+  "start": "2023-10-24T19:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    150.0,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -220.0,
+    163.0
+   ],
+   "ml": [
+    320.0,
+    -150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    150.0,
+    -125.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -220.0,
+    163.0
+   ],
+   "ml": [
+    320.0,
+    -150.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559323": {
+  "id": "401559323",
+  "start": "2023-10-24T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -120.0,
+    -225.0,
+    180.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    130.0
+   ],
+   "ml": [
+    170.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -120.0,
+    -225.0,
+    180.0
+   ],
+   "total": [
+    5.5,
+    -157.0,
+    130.0
+   ],
+   "ml": [
+    170.0,
+    120.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559324": {
+  "id": "401559324",
+  "start": "2023-10-24T19:45-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -159.0,
+    -108.0,
+    -113.0
+   ],
+   "total": [
+    5.5,
+    -230.0,
+    165.0
+   ],
+   "ml": [
+    -159.0,
+    330.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -159.0,
+    -108.0,
+    -113.0
+   ],
+   "total": [
+    5.5,
+    -230.0,
+    165.0
+   ],
+   "ml": [
+    -159.0,
+    330.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559325": {
+  "id": "401559325",
+  "start": "2023-10-24T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 7.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -117.0,
+    -215.0,
+    175.0
+   ],
+   "total": [
+    5.5,
+    -114.0,
+    -106.0
+   ],
+   "ml": [
+    175.0,
+    117.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -117.0,
+    -215.0,
+    175.0
+   ],
+   "total": [
+    5.5,
+    -114.0,
+    -106.0
+   ],
+   "ml": [
+    175.0,
+    117.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559326": {
+  "id": "401559326",
+  "start": "2023-10-24T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -128.0,
+    190.0,
+    -240.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    128.0,
+    163.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -128.0,
+    190.0,
+    -240.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    128.0,
+    163.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559319": {
+  "id": "401559319",
+  "start": "2023-10-24T20:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -102.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -190.0,
+    150.0
+   ],
+   "ml": [
+    102.0,
+    195.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -102.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -190.0,
+    150.0
+   ],
+   "ml": [
+    102.0,
+    195.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559327": {
+  "id": "401559327",
+  "start": "2023-10-24T20:45-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    141.0,
+    -132.0,
+    108.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    106.0
+   ],
+   "ml": [
+    310.0,
+    -141.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    141.0,
+    -132.0,
+    108.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    106.0
+   ],
+   "ml": [
+    310.0,
+    -141.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559328": {
+  "id": "401559328",
+  "start": "2023-10-24T20:45-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -115.0,
+    130.0,
+    -159.0
+   ],
+   "total": [
+    5.5,
+    -148.0,
+    123.0
+   ],
+   "ml": [
+    -115.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -115.0,
+    130.0,
+    -159.0
+   ],
+   "total": [
+    5.5,
+    -148.0,
+    123.0
+   ],
+   "ml": [
+    -115.0,
+    245.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559329": {
+  "id": "401559329",
+  "start": "2023-10-24T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 7.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -143.0,
+    215.0,
+    -275.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    143.0,
+    148.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -143.0,
+    215.0,
+    -275.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    143.0,
+    148.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559330": {
+  "id": "401559330",
+  "start": "2023-10-24T21:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -125.0,
+    190.0,
+    -235.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    132.0
+   ],
+   "ml": [
+    125.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -125.0,
+    190.0,
+    -235.0
+   ],
+   "total": [
+    5.5,
+    -162.0,
+    132.0
+   ],
+   "ml": [
+    125.0,
+    170.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559331": {
+  "id": "401559331",
+  "start": "2023-10-24T21:45-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -170.0,
+    255.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    107.0
+   ],
+   "ml": [
+    170.0,
+    125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -170.0,
+    255.0,
+    -335.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    107.0
+   ],
+   "ml": [
+    170.0,
+    125.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559332": {
+  "id": "401559332",
+  "start": "2023-10-24T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -122.0,
+    123.0,
+    -150.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    -122.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -122.0,
+    123.0,
+    -150.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    133.0
+   ],
+   "ml": [
+    -122.0,
+    245.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559333": {
+  "id": "401559333",
+  "start": "2023-10-24T23:17-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -129.0,
+    114.0,
+    -139.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    116.0
+   ],
+   "ml": [
+    -129.0,
+    260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -129.0,
+    114.0,
+    -139.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    116.0
+   ],
+   "ml": [
+    -129.0,
+    260.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559334": {
+  "id": "401559334",
+  "start": "2023-10-25T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -159.0,
+    -105.0,
+    -117.0
+   ],
+   "total": [
+    5.5,
+    -250.0,
+    180.0
+   ],
+   "ml": [
+    -159.0,
+    320.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -159.0,
+    -105.0,
+    -117.0
+   ],
+   "total": [
+    5.5,
+    -250.0,
+    180.0
+   ],
+   "ml": [
+    -159.0,
+    320.0
+   ]
+  },
+  "tv": "TNT"
+ },
+ "401559335": {
+  "id": "401559335",
+  "start": "2023-10-26T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -186.0,
+    -122.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    115.0
+   ],
+   "ml": [
+    -186.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -186.0,
+    -122.0,
+    102.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    115.0
+   ],
+   "ml": [
+    -186.0,
+    360.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559336": {
+  "id": "401559336",
+  "start": "2023-10-26T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -135.0,
+    200.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -195.0,
+    150.0
+   ],
+   "ml": [
+    135.0,
+    155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -135.0,
+    200.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -195.0,
+    150.0
+   ],
+   "ml": [
+    135.0,
+    155.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559337": {
+  "id": "401559337",
+  "start": "2023-10-26T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -125.0,
+    -235.0,
+    190.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    170.0,
+    125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -125.0,
+    -235.0,
+    190.0
+   ],
+   "total": [
+    5.5,
+    -180.0,
+    145.0
+   ],
+   "ml": [
+    170.0,
+    125.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559338": {
+  "id": "401559338",
+  "start": "2023-10-26T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -186.0,
+    -122.0,
+    100.0
+   ],
+   "total": [
+    5.5,
+    -225.0,
+    165.0
+   ],
+   "ml": [
+    -186.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -186.0,
+    -122.0,
+    100.0
+   ],
+   "total": [
+    5.5,
+    -225.0,
+    165.0
+   ],
+   "ml": [
+    -186.0,
+    360.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559340": {
+  "id": "401559340",
+  "start": "2023-10-26T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -220.0,
+    163.0
+   ],
+   "ml": [
+    188.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -220.0,
+    163.0
+   ],
+   "ml": [
+    188.0,
+    110.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559341": {
+  "id": "401559341",
+  "start": "2023-10-26T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -122.0,
+    123.0,
+    -150.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    -122.0,
+    260.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -122.0,
+    123.0,
+    -150.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    -122.0,
+    260.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559339": {
+  "id": "401559339",
+  "start": "2023-10-26T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -132.0,
+    -250.0,
+    200.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    118.0
+   ],
+   "ml": [
+    155.0,
+    132.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -132.0,
+    -250.0,
+    200.0
+   ],
+   "total": [
+    5.5,
+    -143.0,
+    118.0
+   ],
+   "ml": [
+    155.0,
+    132.0
+   ]
+  },
+  "tv": "ESPN+"
+ },
+ "401559342": {
+  "id": "401559342",
+  "start": "2023-10-26T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -135.0,
+    200.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    135.0,
+    155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -135.0,
+    200.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    135.0,
+    155.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559343": {
+  "id": "401559343",
+  "start": "2023-10-26T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -138.0,
+    200.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    138.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -138.0,
+    200.0,
+    -250.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    138.0,
+    150.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559344": {
+  "id": "401559344",
+  "start": "2023-10-26T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -113.0,
+    135.0,
+    -165.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    -113.0,
+    245.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -113.0,
+    135.0,
+    -165.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    -113.0,
+    245.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559345": {
+  "id": "401559345",
+  "start": "2023-10-26T21:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -165.0,
+    245.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    165.0,
+    128.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -165.0,
+    245.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    165.0,
+    128.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559346": {
+  "id": "401559346",
+  "start": "2023-10-27T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -215.0,
+    -139.0,
+    115.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    -215.0,
+    420.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -215.0,
+    -139.0,
+    115.0
+   ],
+   "total": [
+    5.5,
+    -136.0,
+    112.0
+   ],
+   "ml": [
+    -215.0,
+    420.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559347": {
+  "id": "401559347",
+  "start": "2023-10-27T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -121.0,
+    125.0,
+    -152.0
+   ],
+   "total": [
+    5.5,
+    -315.0,
+    200.0
+   ],
+   "ml": [
+    -121.0,
+    250.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -121.0,
+    125.0,
+    -152.0
+   ],
+   "total": [
+    5.5,
+    -315.0,
+    200.0
+   ],
+   "ml": [
+    -121.0,
+    250.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559348": {
+  "id": "401559348",
+  "start": "2023-10-27T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -170.0,
+    -335.0,
+    265.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    123.0,
+    170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -170.0,
+    -335.0,
+    265.0
+   ],
+   "total": [
+    5.5,
+    -152.0,
+    125.0
+   ],
+   "ml": [
+    123.0,
+    170.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559349": {
+  "id": "401559349",
+  "start": "2023-10-27T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -250.0,
+    -162.0,
+    132.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    -250.0,
+    500.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -250.0,
+    -162.0,
+    132.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    -250.0,
+    500.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559350": {
+  "id": "401559350",
+  "start": "2023-10-27T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "STL",
+   "name": "St. Louis Blues",
+   "short": "Blues",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/stl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -120.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    125.0
+   ],
+   "ml": [
+    -120.0,
+    255.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -120.0,
+    128.0,
+    -155.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    125.0
+   ],
+   "ml": [
+    -120.0,
+    255.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559351": {
+  "id": "401559351",
+  "start": "2023-10-27T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    -205.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    185.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    -205.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -175.0,
+    143.0
+   ],
+   "ml": [
+    185.0,
+    110.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559352": {
+  "id": "401559352",
+  "start": "2023-10-28T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 7.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    -106.0,
+    215.0
+   ]
+  },
+  "espn_close": {
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    -106.0,
+    215.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559353": {
+  "id": "401559353",
+  "start": "2023-10-28T18:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -104.0,
+    155.0,
+    -195.0
+   ],
+   "total": [
+    5.5,
+    -186.0,
+    148.0
+   ],
+   "ml": [
+    104.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -104.0,
+    155.0,
+    -195.0
+   ],
+   "total": [
+    5.5,
+    -186.0,
+    148.0
+   ],
+   "ml": [
+    104.0,
+    200.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559354": {
+  "id": "401559354",
+  "start": "2023-10-28T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -125.0,
+    120.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -137.0,
+    112.0
+   ],
+   "ml": [
+    -125.0,
+    250.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -125.0,
+    120.0,
+    -148.0
+   ],
+   "total": [
+    5.5,
+    -137.0,
+    112.0
+   ],
+   "ml": [
+    -125.0,
+    250.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559356": {
+  "id": "401559356",
+  "start": "2023-10-28T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -104.0,
+    -195.0,
+    155.0
+   ],
+   "total": [
+    5.5,
+    -177.0,
+    143.0
+   ],
+   "ml": [
+    205.0,
+    104.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -104.0,
+    -195.0,
+    155.0
+   ],
+   "total": [
+    5.5,
+    -177.0,
+    143.0
+   ],
+   "ml": [
+    205.0,
+    104.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559357": {
+  "id": "401559357",
+  "start": "2023-10-28T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 5.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "OTT",
+   "name": "Ottawa Senators",
+   "short": "Senators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -106.0,
+    160.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -305.0,
+    200.0
+   ],
+   "ml": [
+    106.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -106.0,
+    160.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -305.0,
+    200.0
+   ],
+   "ml": [
+    106.0,
+    200.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559358": {
+  "id": "401559358",
+  "start": "2023-10-28T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -108.0,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    188.0,
+    108.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -108.0,
+    -200.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    188.0,
+    108.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559359": {
+  "id": "401559359",
+  "start": "2023-10-28T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -110.0,
+    -205.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    185.0,
+    110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -110.0,
+    -205.0,
+    165.0
+   ],
+   "total": [
+    5.5,
+    -159.0,
+    130.0
+   ],
+   "ml": [
+    185.0,
+    110.0
+   ]
+  },
+  "tv": "NHL Net"
+ },
+ "401559360": {
+  "id": "401559360",
+  "start": "2023-10-28T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    220.0,
+    330.0,
+    -435.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    108.0
+   ],
+   "ml": [
+    220.0,
+    -106.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    220.0,
+    330.0,
+    -435.0
+   ],
+   "total": [
+    5.5,
+    -130.0,
+    108.0
+   ],
+   "ml": [
+    220.0,
+    -106.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559361": {
+  "id": "401559361",
+  "start": "2023-10-28T22:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "away": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -145.0,
+    -278.0,
+    215.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    148.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -145.0,
+    -278.0,
+    215.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    148.0,
+    145.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559355": {
+  "id": "401559355",
+  "start": "2023-10-29T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 0.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Sabres",
+   "short": "Sabres",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "COL",
+   "name": "Colorado Avalanche",
+   "short": "Avalanche",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    112.0,
+    -165.0,
+    135.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    240.0,
+    -112.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    112.0,
+    -165.0,
+    135.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    240.0,
+    -112.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559362": {
+  "id": "401559362",
+  "start": "2023-10-29T17:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 4.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "NJ",
+   "name": "New Jersey Devils",
+   "short": "Devils",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "MIN",
+   "name": "Minnesota Wild",
+   "short": "Wild",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -107.0,
+    143.0,
+    -175.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    -107.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -107.0,
+    143.0,
+    -175.0
+   ],
+   "total": [
+    5.5,
+    -235.0,
+    170.0
+   ],
+   "ml": [
+    -107.0,
+    220.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559364": {
+  "id": "401559364",
+  "start": "2023-10-29T17:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "WSH",
+   "name": "Washington Capitals",
+   "short": "Capitals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "SJ",
+   "name": "San Jose Sharks",
+   "short": "Sharks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -132.0,
+    116.0,
+    -141.0
+   ],
+   "total": [
+    5.5,
+    -134.0,
+    110.0
+   ],
+   "ml": [
+    -132.0,
+    290.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -132.0,
+    116.0,
+    -141.0
+   ],
+   "total": [
+    5.5,
+    -134.0,
+    110.0
+   ],
+   "ml": [
+    -132.0,
+    290.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401555903": {
+  "id": "401555903",
+  "start": "2023-10-29T19:00-04:00",
+  "state": "final",
+  "neutral": true,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "EDM",
+   "name": "Edmonton Oilers",
+   "short": "Oilers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/edm.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CGY",
+   "name": "Calgary Flames",
+   "short": "Flames",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cgy.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    105.0,
+    150.0,
+    -182.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    -105.0,
+    215.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    105.0,
+    150.0,
+    -182.0
+   ],
+   "total": [
+    5.5,
+    -167.0,
+    138.0
+   ],
+   "ml": [
+    -105.0,
+    215.0
+   ]
+  },
+  "tv": "TBS"
+ },
+ "401559363": {
+  "id": "401559363",
+  "start": "2023-10-30T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "PHI",
+   "name": "Philadelphia Flyers",
+   "short": "Flyers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "CAR",
+   "name": "Carolina Hurricanes",
+   "short": "Hurricanes",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    115.0,
+    -162.0,
+    133.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    245.0,
+    -115.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    115.0,
+    -162.0,
+    133.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    245.0,
+    -115.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559365": {
+  "id": "401559365",
+  "start": "2023-10-30T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "BOS",
+   "name": "Boston Bruins",
+   "short": "Bruins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "FLA",
+   "name": "Florida Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/fla.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -100.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    100.0,
+    215.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -100.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    100.0,
+    215.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559366": {
+  "id": "401559366",
+  "start": "2023-10-30T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "TB",
+   "name": "Tampa Bay Lightning",
+   "short": "Lightning",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "124292",
+   "abbr": "SEA",
+   "name": "Seattle Kraken",
+   "short": "Kraken",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -108.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    108.0,
+    190.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -108.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    108.0,
+    190.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559367": {
+  "id": "401559367",
+  "start": "2023-10-30T19:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "PIT",
+   "name": "Pittsburgh Penguins",
+   "short": "Penguins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "ANA",
+   "name": "Anaheim Ducks",
+   "short": "Ducks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -155.0,
+    100.0,
+    -121.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    -155.0,
+    325.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -155.0,
+    100.0,
+    -121.0
+   ],
+   "total": [
+    5.5,
+    -200.0,
+    155.0
+   ],
+   "ml": [
+    -155.0,
+    325.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559368": {
+  "id": "401559368",
+  "start": "2023-10-30T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "NYI",
+   "name": "New York Islanders",
+   "short": "Islanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "DET",
+   "name": "Detroit Red Wings",
+   "short": "Red Wings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    103.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -129.0,
+    106.0
+   ],
+   "ml": [
+    -103.0,
+    220.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    103.0,
+    150.0,
+    -186.0
+   ],
+   "total": [
+    5.5,
+    -129.0,
+    106.0
+   ],
+   "ml": [
+    -103.0,
+    220.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559369": {
+  "id": "401559369",
+  "start": "2023-10-30T19:30-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 2.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WPG",
+   "name": "Winnipeg Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "NYR",
+   "name": "New York Rangers",
+   "short": "Rangers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -165.0,
+    250.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    104.0
+   ],
+   "ml": [
+    165.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -165.0,
+    250.0,
+    -315.0
+   ],
+   "total": [
+    5.5,
+    -125.0,
+    104.0
+   ],
+   "ml": [
+    165.0,
+    130.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559370": {
+  "id": "401559370",
+  "start": "2023-10-30T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "DAL",
+   "name": "Dallas Stars",
+   "short": "Stars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CBJ",
+   "name": "Columbus Blue Jackets",
+   "short": "Blue Jackets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/cbj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    -175.0,
+    340.0
+   ]
+  },
+  "espn_close": {
+   "total": [
+    5.5,
+    -155.0,
+    128.0
+   ],
+   "ml": [
+    -175.0,
+    340.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559371": {
+  "id": "401559371",
+  "start": "2023-10-30T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 8.0,
+   "as": 1.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "ARI",
+   "name": "Arizona Coyotes",
+   "short": "Coyotes",
+   "logo": ""
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CHI",
+   "name": "Chicago Blackhawks",
+   "short": "Blackhawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -117.0,
+    132.0,
+    -162.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    117.0
+   ],
+   "ml": [
+    -117.0,
+    255.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -117.0,
+    132.0,
+    -162.0
+   ],
+   "total": [
+    5.5,
+    -141.0,
+    117.0
+   ],
+   "ml": [
+    -117.0,
+    255.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559372": {
+  "id": "401559372",
+  "start": "2023-10-30T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "37",
+   "abbr": "VGK",
+   "name": "Vegas Golden Knights",
+   "short": "Golden Knights",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "MTL",
+   "name": "Montreal Canadiens",
+   "short": "Canadiens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -150.0,
+    102.0,
+    -124.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    -150.0,
+    310.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -150.0,
+    102.0,
+    -124.0
+   ],
+   "total": [
+    5.5,
+    -165.0,
+    135.0
+   ],
+   "ml": [
+    -150.0,
+    310.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ },
+ "401559374": {
+  "id": "401559374",
+  "start": "2023-10-31T20:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 1.0,
+   "as": 4.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "TOR",
+   "name": "Toronto Maple Leafs",
+   "short": "Maple Leafs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "LA",
+   "name": "Los Angeles Kings",
+   "short": "Kings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/la.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -102.0,
+    155.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    -225.0,
+    165.0
+   ],
+   "ml": [
+    102.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -102.0,
+    155.0,
+    -190.0
+   ],
+   "total": [
+    5.5,
+    -225.0,
+    165.0
+   ],
+   "ml": [
+    102.0,
+    200.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401559373": {
+  "id": "401559373",
+  "start": "2023-10-31T22:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 5.0,
+   "as": 2.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "VAN",
+   "name": "Vancouver Canucks",
+   "short": "Canucks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "NSH",
+   "name": "Nashville Predators",
+   "short": "Predators",
+   "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -108.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    108.0,
+    200.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -108.0,
+    165.0,
+    -200.0
+   ],
+   "total": [
+    5.5,
+    -150.0,
+    123.0
+   ],
+   "ml": [
+    108.0,
+    200.0
+   ]
+  },
+  "tv": "NHLPP|ESPN+"
+ }
+}

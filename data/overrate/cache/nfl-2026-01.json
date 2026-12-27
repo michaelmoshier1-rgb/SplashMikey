@@ -1,0 +1,1654 @@
+{
+ "401772969": {
+  "id": "401772969",
+  "start": "2026-01-03T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 16.0,
+   "as": 14.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -108.0,
+    -112.0
+   ],
+   "total": [
+    42.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -108.0,
+    -112.0
+   ],
+   "total": [
+    42.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401772961": {
+  "id": "401772961",
+  "start": "2026-01-03T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 13.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401772966": {
+  "id": "401772966",
+  "start": "2026-01-04T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 19.0,
+   "as": 17.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    43.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    43.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -192.0,
+    160.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772964": {
+  "id": "401772964",
+  "start": "2026-01-04T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 18.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    47.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -440.0,
+    340.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    47.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -440.0,
+    340.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772968": {
+  "id": "401772968",
+  "start": "2026-01-04T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 16.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    37.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -750.0,
+    525.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    37.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    -750.0,
+    525.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772963": {
+  "id": "401772963",
+  "start": "2026-01-04T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 34.0,
+   "as": 17.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.0,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    50.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    140.0,
+    -166.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.0,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    50.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    140.0,
+    -166.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772970": {
+  "id": "401772970",
+  "start": "2026-01-04T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 41.0,
+   "as": 7.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    46.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -850.0,
+    575.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    46.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -850.0,
+    575.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772962": {
+  "id": "401772962",
+  "start": "2026-01-04T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 38.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    37.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -520.0,
+    390.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    37.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -520.0,
+    390.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772967": {
+  "id": "401772967",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 35.0,
+   "as": 8.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    39.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -800.0,
+    550.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -13.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    39.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -800.0,
+    550.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772965": {
+  "id": "401772965",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 16.0,
+   "as": 19.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    51.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -170.0,
+    142.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    51.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -170.0,
+    142.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772956": {
+  "id": "401772956",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 19.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -15.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    37.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1650.0,
+    950.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -15.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    37.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -1650.0,
+    950.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772957": {
+  "id": "401772957",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 14.0,
+   "as": 12.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -118.0,
+    -102.0
+   ],
+   "total": [
+    35.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    180.0,
+    -218.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -118.0,
+    -102.0
+   ],
+   "total": [
+    35.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    180.0,
+    -218.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772955": {
+  "id": "401772955",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 37.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    49.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -1350.0,
+    800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    49.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -1350.0,
+    800.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772958": {
+  "id": "401772958",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 38.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -14.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    43.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -1350.0,
+    800.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -14.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    43.5,
+    -118.0,
+    -102.0
+   ],
+   "ml": [
+    -1350.0,
+    800.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772959": {
+  "id": "401772959",
+  "start": "2026-01-04T16:25-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -118.0,
+    -102.0
+   ],
+   "total": [
+    38.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -118.0,
+    -102.0
+   ],
+   "total": [
+    38.5,
+    -112.0,
+    -108.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772960": {
+  "id": "401772960",
+  "start": "2026-01-04T20:20-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 26.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401772979": {
+  "id": "401772979",
+  "start": "2026-01-10T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 34.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    10.0,
+    -102.0,
+    -118.0
+   ],
+   "total": [
+    44.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    410.0,
+    -550.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    10.0,
+    -102.0,
+    -118.0
+   ],
+   "total": [
+    44.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    410.0,
+    -550.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772981": {
+  "id": "401772981",
+  "start": "2026-01-10T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 27.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    46.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    46.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "Prime Video"
+ },
+ "401772977": {
+  "id": "401772977",
+  "start": "2026-01-11T13:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 24.0,
+   "as": 27.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    51.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -122.0,
+    102.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    51.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -122.0,
+    102.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772980": {
+  "id": "401772980",
+  "start": "2026-01-11T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 19.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    205.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -250.0,
+    205.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772978": {
+  "id": "401772978",
+  "start": "2026-01-11T20:15-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 16.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    45.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    45.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -218.0,
+    180.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401772976": {
+  "id": "401772976",
+  "start": "2026-01-12T20:15-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 6.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.0,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    38.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.0,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    38.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    130.0,
+    -155.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401772982": {
+  "id": "401772982",
+  "start": "2026-01-17T16:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 33.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    45.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.5,
+    -112.0,
+    -108.0
+   ],
+   "total": [
+    45.5,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -125.0,
+    105.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772984": {
+  "id": "401772984",
+  "start": "2026-01-17T20:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 41.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.0,
+    -108.0,
+    -112.0
+   ],
+   "total": [
+    44.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -340.0,
+    270.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.0,
+    -108.0,
+    -112.0
+   ],
+   "total": [
+    44.5,
+    -105.0,
+    -115.0
+   ],
+   "ml": [
+    -340.0,
+    270.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401772983": {
+  "id": "401772983",
+  "start": "2026-01-18T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 28.0,
+   "as": 16.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "away": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -125.0,
+    105.0
+   ],
+   "total": [
+    40.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -125.0,
+    105.0
+   ],
+   "total": [
+    40.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -180.0,
+    150.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401772985": {
+  "id": "401772985",
+  "start": "2026-01-18T18:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    49.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -192.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    100.0,
+    -120.0
+   ],
+   "total": [
+    49.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    160.0,
+    -192.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401772986": {
+  "id": "401772986",
+  "start": "2026-01-25T15:00-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 7.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    43.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    43.5,
+    -102.0,
+    -118.0
+   ],
+   "ml": [
+    170.0,
+    -205.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401772987": {
+  "id": "401772987",
+  "start": "2026-01-25T18:30-05:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 27.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    45.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    45.5,
+    -115.0,
+    -105.0
+   ],
+   "ml": [
+    -142.0,
+    120.0
+   ]
+  },
+  "tv": "Fox"
+ }
+}

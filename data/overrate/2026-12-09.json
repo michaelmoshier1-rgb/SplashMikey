@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-09",
+ "bets": [
+  {
+   "key": "over|nhl|401892891",
+   "date": "2026-12-09",
+   "sport": "nhl",
+   "game": "401892891",
+   "start": "2026-12-09T19:00-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 154.0,
+   "stake": 4.0,
+   "player": "DET @ NJ",
+   "team": "NJ",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/det.png"
+   ],
+   "tv": "TNT",
+   "metric": [
+    2.0,
+    -2.0
+   ],
+   "elo_rank": [
+    26,
+    4
+   ],
+   "wp_rank": [
+    28.0,
+    2.0
+   ],
+   "elo": [
+    1465.8,
+    1554.5
+   ],
+   "wp": [
+    0.37,
+    0.759
+   ],
+   "src": "overrate",
+   "at": "2026-12-09T18:15-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -4.0
+  },
+  {
+   "key": "over|nhl|401892892",
+   "date": "2026-12-09",
+   "sport": "nhl",
+   "game": "401892892",
+   "start": "2026-12-09T19:30-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 154.0,
+   "stake": 2.5,
+   "player": "TOR @ DAL",
+   "team": "DAL",
+   "opp": "TOR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tor.png"
+   ],
+   "tv": "ESPN+",
+   "metric": [
+    0.5,
+    -2.0
+   ],
+   "elo_rank": [
+    29,
+    6
+   ],
+   "wp_rank": [
+    29.5,
+    4.0
+   ],
+   "elo": [
+    1452.7,
+    1547.2
+   ],
+   "wp": [
+    0.357,
+    0.654
+   ],
+   "src": "overrate",
+   "at": "2026-12-09T12:15-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -2.5
+  },
+  {
+   "key": "over|nhl|401892893",
+   "date": "2026-12-09",
+   "sport": "nhl",
+   "game": "401892893",
+   "start": "2026-12-09T21:30-05:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": 160.0,
+   "stake": 1.0,
+   "player": "SJ @ LA",
+   "team": "LA",
+   "opp": "SJ",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png"
+   ],
+   "tv": "TNT",
+   "metric": [
+    -3.0,
+    -4.0
+   ],
+   "elo_rank": [
+    30,
+    20
+   ],
+   "wp_rank": [
+    27.0,
+    16.0
+   ],
+   "elo": [
+    1423.1,
+    1481.2
+   ],
+   "wp": [
+    0.387,
+    0.48
+   ],
+   "src": "overrate",
+   "at": "2026-12-09T20:15-05:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -1.0
+  }
+ ]
+}

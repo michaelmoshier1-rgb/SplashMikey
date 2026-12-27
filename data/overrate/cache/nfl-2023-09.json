@@ -1,0 +1,2893 @@
+{
+ "401547353": {
+  "id": "401547353",
+  "start": "2023-09-07T20:20-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 21.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    53.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -205.0,
+    172.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    53.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -205.0,
+    172.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401547403": {
+  "id": "401547403",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 24.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    40.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -186.0,
+    158.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    40.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -186.0,
+    158.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547397": {
+  "id": "401547397",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 24.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "4",
+   "abbr": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    0.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    46.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -109.0,
+    -110.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    0.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    46.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -109.0,
+    -110.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547404": {
+  "id": "401547404",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 21.0,
+   "as": 31.0
+  },
+  "home": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+  },
+  "away": {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    165.0,
+    -194.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    165.0,
+    -194.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547398": {
+  "id": "401547398",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -203.0,
+    171.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -203.0,
+    171.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547399": {
+  "id": "401547399",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 16.0,
+   "as": 15.0
+  },
+  "home": {
+   "id": "18",
+   "abbr": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -148.0,
+    127.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -115.0,
+    -105.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -148.0,
+    127.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547405": {
+  "id": "401547405",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 7.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -112.0,
+    -109.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    102.0,
+    -121.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -112.0,
+    -109.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    102.0,
+    -121.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547406": {
+  "id": "401547406",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 16.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "22",
+   "abbr": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.0,
+    -111.0,
+    -110.0
+   ],
+   "total": [
+    38.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -328.0,
+    263.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.0,
+    -111.0,
+    -110.0
+   ],
+   "total": [
+    38.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -328.0,
+    263.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547396": {
+  "id": "401547396",
+  "start": "2023-09-10T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 25.0,
+   "as": 9.0
+  },
+  "home": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "away": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -467.0,
+    360.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -9.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -467.0,
+    360.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547407": {
+  "id": "401547407",
+  "start": "2023-09-10T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 38.0
+  },
+  "home": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -109.0,
+    -111.0
+   ],
+   "total": [
+    41.0,
+    -109.0,
+    -111.0
+   ],
+   "ml": [
+    -120.0,
+    102.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -109.0,
+    -111.0
+   ],
+   "total": [
+    41.0,
+    -109.0,
+    -111.0
+   ],
+   "ml": [
+    -120.0,
+    102.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547400": {
+  "id": "401547400",
+  "start": "2023-09-10T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 16.0,
+   "as": 17.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.0,
+    -113.0,
+    -107.0
+   ],
+   "total": [
+    43.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -165.0,
+    141.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.0,
+    -113.0,
+    -107.0
+   ],
+   "total": [
+    43.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -165.0,
+    141.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547402": {
+  "id": "401547402",
+  "start": "2023-09-10T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 25.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -111.0,
+    -109.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    158.0,
+    -186.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -111.0,
+    -109.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    158.0,
+    -186.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547401": {
+  "id": "401547401",
+  "start": "2023-09-10T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 34.0,
+   "as": 36.0
+  },
+  "home": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    50.0,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -163.0,
+    139.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    50.0,
+    -108.0,
+    -112.0
+   ],
+   "ml": [
+    -163.0,
+    139.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547408": {
+  "id": "401547408",
+  "start": "2023-09-10T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 13.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -215.0,
+    178.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -215.0,
+    178.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547409": {
+  "id": "401547409",
+  "start": "2023-09-10T20:20-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 0.0,
+   "as": 40.0
+  },
+  "home": {
+   "id": "19",
+   "abbr": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -112.0,
+    -107.0
+   ],
+   "total": [
+    44.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    147.0,
+    -173.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -112.0,
+    -107.0
+   ],
+   "total": [
+    44.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    147.0,
+    -173.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401547352": {
+  "id": "401547352",
+  "start": "2023-09-11T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 22.0,
+   "as": 16.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -108.0,
+    -112.0
+   ],
+   "total": [
+    44.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    116.0,
+    -137.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -108.0,
+    -112.0
+   ],
+   "total": [
+    44.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    116.0,
+    -137.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401547410": {
+  "id": "401547410",
+  "start": "2023-09-14T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 34.0,
+   "as": 28.0
+  },
+  "home": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "away": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    49.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -255.0,
+    210.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    49.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -255.0,
+    210.0
+   ]
+  },
+  "tv": "Prime Video"
+ },
+ "401547417": {
+  "id": "401547417",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 25.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+  },
+  "away": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    40.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    40.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547411": {
+  "id": "401547411",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 38.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "away": {
+   "id": "13",
+   "abbr": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -365.0,
+    285.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -365.0,
+    285.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547412": {
+  "id": "401547412",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 24.0,
+   "as": 27.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+  },
+  "away": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -107.0,
+    -117.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -107.0,
+    -117.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -175.0,
+    145.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547418": {
+  "id": "401547418",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 31.0,
+   "as": 37.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -224.0,
+    180.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -224.0,
+    180.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547414": {
+  "id": "401547414",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 27.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "10",
+   "abbr": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -120.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    121.0,
+    -145.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -120.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    121.0,
+    -145.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547420": {
+  "id": "401547420",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 27.0,
+   "as": 17.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    41.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -135.0,
+    114.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    41.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -135.0,
+    114.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547413": {
+  "id": "401547413",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 9.0,
+   "as": 17.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+  },
+  "away": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.5,
+    -112.0,
+    -110.0
+   ],
+   "total": [
+    50.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    142.0,
+    -170.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.5,
+    -112.0,
+    -110.0
+   ],
+   "total": [
+    50.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    142.0,
+    -170.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547419": {
+  "id": "401547419",
+  "start": "2023-09-17T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 31.0
+  },
+  "home": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -1.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    40.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -1.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    40.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -115.0,
+    -105.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547422": {
+  "id": "401547422",
+  "start": "2023-09-17T16:05-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 23.0,
+   "as": 30.0
+  },
+  "home": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "away": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    7.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    275.0,
+    -348.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    7.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    275.0,
+    -348.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547421": {
+  "id": "401547421",
+  "start": "2023-09-17T16:05-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 28.0,
+   "as": 31.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    39.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    182.0,
+    -226.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    39.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    182.0,
+    -226.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547415": {
+  "id": "401547415",
+  "start": "2023-09-17T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 30.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+  },
+  "away": {
+   "id": "20",
+   "abbr": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    38.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -430.0,
+    329.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -8.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    38.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -430.0,
+    329.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547416": {
+  "id": "401547416",
+  "start": "2023-09-17T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 33.0,
+   "as": 35.0
+  },
+  "home": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "away": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    38.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    165.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    38.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -200.0,
+    165.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547423": {
+  "id": "401547423",
+  "start": "2023-09-17T20:20-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 24.0
+  },
+  "home": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "away": {
+   "id": "15",
+   "abbr": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    46.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    46.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    110.0,
+    -130.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401547425": {
+  "id": "401547425",
+  "start": "2023-09-18T19:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    3.0,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    39.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    148.0,
+    -178.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    3.0,
+    -105.0,
+    -115.0
+   ],
+   "total": [
+    39.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    148.0,
+    -178.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401547424": {
+  "id": "401547424",
+  "start": "2023-09-18T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 26.0,
+   "as": 22.0
+  },
+  "home": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "away": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    39.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    116.0,
+    -139.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    39.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    116.0,
+    -139.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401547426": {
+  "id": "401547426",
+  "start": "2023-09-21T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 30.0,
+   "as": 12.0
+  },
+  "home": {
+   "id": "25",
+   "abbr": "SF",
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+  },
+  "away": {
+   "id": "19",
+   "abbr": "NYG",
+   "name": "New York Giants",
+   "short": "Giants",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    425.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -10.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -600.0,
+    425.0
+   ]
+  },
+  "tv": "Prime Video"
+ },
+ "401547428": {
+  "id": "401547428",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 27.0,
+   "as": 3.0
+  },
+  "home": {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+  },
+  "away": {
+   "id": "10",
+   "abbr": "TEN",
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    38.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -182.0,
+    152.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    38.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -182.0,
+    152.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547433": {
+  "id": "401547433",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 6.0
+  },
+  "home": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "away": {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    144.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -170.0,
+    144.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547434": {
+  "id": "401547434",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 18.0,
+   "as": 17.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "away": {
+   "id": "18",
+   "abbr": "NO",
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    1.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    41.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    105.0,
+    -125.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547429": {
+  "id": "401547429",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 70.0,
+   "as": 20.0
+  },
+  "home": {
+   "id": "15",
+   "abbr": "MIA",
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+  },
+  "away": {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -6.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -266.0,
+    215.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -6.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    47.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -266.0,
+    215.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547436": {
+  "id": "401547436",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 24.0,
+   "as": 28.0
+  },
+  "home": {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+  },
+  "away": {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    0.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    52.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -110.0,
+    -111.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    0.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    52.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -110.0,
+    -111.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547430": {
+  "id": "401547430",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 10.0,
+   "as": 15.0
+  },
+  "home": {
+   "id": "20",
+   "abbr": "NYJ",
+   "name": "New York Jets",
+   "short": "Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+  },
+  "away": {
+   "id": "17",
+   "abbr": "NE",
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -111.0
+   ],
+   "total": [
+    35.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    119.0,
+    -140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -111.0
+   ],
+   "total": [
+    35.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    119.0,
+    -140.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547431": {
+  "id": "401547431",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 3.0,
+   "as": 37.0
+  },
+  "home": {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+  },
+  "away": {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    196.0,
+    -240.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    196.0,
+    -240.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547435": {
+  "id": "401547435",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 17.0,
+   "as": 37.0
+  },
+  "home": {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+  },
+  "away": {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Houston Texans",
+   "short": "Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -110.0,
+    -120.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -382.0,
+    300.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -110.0,
+    -120.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -382.0,
+    300.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547427": {
+  "id": "401547427",
+  "start": "2023-09-24T13:00-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 19.0,
+   "as": 22.0
+  },
+  "home": {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+  },
+  "away": {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -370.0,
+    292.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -7.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -370.0,
+    292.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547432": {
+  "id": "401547432",
+  "start": "2023-09-24T16:05-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 37.0,
+   "as": 27.0
+  },
+  "home": {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+  },
+  "away": {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    42.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -220.0,
+    185.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -4.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    42.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -220.0,
+    185.0
+   ]
+  },
+  "tv": "CBS"
+ },
+ "401547438": {
+  "id": "401547438",
+  "start": "2023-09-24T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 41.0,
+   "as": 10.0
+  },
+  "home": {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+  },
+  "away": {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -12.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    550.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -12.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    48.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -800.0,
+    550.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547437": {
+  "id": "401547437",
+  "start": "2023-09-24T16:25-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 28.0,
+   "as": 16.0
+  },
+  "home": {
+   "id": "22",
+   "abbr": "ARI",
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+  },
+  "away": {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    11.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    465.0,
+    -650.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    11.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    43.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    465.0,
+    -650.0
+   ]
+  },
+  "tv": "Fox"
+ },
+ "401547439": {
+  "id": "401547439",
+  "start": "2023-09-24T20:20-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 18.0,
+   "as": 23.0
+  },
+  "home": {
+   "id": "13",
+   "abbr": "LV",
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+  },
+  "away": {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -155.0,
+    130.0
+   ]
+  },
+  "tv": "NBC"
+ },
+ "401547440": {
+  "id": "401547440",
+  "start": "2023-09-25T19:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 11.0,
+   "as": 25.0
+  },
+  "home": {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+  },
+  "away": {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    209.0,
+    -254.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    5.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    44.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    209.0,
+    -254.0
+   ]
+  },
+  "tv": "ABC"
+ },
+ "401547441": {
+  "id": "401547441",
+  "start": "2023-09-25T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 19.0,
+   "as": 16.0
+  },
+  "home": {
+   "id": "4",
+   "abbr": "CIN",
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+  },
+  "away": {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    -3.0,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -168.0,
+    142.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    -3.0,
+    -120.0,
+    100.0
+   ],
+   "total": [
+    45.5,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    -168.0,
+    142.0
+   ]
+  },
+  "tv": "ESPN"
+ },
+ "401547442": {
+  "id": "401547442",
+  "start": "2023-09-28T20:15-04:00",
+  "state": "final",
+  "neutral": false,
+  "result": {
+   "hs": 20.0,
+   "as": 34.0
+  },
+  "home": {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+  },
+  "away": {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+  },
+  "close": {
+   "t": null,
+   "src": "ESPN DraftKings close (backfill)",
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    117.0,
+    -140.0
+   ]
+  },
+  "espn_close": {
+   "spread": [
+    2.5,
+    -110.0,
+    -110.0
+   ],
+   "total": [
+    45.0,
+    -110.0,
+    -110.0
+   ],
+   "ml": [
+    117.0,
+    -140.0
+   ]
+  },
+  "tv": "Prime Video"
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "date": "2026-10-23",
+ "bets": [
+  {
+   "key": "over|nhl|401892564",
+   "date": "2026-10-23",
+   "sport": "nhl",
+   "game": "401892564",
+   "start": "2026-10-23T20:00-04:00",
+   "market": "ml",
+   "side": "under",
+   "line": null,
+   "price": -170.0,
+   "stake": 26.5,
+   "player": "MTL @ CHI",
+   "team": "CHI",
+   "opp": "MTL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/mtl.png"
+   ],
+   "tv": null,
+   "metric": [
+    12.0,
+    -14.5
+   ],
+   "elo_rank": [
+    10,
+    31
+   ],
+   "wp_rank": [
+    22.0,
+    16.5
+   ],
+   "elo": [
+    1520.7,
+    1430.0
+   ],
+   "wp": [
+    0.429,
+    0.5
+   ],
+   "src": "overrate",
+   "at": "2026-10-23T20:00-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 15.588
+  },
+  {
+   "key": "over|nhl|401892565",
+   "date": "2026-10-23",
+   "sport": "nhl",
+   "game": "401892565",
+   "start": "2026-10-23T21:00-04:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -122.0,
+   "stake": 22.0,
+   "player": "TB @ COL",
+   "team": "COL",
+   "opp": "TB",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
+   ],
+   "tv": null,
+   "metric": [
+    22.0,
+    0.0
+   ],
+   "elo_rank": [
+    2,
+    3
+   ],
+   "wp_rank": [
+    24.0,
+    3.0
+   ],
+   "elo": [
+    1559.8,
+    1557.5
+   ],
+   "wp": [
+    0.375,
+    0.833
+   ],
+   "src": "overrate",
+   "at": "2026-10-23T21:00-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 18.033
+  }
+ ]
+}

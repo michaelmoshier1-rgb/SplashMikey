@@ -1,0 +1,95 @@
+{
+ "date": "2026-10-21",
+ "bets": [
+  {
+   "key": "over|nhl|401892550",
+   "date": "2026-10-21",
+   "sport": "nhl",
+   "game": "401892550",
+   "start": "2026-10-21T19:30-04:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -218.0,
+   "stake": 3.5,
+   "player": "PHI @ BUF",
+   "team": "BUF",
+   "opp": "PHI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
+   ],
+   "tv": null,
+   "metric": [
+    14.0,
+    10.5
+   ],
+   "elo_rank": [
+    6,
+    18
+   ],
+   "wp_rank": [
+    20.0,
+    28.5
+   ],
+   "elo": [
+    1532.3,
+    1490.1
+   ],
+   "wp": [
+    0.429,
+    0.286
+   ],
+   "src": "overrate",
+   "at": "2026-10-21T19:30-04:00",
+   "backfill": true,
+   "res": "loss",
+   "profit": -3.5
+  },
+  {
+   "key": "over|nhl|401892551",
+   "date": "2026-10-21",
+   "sport": "nhl",
+   "game": "401892551",
+   "start": "2026-10-21T19:30-04:00",
+   "market": "ml",
+   "side": "over",
+   "line": null,
+   "price": -110.0,
+   "stake": 7.0,
+   "player": "FLA @ OTT",
+   "team": "OTT",
+   "opp": "FLA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png"
+   ],
+   "tv": null,
+   "metric": [
+    0.5,
+    -6.5
+   ],
+   "elo_rank": [
+    11,
+    14
+   ],
+   "wp_rank": [
+    11.5,
+    7.5
+   ],
+   "elo": [
+    1518.3,
+    1511.0
+   ],
+   "wp": [
+    0.571,
+    0.667
+   ],
+   "src": "overrate",
+   "at": "2026-10-21T19:30-04:00",
+   "backfill": true,
+   "res": "win",
+   "profit": 6.364
+  }
+ ]
+}
