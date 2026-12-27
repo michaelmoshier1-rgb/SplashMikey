@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "written_at": "2026-12-27T10:35-05:00",
- "summary": "Late run: the 7 AM scan hadn't landed, so the force scan was dispatched at 10:06 ET (1797 rows: 12 NBA-props games incl. 9 NBA, 8 NHL, 10 NFL, 1 bowl). Most flagged edges are unders on players whose role grew today (Kornet/Harper with Wemby doubtful and Fox out, Grimes with Luka doubtful, Wagler/Baba Miller as new LAC starters, depleted CHA on a B2B), so they're skipped as stale-average errors. TB@ATL, CLE@BAL, PIT, JAX and OKC@HOU are out under rule 4; Kittle's line jumped 17 yards on Evans and Deebo being ruled out (priced). Three plays: Mendoza completions under, Bane R+A under, Hunter PRA over.",
+ "summary": "Late run: the 7 AM scan hadn't landed, so the force scan was dispatched at 10:06 ET (1797 rows: 12 NBA, 7 NHL, 10 NFL games plus one bowl). Most flagged edges are unders on players whose role grew today (Kornet/Harper with Wemby doubtful and Fox out, Grimes with Luka doubtful, Wagler/Baba Miller as new LAC starters, depleted CHA on a B2B), so they're skipped as stale-average errors. TB@ATL, CLE@BAL, PIT, JAX and OKC@HOU are out under rule 4; Kittle's line jumped 17 yards on Evans and Deebo being ruled out (priced). Three plays: Mendoza completions under, Bane R+A under, Hunter PRA over.",
  "picks": [
   {
    "key": "nfl|FZlR6veIP1Cxd0brlYVI|FERNANDO_MENDOZA_1_NFL|pcmp",
