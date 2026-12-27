@@ -1,14 +1,28 @@
 {
- "date": "2026-12-26",
- "written_at": "2026-12-26T07:41-05:00",
- "summary": "Boxing Day board: 8 NBA, 11 NHL, 2 NFL (1495 rows, force scan at 07:23 ET). Most flagged edges are stale-average errors. Vucevic is starting with Banchero, Wagner and Bitadze out (25-33 min lately), so his unders are skipped. The CIN @ IND and WSH @ MIN prop games are out under rule 4 (Richardson and R. White edges of 10-15%). The NE @ NYJ ML flipped from NE -285 to NYJ -152, which is priced news. POR @ WSH under 223.5 clears the bar, but Morant and A. Davis are day-to-day, so p doesn't clear rule 3. One play: Cameron Boozer over 9.5 R+A, in his third game back from an ankle sprain with his minutes ramping.",
+ "date": "2026-12-27",
+ "written_at": "2026-12-27T10:35-05:00",
+ "summary": "Late run: the 7 AM scan hadn't landed, so the force scan was dispatched at 10:06 ET (1797 rows: 12 NBA-props games incl. 9 NBA, 8 NHL, 10 NFL, 1 bowl). Most flagged edges are unders on players whose role grew today (Kornet/Harper with Wemby doubtful and Fox out, Grimes with Luka doubtful, Wagler/Baba Miller as new LAC starters, depleted CHA on a B2B), so they're skipped as stale-average errors. TB@ATL, CLE@BAL, PIT, JAX and OKC@HOU are out under rule 4; Kittle's line jumped 17 yards on Evans and Deebo being ruled out (priced). Three plays: Mendoza completions under, Bane R+A under, Hunter PRA over.",
  "picks": [
   {
-   "key": "nba|xBXSORN8zK1RRxDRyEVt|CAMERON_BOOZER_1_NBA|ra",
-   "side": "over",
+   "key": "nfl|FZlR6veIP1Cxd0brlYVI|FERNANDO_MENDOZA_1_NFL|pcmp",
+   "side": "under",
+   "p": 0.6,
+   "angle": "starts-only QB baseline (board edge)",
+   "why": "edge 7.0%; Mendoza's 5 starts: 17, 18, 11, 17, 17 completions (17/24 last week), sacked 5+ every start; line rose 19.5 to 21.5 on the TEN matchup (worst pass D), still 3.5 above his best start"
+  },
+  {
+   "key": "nba|cUH5inTafZnTqu2wMuIL|DESMOND_BANE_1_NBA|ra",
+   "side": "under",
    "p": 0.55,
-   "angle": "line below baseline (board edge)",
-   "why": "edge 5.3% at +100; back from ankle sprain 12-21 (20 and 21 min, 8 and 11 R+A); ~0.47 R+A/min, so ~23 min clears 9.5; blowout risk vs 6-23 LAC caps p"
+   "angle": "line above baseline (board edge)",
+   "why": "edge 3.0% at +100; R+A 6,4,8,7,6,9,6,4,7,8 L10 (8/10 under) with Banchero and Wagner already out in that sample; ORL on B2B"
+  },
+  {
+   "key": "nba|6SZnCvGmvpYQd4aZOKDu|DEANDRE_HUNTER_1_NBA|pra",
+   "side": "over",
+   "p": 0.54,
+   "angle": "injury usage bump (board edge)",
+   "why": "edge 4.1% (clears 4% over bar); starts at F with Keegan Murray out; 31.8 min L5, 6/10 over 20.5; UTA on B2B without Peterson and Nurkic"
   }
  ]
 }
