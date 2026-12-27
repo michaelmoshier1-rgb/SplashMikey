@@ -1811,6 +1811,12 @@
    "text": "NHL 🏒\n\nLightning ML (+105)\n\nTampa's Elo (1532) tops Florida's (1525), both above the 1500 league average, yet +105 asks only a 48.8% break-even. Projected starter Vasilevskiy's 2.39 GAA beats Markstrom's 2.63 (neither confirmed). TB won 2-1 in Sunrise on Nov 28.",
    "start": "2026-12-26T18:00-05:00",
    "written_at": "2026-12-26T09:10:23-05:00"
+  },
+  "cukey|nhl|401892994|total|over": {
+   "text": "NHL 🏒\n\nLightning/Panthers o5.5 (-135)\n\nSeason averages project 6.3 goals: Lightning 3.1 GF / 3.1 GA, Panthers 3.5 / 3.0. That's 0.8 above the 5.5 line.",
+   "start": "2026-12-26T18:00-05:00",
+   "written_at": null,
+   "backfill": true
   }
  }
 }
