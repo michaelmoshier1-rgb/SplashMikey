@@ -32,7 +32,9 @@
    "src": "dawgz",
    "market": "ml",
    "rule": "dawgz",
-   "live_clv": 0.023
+   "live_clv": 0.023,
+   "clv": 0.023,
+   "close": -115.0
   }
  ],
  "locked_at": "2026-12-26T08:01-05:00"
