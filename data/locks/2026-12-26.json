@@ -43,7 +43,10 @@
     "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
    ],
    "min": -117,
-   "tv": "NBA League Pass"
+   "tv": "NBA League Pass",
+   "res": "loss",
+   "profit": -1.0,
+   "actual": 7.0
   }
  ],
  "at": "2026-12-26T07:23-05:00"
