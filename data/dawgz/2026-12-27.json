@@ -63,7 +63,9 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0277
+   "live_clv": -0.0277,
+   "clv": -0.0277,
+   "close": 840.0
   },
   {
    "key": "median|nba|401910196",
