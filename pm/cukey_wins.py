@@ -37,6 +37,9 @@ def run(now):
         seen |= {b["key"] for b in wins}
         wins = []
     topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic and wins:
+        print("cukey win alerts: NTFY_TOPIC secret is not set on this repo; holding", len(wins), "alert(s) until it is")
+        wins = []                               # don't mark as sent: they go out once the secret exists
     for b in sorted(wins, key=lambda b: b.get("start") or ""):
         parts = [p.strip() for p in posts[b["key"]]["text"].split("\n\n")]
         play = parts[1] if len(parts) > 1 else b["key"]
