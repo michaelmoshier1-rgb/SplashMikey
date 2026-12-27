@@ -37,7 +37,9 @@ def dawgz_bets():
 
 
 def nhl_totals():
-    cd = lines._get("docs/data.json") or {}
+    cd = lines._get("docs/data.json")
+    if not cd or not cd.get("bets"):
+        return None                                 # Cukey unreachable (or empty) this run: caller keeps last copy
     out = []
     for b in cd.get("bets") or []:
         if b.get("sport") != "nhl" or b.get("mkt") != "total" or b.get("result") == "void":
@@ -70,11 +72,14 @@ def ats_bets():
 
 
 def build(now):
-    prev = {b["key"]: b for b in _load(OUT, {}).get("bets", []) if b.get("mname") == "ATS Tally"}
+    old = _load(OUT, {}).get("bets", [])
     ats = ats_bets()
     if ats is None:                                 # ATS Tally unreachable this run: keep its last copy
-        ats = list(prev.values())
-    bets = dawgz_bets() + nhl_totals() + ats
+        ats = [b for b in old if b.get("mname") == "ATS Tally"]
+    nhl = nhl_totals()
+    if nhl is None:                                 # Cukey fetch failed: keep last NHL Totals copy instead of dropping them
+        nhl = [b for b in old if b.get("mname") == "NHL Totals"]
+    bets = dawgz_bets() + nhl + ats
     bets.sort(key=lambda b: (b["date"], b.get("start") or ""))
     card_day = (now - timedelta(hours=5)).strftime("%Y-%m-%d")
     today = [b for b in bets if b["date"] == card_day]
