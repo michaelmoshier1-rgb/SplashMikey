@@ -30,7 +30,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.027
+   "live_clv": -0.0271
   },
   {
    "key": "median|nba|401910195",
@@ -92,7 +92,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0035
+   "live_clv": 0.0281
   }
  ],
  "locked_at": "2026-12-27T08:01-05:00"
