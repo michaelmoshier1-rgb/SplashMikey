@@ -67,7 +67,9 @@
    "rule": "median",
    "live_clv": -0.0277,
    "clv": -0.0277,
-   "close": 840.0
+   "close": 840.0,
+   "res": "win",
+   "profit": 6.7
   },
   {
    "key": "median|nba|401910196",
@@ -98,7 +100,9 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": 0.0281
+   "live_clv": 0.0281,
+   "clv": 0.0281,
+   "close": 313.0
   }
  ],
  "locked_at": "2026-12-27T08:01-05:00"
