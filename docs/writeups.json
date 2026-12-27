@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:10:23-05:00",
+ "updated": "2026-12-27T10:08:54-05:00",
  "posts": {
   "median|nfl|401872935": {
    "text": "NFL 🏈\n\nBrowns ML (+200)\n\nBreak-even at +200 is 33%. Elo has the Browns (1398) vs Buccaneers (1465) close enough that a single-game upset rate near that level makes the plus-money side playable.",
@@ -1817,6 +1817,41 @@
    "start": "2026-12-26T18:00-05:00",
    "written_at": null,
    "backfill": true
+  },
+  "median|nfl|401873148": {
+   "text": "NFL 🏈\n\nCardinals ML (+268)\n\nElo: ARI 1307, NO 1377, both far under the 1500 league avg. A 70-pt gap plus 48 for home gives Arizona 33.6% vs the 27.2% that +268 implies. Two 4-10 teams; Beck vs Rattler at QB, with Shough out for NO.",
+   "start": "2026-12-27T13:00-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "median|nba|401910195": {
+   "text": "NBA 🏀\n\nThunder ML (+670)\n\nPoint differential: HOU +9.2/game, OKC +2.5. That 6.7-pt gap plus ~2.5 for home projects HOU by 9.2; on a 12-pt SD, OKC wins 22.2%. +670 needs only 13.0%. Elo agrees: 1583 vs 1692 gives OKC 23.1% with home edge.",
+   "start": "2026-12-27T15:30-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "median|nba|401910196": {
+   "text": "NBA 🏀\n\nWizards ML (+389)\n\nCleveland allows 116.8 ppg, more than it scores (115.3), so its Pythagorean win% is .455. WSH (108.9/115.1) is .315. Log5 on a neutral floor puts WSH at 35.6%; even after home court, the cushion over +389's 20.4% is wide.",
+   "start": "2026-12-27T18:00-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "cukey|nhl|401893005|total|over": {
+   "text": "NHL 🏒\n\nFlyers/Blackhawks o5.5 (-142)\n\nChicago has allowed 138 goals in 36 games: 3.83/game, a -48 differential. Blend each side's GF with the other's GA (PHI 2.77/3.15, CHI 2.50/3.83) and the projection is 6.1, 0.6 over the number. -142 implies 58.7%.",
+   "start": "2026-12-27T15:00-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "cukey|nhl|401893006|total|under": {
+   "text": "NHL 🏒\n\nOilers/Blue Jackets u6.5 (-135)\n\nShot volume is low: EDM 25.4 for/26.6 against, CBJ 26.9/28.4. Blended, that's about 53.7 total shots. Season goals blend to 6.1 (EDM 3.56/2.62, CBJ 2.73/3.30), under 6.5, which needs a 7th goal to lose.",
+   "start": "2026-12-27T18:00-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "cukey|nhl|401893008|total|over": {
+   "text": "NHL 🏒\n\nStars/Canadiens o5.5 (-125)\n\nSpecial teams: Dallas' 24.5% power play meets a Montreal PK at 78.4%, and MTL gives up 3.00 GA/game. Blended season scoring (DAL 3.08/2.64, MTL 2.87/3.00) projects 5.8 goals vs 5.5. -125 implies 55.6%.",
+   "start": "2026-12-27T19:00-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "cukey|nhl|401893010|total|over": {
+   "text": "NHL 🏒\n\nSenators/Islanders o5.5 (-130)\n\nCombined scoring rate: OTT 3.16 GF/game plus NYI 2.89 is 6.05, over the line before defense. NYI allows 29.2 shots/game; blended GF/GA projects 5.8. Varlamov (.890, 3.03 GAA) would be a soft spot if he starts.",
+   "start": "2026-12-27T19:00-05:00",
+   "written_at": "2026-12-27T10:08:54-05:00"
   }
  }
 }
