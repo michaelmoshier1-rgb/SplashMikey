@@ -31,7 +31,7 @@ header{padding:14px 16px 2px;display:flex;justify-content:space-between;align-it
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
 @media (max-width:900px){nav{margin:16px 12px 12px}}
-nav#master{grid-template-columns:repeat(4,1fr);margin-bottom:8px}
+nav#master{grid-template-columns:repeat(3,1fr);margin-bottom:8px}
 nav#master button{height:34px;font-size:14px;font-weight:600;letter-spacing:.2px}
 nav#master button.on{color:var(--gold)}
 nav#master+nav#tabs{margin-top:0}
@@ -168,7 +168,7 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
-<nav id="master"><button data-m="all">+All</button><button data-m="claude">+ClaudEV</button><button data-m="dawgz">+Dawgz</button><button data-m="over">+Overrate</button></nav>
+<nav id="master"><button data-m="all">+All</button><button data-m="claude">+ClaudEV</button><button data-m="dawgz">+Dawgz</button></nav>
 <nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button><button data-t="posts" id="tposts">Posts</button></nav>
 <main id="main"></main>
 <script>
@@ -185,9 +185,10 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
-let DC = null, DZ = null, DM = null, DA = null, DO = null, MODEL = kept('smp_model', 'claude');
-if (MODEL === 'median') MODEL = 'dawgz';   // +Median now lives inside +Dawgz
-function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'over' ? (DO || empty) : MODEL === 'median' ? (DM || empty) : DC; }
+let DC = null, DZ = null, DM = null, DA = null, MODEL = kept('smp_model', 'claude');
+if (MODEL === 'median') MODEL = 'dawgz';
+if (MODEL === 'over') MODEL = 'all';            // +Overrate removed Dec 27   // +Median now lives inside +Dawgz
+function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) :  MODEL === 'median' ? (DM || empty) : DC; }
 let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
 if (!['plays', 'res', 'model', 'elo', 'posts'].includes(TAB)) TAB = 'plays';
@@ -746,7 +747,6 @@ async function load() {
   try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) DC = x; } catch (e) {}
   try { const wj = await fetch('writeups.json?t=' + t).then(r => r.ok ? r.json() : null); if (wj) WU = wj; } catch (e) {}
   try { const wa = await fetch('all.json?t=' + t).then(r => r.ok ? r.json() : null); if (wa) DA = wa; } catch (e) {}
-  try { const w = await fetch('overrate.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DO = w; } catch (e) {}
   try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
   D = pickD();
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
