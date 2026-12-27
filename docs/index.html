@@ -187,7 +187,7 @@ const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
 let DC = null, DZ = null, DM = null, DA = null, MODEL = kept('smp_model', 'claude');
 if (MODEL === 'median') MODEL = 'dawgz';
-if (MODEL === 'over') MODEL = 'all';            // +Overrate removed Dec 27   // +Median now lives inside +Dawgz
+if (MODEL === 'over') MODEL = 'all';            // +Overrate removed Dec 27
 function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) :  MODEL === 'median' ? (DM || empty) : DC; }
 let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
@@ -300,13 +300,13 @@ function dayMenu(d, bs, open, units) {
 function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
   const today_ = D.card_day || ymd(new Date());
-  const bs = (MODEL === 'dawgz' || MODEL === 'all' || MODEL === 'over') ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
+  const bs = (MODEL === 'dawgz' || MODEL === 'all') ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
     : last ? bets.filter(b => b.date === last) : [];   // the latest card stays up until the next one posts
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets${MODEL === 'median' || MODEL === 'all' || MODEL === 'over' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'all' ? 'Nothing open' : MODEL === 'over' ? 'No games today' : MODEL === 'dawgz' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
-    ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + (MODEL === 'over' ? '' : clvTodayPanel());
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">Open Bets${MODEL === 'median' || MODEL === 'all' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'all' ? 'Nothing open' : MODEL === 'dawgz' ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
+    ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + clvTodayPanel();
 }
 
 function clvTodayPanel() {
