@@ -566,7 +566,7 @@ function model() {
     const ms = (D.models || []).filter(m => bets.some(b => b.mname === m))
       .map(m => [m, confData(bets.filter(b => b.mname === m)).p]).sort((a, b) => (b[1] == null ? -1 : b[1]) - (a[1] == null ? -1 : a[1])).map(x => x[0]);
     return mbox('all', 'Overall', bets) + ms.map(m => mbox('m-' + m.replace(/\W/g, ''), m, bets.filter(b => b.mname === m))).join('') +
-      `<div class="legend">Confidence = the chance a model's true CLV (after vig) is above zero, from every bet with a closing line. ATS Tally bets at the close, so it has no CLV.</div>`;
+      `<div class="legend">Confidence = the chance a model's true CLV (after vig) is above zero, from every bet with a closing line.</div>`;
   }
   return mbox('all', 'Overall', bets) + sps.map(sp => mbox(sp, LAB[sp], bets.filter(b => b.sport === sp))).join('') +
     `<div class="legend">Confidence = the chance the card's true CLV (after vig) is above zero, from every pick with a closing line. 95% = proven. The blue band projects the next 30 days in units at the current pace and CLV.</div>`;
