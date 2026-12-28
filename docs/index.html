@@ -403,7 +403,7 @@ function streakBadge(st) {
     : `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2.5L15 4M9 20l3-2.5 3 2.5M4.3 10.3l3.7.7-1.2 3.6M19.7 13.7l-3.7-.7 1.2-3.6M4.3 13.7L8 13l-1.2-3.6M19.7 10.3L16 11l1.2 3.6"/></svg>`;
   return `<div class="stk" style="color:${c}">${ico}<span>${st.n}</span></div>`;
 }
-function results() {
+function results(opt = {}) {
   const all = D.bets || [], day = D.card_day || ymd(new Date()), S = stats(all), T = stats(all.filter(b => b.date === day));
   const pc = v => v == null ? '<span class="nil">—</span>' : `<span class="${cls(v)}">${Math.abs(v * 100).toFixed(1)}%</span>`;
   const tile = (k, s, st) => `<div class="kpi" style="position:relative">${streakBadge(st)}<div class="k">${k}</div><div class="v ${s.n ? cls(s.u) : ''}">${sg(s.u)}u</div>
@@ -419,8 +419,9 @@ function results() {
     (gs.length ? gs.map(({k, s}) => { const g = s.w + s.l + s.pu;
       return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u, 1) + 'u' : '0.0u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
       : '<tr><td class="l" colspan="5">No plays yet.</td></tr>') + `</table></div>`;
-  h += sptTable('Model', groups);
+  h += sptTable(opt.head || 'Model', groups);
   const fold = (id, title, inner) => `<details class="rfold" data-f="${id}" ${RFOLD[id] ? 'open' : ''}><summary>${title}</summary>${inner}</details>`;
+  if (opt.tail) return h + opt.tail(fold, sptTable, all);
   const sports = [...new Set(all.map(b => b.sport))].map(sp => ({k: LAB[sp] || sp.toUpperCase(), s: stats(all.filter(b => b.sport === sp))})).sort((a, b) => b.s.u - a.s.u);
   h += fold('sp', 'By sport', sptTable('Sport', sports));
   const ltype = b => (b.player || '').includes(' @ ') || b.mname ? ({spread: 'Spreads', total: 'Totals', ml: 'Moneylines'}[b.market] || b.market) : 'Props';
@@ -743,19 +744,19 @@ function undersView() {
       ${tod.length ? `<table class="blt c4">${head}${tod.map(row).join('')}</table>` : '<div class="empty">No plays yet today.</div>'}</div>`;
     return h;
   }
-  const g = bs.filter(b => b.res && b.res !== 'void'), live = g.filter(b => !b.backfill), bf = g.filter(b => b.backfill);
-  const clv = g.filter(b => b.clv_pts != null), cAvg = clv.length ? clv.reduce((a, b) => a + b.clv_pts, 0) / clv.length : null;
-  const grp = (f, lab) => { const keys = [...new Set(g.map(f))]; return keys.map(k => `<tr><td class="l">${lab(k)}</td><td>${g.filter(b => f(b) === k).length}</td><td>${rec(g.filter(b => f(b) === k))}</td></tr>`).join(''); };
-  h += `<div class="panel"><h3><span>All graded</span>${rec(g)}</h3>
-    <table class="blt"><tr><th class="l"></th><th>Bets</th><th>Record</th></tr>
-      <tr><td class="l">Live locks</td><td>${live.length}</td><td>${rec(live)}</td></tr>
-      <tr><td class="l">Backfill (consensus opener)</td><td>${bf.length}</td><td>${rec(bf)}</td></tr>
-      ${grp(b => b.rule, k => k === 'assists' ? 'Rule: assists' : 'Rule: bench')}
-      ${grp(b => b.market, k => 'Market: ' + k.toUpperCase())}</table>
-    <div class="sub2" style="margin-top:6px">${cAvg != null ? `Closing line moved ${sg(cAvg)} pts toward the under on average (${clv.length} bets).` : ''} Backfilled plays use SGO's consensus opening line, so they read a bit better than what was bettable; live locks use FanDuel's price at the scan.</div></div>`;
-  const days = [...new Set(bs.filter(b => b.res).map(b => b.date))].sort().reverse();
-  days.forEach(d => { const xs = bs.filter(b => b.date === d && b.res);
-    h += `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span>${rec(xs.filter(b => b.res !== 'void'))}</summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; });
+  const ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100);
+  const adapted = bs.map(b => Object.assign({}, b, {mname: b.backfill ? 'Backfill' : 'Live', stake: 1,
+    clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null, player: b.pick}));
+  const keepD = D; D = Object.assign({}, D, {bets: adapted});
+  h += results({head: 'Source', tail: (fold, sptTable, all) => {
+    const by = (f, lab) => [...new Set(all.map(f))].map(k => ({k: lab(k), s: stats(all.filter(b => f(b) === k))})).sort((a, b) => b.s.u - a.s.u);
+    let t = fold('ur', 'By rule', sptTable('Rule', by(b => b.rule, k => k === 'assists' ? 'Assists' : 'Bench')));
+    t += fold('um', 'By market', sptTable('Market', by(b => b.market, k => k.toUpperCase())));
+    const days = [...new Set(all.filter(b => b.res).map(b => b.date))].sort().reverse();
+    t += '<div class="sec" style="margin:14px 2px 6px">Bet log</div>' + days.map(d => { const xs = bs.filter(b => b.date === d && b.res);
+      return `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span>${rec(xs.filter(b => b.res !== 'void'))}</summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; }).join('');
+    return t; }});
+  D = keepD;
   return h;
 }
 function render() {
@@ -771,7 +772,7 @@ function render() {
   if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
   if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
   tn.style.display = MODEL === 'unders' ? 'none' : '';
-  if (MODEL === 'unders') { m.innerHTML = undersView(); m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
+  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); }
