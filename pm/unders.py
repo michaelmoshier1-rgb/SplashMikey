@@ -5,10 +5,9 @@ Rules (each player/game gets at most one bet: the qualifying market with the big
   assists assists line 10%+ above his last-10 assists average (any player)
   both need 5+ prior games with minutes; under price -160 or better; 1u flat.
 
-Backtest (SGO consensus openers, Oct 20 - Dec 27, 60k props graded from ESPN box scores): these rules were about
-+20% at the opener, but only about break-even at the closing consensus, so the edge is in betting EARLY; at
-FanDuel's late prices similar rules were +6% to +11%. Live bets use the real FanDuel (else Fanatics) price at the scan,
-so live results are the honest test. No backfill.
+Backtest note (Dec 28): SGO's 'opening' prop odds are placeholders (+100 / +100 on a guessed line) until books post, so
+the opener backtest was invalid and its backfill was removed. On real closing prices (Oct 20 - Dec 27) these rules were
+about break-even (+1% bench, +2% assists). Unproven: live results at FanDuel's real price are the test.
 
 Scans: 10:30 AM, 12:30 PM, 3:00 PM ET (each ~10 SGO objects). Each prop is locked the first scan it qualifies.
 Grading: next runs after the game, from ESPN box scores (DNP = void); closing consensus line/price fetched once for
@@ -102,6 +101,8 @@ def scan(now, state, bets):
         for p in sgo.parse_props(ev, "nba"):
             m = p["market"]
             if m not in COMP or p.get("under") is None or p["under"] < MIN_PRICE:
+                continue
+            if p["under"] == 100 and p.get("over") in (100, None):       # SGO placeholder (no real price posted yet)
                 continue
             rows = idx.get(nk(p["name"]))
             f = _form(rows or [], to_et(start).strftime("%Y-%m-%d"), m)

@@ -738,11 +738,9 @@ function fitTables(root) {   // results tables: if any number would be cut off, 
   });
 }
 let UT = kept('smp_ut', 'plays'), UV = false;
-// worst price still worth betting: break-even at a hit rate 5 pts below what these spots hit at FanDuel's lines in the backtest, never worse than -160
-function undersMin(b) {
-  const g = b.gap || 0, p = (b.rule === 'assists' ? (g < .25 ? .731 : g < .40 ? .679 : .732) : (g < .25 ? .626 : g < .40 ? .665 : .698)) - .05;
-  const a = p >= .5 ? -Math.round(100 * p / (1 - p)) : Math.round(100 * (1 - p) / p);
-  return Math.max(a, -160);
+function undersMin(b) {   // break-even at the hit rate these spots had at real closing prices (Oct-Dec), minus 2 pts
+  const p = (b.rule === 'assists' ? .599 : .574) - .02;
+  return -Math.round(100 * p / (1 - p));
 }
 function undersView() {
   const bs = (D.bets || []).slice(), today_ = ymd(new Date());
