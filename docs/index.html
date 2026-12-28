@@ -739,7 +739,7 @@ function undersView() {
   const head = '<tr><th class="l">Tip</th><th class="l">Under</th><th>Price</th><th>Result</th></tr>';
   let h = `<div class="chips" style="margin:8px 0">${[['plays', 'Plays'], ['res', 'Results']].map(([k, l]) => `<button class="chip ${UT === k ? 'on' : ''}" data-ut="${k}">${l}</button>`).join('')}</div>`;
   const ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100);
-  const adapt = b => Object.assign({}, b, {mname: `${b.rule === 'assists' ? 'Assists' : 'Bench'}${b.backfill ? ' · backfill' : ''} · L10 ${b.avg}`,
+  const adapt = b => Object.assign({}, b, {mname: `L10 avg ${b.avg}${b.backfill ? ' · backfill' : ''}`,
     player: b.player, side: 'under', clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null});
   if (UT === 'plays') {
     const keepD = D, keepM = MODEL;
