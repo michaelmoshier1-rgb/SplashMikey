@@ -75,9 +75,9 @@ def _qualifies(market, line, f):
     return None
 
 
-def scan(now, state, bets):
+def scan(now, state, bets, force=False):
     today = now.strftime("%Y-%m-%d")
-    slot = max((s for s in SLOTS if (now.hour, now.minute) >= s), default=None)
+    slot = "manual " + now.strftime("%H:%M") if force else max((s for s in SLOTS if (now.hour, now.minute) >= s), default=None)
     key = f"{today}|{slot}"
     if slot is None or key in state.setdefault("scans", {}) or not KEY:
         return 0
@@ -206,12 +206,19 @@ def export(now, bets, state):
     save(OUT, out)
 
 
-def run(now):
+def run(now, force=False):
     os.makedirs(DIR, exist_ok=True)
     state, bets = load(P_STATE, {}), load(P_BETS, {})
-    n = scan(now, state, bets)
+    n = scan(now, state, bets, force)
     gr = grade(now, state, bets)
     save(P_BETS, bets)
     save(P_STATE, state)
     export(now, bets, state)
     return dict(locked=n, graded=gr, total=len(bets))
+
+
+if __name__ == "__main__":          # one-off scan now: python -m pm.unders --scan-now
+    import sys
+    if "--scan-now" in sys.argv:
+        r = run(datetime.now(ET), force=True)
+        print("own key" if os.environ.get("SGO_API_KEY_UNDERS") else "fallback key", r, load(P_STATE, {}).get("last_error", ""))

@@ -1,0 +1,26 @@
+name: unders-scan
+# Extra +Unders scan on demand (uses +Unders' own SportsGameOdds key).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy requests
+      - env:
+          TZ: America/New_York
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+          SGO_API_KEY_UNDERS: ${{ secrets.SGO_API_KEY_UNDERS }}
+        run: python -m pm.unders --scan-now
+      - run: |
+          git config user.name "splashmikey-bot"
+          git config user.email "splashmikey-bot@users.noreply.github.com"
+          git add data/unders docs/unders.json || true
+          git commit -m "+Unders manual scan" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
