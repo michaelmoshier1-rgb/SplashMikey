@@ -43,7 +43,10 @@
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
    ],
    "min": -144,
-   "tv": "Fox"
+   "tv": "Fox",
+   "res": "loss",
+   "profit": -1.0,
+   "actual": 29.0
   },
   {
    "key": "nba|cUH5inTafZnTqu2wMuIL|DESMOND_BANE_1_NBA|ra",
