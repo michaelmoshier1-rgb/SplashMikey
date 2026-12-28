@@ -113,6 +113,9 @@ def scan(now, state, bets, force=False):
             rows = idx.get(nk(p["name"]))
             f = _form(rows or [], to_et(start).strftime("%Y-%m-%d"), m)
             q = _qualifies(m, p["line"], f)
+            if force and m in ("stl", "blk"):
+                print("  ", an, "@", hn, p["name"], m, p["line"], p["under"], "avg", f and round(f["avg"], 2), "->", q and q[0],
+                      "LOCKED ALREADY" if f"nba|{ev.get('eventID')}|{p['sgo_player']}" in bets else "")
             if not q or p["under"] < FLOOR[q[0]]:
                 continue
             k = f"nba|{ev.get('eventID')}|{p['sgo_player']}"
