@@ -171,7 +171,7 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
 <nav id="master"><button data-m="all">+All</button><button data-m="dawgz">+Median</button><button data-m="bands">+Bands</button><button data-m="unders">+Unders</button></nav>
-<nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button><button data-t="posts" id="tposts">Posts</button></nav>
+<nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="ulog" style="display:none">Bet log</button><button data-t="model">Model</button><button data-t="elo">Elo</button><button data-t="posts" id="tposts">Posts</button></nav>
 <main id="main"></main>
 <script>
 /* SplashMikey Props: NBA and NHL player props.
@@ -298,7 +298,7 @@ function dayMenu(d, bs, open, units) {
   const dc = !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : '';
   bs = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   return `<details class="day ${dc}" data-d="${d}" ${open ? 'open' : ''}><summary><span>${dl(d)}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} pending</span>` : ''}</span></summary>
-    <table class="blt${units ? ' u5' : ''}"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th>${units ? '<th>CLV</th><th>Units</th>' : '<th>Min</th><th>CLV</th>'}</tr>${logRows(bs, units)}</table></details>`;
+    <table class="blt${units ? ' u5' : ''}"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th>${units ? `<th>${UV ? 'Min' : 'CLV'}</th><th>Units</th>` : '<th>Min</th><th>CLV</th>'}</tr>${logRows(bs, units)}</table></details>`;
 }
 const etd = s => new Date(s).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
 function pendingBox(bets, today_) {     // +All: locked plays whose games are on a later date
@@ -760,15 +760,20 @@ function undersView() {
     D = keepD; MODEL = keepM; UV = false;
     return h;
   }
+  if (UT === 'ulog') {
+    const ab = bs.filter(b => b.res).map(adapt), days = [...new Set(ab.map(b => b.date))].sort().reverse();
+    if (!days.length) return h + '<div class="panel"><div class="emptymsg">No graded plays yet.</div></div>';
+    const keepM = MODEL; MODEL = 'all'; UV = true;
+    h += days.map(d => dayMenu(d, ab.filter(b => b.date === d), !!DOPEN['u' + d], true).replace('data-d="' + d + '"', 'data-d="u' + d + '"')).join('');
+    MODEL = keepM; UV = false;
+    return h;
+  }
   const adapted = bs.map(b => Object.assign({}, b, {mname: b.backfill ? 'Backfill' : 'Live', stake: 1,
     clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null, player: b.pick}));
   const keepD = D; D = Object.assign({}, D, {bets: adapted});
   h += results({head: 'Source', noTable: true, tail: (fold, sptTable, all) => {
     const by = (f, lab) => [...new Set(all.map(f))].map(k => ({k: lab(k), s: stats(all.filter(b => f(b) === k))})).sort((a, b) => b.s.u - a.s.u);
     let t = fold('um', 'By market', sptTable('Market', by(b => b.market, k => k.toUpperCase())));
-    const days = [...new Set(all.filter(b => b.res).map(b => b.date))].sort().reverse();
-    t += '<div class="sec" style="margin:14px 2px 6px">Bet log</div>' + days.map(d => { const xs = bs.filter(b => b.date === d && b.res);
-      return `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span>${rec(xs.filter(b => b.res !== 'void'))}</summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; }).join('');
     return t; }});
   D = keepD;
   return h;
@@ -786,10 +791,11 @@ function render() {
   if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
   if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
   tn.style.display = '';
-  tn.querySelectorAll('button').forEach(b => { b.style.display = MODEL === 'unders' && !['plays', 'res'].includes(b.dataset.t) ? 'none' : ''; });
+  tn.querySelectorAll('button').forEach(b => { b.style.display = MODEL === 'unders' ? (['plays', 'res', 'ulog'].includes(b.dataset.t) ? '' : 'none') : (b.dataset.t === 'ulog' ? 'none' : ''); });
   if (pb && MODEL !== 'all') pb.style.display = 'none';
-  if (MODEL === 'unders') { tn.style.gridTemplateColumns = 'repeat(2,1fr)'; if (!['plays', 'res'].includes(TAB)) TAB = 'plays'; UT = TAB; document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB)); }
-  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'plays') { fitBets(m); drawClvToday(); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d))); } if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; fitTables(d); }); fitTables(m); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
+  if (TAB === 'ulog' && MODEL !== 'unders') TAB = 'res';
+  if (MODEL === 'unders') { tn.style.gridTemplateColumns = 'repeat(3,1fr)'; if (!['plays', 'res', 'ulog'].includes(TAB)) TAB = 'plays'; UT = TAB; document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB)); }
+  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'plays') { fitBets(m); drawClvToday(); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d))); } if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; fitTables(d); }); fitTables(m); } if (UT === 'ulog') { fitTables(m); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitTables(d))); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; fitTables(d); }); fitTables(m); }
