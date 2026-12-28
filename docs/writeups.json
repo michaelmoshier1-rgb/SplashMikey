@@ -1852,6 +1852,36 @@
    "text": "NHL 🏒\n\nSenators/Islanders o5.5 (-130)\n\nCombined scoring rate: OTT 3.16 GF/game plus NYI 2.89 is 6.05, over the line before defense. NYI allows 29.2 shots/game; blended GF/GA projects 5.8. Varlamov (.890, 3.03 GAA) would be a soft spot if he starts.",
    "start": "2026-12-27T19:00-05:00",
    "written_at": "2026-12-27T10:08:54-05:00"
+  },
+  "cbb|ncaab|401921704": {
+   "text": "NCAAB 🏀\n\nPurdue ML (+205)\n\nTop-30 Elo matchup: Purdue rank 8 (1715), Gonzaga rank 10 (1711), both in the same half of the elite tier. Elo gives Purdue a 51% shot on a neutral floor; +205 implies just 33%.",
+   "start": "2026-11-02T19:30-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cbb|ncaab|401920685": {
+   "text": "NCAAB 🏀\n\nMichigan ML (+260)\n\nElite-tier game between two teams in the same Elo band: Michigan 1820 (#1), UConn 1734 (#7). Rating gap says 62% on a neutral floor, the price says 28%. Too long for a matchup this close.",
+   "start": "2026-11-06T20:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cbb|ncaab|401909564": {
+   "text": "NCAAB 🏀\n\nMichigan St ML (+270)\n\nMichigan St (#12 Elo, 1724) vs Duke (#1, 1803): two top-30 teams in the same half. Elo win probability 39% on a neutral floor against a 27% break-even at +270.",
+   "start": "2026-11-10T19:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cbb|ncaab|401911251": {
+   "text": "NCAAB 🏀\n\nHigh Point ML (+260)\n\nSame-tier top-30 clash: High Point rate 1698 (#25), Saint Louis 1707 (#21). Elo puts High Point at 38% even on the road; at +260 we only need 28%. Value on the long side.",
+   "start": "2026-11-15T15:00-05:00",
+   "written_at": null,
+   "backfill": true
+  },
+  "cbb|ncaab|401909566": {
+   "text": "NCAAB 🏀\n\nIllinois ML (+350)\n\nElo has these two within one tier of the top 30: Illinois #12 (1737), Duke #3 (1788). That's a 32% Elo win chance even on the road vs 22% priced in at +350.",
+   "start": "2026-11-17T19:00-05:00",
+   "written_at": null,
+   "backfill": true
   }
  }
 }
