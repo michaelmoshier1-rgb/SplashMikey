@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import allmodels, config as C, cukey_wins, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
+from . import all_alerts, allmodels, config as C, cukey_wins, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -929,6 +929,10 @@ def main():
                 dawgz.lock(today, now)              # both rules lock once, at 8 AM
             dawgz.refresh(now)
             allmodels.build(now)                     # +All tab
+        except Exception:
+            traceback.print_exc()
+        try:
+            all_alerts.run(now)                      # ntfy: one +All alert for every newly locked play (any model)
         except Exception:
             traceback.print_exc()
         try:

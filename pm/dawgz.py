@@ -316,7 +316,8 @@ def scan_median(now):
             new.append(b)
             print("median lock:", sp, b["player"], b["pick"], price)
     if new:
-        notify(new, f"+Dawgz - {len(new)} play{'s' if len(new) != 1 else ''} locked", tag="wolf")
+        pass  # lock alerts now come from the combined +All alert (pm/all_alerts.py)
+        # notify(new, f"+Dawgz - {len(new)} play{'s' if len(new) != 1 else ''} locked", tag="wolf")
         print(f"median: locked {len(new)}")
     return new
 
@@ -341,7 +342,8 @@ def lock(date, now, v="dawgz"):
     _save(p, lk)
     print(f"{v}: {len(bets)} plays locked for {date}")
     if v == "dawgz" and bets:
-        notify(bets, f"+Dawgz - {len(bets)} play{'s' if len(bets) != 1 else ''} locked", tag="wolf")
+        pass  # lock alerts now come from the combined +All alert (pm/all_alerts.py)
+        # notify(bets, f"+Dawgz - {len(bets)} play{'s' if len(bets) != 1 else ''} locked", tag="wolf")
     return True
 
 
