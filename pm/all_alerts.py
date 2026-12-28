@@ -58,7 +58,7 @@ def run(now):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     if live and topic:
         live.sort(key=lambda b: b.get("start") or "")
-        body = "\n".join(f"{LAB.get(b['sport'], b['sport'].upper())} · {line_text(b)} · {b.get('mname', '')}".rstrip(" ·") for b in live)
+        body = "\n".join(f"{LAB.get(b['sport'], b['sport'].upper())} · {line_text(b)}" for b in live)
         msg = {"topic": topic, "title": "Play Locked" if len(live) == 1 else "Plays Locked", "message": body,
                "click": "https://michaelmoshier1-rgb.github.io/SplashMikey/"}
         try:
