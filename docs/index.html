@@ -72,6 +72,8 @@ main{padding:6px 12px 0;max-width:900px;margin:0 auto}
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:10px}
 .nums div{background:var(--card2);border-radius:9px;padding:6px 7px}.nums div span{display:block;color:var(--muted);font-size:9.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}.nums div b{font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.chip.on{color:#111;background:var(--gold);border-color:var(--gold)}
+button.chip{font-size:13px;padding:6px 14px;margin-right:6px;cursor:pointer}
 .chip{font-size:11px;font-weight:650;border-radius:999px;padding:3px 8px;background:var(--card2);color:#c9c9cd;border:1px solid var(--line)}
 .chip.g{color:var(--green);border-color:rgba(0,200,5,.35)}.chip.r{color:var(--red);border-color:rgba(255,80,0,.35)}.chip.o{color:var(--orange);border-color:rgba(255,159,10,.35)}
 .sig{display:flex;gap:4px;align-items:center;margin-top:9px;font-size:11px;color:var(--muted);flex-wrap:wrap}
@@ -725,21 +727,35 @@ function fitBets(root) {   // a bet never gets cut off: shrink just that one unt
     while (el.scrollWidth > el.clientWidth && fs > 9) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
   });
 }
+let UT = kept('smp_ut', 'plays');
 function undersView() {
-  const bs = (D.bets || []).slice(), g = bs.filter(b => ['win', 'loss', 'push'].includes(b.res));
-  const today_ = ymd(new Date());
+  const bs = (D.bets || []).slice(), today_ = ymd(new Date());
   const st_ = xs => { const w = xs.filter(b => b.res === 'win').length, l = xs.filter(b => b.res === 'loss').length, p = xs.filter(b => b.res === 'push').length, u = xs.reduce((a, b) => a + (b.profit || 0), 0); return {w, l, p, u, n: w + l + p}; };
-  const all = st_(g), roi = all.n ? all.u / all.n * 100 : 0;
-  const clv = g.filter(b => b.clv_pts != null), cAvg = clv.length ? clv.reduce((a, b) => a + b.clv_pts, 0) / clv.length : null;
-  const row = b => `<tr><td class="l" style="color:var(--muted);white-space:nowrap">${tm(b.start)}</td><td class="l bet">${b.pick}<span class="tm2">${b.game} · ${b.rule === 'assists' ? 'Assists' : 'Bench'} · L10 avg ${b.avg} · ${b.mpg} min</span></td><td>${b.price > 0 ? '+' + b.price : b.price}</td><td class="${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : ''}">${b.res ? (b.res === 'void' ? 'void' : `${b.actual ?? ''} · ${sg(b.profit || 0)}u`) : '—'}</td></tr>`;
+  const rec = xs => { const s = st_(xs); return s.n ? `<span class="${cls(s.u)}">${s.w}-${s.l}${s.p ? '-' + s.p : ''} · ${sg(s.u)}u · ${sg(s.u / s.n * 100, 1)}%</span>` : '<span style="color:var(--muted)">—</span>'; };
+  const tag = b => b.backfill ? `<span class="tm2" style="color:var(--muted)">${b.price_src && b.price_src.includes('morning') ? 'morning scan (backfill)' : 'backfill'}</span>` : '';
+  const row = b => `<tr><td class="l" style="color:var(--muted);white-space:nowrap">${tm(b.start)}</td><td class="l bet">${b.pick}<span class="tm2">${b.game} · ${b.rule === 'assists' ? 'Assists' : 'Bench'} · L10 avg ${b.avg} · ${b.mpg} min</span>${tag(b)}</td><td>${b.price > 0 ? '+' + b.price : b.price}</td><td class="${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : ''}">${b.res ? (b.res === 'void' ? 'void' : `${b.actual ?? ''} · ${sg(b.profit || 0)}u`) : '—'}</td></tr>`;
   const head = '<tr><th class="l">Tip</th><th class="l">Under</th><th>Price</th><th>Result</th></tr>';
-  let h = `<div class="panel"><h3><span>+Unders · NBA player props</span><span class="${cls(all.u)}">${all.n ? `${all.w}-${all.l}${all.p ? '-' + all.p : ''} · ${sg(all.u)}u · ${sg(roi)}%` : 'No graded bets yet'}</span></h3>
-    <div class="sub2">Unders where the line sits above the player's last-10 average: bench players (under 24 min) with the line 15%+ above, or any assists line 10%+ above. One prop per player per game, FanDuel price at the scan (10:30 AM, 12:30 PM, 3 PM ET), 1u. ${cAvg != null ? `Line moved ${sg(cAvg)} pts in our favour on average by close (${clv.length} bets).` : ''}</div></div>`;
-  const tod = bs.filter(b => b.date >= today_ && !b.res);
-  h += `<details class="day" data-d="open" ${DOPEN.open !== false ? 'open' : ''}><summary><span class="obh">Today</span><span style="color:var(--muted)">${tod.length ? tod.length + ' open' : 'Scans 10:30 AM · 12:30 PM · 3 PM'}</span></summary>${tod.length ? `<table class="blt c4">${head}${tod.map(row).join('')}</table>` : ''}</details>`;
+  let h = `<div class="chips" style="margin:8px 0">${[['plays', 'Plays'], ['res', 'Results']].map(([k, l]) => `<button class="chip ${UT === k ? 'on' : ''}" data-ut="${k}">${l}</button>`).join('')}</div>`;
+  if (UT === 'plays') {
+    const tod = bs.filter(b => b.date === today_ || (b.date > today_ && !b.res));
+    h += `<div class="panel"><h3><span>Today · NBA prop unders</span>${rec(tod.filter(b => b.res && b.res !== 'void'))}</h3>
+      <div class="sub2">Bench players (under 24 min) with the line 15%+ above their last-10 average, or any assists line 10%+ above. One prop per player per game, 1u. Scans 10:30 AM · 12:30 PM · 3 PM ET at FanDuel's price.</div>
+      ${tod.length ? `<table class="blt c4">${head}${tod.map(row).join('')}</table>` : '<div class="empty">No plays yet today.</div>'}</div>`;
+    return h;
+  }
+  const g = bs.filter(b => b.res && b.res !== 'void'), live = g.filter(b => !b.backfill), bf = g.filter(b => b.backfill);
+  const clv = g.filter(b => b.clv_pts != null), cAvg = clv.length ? clv.reduce((a, b) => a + b.clv_pts, 0) / clv.length : null;
+  const grp = (f, lab) => { const keys = [...new Set(g.map(f))]; return keys.map(k => `<tr><td class="l">${lab(k)}</td><td>${g.filter(b => f(b) === k).length}</td><td>${rec(g.filter(b => f(b) === k))}</td></tr>`).join(''); };
+  h += `<div class="panel"><h3><span>All graded</span>${rec(g)}</h3>
+    <table class="blt"><tr><th class="l"></th><th>Bets</th><th>Record</th></tr>
+      <tr><td class="l">Live locks</td><td>${live.length}</td><td>${rec(live)}</td></tr>
+      <tr><td class="l">Backfill (consensus opener)</td><td>${bf.length}</td><td>${rec(bf)}</td></tr>
+      ${grp(b => b.rule, k => k === 'assists' ? 'Rule: assists' : 'Rule: bench')}
+      ${grp(b => b.market, k => 'Market: ' + k.toUpperCase())}</table>
+    <div class="sub2" style="margin-top:6px">${cAvg != null ? `Closing line moved ${sg(cAvg)} pts toward the under on average (${clv.length} bets).` : ''} Backfilled plays use SGO's consensus opening line, so they read a bit better than what was bettable; live locks use FanDuel's price at the scan.</div></div>`;
   const days = [...new Set(bs.filter(b => b.res).map(b => b.date))].sort().reverse();
-  days.forEach(d => { const xs = bs.filter(b => b.date === d && b.res), s = st_(xs.filter(b => b.res !== 'void'));
-    h += `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span><span class="${cls(s.u)}">${s.w}-${s.l}${s.p ? '-' + s.p : ''} · ${sg(s.u)}u</span></summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; });
+  days.forEach(d => { const xs = bs.filter(b => b.date === d && b.res);
+    h += `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span>${rec(xs.filter(b => b.res !== 'void'))}</summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; });
   return h;
 }
 function render() {
@@ -755,7 +771,7 @@ function render() {
   if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
   if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
   tn.style.display = MODEL === 'unders' ? 'none' : '';
-  if (MODEL === 'unders') { m.innerHTML = undersView(); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
+  if (MODEL === 'unders') { m.innerHTML = undersView(); m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); }
