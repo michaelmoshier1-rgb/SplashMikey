@@ -46,9 +46,9 @@ def run(now):
         body = f"{play} | +{(b.get('profit') or 0):.1f}u ✅"
         ok = True
         if topic:
-            req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), method="POST",
-                                         headers={"Title": "Cukey_ winner", "Tags": "white_check_mark,cucumber",
-                                                  "Click": "https://therealcukey.github.io/"})
+            msg = {"topic": topic, "title": "✅", "message": body, "click": "https://therealcukey.github.io/"}
+            req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode("utf-8"), method="POST",
+                                         headers={"Content-Type": "application/json"})   # JSON publish: emoji title
             try:
                 urllib.request.urlopen(req, timeout=15)
             except Exception as e:
