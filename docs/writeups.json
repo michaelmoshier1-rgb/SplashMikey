@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:08:54-05:00",
+ "updated": "2026-12-28T09:10:33-05:00",
  "posts": {
   "median|nfl|401872935": {
    "text": "NFL 🏈\n\nBrowns ML (+200)\n\nBreak-even at +200 is 33%. Elo has the Browns (1398) vs Buccaneers (1465) close enough that a single-game upset rate near that level makes the plus-money side playable.",
@@ -1882,6 +1882,16 @@
    "start": "2026-11-17T19:00-05:00",
    "written_at": null,
    "backfill": true
+  },
+  "median|nba|401910209": {
+   "text": "NBA 🏀\n\nWarriors ML (+314)\n\nPer-game margin: GS -0.7 (113.1 for, 113.8 against) vs PHX -1.8, yet GS is priced at 24%. Elo (1407 vs 1497) still gives GS 28% with a 70-pt home edge. Suns also miss Brooks and Mark Williams.",
+   "start": "2026-12-28T21:00-05:00",
+   "written_at": "2026-12-28T09:10:33-05:00"
+  },
+  "cukey|nhl|401893015|total|under": {
+   "text": "NHL 🏒\n\nOilers/Capitals u6.5 (-125)\n\nLast 10 games: EDM 3.3 GF/1.8 GA, WSH 3.9 GF/2.2 GA. Crossing those rates projects 5.6 goals, nearly one under 6.5. EDM allows 2.63 GA (2nd) and takes 25.5 shots (28th) into a WSH D allowing 25.6 (6th).",
+   "start": "2026-12-28T19:00-05:00",
+   "written_at": "2026-12-28T09:10:33-05:00"
   }
  }
 }
