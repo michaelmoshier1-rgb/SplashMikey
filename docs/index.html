@@ -729,6 +729,14 @@ function fitBets(root) {   // a bet never gets cut off: shrink just that one unt
     while (el.scrollWidth > el.clientWidth && fs > 9) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
   });
 }
+function fitTables(root) {   // results tables: if any number would be cut off, shrink that table's numbers together until all fit
+  root.querySelectorAll('table.spt').forEach(t => {
+    const cells = [...t.querySelectorAll('td:not(.l)')]; cells.forEach(c => c.style.fontSize = '');
+    if (!cells.length || !cells[0].clientWidth) return;
+    let fs = parseFloat(getComputedStyle(cells[0]).fontSize);
+    while (cells.some(c => c.scrollWidth > c.clientWidth + 0.5) && fs > 8) { fs -= 0.5; cells.forEach(c => c.style.fontSize = fs + 'px'); }
+  });
+}
 let UT = kept('smp_ut', 'plays'), UV = false;
 // worst price still worth betting: break-even at a hit rate 5 pts below what these spots hit at FanDuel's lines in the backtest, never worse than -160
 function undersMin(b) {
@@ -759,8 +767,7 @@ function undersView() {
   const keepD = D; D = Object.assign({}, D, {bets: adapted});
   h += results({head: 'Source', tail: (fold, sptTable, all) => {
     const by = (f, lab) => [...new Set(all.map(f))].map(k => ({k: lab(k), s: stats(all.filter(b => f(b) === k))})).sort((a, b) => b.s.u - a.s.u);
-    let t = fold('ur', 'By rule', sptTable('Rule', by(b => b.rule, k => k === 'assists' ? 'Assists' : 'Bench')));
-    t += fold('um', 'By market', sptTable('Market', by(b => b.market, k => k.toUpperCase())));
+    let t = fold('um', 'By market', sptTable('Market', by(b => b.market, k => k.toUpperCase())));
     const days = [...new Set(all.filter(b => b.res).map(b => b.date))].sort().reverse();
     t += '<div class="sec" style="margin:14px 2px 6px">Bet log</div>' + days.map(d => { const xs = bs.filter(b => b.date === d && b.res);
       return `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span>${rec(xs.filter(b => b.res !== 'void'))}</summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; }).join('');
@@ -781,10 +788,10 @@ function render() {
   if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
   if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
   tn.style.display = MODEL === 'unders' ? 'none' : '';
-  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'plays') { fitBets(m); drawClvToday(); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d))); } if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
+  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'plays') { fitBets(m); drawClvToday(); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d))); } if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; fitTables(d); }); fitTables(m); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
   if (TAB === 'plays') drawClvToday();
-  if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); }
+  if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; fitTables(d); }); fitTables(m); }
   m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); });
   m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; }));
   if (TAB === 'model') drawModel();
