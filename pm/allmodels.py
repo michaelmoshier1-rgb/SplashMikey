@@ -12,7 +12,7 @@ from .util import am_to_prob
 OUT = os.path.join(C.DOCS, "all.json")
 SERIES = os.path.join(C.DATA, "all_clv.json")
 ATS = "https://raw.githubusercontent.com/michaelmoshier1-rgb/ats-tally/main/docs/nba.json"
-MODELS = ["Dawgz", "Median", "NHL Totals"]   # ATS Tally removed Dec 27 (its own page keeps running)
+MODELS = ["Median", "NHL Totals"]   # ATS Tally removed Dec 27 (its own page keeps running)
 
 
 def _load(p, d):

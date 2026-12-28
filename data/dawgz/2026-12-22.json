@@ -37,43 +37,6 @@
    "profit": 2.0,
    "clv": -0.0084,
    "close": 195.0
-  },
-  {
-   "key": "dawgz|nhl|401892992",
-   "date": "2026-12-22",
-   "sport": "nhl",
-   "game": "401892992",
-   "start": "2026-12-22T21:40-05:00",
-   "side": "over",
-   "price": 102.0,
-   "ml_home": 102.0,
-   "ml_away": -122.0,
-   "player": "SJ @ SEA",
-   "pick": "SEA ML",
-   "team": "SEA",
-   "opp": "SJ",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sea.png"
-   ],
-   "tv": "ESPN+",
-   "elo": [
-    1448,
-    1435
-   ],
-   "rec": [
-    "15-13-7",
-    "18-18-3"
-   ],
-   "at": "2026-12-22T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "live_clv": -0.0211,
-   "clv": -0.0211,
-   "close": 102.0,
-   "res": "loss",
-   "profit": -1.0,
-   "rule": "dawgz"
   }
  ]
 }

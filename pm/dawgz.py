@@ -330,7 +330,7 @@ def lock(date, now, v="dawgz"):
         return False
     have = {(b["sport"], str(b["game"])) for b in lk["bets"]}
     bets = []
-    for rule, picks in (("dawgz", pick_games(date, now)), ("median", pick_big(date, now))):   # Dec 24: both rules at 8 AM
+    for rule, picks in (("median", pick_big(date, now)),):   # Dec 27: only the Median rule (the Dawgz rule was retired)
         for b in picks:
             if (b["sport"], str(b["game"])) in have:
                 continue

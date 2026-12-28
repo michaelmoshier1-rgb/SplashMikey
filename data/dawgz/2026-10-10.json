@@ -2,44 +2,5 @@
  "date": "2026-10-10",
  "locked_at": "2026-10-10T08:00-05:00",
  "backfill": true,
- "bets": [
-  {
-   "key": "dawgz|nhl|401891805",
-   "date": "2026-10-10",
-   "sport": "nhl",
-   "game": "401891805",
-   "start": "2026-10-10T18:00-04:00",
-   "side": "under",
-   "price": 124.0,
-   "ml_home": -148.0,
-   "ml_away": 124.0,
-   "player": "MIN @ FLA",
-   "pick": "MIN ML",
-   "team": "FLA",
-   "opp": "MIN",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png"
-   ],
-   "tv": null,
-   "elo": [
-    1524,
-    1506
-   ],
-   "rec": [
-    "0-2",
-    "1-0"
-   ],
-   "at": "2026-10-10T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 1.24,
-   "clv": 0.0021,
-   "close": 114.0,
-   "rule": "dawgz"
-  }
- ]
+ "bets": []
 }

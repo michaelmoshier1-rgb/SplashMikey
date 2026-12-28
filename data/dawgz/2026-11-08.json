@@ -4,44 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "dawgz|nhl|401892675",
-   "date": "2026-11-08",
-   "sport": "nhl",
-   "game": "401892675",
-   "start": "2026-11-08T15:30-05:00",
-   "side": "over",
-   "price": -108.0,
-   "ml_home": -108.0,
-   "ml_away": -112.0,
-   "player": "VGK @ BUF",
-   "pick": "BUF ML",
-   "team": "BUF",
-   "opp": "VGK",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/buf.png"
-   ],
-   "tv": null,
-   "elo": [
-    1535,
-    1534
-   ],
-   "rec": [
-    "7-7",
-    "9-6"
-   ],
-   "at": "2026-11-08T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0453,
-   "close": 102.0,
-   "rule": "dawgz"
-  },
-  {
    "key": "median|nba|401909948",
    "date": "2026-11-08",
    "sport": "nba",
@@ -76,82 +38,6 @@
    "profit": -1.0,
    "clv": 0.0007,
    "close": 248.0
-  },
-  {
-   "key": "dawgz|nhl|401892679",
-   "date": "2026-11-08",
-   "sport": "nhl",
-   "game": "401892679",
-   "start": "2026-11-08T20:00-05:00",
-   "side": "under",
-   "price": 114.0,
-   "ml_home": -135.0,
-   "ml_away": 114.0,
-   "player": "PIT @ ANA",
-   "pick": "PIT ML",
-   "team": "ANA",
-   "opp": "PIT",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
-   ],
-   "tv": null,
-   "elo": [
-    1484,
-    1479
-   ],
-   "rec": [
-    "4-10",
-    "7-8"
-   ],
-   "at": "2026-11-08T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": 0.011,
-   "close": 100.0,
-   "rule": "dawgz"
-  },
-  {
-   "key": "dawgz|nba|401909950",
-   "date": "2026-11-08",
-   "sport": "nba",
-   "game": "401909950",
-   "start": "2026-11-08T21:00-05:00",
-   "side": "over",
-   "price": 101.0,
-   "ml_home": 101.0,
-   "ml_away": -120.0,
-   "player": "NO @ LAC",
-   "pick": "LAC ML",
-   "team": "LAC",
-   "opp": "NO",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
-   ],
-   "tv": null,
-   "elo": [
-    1440,
-    1419
-   ],
-   "rec": [
-    "1-7",
-    "4-5"
-   ],
-   "at": "2026-11-08T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 1.01,
-   "clv": -0.0382,
-   "close": 109.0,
-   "rule": "dawgz"
   },
   {
    "key": "median|nba|401909951",

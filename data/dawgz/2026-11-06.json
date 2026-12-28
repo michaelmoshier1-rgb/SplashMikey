@@ -4,44 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "dawgz|nhl|401892661",
-   "date": "2026-11-06",
-   "sport": "nhl",
-   "game": "401892661",
-   "start": "2026-11-06T20:00-05:00",
-   "side": "under",
-   "price": -105.0,
-   "ml_home": -115.0,
-   "ml_away": -105.0,
-   "player": "ANA @ CGY",
-   "pick": "ANA ML",
-   "team": "CGY",
-   "opp": "ANA",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
-   ],
-   "tv": null,
-   "elo": [
-    1475,
-    1474
-   ],
-   "rec": [
-    "6-8",
-    "7-6"
-   ],
-   "at": "2026-11-06T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.952,
-   "clv": -0.0843,
-   "close": 124.0,
-   "rule": "dawgz"
-  },
-  {
    "key": "median|nba|401909290",
    "date": "2026-11-06",
    "sport": "nba",

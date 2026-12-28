@@ -38,44 +38,6 @@
    "profit": 3.68,
    "clv": 0.0098,
    "close": 330.0
-  },
-  {
-   "key": "dawgz|nhl|401892778",
-   "date": "2026-11-23",
-   "sport": "nhl",
-   "game": "401892778",
-   "start": "2026-11-23T21:40-05:00",
-   "side": "under",
-   "price": -105.0,
-   "ml_home": -115.0,
-   "ml_away": -105.0,
-   "player": "ANA @ SEA",
-   "pick": "ANA ML",
-   "team": "SEA",
-   "opp": "ANA",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png"
-   ],
-   "tv": null,
-   "elo": [
-    1469,
-    1455
-   ],
-   "rec": [
-    "9-13",
-    "8-9"
-   ],
-   "at": "2026-11-23T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.0296,
-   "close": -102.0,
-   "rule": "dawgz"
   }
  ]
 }

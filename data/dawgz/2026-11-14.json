@@ -2,44 +2,5 @@
  "date": "2026-11-14",
  "locked_at": "2026-11-14T08:00-05:00",
  "backfill": true,
- "bets": [
-  {
-   "key": "dawgz|nhl|401892711",
-   "date": "2026-11-14",
-   "sport": "nhl",
-   "game": "401892711",
-   "start": "2026-11-14T19:00-05:00",
-   "side": "under",
-   "price": -102.0,
-   "ml_home": -118.0,
-   "ml_away": -102.0,
-   "player": "COL @ MTL",
-   "pick": "COL ML",
-   "team": "MTL",
-   "opp": "COL",
-   "home": false,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png"
-   ],
-   "tv": null,
-   "elo": [
-    1563,
-    1546
-   ],
-   "rec": [
-    "9-9",
-    "11-6"
-   ],
-   "at": "2026-11-14T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "win",
-   "profit": 0.98,
-   "clv": -0.0477,
-   "close": 110.0,
-   "rule": "dawgz"
-  }
- ]
+ "bets": []
 }

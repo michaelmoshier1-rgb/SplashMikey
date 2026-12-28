@@ -75,7 +75,7 @@
    "profit": 2.05,
    "clv": 0.0176,
    "close": 178.0,
-   "rule": "dawgz"
+   "rule": "median"
   },
   {
    "key": "median|nba|401909913",

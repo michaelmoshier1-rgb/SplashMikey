@@ -4,44 +4,6 @@
  "backfill": true,
  "bets": [
   {
-   "key": "dawgz|nhl|401892818",
-   "date": "2026-11-28",
-   "sport": "nhl",
-   "game": "401892818",
-   "start": "2026-11-28T19:30-05:00",
-   "side": "over",
-   "price": -108.0,
-   "ml_home": -108.0,
-   "ml_away": -112.0,
-   "player": "NYI @ PHI",
-   "pick": "PHI ML",
-   "team": "PHI",
-   "opp": "NYI",
-   "home": true,
-   "logos": [
-    "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png"
-   ],
-   "tv": null,
-   "elo": [
-    1487,
-    1484
-   ],
-   "rec": [
-    "10-14",
-    "11-12"
-   ],
-   "at": "2026-11-28T08:00-05:00",
-   "src": "dawgz",
-   "market": "ml",
-   "backfill": true,
-   "price_src": "open",
-   "res": "loss",
-   "profit": -1.0,
-   "clv": -0.062,
-   "close": 110.0,
-   "rule": "dawgz"
-  },
-  {
    "key": "median|nba|401910050",
    "date": "2026-11-28",
    "sport": "nba",
