@@ -55,7 +55,7 @@ def props(ev, sport):
                     "score": ov.get("score")})
     return out
 
-LEAGUE = {"nba": "NBA", "nhl": "NHL"}
+LEAGUE = {"nba": "NBA", "nhl": "NHL", "nfl": "NFL"}
 
 
 def main(sport, start, end):
