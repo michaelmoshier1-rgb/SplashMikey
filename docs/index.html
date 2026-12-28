@@ -265,6 +265,7 @@ function playCard(p0, asClaude) {
     ${noteHtml(p)}</div>`;
 }
 function betText(b) {
+  if (b.rule && b.pick) return b.pick;
   const f = v => v === 0 ? 'PK' : (v > 0 ? '+' : '') + ln(v);
   const gl = (b.player || '').includes(' @ ');
   if (gl && b.market === 'total') { const [aw, hm] = b.player.split(' @ '); return `${aw}/${hm} ${b.side === 'over' ? 'O' : 'U'} ${ln(b.line)}`; }
@@ -737,14 +738,16 @@ function undersView() {
   const row = b => `<tr><td class="l" style="color:var(--muted);white-space:nowrap">${tm(b.start)}</td><td class="l bet">${b.pick}<span class="tm2">${b.game} · ${b.rule === 'assists' ? 'Assists' : 'Bench'} · L10 avg ${b.avg} · ${b.mpg} min</span>${tag(b)}</td><td>${b.price > 0 ? '+' + b.price : b.price}</td><td class="${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : ''}">${b.res ? (b.res === 'void' ? 'void' : `${b.actual ?? ''} · ${sg(b.profit || 0)}u`) : '—'}</td></tr>`;
   const head = '<tr><th class="l">Tip</th><th class="l">Under</th><th>Price</th><th>Result</th></tr>';
   let h = `<div class="chips" style="margin:8px 0">${[['plays', 'Plays'], ['res', 'Results']].map(([k, l]) => `<button class="chip ${UT === k ? 'on' : ''}" data-ut="${k}">${l}</button>`).join('')}</div>`;
+  const ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100);
+  const adapt = b => Object.assign({}, b, {mname: `${b.rule === 'assists' ? 'Assists' : 'Bench'}${b.backfill ? ' · backfill' : ''} · L10 ${b.avg}`,
+    player: b.player, side: 'under', clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null});
   if (UT === 'plays') {
-    const tod = bs.filter(b => b.date === today_ || (b.date > today_ && !b.res));
-    h += `<div class="panel"><h3><span>Today · NBA prop unders</span>${rec(tod.filter(b => b.res && b.res !== 'void'))}</h3>
-      <div class="sub2">Bench players (under 24 min) with the line 15%+ above their last-10 average, or any assists line 10%+ above. One prop per player per game, 1u. Scans 10:30 AM · 12:30 PM · 3 PM ET at FanDuel's price.</div>
-      ${tod.length ? `<table class="blt c4">${head}${tod.map(row).join('')}</table>` : '<div class="empty">No plays yet today.</div>'}</div>`;
+    const keepD = D, keepM = MODEL;
+    D = Object.assign({}, D, {bets: bs.map(adapt), card_day: today_}); MODEL = 'all';
+    h += plays();
+    D = keepD; MODEL = keepM;
     return h;
   }
-  const ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100);
   const adapted = bs.map(b => Object.assign({}, b, {mname: b.backfill ? 'Backfill' : 'Live', stake: 1,
     clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null, player: b.pick}));
   const keepD = D; D = Object.assign({}, D, {bets: adapted});
@@ -772,7 +775,7 @@ function render() {
   if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
   if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
   tn.style.display = MODEL === 'unders' ? 'none' : '';
-  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
+  if (MODEL === 'unders') { m.innerHTML = undersView(); if (UT === 'plays') { fitBets(m); drawClvToday(); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d))); } if (UT === 'res') { const kd = D, ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100); D = Object.assign({}, D, {bets: (D.bets || []).map(b => Object.assign({}, b, {stake: 1}))}); drawPL(); D = kd; m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); }); m.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); } m.querySelectorAll('[data-ut]').forEach(b => b.onclick = () => { UT = b.dataset.ut; keep('smp_ut', UT); render(); }); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); }
