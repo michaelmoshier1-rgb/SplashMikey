@@ -1,0 +1,29 @@
+name: props-history
+# One-off pull of this season's finished NBA/NHL player props (open + close lines) for the props backtest.
+on:
+  workflow_dispatch:
+    inputs:
+      sport: {description: "nba or nhl", default: "nba"}
+      start: {description: "YYYY-MM-DD", default: "2026-10-20"}
+      end: {description: "YYYY-MM-DD", default: "2026-12-28"}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install numpy requests
+      - env:
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+        run: python -m pm.props_hist "${{ inputs.sport }}" "${{ inputs.start }}" "${{ inputs.end }}"
+      - if: always()
+        run: |
+          git config user.name "splashmikey-bot"
+          git config user.email "splashmikey-bot@users.noreply.github.com"
+          git add data/props_hist || true
+          git commit -m "props history ${{ inputs.sport }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
