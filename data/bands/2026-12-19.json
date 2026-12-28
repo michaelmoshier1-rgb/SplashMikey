@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-19",
+ "bets": [
+  {
+   "key": "bands|nfl|401873126",
+   "date": "2026-12-19",
+   "sport": "nfl",
+   "game": "401873126",
+   "start": "2026-12-19T20:20-05:00",
+   "side": "under",
+   "price": 145.0,
+   "ml_home": -172.0,
+   "ml_away": 145.0,
+   "player": "CHI @ BUF",
+   "pick": "CHI ML",
+   "team": "BUF",
+   "opp": "CHI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+   ],
+   "tv": "CBS",
+   "elo": [
+    1675,
+    1712
+   ],
+   "band_info": {
+    "rank": [
+     2,
+     3
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-12-19T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0227,
+   "close": 149.0
+  },
+  {
+   "key": "bands|ncaab|401921677",
+   "date": "2026-12-19",
+   "sport": "ncaab",
+   "game": "401921677",
+   "start": "2026-12-19T22:00-05:00",
+   "side": "over",
+   "price": 169.0,
+   "ml_home": 169.0,
+   "ml_away": -207.0,
+   "player": "BYU @ SDSU",
+   "pick": "SDSU ML",
+   "team": "SDSU",
+   "opp": "BYU",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
+   ],
+   "tv": "USA Net",
+   "elo": [
+    1704,
+    1720
+   ],
+   "band_info": {
+    "rank": [
+     50,
+     42
+    ],
+    "teams": 411,
+    "gap_sd": 0.12
+   },
+   "at": "2026-12-19T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.69,
+   "clv": 0.3141,
+   "close": -252.0
+  }
+ ],
+ "locked_at": "2026-12-19T08:00-05:00"
+}

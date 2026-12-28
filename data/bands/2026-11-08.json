@@ -1,0 +1,93 @@
+{
+ "date": "2026-11-08",
+ "bets": [
+  {
+   "key": "bands|nfl|401873044",
+   "date": "2026-11-08",
+   "sport": "nfl",
+   "game": "401873044",
+   "start": "2026-11-08T13:00-05:00",
+   "side": "under",
+   "price": 195.0,
+   "ml_home": -238.0,
+   "ml_away": 195.0,
+   "player": "NYG @ PHI",
+   "pick": "NYG ML",
+   "team": "PHI",
+   "opp": "NYG",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+   ],
+   "tv": null,
+   "elo": [
+    1451,
+    1432
+   ],
+   "band_info": {
+    "rank": [
+     23,
+     18
+    ],
+    "teams": 32,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-11-08T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.95,
+   "clv": 0.244,
+   "close": -155.0
+  },
+  {
+   "key": "bands|ncaab|401920424",
+   "date": "2026-11-08",
+   "sport": "ncaab",
+   "game": "401920424",
+   "start": "2026-11-08T13:00-05:00",
+   "side": "under",
+   "price": 142.0,
+   "ml_home": -170.0,
+   "ml_away": 142.0,
+   "player": "ARK @ UVA",
+   "pick": "ARK ML",
+   "team": "UVA",
+   "opp": "ARK",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/8.png"
+   ],
+   "tv": null,
+   "elo": [
+    1712,
+    1712
+   ],
+   "band_info": {
+    "rank": [
+     15,
+     14
+    ],
+    "teams": 397,
+    "gap_sd": 0.01
+   },
+   "at": "2026-11-08T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0357,
+   "close": 154.0
+  }
+ ],
+ "locked_at": "2026-11-08T08:00-05:00"
+}

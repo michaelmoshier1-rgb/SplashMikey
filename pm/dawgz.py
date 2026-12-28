@@ -18,7 +18,7 @@ SEASON = {"nfl": "2026-08-01", "ncaaf": "2026-08-01", "nba": "2026-10-01", "nhl"
 DIR = os.path.join(C.DATA, "dawgz")
 OUT = os.path.join(C.DOCS, "dawgz.json")
 # +Median: underdogs of +200 or longer, only when both teams are on the same side of their league's median Elo. Same 8 AM lock, sports, prices and grading as +Dawgz.
-VARIANTS = {"dawgz": (DIR, OUT)}          # Dec 24: +Median folded into +Dawgz (same bets file, page and alerts)
+VARIANTS = {"dawgz": (DIR, OUT), "bands": (os.path.join(C.DATA, "bands"), os.path.join(C.DOCS, "bands.json"))}          # Dec 24: +Median folded into +Dawgz (same bets file, page and alerts)
 BIG_MIN = 200
 MIN_GAMES = {"nfl": 8, "ncaaf": 3, "nba": 10, "ncaab": 3, "nhl": 20, "atp": 20, "wta": 20}   # same lists as the Elo tab
 MEDIAN_SPORTS = ["nfl", "nba", "nhl"]                        # +Median: pro leagues only (no college, no tennis)
@@ -448,8 +448,8 @@ def refresh(now, v="dawgz"):
         hist = {k: v for k, v in hist.items() if k >= (now - timedelta(days=3)).strftime("%Y-%m-%d")}
         _save(os.path.join(DIR, "clv_series.json"), hist)
     data = {"updated": now.isoformat(timespec="minutes"), "slate": card_day, "card_day": card_day, "scan_hours": [LOCK_HOUR],
-            "labels": {sp: {"ml": "Moneyline"} for sp in SPORTS}, "board": [], "today_clv": hist.get(card_day, []),
+            "labels": {sp: {"ml": "Moneyline"} for sp in sorted({b["sport"] for b in bets} | set(SPORTS))}, "board": [], "today_clv": hist.get(card_day, []),
             "bets": sorted(bets, key=lambda b: (b["date"], b.get("start") or "")), "stats": {}, "model": v}
     with open(OUT, "w") as f:
         json.dump(data, f, separators=(",", ":"))
-    print(f"dawgz: page {len(bets)} bets")
+    print(f"{v}: page {len(bets)} bets")

@@ -1,0 +1,92 @@
+{
+ "date": "2026-10-11",
+ "bets": [
+  {
+   "key": "bands|nfl|401872992",
+   "date": "2026-10-11",
+   "sport": "nfl",
+   "game": "401872992",
+   "start": "2026-10-11T16:25-04:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -198.0,
+   "ml_away": 164.0,
+   "player": "SF @ SEA",
+   "pick": "SF ML",
+   "team": "SEA",
+   "opp": "SF",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+   ],
+   "tv": null,
+   "elo": [
+    1629,
+    1683
+   ],
+   "band_info": {
+    "rank": [
+     1,
+     3
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-10-11T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.64,
+   "clv": 0.0216,
+   "close": 140.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26OCT11ZHEAND",
+   "date": "2026-10-11",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26OCT11ZHEAND",
+   "start": "2026-10-11T10:30-04:00",
+   "side": "under",
+   "price": 163.0,
+   "ml_home": -170.0,
+   "ml_away": 163.0,
+   "player": "Zheng @ Andreeva",
+   "pick": "Zheng ML",
+   "team": "Andreeva",
+   "opp": "Zheng",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2006,
+    2055
+   ],
+   "band_info": {
+    "rank": [
+     8,
+     14
+    ],
+    "teams": 303,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-10-11T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.63
+  }
+ ],
+ "locked_at": "2026-10-11T08:00-05:00"
+}

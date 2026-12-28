@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-23",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG23GAUPEG",
+   "date": "2026-08-23",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG23GAUPEG",
+   "start": "2026-08-23T22:00-04:00",
+   "side": "under",
+   "price": 150.0,
+   "ml_home": -156.0,
+   "ml_away": 150.0,
+   "player": "Pegula @ Gauff",
+   "pick": "Pegula ML",
+   "team": "Gauff",
+   "opp": "Pegula",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2144,
+    2138
+   ],
+   "band_info": {
+    "rank": [
+     3,
+     2
+    ],
+    "teams": 294,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-08-23T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0058,
+   "close": 144.0
+  }
+ ],
+ "locked_at": "2026-08-23T08:00-05:00"
+}

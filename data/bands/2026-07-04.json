@@ -1,0 +1,92 @@
+{
+ "date": "2026-07-04",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUL04CIRNOS",
+   "date": "2026-07-04",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL04CIRNOS",
+   "start": "2026-07-04T09:00-04:00",
+   "side": "over",
+   "price": 163.0,
+   "ml_home": 163.0,
+   "ml_away": -170.0,
+   "player": "Noskova @ Cirstea",
+   "pick": "Cirstea ML",
+   "team": "Cirstea",
+   "opp": "Noskova",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2008,
+    1947
+   ],
+   "band_info": {
+    "rank": [
+     13,
+     18
+    ],
+    "teams": 281,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-07-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0037,
+   "close": 163.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUL04ANIKEY",
+   "date": "2026-07-04",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL04ANIKEY",
+   "start": "2026-07-04T09:00-04:00",
+   "side": "over",
+   "price": 150.0,
+   "ml_home": 150.0,
+   "ml_away": -156.0,
+   "player": "Keys @ Anisimova",
+   "pick": "Anisimova ML",
+   "team": "Anisimova",
+   "opp": "Keys",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2026,
+    1998
+   ],
+   "band_info": {
+    "rank": [
+     12,
+     14
+    ],
+    "teams": 281,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-07-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0037,
+   "close": 150.0
+  }
+ ],
+ "locked_at": "2026-07-04T08:00-05:00"
+}

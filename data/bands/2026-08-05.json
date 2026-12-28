@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-05",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG05NOSMCC",
+   "date": "2026-08-05",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG05NOSMCC",
+   "start": "2026-08-05T14:00-04:00",
+   "side": "over",
+   "price": 317.0,
+   "ml_home": 317.0,
+   "ml_away": -335.0,
+   "player": "Noskova @ McNally",
+   "pick": "McNally ML",
+   "team": "McNally",
+   "opp": "Noskova",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1851,
+    2012
+   ],
+   "band_info": {
+    "rank": [
+     32,
+     12
+    ],
+    "teams": 291,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-08-05T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 3.17,
+   "clv": -0.0024,
+   "close": 317.0
+  }
+ ],
+ "locked_at": "2026-08-05T08:00-05:00"
+}

@@ -1,0 +1,47 @@
+{
+ "date": "2026-10-10",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26OCT10ZHEMER",
+   "date": "2026-10-10",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26OCT10ZHEMER",
+   "start": "2026-10-10T10:00-04:00",
+   "side": "over",
+   "price": 194.0,
+   "ml_home": 194.0,
+   "ml_away": -203.0,
+   "player": "Zheng @ Mertens",
+   "pick": "Mertens ML",
+   "team": "Mertens",
+   "opp": "Zheng",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1936,
+    1983
+   ],
+   "band_info": {
+    "rank": [
+     21,
+     16
+    ],
+    "teams": 303,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-10-10T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0
+  }
+ ],
+ "locked_at": "2026-10-10T08:00-05:00"
+}

@@ -1,0 +1,49 @@
+{
+ "date": "2026-11-13",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26NOV13ANDSHN",
+   "date": "2026-11-13",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26NOV13ANDSHN",
+   "start": "2026-11-13T18:00-05:00",
+   "side": "under",
+   "price": 285.0,
+   "ml_home": -300.0,
+   "ml_away": 285.0,
+   "player": "Shnaider @ Andreeva",
+   "pick": "Shnaider ML",
+   "team": "Andreeva",
+   "opp": "Shnaider",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2005,
+    2070
+   ],
+   "band_info": {
+    "rank": [
+     6,
+     14
+    ],
+    "teams": 306,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-11-13T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0025,
+   "close": 285.0
+  }
+ ],
+ "locked_at": "2026-11-13T08:00-05:00"
+}

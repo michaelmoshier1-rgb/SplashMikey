@@ -1,0 +1,49 @@
+{
+ "date": "2026-02-21",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26FEB21SVIPEG",
+   "date": "2026-02-21",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26FEB21SVIPEG",
+   "start": "2026-02-21T13:00-05:00",
+   "side": "under",
+   "price": 150.0,
+   "ml_home": -156.0,
+   "ml_away": 150.0,
+   "player": "Svitolina @ Pegula",
+   "pick": "Svitolina ML",
+   "team": "Pegula",
+   "opp": "Svitolina",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2096,
+    2109
+   ],
+   "band_info": {
+    "rank": [
+     4,
+     5
+    ],
+    "teams": 248,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-02-21T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0058,
+   "close": 144.0
+  }
+ ],
+ "locked_at": "2026-02-21T08:00-05:00"
+}

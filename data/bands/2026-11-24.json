@@ -1,0 +1,132 @@
+{
+ "date": "2026-11-24",
+ "bets": [
+  {
+   "key": "bands|ncaab|401928835",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401928835",
+   "start": "2026-11-24T12:30-05:00",
+   "side": "under",
+   "price": 140.0,
+   "ml_home": -170.0,
+   "ml_away": 140.0,
+   "player": "BEL @ AKR",
+   "pick": "BEL ML",
+   "team": "AKR",
+   "opp": "BEL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png"
+   ],
+   "tv": null,
+   "elo": [
+    1685,
+    1681
+   ],
+   "band_info": {
+    "rank": [
+     39,
+     38
+    ],
+    "teams": 399,
+    "gap_sd": 0.03
+   },
+   "at": "2026-11-24T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0198,
+   "close": 120.0
+  },
+  {
+   "key": "bands|ncaab|401915941",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401915941",
+   "start": "2026-11-24T15:00-05:00",
+   "side": "over",
+   "price": 230.0,
+   "ml_home": 230.0,
+   "ml_away": -285.0,
+   "player": "MIA @ TCU",
+   "pick": "TCU ML",
+   "team": "TCU",
+   "opp": "MIA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png"
+   ],
+   "tv": null,
+   "elo": [
+    1655,
+    1678
+   ],
+   "band_info": {
+    "rank": [
+     58,
+     43
+    ],
+    "teams": 399,
+    "gap_sd": 0.21
+   },
+   "at": "2026-11-24T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.3,
+   "clv": 0.0333,
+   "close": 185.0
+  },
+  {
+   "key": "bands|ncaab|401909775",
+   "date": "2026-11-24",
+   "sport": "ncaab",
+   "game": "401909775",
+   "start": "2026-11-24T17:30-05:00",
+   "side": "under",
+   "price": 320.0,
+   "ml_home": -410.0,
+   "ml_away": 320.0,
+   "player": "SDSU @ ISU",
+   "pick": "SDSU ML",
+   "team": "ISU",
+   "opp": "SDSU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
+   ],
+   "tv": null,
+   "elo": [
+    1700,
+    1700
+   ],
+   "band_info": {
+    "rank": [
+     30,
+     31
+    ],
+    "teams": 399,
+    "gap_sd": 0.01
+   },
+   "at": "2026-11-24T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0295,
+   "close": 360.0
+  }
+ ],
+ "locked_at": "2026-11-24T08:00-05:00"
+}

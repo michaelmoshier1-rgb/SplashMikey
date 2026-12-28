@@ -1,0 +1,92 @@
+{
+ "date": "2026-07-02",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUL02MCCRYB",
+   "date": "2026-07-02",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL02MCCRYB",
+   "start": "2026-07-02T09:00-04:00",
+   "side": "over",
+   "price": 376.0,
+   "ml_home": 376.0,
+   "ml_away": -400.0,
+   "player": "Rybakina @ McNally",
+   "pick": "McNally ML",
+   "team": "McNally",
+   "opp": "Rybakina",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1852,
+    2119
+   ],
+   "band_info": {
+    "rank": [
+     33,
+     3
+    ],
+    "teams": 281,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-07-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0021,
+   "close": 376.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUL02PLISWI",
+   "date": "2026-07-02",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL02PLISWI",
+   "start": "2026-07-02T09:00-04:00",
+   "side": "over",
+   "price": 317.0,
+   "ml_home": 317.0,
+   "ml_away": -335.0,
+   "player": "Swiatek @ Pliskova",
+   "pick": "Pliskova ML",
+   "team": "Pliskova",
+   "opp": "Swiatek",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1896,
+    2064
+   ],
+   "band_info": {
+    "rank": [
+     21,
+     8
+    ],
+    "teams": 281,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-07-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0024,
+   "close": 317.0
+  }
+ ],
+ "locked_at": "2026-07-02T08:00-05:00"
+}

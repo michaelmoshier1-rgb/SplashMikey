@@ -1,0 +1,49 @@
+{
+ "date": "2026-09-10",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP10SABPEG",
+   "date": "2026-09-10",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP10SABPEG",
+   "start": "2026-09-10T22:00-04:00",
+   "side": "over",
+   "price": 178.0,
+   "ml_home": 178.0,
+   "ml_away": -186.0,
+   "player": "Sabalenka @ Pegula",
+   "pick": "Pegula ML",
+   "team": "Pegula",
+   "opp": "Sabalenka",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2153,
+    2191
+   ],
+   "band_info": {
+    "rank": [
+     3,
+     1
+    ],
+    "teams": 298,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-09-10T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0036,
+   "close": 178.0
+  }
+ ],
+ "locked_at": "2026-09-10T08:00-05:00"
+}

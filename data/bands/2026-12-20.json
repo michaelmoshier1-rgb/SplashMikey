@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-20",
+ "bets": [
+  {
+   "key": "bands|nfl|401873135",
+   "date": "2026-12-20",
+   "sport": "nfl",
+   "game": "401873135",
+   "start": "2026-12-20T16:05-05:00",
+   "side": "over",
+   "price": 205.0,
+   "ml_home": 205.0,
+   "ml_away": -249.0,
+   "player": "NYJ @ ARI",
+   "pick": "ARI ML",
+   "team": "ARI",
+   "opp": "NYJ",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+   ],
+   "tv": "Fox",
+   "elo": [
+    1339,
+    1360
+   ],
+   "band_info": {
+    "rank": [
+     30,
+     27
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-12-20T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0116,
+   "close": 183.0
+  },
+  {
+   "key": "bands|nfl|401873138",
+   "date": "2026-12-20",
+   "sport": "nfl",
+   "game": "401873138",
+   "start": "2026-12-20T20:20-05:00",
+   "side": "under",
+   "price": 168.0,
+   "ml_home": -201.0,
+   "ml_away": 168.0,
+   "player": "DET @ MIN",
+   "pick": "DET ML",
+   "team": "MIN",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+   ],
+   "tv": "NBC",
+   "elo": [
+    1631,
+    1623
+   ],
+   "band_info": {
+    "rank": [
+     8,
+     5
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-12-20T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.68,
+   "clv": -0.0006,
+   "close": 158.0
+  }
+ ],
+ "locked_at": "2026-12-20T08:00-05:00"
+}

@@ -1,0 +1,49 @@
+{
+ "date": "2026-06-13",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUN13RADJOV",
+   "date": "2026-06-13",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUN13RADJOV",
+   "start": "2026-06-13T12:50-04:00",
+   "side": "under",
+   "price": 223.0,
+   "ml_home": -245.0,
+   "ml_away": 223.0,
+   "player": "Raducanu @ Jovic",
+   "pick": "Raducanu ML",
+   "team": "Jovic",
+   "opp": "Raducanu",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1813,
+    1969
+   ],
+   "band_info": {
+    "rank": [
+     15,
+     38
+    ],
+    "teams": 275,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-06-13T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.23,
+   "clv": -0.082,
+   "close": 335.0
+  }
+ ],
+ "locked_at": "2026-06-13T08:00-05:00"
+}

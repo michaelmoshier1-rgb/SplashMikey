@@ -1,0 +1,49 @@
+{
+ "date": "2026-04-10",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26APR10ANDCIR",
+   "date": "2026-04-10",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26APR10ANDCIR",
+   "start": "2026-04-10T11:00-04:00",
+   "side": "under",
+   "price": 245.0,
+   "ml_home": -257.0,
+   "ml_away": 245.0,
+   "player": "Cirstea @ Andreeva",
+   "pick": "Cirstea ML",
+   "team": "Andreeva",
+   "opp": "Cirstea",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1971,
+    1982
+   ],
+   "band_info": {
+    "rank": [
+     11,
+     13
+    ],
+    "teams": 259,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-04-10T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0073,
+   "close": 233.0
+  }
+ ],
+ "locked_at": "2026-04-10T08:00-05:00"
+}

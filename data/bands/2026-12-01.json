@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-01",
+ "bets": [
+  {
+   "key": "bands|ncaab|401906775",
+   "date": "2026-12-01",
+   "sport": "ncaab",
+   "game": "401906775",
+   "start": "2026-12-01T21:30-05:00",
+   "side": "under",
+   "price": 145.0,
+   "ml_home": -175.0,
+   "ml_away": 145.0,
+   "player": "DUKE @ FLA",
+   "pick": "DUKE ML",
+   "team": "FLA",
+   "opp": "DUKE",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png"
+   ],
+   "tv": null,
+   "elo": [
+    1783,
+    1794
+   ],
+   "band_info": {
+    "rank": [
+     5,
+     8
+    ],
+    "teams": 404,
+    "gap_sd": 0.1
+   },
+   "at": "2026-12-01T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.45,
+   "clv": -0.0078,
+   "close": 140.0
+  }
+ ],
+ "locked_at": "2026-12-01T08:00-05:00"
+}

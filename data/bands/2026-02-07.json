@@ -1,0 +1,49 @@
+{
+ "date": "2026-02-07",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26FEB07BEJALE",
+   "date": "2026-02-07",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26FEB07BEJALE",
+   "start": "2026-02-07T08:30-05:00",
+   "side": "under",
+   "price": 223.0,
+   "ml_home": -233.0,
+   "ml_away": 223.0,
+   "player": "Bejlek @ Alexandrova",
+   "pick": "Bejlek ML",
+   "team": "Alexandrova",
+   "opp": "Bejlek",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1856,
+    1928
+   ],
+   "band_info": {
+    "rank": [
+     19,
+     29
+    ],
+    "teams": 247,
+    "band": [
+     7,
+     7
+    ]
+   },
+   "at": "2026-02-07T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 2.23,
+   "clv": -0.0029,
+   "close": 223.0
+  }
+ ],
+ "locked_at": "2026-02-07T08:00-05:00"
+}

@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-21",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG21BEJKEY",
+   "date": "2026-08-21",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG21BEJKEY",
+   "start": "2026-08-21T16:00-04:00",
+   "side": "over",
+   "price": 186.0,
+   "ml_home": 186.0,
+   "ml_away": -194.0,
+   "player": "Keys @ Bejlek",
+   "pick": "Bejlek ML",
+   "team": "Bejlek",
+   "opp": "Keys",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1883,
+    1993
+   ],
+   "band_info": {
+    "rank": [
+     26,
+     13
+    ],
+    "teams": 294,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-08-21T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.86,
+   "clv": 0.0065,
+   "close": 178.0
+  }
+ ],
+ "locked_at": "2026-08-21T08:00-05:00"
+}

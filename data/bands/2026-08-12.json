@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-12",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG12SVISWI",
+   "date": "2026-08-12",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG12SVISWI",
+   "start": "2026-08-12T21:00-04:00",
+   "side": "over",
+   "price": 212.0,
+   "ml_home": 212.0,
+   "ml_away": -223.0,
+   "player": "Swiatek @ Svitolina",
+   "pick": "Svitolina ML",
+   "team": "Svitolina",
+   "opp": "Swiatek",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2079,
+    2083
+   ],
+   "band_info": {
+    "rank": [
+     7,
+     6
+    ],
+    "teams": 293,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-08-12T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0162,
+   "close": 194.0
+  }
+ ],
+ "locked_at": "2026-08-12T08:00-05:00"
+}

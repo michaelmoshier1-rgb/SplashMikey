@@ -1,0 +1,51 @@
+{
+ "date": "2026-09-09",
+ "bets": [
+  {
+   "key": "bands|nfl|401872656",
+   "date": "2026-09-09",
+   "sport": "nfl",
+   "game": "401872656",
+   "start": "2026-09-09T20:20-04:00",
+   "side": "under",
+   "price": 160.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
+   "player": "NE @ SEA",
+   "pick": "NE ML",
+   "team": "SEA",
+   "opp": "NE",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+   ],
+   "tv": null,
+   "elo": [
+    1633,
+    1755
+   ],
+   "band_info": {
+    "rank": [
+     1,
+     6
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-09-09T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0116,
+   "close": 142.0
+  }
+ ],
+ "locked_at": "2026-09-09T08:00-05:00"
+}

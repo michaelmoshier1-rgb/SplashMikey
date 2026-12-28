@@ -1,0 +1,49 @@
+{
+ "date": "2026-11-14",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26NOV14NOSSVI",
+   "date": "2026-11-14",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26NOV14NOSSVI",
+   "start": "2026-11-14T19:10-05:00",
+   "side": "under",
+   "price": 156.0,
+   "ml_home": -163.0,
+   "ml_away": 156.0,
+   "player": "Svitolina @ Noskova",
+   "pick": "Svitolina ML",
+   "team": "Noskova",
+   "opp": "Svitolina",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2036,
+    2046
+   ],
+   "band_info": {
+    "rank": [
+     8,
+     12
+    ],
+    "teams": 306,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-11-14T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.56,
+   "clv": -0.004,
+   "close": 156.0
+  }
+ ],
+ "locked_at": "2026-11-14T08:00-05:00"
+}

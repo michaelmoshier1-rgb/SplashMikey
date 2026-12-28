@@ -1,0 +1,49 @@
+{
+ "date": "2026-03-21",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26MAR21SHNBEN",
+   "date": "2026-03-21",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR21SHNBEN",
+   "start": "2026-03-21T13:00-04:00",
+   "side": "under",
+   "price": 213.0,
+   "ml_home": -223.0,
+   "ml_away": 213.0,
+   "player": "Shnaider @ Bencic",
+   "pick": "Shnaider ML",
+   "team": "Bencic",
+   "opp": "Shnaider",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1866,
+    1967
+   ],
+   "band_info": {
+    "rank": [
+     13,
+     25
+    ],
+    "teams": 254,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-03-21T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.006,
+   "close": 213.0
+  }
+ ],
+ "locked_at": "2026-03-21T08:00-05:00"
+}

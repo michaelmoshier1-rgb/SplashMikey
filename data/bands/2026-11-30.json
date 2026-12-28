@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-30",
+ "bets": [
+  {
+   "key": "bands|nba|401910064",
+   "date": "2026-11-30",
+   "sport": "nba",
+   "game": "401910064",
+   "start": "2026-11-30T19:30-05:00",
+   "side": "under",
+   "price": 241.0,
+   "ml_home": -297.0,
+   "ml_away": 241.0,
+   "player": "LAL @ HOU",
+   "pick": "LAL ML",
+   "team": "HOU",
+   "opp": "LAL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+   ],
+   "tv": null,
+   "elo": [
+    1673,
+    1673
+   ],
+   "band_info": {
+    "rank": [
+     5,
+     4
+    ],
+    "teams": 30,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-11-30T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0612,
+   "close": 171.0
+  },
+  {
+   "key": "bands|nfl|401873094",
+   "date": "2026-11-30",
+   "sport": "nfl",
+   "game": "401873094",
+   "start": "2026-11-30T20:15-05:00",
+   "side": "under",
+   "price": 160.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
+   "player": "CAR @ TB",
+   "pick": "CAR ML",
+   "team": "TB",
+   "opp": "CAR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+   ],
+   "tv": null,
+   "elo": [
+    1442,
+    1474
+   ],
+   "band_info": {
+    "rank": [
+     17,
+     21
+    ],
+    "teams": 32,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-11-30T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.6,
+   "clv": -0.0134,
+   "close": 159.0
+  }
+ ],
+ "locked_at": "2026-11-30T08:00-05:00"
+}

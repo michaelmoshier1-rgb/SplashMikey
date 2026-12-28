@@ -1,0 +1,141 @@
+{
+ "date": "2026-10-25",
+ "bets": [
+  {
+   "key": "bands|nba|401909867",
+   "date": "2026-10-25",
+   "sport": "nba",
+   "game": "401909867",
+   "start": "2026-10-25T21:00-04:00",
+   "side": "over",
+   "price": 136.0,
+   "ml_home": 136.0,
+   "ml_away": -162.0,
+   "player": "MEM @ SAC",
+   "pick": "SAC ML",
+   "team": "SAC",
+   "opp": "MEM",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+   ],
+   "tv": null,
+   "elo": [
+    1328,
+    1308
+   ],
+   "band_info": {
+    "rank": [
+     24,
+     26
+    ],
+    "teams": 30,
+    "band": [
+     11,
+     11
+    ]
+   },
+   "at": "2026-10-25T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0402,
+   "close": 150.0
+  },
+  {
+   "key": "bands|nfl|401873012",
+   "date": "2026-10-25",
+   "sport": "nfl",
+   "game": "401873012",
+   "start": "2026-10-25T13:00-04:00",
+   "side": "under",
+   "price": 160.0,
+   "ml_home": -192.0,
+   "ml_away": 160.0,
+   "player": "CIN @ BAL",
+   "pick": "CIN ML",
+   "team": "BAL",
+   "opp": "CIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+   ],
+   "tv": null,
+   "elo": [
+    1513,
+    1560
+   ],
+   "band_info": {
+    "rank": [
+     11,
+     16
+    ],
+    "teams": 32,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-10-25T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.6,
+   "clv": 0.2088,
+   "close": -162.0
+  },
+  {
+   "key": "bands|nfl|401873022",
+   "date": "2026-10-25",
+   "sport": "nfl",
+   "game": "401873022",
+   "start": "2026-10-25T20:20-04:00",
+   "side": "under",
+   "price": 130.0,
+   "ml_home": -155.0,
+   "ml_away": 130.0,
+   "player": "KC @ SEA",
+   "pick": "KC ML",
+   "team": "SEA",
+   "opp": "KC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+   ],
+   "tv": null,
+   "elo": [
+    1588,
+    1652
+   ],
+   "band_info": {
+    "rank": [
+     2,
+     7
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-10-25T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0282,
+   "close": 136.0
+  }
+ ],
+ "locked_at": "2026-10-25T08:00-05:00"
+}

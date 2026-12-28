@@ -1,0 +1,90 @@
+{
+ "date": "2026-08-30",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG30SNISHN",
+   "date": "2026-08-30",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG30SNISHN",
+   "start": "2026-08-30T14:00-04:00",
+   "side": "under",
+   "price": 257.0,
+   "ml_home": -270.0,
+   "ml_away": 257.0,
+   "player": "Snigur @ Shnaider",
+   "pick": "Snigur ML",
+   "team": "Shnaider",
+   "opp": "Snigur",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1821,
+    1935
+   ],
+   "band_info": {
+    "rank": [
+     19,
+     42
+    ],
+    "teams": 298,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-08-30T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0027,
+   "close": 257.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG30KEYKOR",
+   "date": "2026-08-30",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG30KEYKOR",
+   "start": "2026-08-30T14:00-04:00",
+   "side": "under",
+   "price": 257.0,
+   "ml_home": -270.0,
+   "ml_away": 257.0,
+   "player": "Korneeva @ Keys",
+   "pick": "Korneeva ML",
+   "team": "Keys",
+   "opp": "Korneeva",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1853,
+    1974
+   ],
+   "band_info": {
+    "rank": [
+     16,
+     33
+    ],
+    "teams": 298,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-08-30T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0
+  }
+ ],
+ "locked_at": "2026-08-30T08:00-05:00"
+}

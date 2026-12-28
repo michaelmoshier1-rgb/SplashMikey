@@ -1,0 +1,92 @@
+{
+ "date": "2026-05-14",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26MAY14CIRGAU",
+   "date": "2026-05-14",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAY14CIRGAU",
+   "start": "2026-05-14T10:00-04:00",
+   "side": "over",
+   "price": 203.0,
+   "ml_home": 203.0,
+   "ml_away": -212.0,
+   "player": "Gauff @ Cirstea",
+   "pick": "Cirstea ML",
+   "team": "Cirstea",
+   "opp": "Gauff",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2019,
+    2122
+   ],
+   "band_info": {
+    "rank": [
+     12,
+     4
+    ],
+    "teams": 262,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-05-14T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0031,
+   "close": 203.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26MAY14SWISVI",
+   "date": "2026-05-14",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAY14SWISVI",
+   "start": "2026-05-14T17:30-04:00",
+   "side": "over",
+   "price": 335.0,
+   "ml_home": 335.0,
+   "ml_away": -355.0,
+   "player": "Swiatek @ Svitolina",
+   "pick": "Svitolina ML",
+   "team": "Svitolina",
+   "opp": "Swiatek",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2084,
+    2098
+   ],
+   "band_info": {
+    "rank": [
+     7,
+     5
+    ],
+    "teams": 262,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-05-14T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 3.35,
+   "clv": -0.0122,
+   "close": 355.0
+  }
+ ],
+ "locked_at": "2026-05-14T08:00-05:00"
+}

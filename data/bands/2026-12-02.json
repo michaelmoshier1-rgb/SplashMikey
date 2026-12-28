@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-02",
+ "bets": [
+  {
+   "key": "bands|ncaab|401906763",
+   "date": "2026-12-02",
+   "sport": "ncaab",
+   "game": "401906763",
+   "start": "2026-12-02T21:15-05:00",
+   "side": "under",
+   "price": 245.0,
+   "ml_home": -305.0,
+   "ml_away": 245.0,
+   "player": "ALA @ MIA",
+   "pick": "ALA ML",
+   "team": "MIA",
+   "opp": "ALA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/333.png"
+   ],
+   "tv": null,
+   "elo": [
+    1719,
+    1716
+   ],
+   "band_info": {
+    "rank": [
+     27,
+     26
+    ],
+    "teams": 404,
+    "gap_sd": 0.03
+   },
+   "at": "2026-12-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0527,
+   "close": 180.0
+  }
+ ],
+ "locked_at": "2026-12-02T08:00-05:00"
+}

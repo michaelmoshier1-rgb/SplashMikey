@@ -1,0 +1,93 @@
+{
+ "date": "2026-11-25",
+ "bets": [
+  {
+   "key": "bands|nba|401909317",
+   "date": "2026-11-25",
+   "sport": "nba",
+   "game": "401909317",
+   "start": "2026-11-25T17:00-05:00",
+   "side": "under",
+   "price": 136.0,
+   "ml_home": -162.0,
+   "ml_away": 136.0,
+   "player": "MIA @ PHI",
+   "pick": "MIA ML",
+   "team": "PHI",
+   "opp": "MIA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+   ],
+   "tv": null,
+   "elo": [
+    1594,
+    1600
+   ],
+   "band_info": {
+    "rank": [
+     10,
+     11
+    ],
+    "teams": 30,
+    "band": [
+     5,
+     5
+    ]
+   },
+   "at": "2026-11-25T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0774,
+   "close": -109.0
+  },
+  {
+   "key": "bands|ncaab|401920847",
+   "date": "2026-11-25",
+   "sport": "ncaab",
+   "game": "401920847",
+   "start": "2026-11-25T19:00-05:00",
+   "side": "under",
+   "price": 275.0,
+   "ml_home": -345.0,
+   "ml_away": 275.0,
+   "player": "STMN @ UNCW",
+   "pick": "STMN ML",
+   "team": "UNCW",
+   "opp": "STMN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png"
+   ],
+   "tv": null,
+   "elo": [
+    1659,
+    1678
+   ],
+   "band_info": {
+    "rank": [
+     46,
+     58
+    ],
+    "teams": 400,
+    "gap_sd": 0.17
+   },
+   "at": "2026-11-25T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0697,
+   "close": 185.0
+  }
+ ],
+ "locked_at": "2026-11-25T08:00-05:00"
+}

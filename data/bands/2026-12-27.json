@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-27",
+ "bets": [
+  {
+   "key": "bands|nfl|401873146",
+   "date": "2026-12-27",
+   "sport": "nfl",
+   "game": "401873146",
+   "start": "2026-12-27T13:00-05:00",
+   "side": "over",
+   "price": 152.0,
+   "ml_home": 152.0,
+   "ml_away": -182.0,
+   "player": "TB @ ATL",
+   "pick": "ATL ML",
+   "team": "ATL",
+   "opp": "TB",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+   ],
+   "tv": "CBS",
+   "elo": [
+    1379,
+    1427
+   ],
+   "band_info": {
+    "rank": [
+     24,
+     22
+    ],
+    "teams": 32,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-12-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0123,
+   "close": 150.0
+  },
+  {
+   "key": "bands|nfl|401873150",
+   "date": "2026-12-27",
+   "sport": "nfl",
+   "game": "401873150",
+   "start": "2026-12-27T13:00-05:00",
+   "side": "over",
+   "price": 182.0,
+   "ml_home": 182.0,
+   "ml_away": -219.0,
+   "player": "LAC @ MIA",
+   "pick": "MIA ML",
+   "team": "MIA",
+   "opp": "LAC",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+   ],
+   "tv": "Fox",
+   "elo": [
+    1298,
+    1377
+   ],
+   "band_info": {
+    "rank": [
+     32,
+     25
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-12-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0209,
+   "close": 188.0
+  },
+  {
+   "key": "bands|nfl|401873148",
+   "date": "2026-12-27",
+   "sport": "nfl",
+   "game": "401873148",
+   "start": "2026-12-27T13:00-05:00",
+   "side": "under",
+   "price": 268.0,
+   "ml_home": -332.0,
+   "ml_away": 268.0,
+   "player": "ARI @ NO",
+   "pick": "ARI ML",
+   "team": "NO",
+   "opp": "ARI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+   ],
+   "tv": "Fox",
+   "elo": [
+    1307,
+    1377
+   ],
+   "band_info": {
+    "rank": [
+     26,
+     31
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-12-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0271,
+   "close": 293.0
+  },
+  {
+   "key": "bands|nfl|401873152",
+   "date": "2026-12-27",
+   "sport": "nfl",
+   "game": "401873152",
+   "start": "2026-12-27T16:05-05:00",
+   "side": "under",
+   "price": 130.0,
+   "ml_home": -154.0,
+   "ml_away": 130.0,
+   "player": "TEN @ LV",
+   "pick": "TEN ML",
+   "team": "LV",
+   "opp": "TEN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+   ],
+   "tv": "Fox",
+   "elo": [
+    1315,
+    1356
+   ],
+   "band_info": {
+    "rank": [
+     29,
+     30
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-12-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0024,
+   "close": 120.0
+  }
+ ],
+ "locked_at": "2026-12-27T08:00-05:00"
+}

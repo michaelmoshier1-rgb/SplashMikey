@@ -1,0 +1,49 @@
+{
+ "date": "2026-07-06",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUL06PAOEAL",
+   "date": "2026-07-06",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL06PAOEAL",
+   "start": "2026-07-06T09:00-04:00",
+   "side": "under",
+   "price": 156.0,
+   "ml_home": -163.0,
+   "ml_away": 156.0,
+   "player": "Paolini @ Eala",
+   "pick": "Paolini ML",
+   "team": "Eala",
+   "opp": "Paolini",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1887,
+    1893
+   ],
+   "band_info": {
+    "rank": [
+     22,
+     24
+    ],
+    "teams": 281,
+    "band": [
+     5,
+     5
+    ]
+   },
+   "at": "2026-07-06T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.56,
+   "clv": -0.004,
+   "close": 156.0
+  }
+ ],
+ "locked_at": "2026-07-06T08:00-05:00"
+}

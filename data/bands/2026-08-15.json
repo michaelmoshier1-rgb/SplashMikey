@@ -1,0 +1,135 @@
+{
+ "date": "2026-08-15",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG15CIRBAR",
+   "date": "2026-08-15",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG15CIRBAR",
+   "start": "2026-08-15T14:00-04:00",
+   "side": "over",
+   "price": 150.0,
+   "ml_home": 150.0,
+   "ml_away": -156.0,
+   "player": "Cirstea @ Bartunkova",
+   "pick": "Bartunkova ML",
+   "team": "Bartunkova",
+   "opp": "Cirstea",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1830,
+    1964
+   ],
+   "band_info": {
+    "rank": [
+     42,
+     17
+    ],
+    "teams": 294,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-08-15T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0058,
+   "close": 144.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG15SNIKEY",
+   "date": "2026-08-15",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG15SNIKEY",
+   "start": "2026-08-15T14:00-04:00",
+   "side": "under",
+   "price": 245.0,
+   "ml_home": -257.0,
+   "ml_away": 245.0,
+   "player": "Snigur @ Keys",
+   "pick": "Snigur ML",
+   "team": "Keys",
+   "opp": "Snigur",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1834,
+    1968
+   ],
+   "band_info": {
+    "rank": [
+     16,
+     40
+    ],
+    "teams": 294,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-08-15T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0028,
+   "close": 245.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG15EALRUS",
+   "date": "2026-08-15",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG15EALRUS",
+   "start": "2026-08-15T14:00-04:00",
+   "side": "under",
+   "price": 213.0,
+   "ml_home": -223.0,
+   "ml_away": 213.0,
+   "player": "Ruse @ Eala",
+   "pick": "Ruse ML",
+   "team": "Eala",
+   "opp": "Ruse",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1838,
+    1973
+   ],
+   "band_info": {
+    "rank": [
+     15,
+     38
+    ],
+    "teams": 294,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-08-15T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0127,
+   "close": 223.0
+  }
+ ],
+ "locked_at": "2026-08-15T08:00-05:00"
+}

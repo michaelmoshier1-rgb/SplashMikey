@@ -1,0 +1,47 @@
+{
+ "date": "2026-09-26",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP26PAOSVI",
+   "date": "2026-09-26",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP26PAOSVI",
+   "start": "2026-09-26T09:00-04:00",
+   "side": "over",
+   "price": 4900.0,
+   "ml_home": 4900.0,
+   "ml_away": -9900.0,
+   "player": "Svitolina @ Paolini",
+   "pick": "Paolini ML",
+   "team": "Paolini",
+   "opp": "Svitolina",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1907,
+    2025
+   ],
+   "band_info": {
+    "rank": [
+     22,
+     10
+    ],
+    "teams": 301,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-26T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0
+  }
+ ],
+ "locked_at": "2026-09-26T08:00-05:00"
+}

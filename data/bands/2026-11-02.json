@@ -1,0 +1,183 @@
+{
+ "date": "2026-11-02",
+ "bets": [
+  {
+   "key": "bands|nba|401909914",
+   "date": "2026-11-02",
+   "sport": "nba",
+   "game": "401909914",
+   "start": "2026-11-02T20:00-05:00",
+   "side": "under",
+   "price": 205.0,
+   "ml_home": -250.0,
+   "ml_away": 205.0,
+   "player": "NO @ MEM",
+   "pick": "NO ML",
+   "team": "MEM",
+   "opp": "NO",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+   ],
+   "tv": null,
+   "elo": [
+    1415,
+    1408
+   ],
+   "band_info": {
+    "rank": [
+     23,
+     22
+    ],
+    "teams": 30,
+    "band": [
+     9,
+     9
+    ]
+   },
+   "at": "2026-11-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 2.05,
+   "clv": 0.0176,
+   "close": 178.0
+  },
+  {
+   "key": "bands|nba|401909916",
+   "date": "2026-11-02",
+   "sport": "nba",
+   "game": "401909916",
+   "start": "2026-11-02T20:30-05:00",
+   "side": "under",
+   "price": 154.0,
+   "ml_home": -185.0,
+   "ml_away": 154.0,
+   "player": "BOS @ HOU",
+   "pick": "BOS ML",
+   "team": "HOU",
+   "opp": "BOS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+   ],
+   "tv": null,
+   "elo": [
+    1654,
+    1665
+   ],
+   "band_info": {
+    "rank": [
+     5,
+     6
+    ],
+    "teams": 30,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-11-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0097,
+   "close": 150.0
+  },
+  {
+   "key": "bands|nba|401909919",
+   "date": "2026-11-02",
+   "sport": "nba",
+   "game": "401909919",
+   "start": "2026-11-02T22:00-05:00",
+   "side": "under",
+   "price": 150.0,
+   "ml_home": -180.0,
+   "ml_away": 150.0,
+   "player": "PHX @ GS",
+   "pick": "PHX ML",
+   "team": "GS",
+   "opp": "PHX",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+   ],
+   "tv": null,
+   "elo": [
+    1471,
+    1483
+   ],
+   "band_info": {
+    "rank": [
+     18,
+     19
+    ],
+    "teams": 30,
+    "band": [
+     8,
+     8
+    ]
+   },
+   "at": "2026-11-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0466,
+   "close": 115.0
+  },
+  {
+   "key": "bands|ncaab|401921704",
+   "date": "2026-11-02",
+   "sport": "ncaab",
+   "game": "401921704",
+   "start": "2026-11-02T19:30-05:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -198.0,
+   "ml_away": 164.0,
+   "player": "PUR @ GONZ",
+   "pick": "PUR ML",
+   "team": "GONZ",
+   "opp": "PUR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png"
+   ],
+   "tv": null,
+   "elo": [
+    1715,
+    1711
+   ],
+   "band_info": {
+    "rank": [
+     10,
+     8
+    ],
+    "teams": 393,
+    "gap_sd": 0.05
+   },
+   "at": "2026-11-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0642,
+   "close": 205.0
+  }
+ ],
+ "locked_at": "2026-11-02T08:00-05:00"
+}

@@ -1,0 +1,51 @@
+{
+ "date": "2026-10-26",
+ "bets": [
+  {
+   "key": "bands|nfl|401873009",
+   "date": "2026-10-26",
+   "sport": "nfl",
+   "game": "401873009",
+   "start": "2026-10-26T20:15-04:00",
+   "side": "under",
+   "price": 136.0,
+   "ml_home": -162.0,
+   "ml_away": 136.0,
+   "player": "DAL @ PHI",
+   "pick": "DAL ML",
+   "team": "PHI",
+   "opp": "DAL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+   ],
+   "tv": null,
+   "elo": [
+    1427,
+    1498
+   ],
+   "band_info": {
+    "rank": [
+     17,
+     23
+    ],
+    "teams": 32,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-10-26T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.36,
+   "clv": 0.2399,
+   "close": -225.0
+  }
+ ],
+ "locked_at": "2026-10-26T08:00-05:00"
+}

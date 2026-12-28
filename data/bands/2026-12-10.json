@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-10",
+ "bets": [
+  {
+   "key": "bands|nba|401938680",
+   "date": "2026-12-10",
+   "sport": "nba",
+   "game": "401938680",
+   "start": "2026-12-10T19:00-05:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -197.0,
+   "ml_away": 164.0,
+   "player": "DET @ PHI",
+   "pick": "DET ML",
+   "team": "PHI",
+   "opp": "DET",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+   ],
+   "tv": null,
+   "elo": [
+    1626,
+    1608
+   ],
+   "band_info": {
+    "rank": [
+     9,
+     6
+    ],
+    "teams": 30,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-12-10T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.64,
+   "clv": -0.008,
+   "close": 159.0
+  }
+ ],
+ "locked_at": "2026-12-10T08:00-05:00"
+}

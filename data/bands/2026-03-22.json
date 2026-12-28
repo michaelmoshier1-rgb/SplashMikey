@@ -1,0 +1,92 @@
+{
+ "date": "2026-03-22",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26MAR22JOVGIB",
+   "date": "2026-03-22",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR22JOVGIB",
+   "start": "2026-03-22T13:00-04:00",
+   "side": "over",
+   "price": 163.0,
+   "ml_home": 163.0,
+   "ml_away": -170.0,
+   "player": "Jovic @ Gibson",
+   "pick": "Gibson ML",
+   "team": "Gibson",
+   "opp": "Jovic",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1861,
+    1910
+   ],
+   "band_info": {
+    "rank": [
+     27,
+     19
+    ],
+    "teams": 254,
+    "band": [
+     5,
+     5
+    ]
+   },
+   "at": "2026-03-22T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.63,
+   "clv": -0.0241,
+   "close": 178.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26MAR22ALECRI",
+   "date": "2026-03-22",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR22ALECRI",
+   "start": "2026-03-22T13:00-04:00",
+   "side": "under",
+   "price": 194.0,
+   "ml_home": -203.0,
+   "ml_away": 194.0,
+   "player": "Cristian @ Alexandrova",
+   "pick": "Cristian ML",
+   "team": "Alexandrova",
+   "opp": "Cristian",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1846,
+    1858
+   ],
+   "band_info": {
+    "rank": [
+     28,
+     31
+    ],
+    "teams": 254,
+    "band": [
+     5,
+     5
+    ]
+   },
+   "at": "2026-03-22T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.94,
+   "clv": 0.0028,
+   "close": 186.0
+  }
+ ],
+ "locked_at": "2026-03-22T08:00-05:00"
+}

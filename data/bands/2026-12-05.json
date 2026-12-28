@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-05",
+ "bets": [
+  {
+   "key": "bands|ncaab|401918951",
+   "date": "2026-12-05",
+   "sport": "ncaab",
+   "game": "401918951",
+   "start": "2026-12-05T12:00-05:00",
+   "side": "over",
+   "price": 170.0,
+   "ml_home": 170.0,
+   "ml_away": -205.0,
+   "player": "LOU @ MICH",
+   "pick": "MICH ML",
+   "team": "MICH",
+   "opp": "LOU",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+   ],
+   "tv": "Peacock",
+   "elo": [
+    1710,
+    1730
+   ],
+   "band_info": {
+    "rank": [
+     31,
+     22
+    ],
+    "teams": 404,
+    "gap_sd": 0.17
+   },
+   "at": "2026-12-05T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.7,
+   "clv": 0.0132,
+   "close": 150.0
+  }
+ ],
+ "locked_at": "2026-12-05T08:00-05:00"
+}

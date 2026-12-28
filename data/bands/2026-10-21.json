@@ -1,0 +1,51 @@
+{
+ "date": "2026-10-21",
+ "bets": [
+  {
+   "key": "bands|nba|401909841",
+   "date": "2026-10-21",
+   "sport": "nba",
+   "game": "401909841",
+   "start": "2026-10-21T22:00-04:00",
+   "side": "under",
+   "price": 142.0,
+   "ml_home": -170.0,
+   "ml_away": 142.0,
+   "player": "PHX @ POR",
+   "pick": "PHX ML",
+   "team": "POR",
+   "opp": "PHX",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+   ],
+   "tv": null,
+   "elo": [
+    1506,
+    1527
+   ],
+   "band_info": {
+    "rank": [
+     17,
+     19
+    ],
+    "teams": 30,
+    "band": [
+     6,
+     6
+    ]
+   },
+   "at": "2026-10-21T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0038,
+   "close": 130.0
+  }
+ ],
+ "locked_at": "2026-10-21T08:00-05:00"
+}

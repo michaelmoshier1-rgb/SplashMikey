@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-27",
+ "bets": [
+  {
+   "key": "bands|ncaab|401920535",
+   "date": "2026-11-27",
+   "sport": "ncaab",
+   "game": "401920535",
+   "start": "2026-11-27T23:30-05:00",
+   "side": "under",
+   "price": 225.0,
+   "ml_home": -278.0,
+   "ml_away": 225.0,
+   "player": "SDSU @ TTU",
+   "pick": "SDSU ML",
+   "team": "TTU",
+   "opp": "SDSU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png"
+   ],
+   "tv": null,
+   "elo": [
+    1681,
+    1697
+   ],
+   "band_info": {
+    "rank": [
+     26,
+     45
+    ],
+    "teams": 401,
+    "gap_sd": 0.15
+   },
+   "at": "2026-11-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0845,
+   "close": 330.0
+  }
+ ],
+ "locked_at": "2026-11-27T08:00-05:00"
+}

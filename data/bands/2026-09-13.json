@@ -1,0 +1,96 @@
+{
+ "date": "2026-09-13",
+ "bets": [
+  {
+   "key": "bands|nfl|401872925",
+   "date": "2026-09-13",
+   "sport": "nfl",
+   "game": "401872925",
+   "start": "2026-09-13T13:00-04:00",
+   "side": "under",
+   "price": 164.0,
+   "ml_home": -198.0,
+   "ml_away": 164.0,
+   "player": "TB @ CIN",
+   "pick": "TB ML",
+   "team": "CIN",
+   "opp": "TB",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+   ],
+   "tv": null,
+   "elo": [
+    1482,
+    1473
+   ],
+   "band_info": {
+    "rank": [
+     19,
+     18
+    ],
+    "teams": 32,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-13T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0157,
+   "close": 164.0
+  },
+  {
+   "key": "bands|nfl|401872924",
+   "date": "2026-09-13",
+   "sport": "nfl",
+   "game": "401872924",
+   "start": "2026-09-13T13:00-04:00",
+   "side": "under",
+   "price": 142.0,
+   "ml_home": -170.0,
+   "ml_away": 142.0,
+   "player": "NYJ @ TEN",
+   "pick": "NYJ ML",
+   "team": "TEN",
+   "opp": "NYJ",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+   ],
+   "tv": null,
+   "elo": [
+    1357,
+    1347
+   ],
+   "band_info": {
+    "rank": [
+     31,
+     30
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-09-13T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.42,
+   "clv": 0.0694,
+   "close": -102.0
+  }
+ ],
+ "locked_at": "2026-09-13T08:00-05:00"
+}

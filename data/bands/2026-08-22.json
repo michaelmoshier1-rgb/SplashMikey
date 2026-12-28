@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-22",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG22PEGSWI",
+   "date": "2026-08-22",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG22PEGSWI",
+   "start": "2026-08-22T14:00-04:00",
+   "side": "over",
+   "price": 212.0,
+   "ml_home": 212.0,
+   "ml_away": -223.0,
+   "player": "Swiatek @ Pegula",
+   "pick": "Pegula ML",
+   "team": "Pegula",
+   "opp": "Swiatek",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2131,
+    2133
+   ],
+   "band_info": {
+    "rank": [
+     4,
+     2
+    ],
+    "teams": 294,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-08-22T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 2.12,
+   "clv": -0.0035,
+   "close": 212.0
+  }
+ ],
+ "locked_at": "2026-08-22T08:00-05:00"
+}

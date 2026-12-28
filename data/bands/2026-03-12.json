@@ -1,0 +1,49 @@
+{
+ "date": "2026-03-12",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26MAR12PEGRYB",
+   "date": "2026-03-12",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26MAR12PEGRYB",
+   "start": "2026-03-12T23:00-04:00",
+   "side": "over",
+   "price": 163.0,
+   "ml_home": 163.0,
+   "ml_away": -178.0,
+   "player": "Rybakina @ Pegula",
+   "pick": "Pegula ML",
+   "team": "Pegula",
+   "opp": "Rybakina",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2137,
+    2154
+   ],
+   "band_info": {
+    "rank": [
+     3,
+     2
+    ],
+    "teams": 252,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-03-12T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0037,
+   "close": 163.0
+  }
+ ],
+ "locked_at": "2026-03-12T08:00-05:00"
+}

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-12",
+ "bets": [
+  {
+   "key": "bands|ncaab|401909701",
+   "date": "2026-12-12",
+   "sport": "ncaab",
+   "game": "401909701",
+   "start": "2026-12-12T15:00-05:00",
+   "side": "under",
+   "price": 179.0,
+   "ml_home": -218.0,
+   "ml_away": 179.0,
+   "player": "FSU @ TA&M",
+   "pick": "FSU ML",
+   "team": "TA&M",
+   "opp": "FSU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png"
+   ],
+   "tv": "ESPNU",
+   "elo": [
+    1692,
+    1709
+   ],
+   "band_info": {
+    "rank": [
+     38,
+     52
+    ],
+    "teams": 408,
+    "gap_sd": 0.13
+   },
+   "at": "2026-12-12T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.04,
+   "close": 201.0
+  },
+  {
+   "key": "bands|ncaab|401917570",
+   "date": "2026-12-12",
+   "sport": "ncaab",
+   "game": "401917570",
+   "start": "2026-12-12T23:59-05:00",
+   "side": "under",
+   "price": 144.0,
+   "ml_home": -175.0,
+   "ml_away": 144.0,
+   "player": "SCU @ MUR",
+   "pick": "SCU ML",
+   "team": "MUR",
+   "opp": "SCU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png"
+   ],
+   "tv": "CW",
+   "elo": [
+    1678,
+    1690
+   ],
+   "band_info": {
+    "rank": [
+     55,
+     62
+    ],
+    "teams": 408,
+    "gap_sd": 0.09
+   },
+   "at": "2026-12-12T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0272,
+   "close": 150.0
+  }
+ ],
+ "locked_at": "2026-12-12T08:00-05:00"
+}

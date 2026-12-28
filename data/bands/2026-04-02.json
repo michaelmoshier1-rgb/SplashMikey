@@ -1,0 +1,49 @@
+{
+ "date": "2026-04-02",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26APR02BEJBEN",
+   "date": "2026-04-02",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26APR02BEJBEN",
+   "start": "2026-04-02T14:00-04:00",
+   "side": "over",
+   "price": 178.0,
+   "ml_home": 178.0,
+   "ml_away": -186.0,
+   "player": "Bencic @ Bejlek",
+   "pick": "Bejlek ML",
+   "team": "Bejlek",
+   "opp": "Bencic",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1871,
+    1997
+   ],
+   "band_info": {
+    "rank": [
+     26,
+     10
+    ],
+    "teams": 259,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-04-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0328,
+   "close": 203.0
+  }
+ ],
+ "locked_at": "2026-04-02T08:00-05:00"
+}

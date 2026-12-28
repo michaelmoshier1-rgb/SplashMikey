@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-21",
+ "bets": [
+  {
+   "key": "bands|nfl|401873139",
+   "date": "2026-12-21",
+   "sport": "nfl",
+   "game": "401873139",
+   "start": "2026-12-21T20:15-05:00",
+   "side": "under",
+   "price": 449.0,
+   "ml_home": -610.0,
+   "ml_away": 449.0,
+   "player": "NE @ KC",
+   "pick": "NE ML",
+   "team": "KC",
+   "opp": "NE",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+   ],
+   "tv": "ESPN",
+   "elo": [
+    1560,
+    1591
+   ],
+   "band_info": {
+    "rank": [
+     10,
+     11
+    ],
+    "teams": 32,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-12-21T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 4.49,
+   "clv": -0.0205,
+   "close": 495.0
+  }
+ ],
+ "locked_at": "2026-12-21T08:00-05:00"
+}

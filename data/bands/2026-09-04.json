@@ -1,0 +1,92 @@
+{
+ "date": "2026-09-04",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP04PAOCIR",
+   "date": "2026-09-04",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP04PAOCIR",
+   "start": "2026-09-04T14:00-04:00",
+   "side": "under",
+   "price": 163.0,
+   "ml_home": -170.0,
+   "ml_away": 163.0,
+   "player": "Paolini @ Cirstea",
+   "pick": "Paolini ML",
+   "team": "Cirstea",
+   "opp": "Paolini",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1903,
+    1987
+   ],
+   "band_info": {
+    "rank": [
+     15,
+     22
+    ],
+    "teams": 298,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0161,
+   "close": 150.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP04TOWSHN",
+   "date": "2026-09-04",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP04TOWSHN",
+   "start": "2026-09-04T15:25-04:00",
+   "side": "under",
+   "price": 150.0,
+   "ml_home": -156.0,
+   "ml_away": 150.0,
+   "player": "Townsend @ Shnaider",
+   "pick": "Townsend ML",
+   "team": "Shnaider",
+   "opp": "Townsend",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1866,
+    1956
+   ],
+   "band_info": {
+    "rank": [
+     18,
+     30
+    ],
+    "teams": 298,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.5,
+   "clv": -0.0037,
+   "close": 150.0
+  }
+ ],
+ "locked_at": "2026-09-04T08:00-05:00"
+}

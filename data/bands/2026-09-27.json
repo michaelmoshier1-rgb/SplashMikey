@@ -1,0 +1,92 @@
+{
+ "date": "2026-09-27",
+ "bets": [
+  {
+   "key": "bands|nfl|401872956",
+   "date": "2026-09-27",
+   "sport": "nfl",
+   "game": "401872956",
+   "start": "2026-09-27T13:00-04:00",
+   "side": "under",
+   "price": 145.0,
+   "ml_home": -175.0,
+   "ml_away": 145.0,
+   "player": "TEN @ NYG",
+   "pick": "TEN ML",
+   "team": "NYG",
+   "opp": "TEN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+   ],
+   "tv": null,
+   "elo": [
+    1312,
+    1420
+   ],
+   "band_info": {
+    "rank": [
+     25,
+     32
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-09-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0404,
+   "close": 114.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP27SVINOS",
+   "date": "2026-09-27",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP27SVINOS",
+   "start": "2026-09-27T09:00-04:00",
+   "side": "under",
+   "price": 376.0,
+   "ml_home": -400.0,
+   "ml_away": 376.0,
+   "player": "Svitolina @ Noskova",
+   "pick": "Svitolina ML",
+   "team": "Noskova",
+   "opp": "Svitolina",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2035,
+    2020
+   ],
+   "band_info": {
+    "rank": [
+     12,
+     10
+    ],
+    "teams": 301,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-27T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0
+  }
+ ],
+ "locked_at": "2026-09-27T08:00-05:00"
+}

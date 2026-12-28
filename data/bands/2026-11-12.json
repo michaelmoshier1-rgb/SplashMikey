@@ -1,0 +1,94 @@
+{
+ "date": "2026-11-12",
+ "bets": [
+  {
+   "key": "bands|nba|401909979",
+   "date": "2026-11-12",
+   "sport": "nba",
+   "game": "401909979",
+   "start": "2026-11-12T21:00-05:00",
+   "side": "under",
+   "price": 206.0,
+   "ml_home": -250.0,
+   "ml_away": 206.0,
+   "player": "CHA @ PHX",
+   "pick": "CHA ML",
+   "team": "PHX",
+   "opp": "CHA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   ],
+   "tv": null,
+   "elo": [
+    1484,
+    1489
+   ],
+   "band_info": {
+    "rank": [
+     16,
+     17
+    ],
+    "teams": 30,
+    "band": [
+     7,
+     7
+    ]
+   },
+   "at": "2026-11-12T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0161,
+   "close": 180.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26NOV12KOSGAU",
+   "date": "2026-11-12",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26NOV12KOSGAU",
+   "start": "2026-11-12T18:00-05:00",
+   "side": "under",
+   "price": 257.0,
+   "ml_home": -270.0,
+   "ml_away": 257.0,
+   "player": "Kostyuk @ Gauff",
+   "pick": "Kostyuk ML",
+   "team": "Gauff",
+   "opp": "Kostyuk",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1982,
+    2137
+   ],
+   "band_info": {
+    "rank": [
+     3,
+     15
+    ],
+    "teams": 306,
+    "band": [
+     2,
+     2
+    ]
+   },
+   "at": "2026-11-12T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0525,
+   "close": 335.0
+  }
+ ],
+ "locked_at": "2026-11-12T08:00-05:00"
+}

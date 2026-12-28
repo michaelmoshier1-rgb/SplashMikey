@@ -1,0 +1,90 @@
+{
+ "date": "2026-01-17",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26JAN17KRESHN",
+   "date": "2026-01-17",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JAN17KRESHN",
+   "start": "2026-01-17T22:30-05:00",
+   "side": "over",
+   "price": 156.0,
+   "ml_home": 156.0,
+   "ml_away": -163.0,
+   "player": "Shnaider @ Krejcikova",
+   "pick": "Krejcikova ML",
+   "team": "Krejcikova",
+   "opp": "Shnaider",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1897,
+    1874
+   ],
+   "band_info": {
+    "rank": [
+     19,
+     25
+    ],
+    "teams": 232,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-01-17T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.004,
+   "close": 156.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26JAN17VALJOI",
+   "date": "2026-01-17",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JAN17VALJOI",
+   "start": "2026-01-17T22:30-05:00",
+   "side": "over",
+   "price": 203.0,
+   "ml_home": 203.0,
+   "ml_away": -233.0,
+   "player": "Valentova @ Joint",
+   "pick": "Joint ML",
+   "team": "Joint",
+   "opp": "Valentova",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1857,
+    1880
+   ],
+   "band_info": {
+    "rank": [
+     28,
+     24
+    ],
+    "teams": 232,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-01-17T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0
+  }
+ ],
+ "locked_at": "2026-01-17T08:00-05:00"
+}

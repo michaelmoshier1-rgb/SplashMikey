@@ -1,0 +1,49 @@
+{
+ "date": "2026-08-17",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26AUG17SHNCHW",
+   "date": "2026-08-17",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26AUG17SHNCHW",
+   "start": "2026-08-17T14:00-04:00",
+   "side": "over",
+   "price": 300.0,
+   "ml_home": 300.0,
+   "ml_away": -317.0,
+   "player": "Shnaider @ Chwalinska",
+   "pick": "Chwalinska ML",
+   "team": "Chwalinska",
+   "opp": "Shnaider",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1822,
+    1932
+   ],
+   "band_info": {
+    "rank": [
+     42,
+     20
+    ],
+    "teams": 294,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-08-17T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0025,
+   "close": 300.0
+  }
+ ],
+ "locked_at": "2026-08-17T08:00-05:00"
+}

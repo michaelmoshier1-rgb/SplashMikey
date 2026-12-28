@@ -1,0 +1,49 @@
+{
+ "date": "2026-07-03",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26JUL03BARKRE",
+   "date": "2026-07-03",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26JUL03BARKRE",
+   "start": "2026-07-03T09:00-04:00",
+   "side": "over",
+   "price": 156.0,
+   "ml_home": 156.0,
+   "ml_away": -163.0,
+   "player": "Krejcikova @ Bartunkova",
+   "pick": "Bartunkova ML",
+   "team": "Bartunkova",
+   "opp": "Krejcikova",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1843,
+    1916
+   ],
+   "band_info": {
+    "rank": [
+     35,
+     19
+    ],
+    "teams": 281,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-07-03T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.004,
+   "close": 156.0
+  }
+ ],
+ "locked_at": "2026-07-03T08:00-05:00"
+}

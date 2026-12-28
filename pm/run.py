@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import all_alerts, allmodels, config as C, cukey_wins, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
+from . import all_alerts, allmodels, bands, config as C, cukey_wins, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -928,6 +928,12 @@ def main():
             if now.hour >= dawgz.LOCK_HOUR:
                 dawgz.lock(today, now)              # both rules lock once, at 8 AM
             dawgz.refresh(now)
+            try:                                        # +Bands: own card, same 8 AM lock
+                if now.hour >= dawgz.LOCK_HOUR:
+                    bands.lock(today, now)
+                dawgz.refresh(now, "bands")
+            except Exception as e:
+                print("bands failed:", e)
             allmodels.build(now)                     # +All tab
         except Exception:
             traceback.print_exc()

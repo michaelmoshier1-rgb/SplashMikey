@@ -1,0 +1,94 @@
+{
+ "date": "2026-11-09",
+ "bets": [
+  {
+   "key": "bands|nfl|401873051",
+   "date": "2026-11-09",
+   "sport": "nfl",
+   "game": "401873051",
+   "start": "2026-11-09T20:15-05:00",
+   "side": "over",
+   "price": 130.0,
+   "ml_home": 130.0,
+   "ml_away": -155.0,
+   "player": "BUF @ MIN",
+   "pick": "MIN ML",
+   "team": "MIN",
+   "opp": "BUF",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+   ],
+   "tv": null,
+   "elo": [
+    1617,
+    1671
+   ],
+   "band_info": {
+    "rank": [
+     7,
+     1
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-11-09T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0657,
+   "close": 160.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26NOV09ANDSVI",
+   "date": "2026-11-09",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26NOV09ANDSVI",
+   "start": "2026-11-09T19:30-05:00",
+   "side": "under",
+   "price": 178.0,
+   "ml_home": -186.0,
+   "ml_away": 178.0,
+   "player": "Svitolina @ Andreeva",
+   "pick": "Svitolina ML",
+   "team": "Andreeva",
+   "opp": "Svitolina",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    2011,
+    2038
+   ],
+   "band_info": {
+    "rank": [
+     9,
+     13
+    ],
+    "teams": 306,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-11-09T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0134,
+   "close": 186.0
+  }
+ ],
+ "locked_at": "2026-11-09T08:00-05:00"
+}

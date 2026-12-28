@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-23",
+ "bets": [
+  {
+   "key": "bands|ncaab|401921208",
+   "date": "2026-11-23",
+   "sport": "ncaab",
+   "game": "401921208",
+   "start": "2026-11-23T20:00-05:00",
+   "side": "under",
+   "price": 145.0,
+   "ml_home": -175.0,
+   "ml_away": 145.0,
+   "player": "SFA @ UVU",
+   "pick": "SFA ML",
+   "team": "UVU",
+   "opp": "SFA",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png"
+   ],
+   "tv": null,
+   "elo": [
+    1674,
+    1700
+   ],
+   "band_info": {
+    "rank": [
+     29,
+     42
+    ],
+    "teams": 398,
+    "gap_sd": 0.24
+   },
+   "at": "2026-11-23T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.45,
+   "clv": -0.0529,
+   "close": 170.0
+  }
+ ],
+ "locked_at": "2026-11-23T08:00-05:00"
+}

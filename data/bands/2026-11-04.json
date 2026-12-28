@@ -1,0 +1,51 @@
+{
+ "date": "2026-11-04",
+ "bets": [
+  {
+   "key": "bands|nba|401909935",
+   "date": "2026-11-04",
+   "sport": "nba",
+   "game": "401909935",
+   "start": "2026-11-04T22:30-05:00",
+   "side": "over",
+   "price": 164.0,
+   "ml_home": 164.0,
+   "ml_away": -196.0,
+   "player": "MIA @ LAC",
+   "pick": "LAC ML",
+   "team": "LAC",
+   "opp": "MIA",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "tv": null,
+   "elo": [
+    1447,
+    1472
+   ],
+   "band_info": {
+    "rank": [
+     20,
+     18
+    ],
+    "teams": 30,
+    "band": [
+     8,
+     8
+    ]
+   },
+   "at": "2026-11-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0356,
+   "close": 180.0
+  }
+ ],
+ "locked_at": "2026-11-04T08:00-05:00"
+}

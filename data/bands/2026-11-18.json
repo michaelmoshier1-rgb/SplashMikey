@@ -1,0 +1,48 @@
+{
+ "date": "2026-11-18",
+ "bets": [
+  {
+   "key": "bands|ncaab|401909742",
+   "date": "2026-11-18",
+   "sport": "ncaab",
+   "game": "401909742",
+   "start": "2026-11-18T21:00-05:00",
+   "side": "under",
+   "price": 130.0,
+   "ml_home": -155.0,
+   "ml_away": 130.0,
+   "player": "CONN @ ARIZ",
+   "pick": "CONN ML",
+   "team": "ARIZ",
+   "opp": "CONN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
+   ],
+   "tv": null,
+   "elo": [
+    1783,
+    1787
+   ],
+   "band_info": {
+    "rank": [
+     3,
+     4
+    ],
+    "teams": 397,
+    "gap_sd": 0.05
+   },
+   "at": "2026-11-18T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0344,
+   "close": 140.0
+  }
+ ],
+ "locked_at": "2026-11-18T08:00-05:00"
+}

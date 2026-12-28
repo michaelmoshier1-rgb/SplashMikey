@@ -1,0 +1,96 @@
+{
+ "date": "2026-10-04",
+ "bets": [
+  {
+   "key": "bands|nfl|401872971",
+   "date": "2026-10-04",
+   "sport": "nfl",
+   "game": "401872971",
+   "start": "2026-10-04T13:00-04:00",
+   "side": "under",
+   "price": 136.0,
+   "ml_home": -162.0,
+   "ml_away": 136.0,
+   "player": "NE @ BUF",
+   "pick": "NE ML",
+   "team": "BUF",
+   "opp": "NE",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+   ],
+   "tv": null,
+   "elo": [
+    1567,
+    1652
+   ],
+   "band_info": {
+    "rank": [
+     2,
+     8
+    ],
+    "teams": 32,
+    "band": [
+     1,
+     1
+    ]
+   },
+   "at": "2026-10-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "win",
+   "profit": 1.36,
+   "clv": -0.1678,
+   "close": 275.0
+  },
+  {
+   "key": "bands|nfl|401872966",
+   "date": "2026-10-04",
+   "sport": "nfl",
+   "game": "401872966",
+   "start": "2026-10-04T13:00-04:00",
+   "side": "under",
+   "price": 260.0,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "player": "ARI @ NYG",
+   "pick": "ARI ML",
+   "team": "NYG",
+   "opp": "ARI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+   ],
+   "tv": null,
+   "elo": [
+    1404,
+    1430
+   ],
+   "band_info": {
+    "rank": [
+     27,
+     29
+    ],
+    "teams": 32,
+    "band": [
+     4,
+     4
+    ]
+   },
+   "at": "2026-10-04T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "open",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.265,
+   "close": -130.0
+  }
+ ],
+ "locked_at": "2026-10-04T08:00-05:00"
+}

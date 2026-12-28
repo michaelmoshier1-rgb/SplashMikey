@@ -1,0 +1,49 @@
+{
+ "date": "2026-02-06",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26FEB06BEJTAU",
+   "date": "2026-02-06",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26FEB06BEJTAU",
+   "start": "2026-02-06T10:00-05:00",
+   "side": "over",
+   "price": 194.0,
+   "ml_home": 194.0,
+   "ml_away": -203.0,
+   "player": "Tauson @ Bejlek",
+   "pick": "Bejlek ML",
+   "team": "Bejlek",
+   "opp": "Tauson",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1836,
+    1857
+   ],
+   "band_info": {
+    "rank": [
+     34,
+     28
+    ],
+    "teams": 246,
+    "band": [
+     7,
+     7
+    ]
+   },
+   "at": "2026-02-06T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 1.94,
+   "clv": -0.0034,
+   "close": 194.0
+  }
+ ],
+ "locked_at": "2026-02-06T08:00-05:00"
+}

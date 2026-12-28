@@ -1,0 +1,92 @@
+{
+ "date": "2026-09-02",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP02PARCIR",
+   "date": "2026-09-02",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP02PARCIR",
+   "start": "2026-09-02T14:00-04:00",
+   "side": "under",
+   "price": 245.0,
+   "ml_home": -257.0,
+   "ml_away": 245.0,
+   "player": "Parry @ Cirstea",
+   "pick": "Parry ML",
+   "team": "Cirstea",
+   "opp": "Parry",
+   "home": false,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1829,
+    1978
+   ],
+   "band_info": {
+    "rank": [
+     15,
+     40
+    ],
+    "teams": 298,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0073,
+   "close": 233.0
+  },
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP02PLISHN",
+   "date": "2026-09-02",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP02PLISHN",
+   "start": "2026-09-02T14:00-04:00",
+   "side": "over",
+   "price": 355.0,
+   "ml_home": 355.0,
+   "ml_away": -376.0,
+   "player": "Shnaider @ Pliskova",
+   "pick": "Pliskova ML",
+   "team": "Pliskova",
+   "opp": "Shnaider",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1872,
+    1945
+   ],
+   "band_info": {
+    "rank": [
+     26,
+     19
+    ],
+    "teams": 298,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-02T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": 0.0056,
+   "close": 335.0
+  }
+ ],
+ "locked_at": "2026-09-02T08:00-05:00"
+}

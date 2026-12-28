@@ -1,0 +1,47 @@
+{
+ "date": "2026-09-24",
+ "bets": [
+  {
+   "key": "bands|wta|KXWTAMATCH-26SEP24PAOZHE",
+   "date": "2026-09-24",
+   "sport": "wta",
+   "game": "KXWTAMATCH-26SEP24PAOZHE",
+   "start": "2026-09-24T09:03-04:00",
+   "side": "over",
+   "price": 257.0,
+   "ml_home": 257.0,
+   "ml_away": -300.0,
+   "player": "Zheng @ Paolini",
+   "pick": "Paolini ML",
+   "team": "Paolini",
+   "opp": "Zheng",
+   "home": true,
+   "logos": [],
+   "tv": null,
+   "elo": [
+    1893,
+    1897
+   ],
+   "band_info": {
+    "rank": [
+     24,
+     23
+    ],
+    "teams": 301,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-09-24T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "backfill": true,
+   "price_src": "8am",
+   "res": "win",
+   "profit": 2.57
+  }
+ ],
+ "locked_at": "2026-09-24T08:00-05:00"
+}
