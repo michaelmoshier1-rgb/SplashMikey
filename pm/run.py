@@ -923,16 +923,8 @@ def main():
     today = ymd(now)
     force = "--force" in sys.argv
     state = load(STATE, {})
-    if "--live" in sys.argv:                             # Today's CLV refresh (no scan)
-        try:
-            g = grade_today(now)
-            if g:
-                log(f"graded {g} plays")
-        except Exception:
-            traceback.print_exc()
-        n = live.run(state, now, sgo_fetch)
-        save(STATE, state)
-        try:                                             # +Dawgz rides the same 15-minute loop: lock at 8 AM, then grade / CLV
+    if "--live" in sys.argv:                             # 15-minute loop: +Dawgz lock/grade, +All, Cukey_ win alerts
+        try:                                             # (+ClaudEV retired Dec 27: no props grading, SGO pricing or props page)
             if now.hour >= dawgz.LOCK_HOUR:
                 dawgz.lock(today, now)              # both rules lock once, at 8 AM
             dawgz.refresh(now)
@@ -943,8 +935,7 @@ def main():
             cukey_wins.run(now)                      # ntfy: Cukey_ plays that win (no alerts for losses)
         except Exception:
             traceback.print_exc()
-        write_site(state, now, today, [], [])
-        log(f"live CLV: {n} picks priced")
+        log("live: +Dawgz / +All refreshed")
         return
     if "--lines" in sys.argv:                            # add the other sports' game lines to today's board
         seen = set()

@@ -1,24 +1,11 @@
 name: props
+# +ClaudEV (props scans, Claude's card, rescans) retired Dec 27. This workflow now only refreshes the daily Elo
+# tab (docs/elo.json), which +All, +Dawgz and the 9 AM write-ups use.
 on:
-  push:
-    paths: ["docs/notes.json"]   # Claude's morning card landed: merge its picks into today's tracked bets
   workflow_dispatch:
-    inputs:
-      mode:
-        description: "blank = normal run, selftest = fake odds test, force = rescan now"
-        default: ""
   schedule:
-    # 7 AM ET scan (GitHub can start these late, so several tries; each step runs once a day)
-    - cron: "52 11 * * *"
-    - cron: "2 12 * * *"
-    - cron: "12 12 * * *"
-    - cron: "27 12 * * *"
-    - cron: "52 10 * * *"    # daylight time (EDT) equivalents
-    - cron: "2 11 * * *"
-    - cron: "12 11 * * *"
-    - cron: "2 16,22 * * *"    # 11 AM and 5 PM ET news rescans (EST)
-    - cron: "12 16,22 * * *"
-    - cron: "2 15,21 * * *"    # EDT equivalents
+    - cron: "52 11 * * *"    # ~7 AM ET (GitHub can start these late, so a second try)
+    - cron: "22 12 * * *"
 permissions:
   contents: write
 concurrency:
@@ -36,24 +23,15 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install numpy requests
-      - name: Props
+      - name: Daily Elo
         env:
           TZ: America/New_York
-          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
-        run: |
-          case "${{ github.event.schedule }}" in "2 16,22 * * *"|"12 16,22 * * *"|"2 15,21 * * *") python -m pm.run --rescan; exit 0;; esac
-          if [ "${{ inputs.mode }}" = "dawgz" ]; then python -m pm.run --dawgz 2026-12-22; exit 0; fi
-          if [ "${{ inputs.mode }}" = "rescan" ]; then python -m pm.run --rescan; exit 0; fi
-          if [ "${{ github.event_name }}" = "push" ]; then python -m pm.run --claude; exit 0; fi
-          if [ "${{ inputs.mode }}" = "selftest" ]; then python -m pm.selftest; exit 0; fi
-          if [ "${{ inputs.mode }}" = "nfl" ]; then python -m pm.run --nfl; exit 0; fi
-          if [ "${{ inputs.mode }}" = "lines" ]; then python -m pm.run --lines; exit 0; fi
-          if [ "${{ inputs.mode }}" = "force" ]; then python -m pm.run --force; else python -m pm.run; fi
+        run: python -m pm.run --elo
       - name: Save
         if: always()
         run: |
           git config user.name "splashmikey-bot"
           git config user.email "splashmikey-bot@users.noreply.github.com"
           git add data docs || true
-          git commit -m "props $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git commit -m "elo $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
           for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
