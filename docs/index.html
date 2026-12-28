@@ -289,7 +289,7 @@ function logRows(bs, units, noMin) {
     const tag = b.rule ? (b.game || '').split(' @ ').map(t => `<img class="lg" style="width:14px;height:14px;vertical-align:-2px;margin-right:3px" src="https://a.espncdn.com/i/teamlogos/nba/500/${({GSW: 'gs', NOP: 'no', NYK: 'ny', SAS: 'sa', UTA: 'utah', WAS: 'wsh'})[t] || t.toLowerCase()}.png" alt="" onerror="this.remove()">${t}`).join(' @ ') : (b.mname ? `${LAB[b.sport]} · ${b.mname}` : gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`) + (b.stake ? ` · ${b.stake}u${b.final || b.res ? '' : ' · proj'}` : '');
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.start && etd(b.start) > (D.card_day || ymd(new Date())) ? new Date(b.start).toLocaleDateString('en-US', {timeZone: 'America/New_York', weekday: 'short', month: 'numeric', day: 'numeric'}) : (b.tv || '&nbsp;')}</span></td>
       <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td>${units || noMin ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
-      <td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>
+      ${b.rule ? `<td style="color:var(--muted)">${am(undersMin(b))}</td>` : `<td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>`}
       ${units ? `<td class="uc ${g ? cls(b.profit) : ''}"><span class="u" style="${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : (b.stake || 1) + 'u'}</span></td>` : ''}</tr>`;
   }).join('');
 }
@@ -305,7 +305,7 @@ function pendingBox(bets, today_) {     // +All: locked plays whose games are on
   const ps = bets.filter(b => !b.res && b.start && etd(b.start) > today_).sort((a, b) => a.start.localeCompare(b.start));
   if (!ps.length) return '';
   return `<details class="day dpend" data-d="pend" ${DOPEN.pend ? 'open' : ''}><summary><span class="obh">Pending</span><span style="color:var(--muted)">${ps.length} pending</span></summary>
-    <table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(ps, false, true)}</table></details>`;
+    <table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>${UV ? 'Min' : 'CLV'}</th></tr>${logRows(ps, false, true)}</table></details>`;
 }
 function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
@@ -317,7 +317,7 @@ function plays() {
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
   return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">${MODEL === 'all' ? 'Today' : 'Open Bets'}${MODEL === 'median' || MODEL === 'all' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'all' ? 'Nothing open' : (MODEL === 'dawgz' || MODEL === 'bands') ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
-    ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>CLV</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + (MODEL === 'all' ? pendingBox(bets, today_) : '') + clvTodayPanel();
+    ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>${UV ? 'Min' : 'CLV'}</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + (MODEL === 'all' ? pendingBox(bets, today_) : '') + clvTodayPanel();
 }
 
 function clvTodayPanel() {
@@ -729,7 +729,13 @@ function fitBets(root) {   // a bet never gets cut off: shrink just that one unt
     while (el.scrollWidth > el.clientWidth && fs > 9) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
   });
 }
-let UT = kept('smp_ut', 'plays');
+let UT = kept('smp_ut', 'plays'), UV = false;
+// worst price still worth betting: break-even at a hit rate 5 pts below what these spots hit at FanDuel's lines in the backtest, never worse than -160
+function undersMin(b) {
+  const g = b.gap || 0, p = (b.rule === 'assists' ? (g < .25 ? .731 : g < .40 ? .679 : .732) : (g < .25 ? .626 : g < .40 ? .665 : .698)) - .05;
+  const a = p >= .5 ? -Math.round(100 * p / (1 - p)) : Math.round(100 * (1 - p) / p);
+  return Math.max(a, -160);
+}
 function undersView() {
   const bs = (D.bets || []).slice(), today_ = ymd(new Date());
   const st_ = xs => { const w = xs.filter(b => b.res === 'win').length, l = xs.filter(b => b.res === 'loss').length, p = xs.filter(b => b.res === 'push').length, u = xs.reduce((a, b) => a + (b.profit || 0), 0); return {w, l, p, u, n: w + l + p}; };
@@ -743,9 +749,9 @@ function undersView() {
     player: b.player, side: 'under', clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null});
   if (UT === 'plays') {
     const keepD = D, keepM = MODEL;
-    D = Object.assign({}, D, {bets: bs.map(adapt), card_day: today_}); MODEL = 'all';
+    D = Object.assign({}, D, {bets: bs.map(adapt), card_day: today_}); MODEL = 'all'; UV = true;
     h += plays();
-    D = keepD; MODEL = keepM;
+    D = keepD; MODEL = keepM; UV = false;
     return h;
   }
   const adapted = bs.map(b => Object.assign({}, b, {mname: b.backfill ? 'Backfill' : 'Live', stake: 1,
