@@ -47,8 +47,8 @@ def run(now):
         new = []
     live = []
     for b in new:
-        try:
-            started = datetime.fromisoformat(b["start"]) <= now
+        try:                                    # tipped over an hour ago when first seen = a late catch-up lock: no alert
+            started = (now - datetime.fromisoformat(b["start"])).total_seconds() > 3600
         except (KeyError, TypeError, ValueError):
             started = True
         if b.get("res") or b.get("backfilled") or b.get("backfill") or started:
