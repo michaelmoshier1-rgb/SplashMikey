@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-28T16:02-05:00",
+ "updated": "2026-12-28T16:18-05:00",
  "model": "+Unders",
  "rules": {
   "bench": "bench (<24 min) and line 15%+ above last-10 avg",
   "assists": "assists line 10%+ above last-10 avg",
+  "stlblk": "steals/blocks line 10%+ above last-10 avg",
   "min_price": -160
  },
  "record": {
@@ -266,5 +267,5 @@
    "clv": null
   }
  ],
- "objects": 12
+ "objects": 16
 }
