@@ -40,19 +40,19 @@ def props(ev, sport):
         ov, un = sides.get("over"), sides.get("under")
         if not ov or not un:
             continue
-        books = sorted(set((ov.get("byBookmaker") or {})) & set((un.get("byBookmaker") or {})))
-        pick = [b for b in C.BOOK_PRIORITY + ["draftkings", "betmgm", "caesars", "espnbet", "fanatics", "fanduel"] if b in books] + books
-        for book in pick:
-            bo, bu = _entry(ov, book), _entry(un, book)
-            if bo and bu:
-                p = players.get(ent) or {}
-                name = p.get("name") or " ".join(x for x in [p.get("firstName"), p.get("lastName")] if x) or ent
-                out.append({"sgo_player": ent, "name": name, "market": smap[stat][0], "book": book,
-                            "open_line": bo["open_line"], "open_over": bo["open_price"], "open_under": bu["open_price"],
-                            "close_line": bo["close_line"], "close_over": bo["close_price"], "close_under": bu["close_price"],
-                            "line": bo["line"], "over": bo["price"], "under": bu["price"],
-                            "fair_line": fnum(ov.get("fairOverUnder")), "score": ov.get("score")})
-                break
+        oo = fnum(ov.get("openBookOverUnder")); co = fnum(ov.get("closeBookOverUnder"))
+        if oo is None and co is None:
+            continue
+        fd_o = _entry(ov, "fanduel") or _entry(ov, "draftkings"); fd_u = _entry(un, "fanduel") or _entry(un, "draftkings")
+        p = players.get(ent) or {}
+        name = p.get("name") or " ".join(x for x in [p.get("firstName"), p.get("lastName")] if x) or ent
+        out.append({"sgo_player": ent, "name": name, "market": smap[stat][0], "book": "consensus",
+                    "open_line": oo, "open_over": parse_am(ov.get("openBookOdds")), "open_under": parse_am(un.get("openBookOdds")),
+                    "close_line": co, "close_over": parse_am(ov.get("closeBookOdds")), "close_under": parse_am(un.get("closeBookOdds")),
+                    "open_fair_line": fnum(ov.get("openFairOverUnder")), "open_fair_over": parse_am(ov.get("openFairOdds")),
+                    "close_fair_over": parse_am(ov.get("closeFairOdds")),
+                    "fd_line": fd_o["line"] if fd_o else None, "fd_over": fd_o["price"] if fd_o else None, "fd_under": fd_u["price"] if fd_u else None,
+                    "score": ov.get("score")})
     return out
 
 LEAGUE = {"nba": "NBA", "nhl": "NHL"}
