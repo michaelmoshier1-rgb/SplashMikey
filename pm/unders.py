@@ -27,6 +27,7 @@ P_STATE = os.path.join(DIR, "state.json")
 OUT = os.path.join(C.DOCS, "unders.json")
 NBA_LOGS = os.path.join(C.DATA, "nba_logs.json")
 SLOTS = [(10, 30), (12, 30), (15, 0)]
+KEY = os.environ.get("SGO_API_KEY_UNDERS", "").strip() or C.SGO_API_KEY   # +Unders' own SportsGameOdds key if set (repo secret SGO_API_KEY_UNDERS)
 BENCH_MPG, BENCH_GAP, AST_GAP, MIN_GP, MIN_PRICE = 24.0, 0.15, 0.10, 5, -160
 FLOOR = {"bench": -124, "assists": -138}   # worst under price per rule (break-even at closing-line hit rates minus 2 pts); same as the page's Min column
 COMP = {"pts": ["pts"], "reb": ["reb"], "ast": ["ast"], "fg3m": ["fg3m"], "pra": ["pts", "reb", "ast"], "pr": ["pts", "reb"],
@@ -78,13 +79,13 @@ def scan(now, state, bets):
     today = now.strftime("%Y-%m-%d")
     slot = max((s for s in SLOTS if (now.hour, now.minute) >= s), default=None)
     key = f"{today}|{slot}"
-    if slot is None or key in state.setdefault("scans", {}) or not C.SGO_API_KEY:
+    if slot is None or key in state.setdefault("scans", {}) or not KEY:
         return 0
     state["scans"][key] = now.isoformat(timespec="minutes")
     a_ = now.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     b_ = (datetime.strptime(today, "%Y-%m-%d").replace(tzinfo=ET) + timedelta(days=1, hours=5)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try:
-        evs, used = sgo.fetch_events("NBA", startsAfter=a_, startsBefore=b_)
+        evs, used = sgo.fetch_events("NBA", api_key=KEY, startsAfter=a_, startsBefore=b_)
     except sgo.BudgetError as e:
         state["last_error"] = str(e)[:200]
         return 0
@@ -167,9 +168,9 @@ def grade(now, state, bets):
         done += 1
     # closing consensus for CLV: one fetch per finished day's events
     need = sorted({b["event"] for b in bets.values() if b["res"] and b.get("close_line") is None and not b.get("clv_tried")})
-    if need and C.SGO_API_KEY:
+    if need and KEY:
         try:
-            evs, used = sgo.fetch_events("NBA", eventIDs=",".join(need[:50]))
+            evs, used = sgo.fetch_events("NBA", api_key=KEY, eventIDs=",".join(need[:50]))
             state["objects"] = state.get("objects", 0) + used
             by_ev = {e.get("eventID"): e for e in evs}
             for b in bets.values():

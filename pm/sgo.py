@@ -11,9 +11,10 @@ class BudgetError(Exception):
     pass
 
 
-def fetch_events(league, **params):
-    """Returns (events, objects_used)."""
-    if not C.SGO_API_KEY:
+def fetch_events(league, api_key=None, **params):
+    """Returns (events, objects_used). api_key: use a specific key (e.g. +Unders' own) instead of SGO_API_KEY."""
+    key = api_key or C.SGO_API_KEY
+    if not key:
         raise BudgetError("SGO_API_KEY not set")
     q = {"leagueID": league, "limit": 50}
     q.update({k: v for k, v in params.items() if v is not None})
@@ -24,7 +25,7 @@ def fetch_events(league, **params):
         r = None
         for i in range(3):
             try:
-                r = requests.get(f"{C.SGO_BASE}/events", params=q, headers={"x-api-key": C.SGO_API_KEY}, timeout=30)
+                r = requests.get(f"{C.SGO_BASE}/events", params=q, headers={"x-api-key": key}, timeout=30)
                 if r.status_code == 429:
                     time.sleep(7)
                     continue
