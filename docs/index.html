@@ -286,9 +286,9 @@ function logRows(bs, units, noMin) {
     const cv = clvNow(b);
     const r = b.res || 'pending', g = r === 'win' || r === 'loss' || r === 'push';
     const gl = b.pick || (b.player || '').includes(' @ ');
-    const tag = b.rule ? (b.game || '').split(' @ ').map(t => `<img class="lg" style="width:14px;height:14px;vertical-align:-2px;margin-right:3px" src="https://a.espncdn.com/i/teamlogos/nba/500/${({GSW: 'gs', NOP: 'no', NYK: 'ny', SAS: 'sa', UTA: 'utah', WAS: 'wsh'})[t] || t.toLowerCase()}.png" alt="${t}" title="${t}" onerror="this.replaceWith(document.createTextNode('${t}'))">`).join('@ ') : (b.mname ? `${LAB[b.sport]} · ${b.mname}` : gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`) + (b.stake ? ` · ${b.stake}u${b.final || b.res ? '' : ' · proj'}` : '');
+    const tag = b.rule ? '' : (b.mname ? `${LAB[b.sport]} · ${b.mname}` : gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`) + (b.stake ? ` · ${b.stake}u${b.final || b.res ? '' : ' · proj'}` : '');
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l">${tm(b.start)}<span class="tv">${b.start && etd(b.start) > (D.card_day || ymd(new Date())) ? new Date(b.start).toLocaleDateString('en-US', {timeZone: 'America/New_York', weekday: 'short', month: 'numeric', day: 'numeric'}) : (b.tv || '&nbsp;')}</span></td>
-      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span><span class="tm2">${tag}</span></td><td>${am(b.price)}</td>${units || noMin ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
+      <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span>${tag ? `<span class="tm2">${tag}</span>` : ''}</td><td>${am(b.price)}</td>${units || noMin ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
       ${b.rule ? `<td style="color:var(--muted)">${am(undersMin(b))}</td>` : `<td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>`}
       ${units ? `<td class="uc ${g ? cls(b.profit) : ''}"><span class="u" style="${g ? '' : 'color:var(--muted)'}">${g ? sg(b.profit, 1) + 'u' : (b.stake || 1) + 'u'}</span></td>` : ''}</tr>`;
   }).join('');
@@ -746,7 +746,7 @@ function undersView() {
   let h = `<div class="chips" style="margin:8px 0">${[['plays', 'Plays'], ['res', 'Results']].map(([k, l]) => `<button class="chip ${UT === k ? 'on' : ''}" data-ut="${k}">${l}</button>`).join('')}</div>`;
   const ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100);
   const adapt = b => Object.assign({}, b, {mname: `L10 avg ${b.avg}${b.backfill ? ' · backfill' : ''}`,
-    player: b.player, side: 'under', clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null});
+    player: b.player, side: 'under', logos: b.team ? [`https://a.espncdn.com/i/teamlogos/nba/500/${String(b.team).toLowerCase()}.png`] : [], clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null});
   if (UT === 'plays') {
     const keepD = D, keepM = MODEL;
     D = Object.assign({}, D, {bets: bs.map(adapt), card_day: today_}); MODEL = 'all'; UV = true;
