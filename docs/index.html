@@ -739,7 +739,7 @@ function fitTables(root) {   // results tables: if any number would be cut off, 
 }
 let UT = kept('smp_ut', 'plays'), UV = false;
 function undersMin(b) {   // break-even at the hit rate these spots had at real closing prices (Oct-Dec), minus 2 pts
-  const p = (b.rule === 'assists' ? .599 : .574) - .02;
+  const p = (b.rule === 'assists' || b.rule === 'stlblk' ? .599 : .574) - .02;
   return -Math.round(100 * p / (1 - p));
 }
 function undersView() {
@@ -747,7 +747,7 @@ function undersView() {
   const st_ = xs => { const w = xs.filter(b => b.res === 'win').length, l = xs.filter(b => b.res === 'loss').length, p = xs.filter(b => b.res === 'push').length, u = xs.reduce((a, b) => a + (b.profit || 0), 0); return {w, l, p, u, n: w + l + p}; };
   const rec = xs => { const s = st_(xs); return s.n ? `<span class="${cls(s.u)}">${s.w}-${s.l}${s.p ? '-' + s.p : ''} · ${sg(s.u)}u · ${sg(s.u / s.n * 100, 1)}%</span>` : '<span style="color:var(--muted)">—</span>'; };
   const tag = b => b.backfill ? `<span class="tm2" style="color:var(--muted)">${b.price_src && b.price_src.includes('morning') ? 'morning scan (backfill)' : 'backfill'}</span>` : '';
-  const row = b => `<tr><td class="l" style="color:var(--muted);white-space:nowrap">${tm(b.start)}</td><td class="l bet">${b.pick}<span class="tm2">${b.game} · ${b.rule === 'assists' ? 'Assists' : 'Bench'} · L10 avg ${b.avg} · ${b.mpg} min</span>${tag(b)}</td><td>${b.price > 0 ? '+' + b.price : b.price}</td><td class="${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : ''}">${b.res ? (b.res === 'void' ? 'void' : `${b.actual ?? ''} · ${sg(b.profit || 0)}u`) : '—'}</td></tr>`;
+  const row = b => `<tr><td class="l" style="color:var(--muted);white-space:nowrap">${tm(b.start)}</td><td class="l bet">${b.pick}<span class="tm2">${b.game} · ${b.rule === 'assists' ? 'Assists' : b.rule === 'stlblk' ? 'Steals/Blocks' : 'Bench'} · L10 avg ${b.avg} · ${b.mpg} min</span>${tag(b)}</td><td>${b.price > 0 ? '+' + b.price : b.price}</td><td class="${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : ''}">${b.res ? (b.res === 'void' ? 'void' : `${b.actual ?? ''} · ${sg(b.profit || 0)}u`) : '—'}</td></tr>`;
   const head = '<tr><th class="l">Tip</th><th class="l">Under</th><th>Price</th><th>Result</th></tr>';
   let h = '';
   const ap_ = x => x > 0 ? 100 / (x + 100) : -x / (-x + 100);

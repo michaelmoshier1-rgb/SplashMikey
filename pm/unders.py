@@ -29,10 +29,11 @@ NBA_LOGS = os.path.join(C.DATA, "nba_logs.json")
 SLOTS = [(10, 30), (12, 30), (15, 0)]
 KEY = os.environ.get("SGO_API_KEY_UNDERS", "").strip() or C.SGO_API_KEY   # +Unders' own SportsGameOdds key if set (repo secret SGO_API_KEY_UNDERS)
 BENCH_MPG, BENCH_GAP, AST_GAP, MIN_GP, MIN_PRICE = 24.0, 0.15, 0.10, 5, -160
-FLOOR = {"bench": -124, "assists": -138}   # worst under price per rule (break-even at closing-line hit rates minus 2 pts); same as the page's Min column
+STLBLK_GAP = 0.10
+FLOOR = {"bench": -124, "assists": -138, "stlblk": -138}   # worst under price per rule (break-even at closing-line hit rates minus 2 pts); same as the page's Min column
 COMP = {"pts": ["pts"], "reb": ["reb"], "ast": ["ast"], "fg3m": ["fg3m"], "pra": ["pts", "reb", "ast"], "pr": ["pts", "reb"],
-        "pa": ["pts", "ast"], "ra": ["reb", "ast"], "blk": ["blk"]}
-LABEL = {"pts": "PTS", "reb": "REB", "ast": "AST", "fg3m": "3PM", "pra": "PRA", "pr": "P+R", "pa": "P+A", "ra": "R+A", "blk": "BLK"}
+        "pa": ["pts", "ast"], "ra": ["reb", "ast"], "blk": ["blk"], "stl": ["stl"]}
+LABEL = {"stl": "STL", "pts": "PTS", "reb": "REB", "ast": "AST", "fg3m": "3PM", "pra": "PRA", "pr": "P+R", "pa": "P+A", "ra": "R+A", "blk": "BLK"}
 
 
 def nk(s):
@@ -68,6 +69,8 @@ def _qualifies(market, line, f):
     if not f or line is None or line <= 0:
         return None
     gap = (line - f["avg"]) / max(line, 1)
+    if market in ("stl", "blk") and gap >= STLBLK_GAP:          # steals/blocks: line 10%+ above last-10 avg (any minutes)
+        return "stlblk", gap
     if market == "ast" and gap >= AST_GAP:
         return "assists", gap
     if f["mpg"] < BENCH_MPG and gap >= BENCH_GAP:
@@ -199,7 +202,8 @@ def export(now, bets, state):
     g = [b for b in bs if b["res"] in ("win", "loss", "push")]
     out = dict(updated=now.isoformat(timespec="minutes"), model="+Unders",
                rules=dict(bench=f"bench (<{BENCH_MPG:g} min) and line {BENCH_GAP*100:g}%+ above last-10 avg",
-                          assists=f"assists line {AST_GAP*100:g}%+ above last-10 avg", min_price=MIN_PRICE),
+                          assists=f"assists line {AST_GAP*100:g}%+ above last-10 avg",
+                          stlblk=f"steals/blocks line {STLBLK_GAP*100:g}%+ above last-10 avg", min_price=MIN_PRICE),
                record=dict(w=sum(b["res"] == "win" for b in g), l=sum(b["res"] == "loss" for b in g), p=sum(b["res"] == "push" for b in g),
                            units=round(sum(b["profit"] or 0 for b in g), 2)),
                bets=bs, objects=state.get("objects", 0))
