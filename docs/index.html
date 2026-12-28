@@ -420,6 +420,11 @@ function results() {
   h += sptTable('Model', groups);
   const fold = (id, title, inner) => `<details class="rfold" data-f="${id}" ${RFOLD[id] ? 'open' : ''}><summary>${title}</summary>${inner}</details>`;
   const sports = [...new Set(all.map(b => b.sport))].map(sp => ({k: LAB[sp] || sp.toUpperCase(), s: stats(all.filter(b => b.sport === sp))})).sort((a, b) => b.s.u - a.s.u);
+  if (MODEL === 'dawgz') {                // +Dawgz: its two rules as separate models
+    const mn = b => b.rule === 'median' ? 'Median' : 'Dawgz';
+    const ms = [...new Set(all.map(mn))].map(k => ({k, s: stats(all.filter(b => mn(b) === k))})).sort((a, b) => b.s.u - a.s.u);
+    h += fold('md', 'By model', sptTable('Model', ms));
+  }
   h += fold('sp', 'By sport', sptTable('Sport', sports));
   const ltype = b => (b.player || '').includes(' @ ') || b.mname ? ({spread: 'Spreads', total: 'Totals', ml: 'Moneylines'}[b.market] || b.market) : 'Props';
   const types = [...new Set(all.map(ltype))].map(k => ({k, s: stats(all.filter(b => ltype(b) === k))})).sort((a, b) => b.s.u - a.s.u);
