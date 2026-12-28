@@ -3,7 +3,8 @@
 Rules (each player/game gets at most one bet: the qualifying market with the biggest gap):
   bench   player averaging under 24 minutes over his last 10 games, line 15%+ above his last-10 average (any market but steals)
   assists assists line 10%+ above his last-10 assists average (any player)
-  both need 5+ prior games with minutes; under price -160 or better; 1u flat.
+  both need 5+ prior games with minutes; under price -124 or better (bench) / -138 or better (assists); 1u flat.
+  Closing-line season check (Oct 20 - Dec 27, real prices): 639-526, +61.0u, +5.2% with these floors.
 
 Backtest note (Dec 28): SGO's 'opening' prop odds are placeholders (+100 / +100 on a guessed line) until books post, so
 the opener backtest was invalid and its backfill was removed. On real closing prices (Oct 20 - Dec 27) these rules were
@@ -27,6 +28,7 @@ OUT = os.path.join(C.DOCS, "unders.json")
 NBA_LOGS = os.path.join(C.DATA, "nba_logs.json")
 SLOTS = [(10, 30), (12, 30), (15, 0)]
 BENCH_MPG, BENCH_GAP, AST_GAP, MIN_GP, MIN_PRICE = 24.0, 0.15, 0.10, 5, -160
+FLOOR = {"bench": -124, "assists": -138}   # worst under price per rule (break-even at closing-line hit rates minus 2 pts); same as the page's Min column
 COMP = {"pts": ["pts"], "reb": ["reb"], "ast": ["ast"], "fg3m": ["fg3m"], "pra": ["pts", "reb", "ast"], "pr": ["pts", "reb"],
         "pa": ["pts", "ast"], "ra": ["reb", "ast"], "blk": ["blk"]}
 LABEL = {"pts": "PTS", "reb": "REB", "ast": "AST", "fg3m": "3PM", "pra": "PRA", "pr": "P+R", "pa": "P+A", "ra": "R+A", "blk": "BLK"}
@@ -107,7 +109,7 @@ def scan(now, state, bets):
             rows = idx.get(nk(p["name"]))
             f = _form(rows or [], to_et(start).strftime("%Y-%m-%d"), m)
             q = _qualifies(m, p["line"], f)
-            if not q:
+            if not q or p["under"] < FLOOR[q[0]]:
                 continue
             k = f"nba|{ev.get('eventID')}|{p['sgo_player']}"
             if k in bets:                                   # already locked one prop for this player/game
