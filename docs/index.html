@@ -668,11 +668,11 @@ function winPosts() {                   // graded WINS from Cukey_ plays, today'
     });
   return out.join('');
 }
-function recap() {                     // prior day's Cukey_ results (plays with a write-up); rolls over at 6 AM ET
+function recap(off = 1) {              // Cukey_ results for a day (plays with a write-up); off=1 yesterday, 0 today; days roll over at 6 AM ET
   const W = (WU && WU.posts) || {}, by = {};
   ((DA && DA.bets) || []).forEach(b => { if (shown(W[b.key], b)) by[b.key] = b; });
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
-  const day = et(Date.now() - 6 * 36e5 - 864e5);
+  const day = et(Date.now() - 6 * 36e5 - off * 864e5);
   const ps = Object.values(by).filter(b => et(b.start) === day);
   const g = ps.filter(b => b.res), pend = ps.length - g.length;
   const u1 = x => (x > 0 ? '+' : x < 0 ? '-' : '') + Math.abs(x).toFixed(1) + 'u';
@@ -687,16 +687,18 @@ function recap() {                     // prior day's Cukey_ results (plays with
   return {text, day, lbl, pend, n: ps.length};
 }
 function postsTab() {
-  const R = recap(); RECAP = R.text;
+  const R = recap(1), T = recap(0); RECAP = R.text; RECAP0 = T.text;
+  const tbox = T.n && !T.pend && T.text ? `<div class="panel post recap"><div class="ph"><span>Today's results · ${T.lbl}</span><button class="cpy" data-k="__recap0">Copy</button></div>
+    <pre class="ptxt">${T.text}</pre><div class="pmeta">${[...T.text].length}/280</div></div>` : '';
   const rbox = `<div class="panel post recap"><div class="ph"><span>Yesterday's results · ${R.lbl}</span>${R.text ? '<button class="cpy" data-k="__recap">Copy</button>' : ''}</div>
     ${R.text ? `<pre class="ptxt">${R.text}</pre><div class="pmeta">${R.pend ? R.pend + ' still pending · ' : ''}${[...R.text].length}/280</div>`
       : `<div class="ptxt" style="color:var(--muted)">${R.n ? 'Results not graded yet.' : 'No Cukey_ plays that day.'}</div>`}</div>`;
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'}), td = et(Date.now());
   const none = !((DA && DA.bets) || []).some(b => et(b.start) === td);
   const nbox = none ? `<div class="panel post"><div class="ph"><span>Today · no plays</span><button class="cpy" data-k="__none">Copy</button></div><pre class="ptxt">No Plays Today</pre></div>` : '';
-  return rbox + winPosts() + nbox + postsList(none);
+  return tbox + rbox + winPosts() + nbox + postsList(none);
 }
-let RECAP = '';
+let RECAP = '', RECAP0 = '';
 function postsList(none) {
   const now = Date.now(), W = (WU && WU.posts) || {};
   const open = ((DA && DA.bets) || []).filter(b => !b.res && new Date(b.start).getTime() > now).sort((a, b) => a.start.localeCompare(b.start));
@@ -708,7 +710,7 @@ function postsList(none) {
 }
 function bindPosts() {
   document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
-    const w = btn.dataset.k.startsWith('__win|') ? {text: WINTXT[btn.dataset.k.slice(6)]} : btn.dataset.k === '__none' ? {text: 'No Plays Today'} : btn.dataset.k === '__recap' ? {text: RECAP} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
+    const w = btn.dataset.k.startsWith('__win|') ? {text: WINTXT[btn.dataset.k.slice(6)]} : btn.dataset.k === '__none' ? {text: 'No Plays Today'} : btn.dataset.k === '__recap' ? {text: RECAP} : btn.dataset.k === '__recap0' ? {text: RECAP0} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
     try { await navigator.clipboard.writeText(w.text); }
     catch (e) { const t = document.createElement('textarea'); t.value = w.text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
     btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
