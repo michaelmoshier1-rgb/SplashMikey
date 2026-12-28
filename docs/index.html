@@ -420,7 +420,7 @@ function results(opt = {}) {
     (gs.length ? gs.map(({k, s}) => { const g = s.w + s.l + s.pu;
       return `<tr><td class="l">${k}</td><td class="${g ? cls(s.u) : ''}">${g ? sg(s.u, 1) + 'u' : '0.0u'}</td><td class="w">${s.w}-${s.l}</td><td>${pc(s.roi)}</td><td>${pc(s.clv)}</td></tr>`; }).join('')
       : '<tr><td class="l" colspan="5">No plays yet.</td></tr>') + `</table></div>`;
-  h += sptTable(opt.head || 'Model', groups);
+  if (!opt.noTable) h += sptTable(opt.head || 'Model', groups);
   const fold = (id, title, inner) => `<details class="rfold" data-f="${id}" ${RFOLD[id] ? 'open' : ''}><summary>${title}</summary>${inner}</details>`;
   if (opt.tail) return h + opt.tail(fold, sptTable, all);
   const sports = [...new Set(all.map(b => b.sport))].map(sp => ({k: LAB[sp] || sp.toUpperCase(), s: stats(all.filter(b => b.sport === sp))})).sort((a, b) => b.s.u - a.s.u);
@@ -763,7 +763,7 @@ function undersView() {
   const adapted = bs.map(b => Object.assign({}, b, {mname: b.backfill ? 'Backfill' : 'Live', stake: 1,
     clv: b.close_under != null && b.close_line === b.line ? ap_(b.close_under) - ap_(b.price) : null, player: b.pick}));
   const keepD = D; D = Object.assign({}, D, {bets: adapted});
-  h += results({head: 'Source', tail: (fold, sptTable, all) => {
+  h += results({head: 'Source', noTable: true, tail: (fold, sptTable, all) => {
     const by = (f, lab) => [...new Set(all.map(f))].map(k => ({k: lab(k), s: stats(all.filter(b => f(b) === k))})).sort((a, b) => b.s.u - a.s.u);
     let t = fold('um', 'By market', sptTable('Market', by(b => b.market, k => k.toUpperCase())));
     const days = [...new Set(all.filter(b => b.res).map(b => b.date))].sort().reverse();
