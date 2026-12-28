@@ -31,7 +31,7 @@ header{padding:14px 16px 2px;display:flex;justify-content:space-between;align-it
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
 @media (max-width:900px){nav{margin:16px 12px 12px}}
-nav#master{grid-template-columns:repeat(3,1fr);margin-bottom:8px}
+nav#master{grid-template-columns:repeat(4,1fr);margin-bottom:8px}
 nav#master button{height:34px;font-size:14px;font-weight:600;letter-spacing:.2px}
 nav#master button.on{color:var(--gold)}
 nav#master+nav#tabs{margin-top:0}
@@ -168,7 +168,7 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
-<nav id="master"><button data-m="all">+All</button><button data-m="dawgz">+Median</button><button data-m="bands">+Bands</button></nav>
+<nav id="master"><button data-m="all">+All</button><button data-m="dawgz">+Median</button><button data-m="bands">+Bands</button><button data-m="unders">+Unders</button></nav>
 <nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button><button data-t="posts" id="tposts">Posts</button></nav>
 <main id="main"></main>
 <script>
@@ -185,10 +185,10 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
-let DC = null, DZ = null, DM = null, DA = null, DB = null, MODEL = kept('smp_model', 'all');
+let DC = null, DZ = null, DM = null, DA = null, DB = null, DU = null, MODEL = kept('smp_model', 'all');
 if (MODEL === 'median') MODEL = 'dawgz';
 if (MODEL === 'over' || MODEL === 'claude') MODEL = 'all';   // +ClaudEV retired Dec 27            // +Overrate removed Dec 27
-function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) :  MODEL === 'median' ? (DM || empty) : DC; }
+function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) : MODEL === 'unders' ? (DU || empty) :  MODEL === 'median' ? (DM || empty) : DC; }
 let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
 if (!['plays', 'res', 'model', 'elo', 'posts'].includes(TAB)) TAB = 'plays';
@@ -725,6 +725,23 @@ function fitBets(root) {   // a bet never gets cut off: shrink just that one unt
     while (el.scrollWidth > el.clientWidth && fs > 9) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
   });
 }
+function undersView() {
+  const bs = (D.bets || []).slice(), g = bs.filter(b => ['win', 'loss', 'push'].includes(b.res));
+  const today_ = ymd(new Date());
+  const st_ = xs => { const w = xs.filter(b => b.res === 'win').length, l = xs.filter(b => b.res === 'loss').length, p = xs.filter(b => b.res === 'push').length, u = xs.reduce((a, b) => a + (b.profit || 0), 0); return {w, l, p, u, n: w + l + p}; };
+  const all = st_(g), roi = all.n ? all.u / all.n * 100 : 0;
+  const clv = g.filter(b => b.clv_pts != null), cAvg = clv.length ? clv.reduce((a, b) => a + b.clv_pts, 0) / clv.length : null;
+  const row = b => `<tr><td class="l" style="color:var(--muted);white-space:nowrap">${tm(b.start)}</td><td class="l bet">${b.pick}<span class="tm2">${b.game} · ${b.rule === 'assists' ? 'Assists' : 'Bench'} · L10 avg ${b.avg} · ${b.mpg} min</span></td><td>${b.price > 0 ? '+' + b.price : b.price}</td><td class="${b.res === 'win' ? 'up' : b.res === 'loss' ? 'dn' : ''}">${b.res ? (b.res === 'void' ? 'void' : `${b.actual ?? ''} · ${sg(b.profit || 0)}u`) : '—'}</td></tr>`;
+  const head = '<tr><th class="l">Tip</th><th class="l">Under</th><th>Price</th><th>Result</th></tr>';
+  let h = `<div class="panel"><h3><span>+Unders · NBA player props</span><span class="${cls(all.u)}">${all.n ? `${all.w}-${all.l}${all.p ? '-' + all.p : ''} · ${sg(all.u)}u · ${sg(roi)}%` : 'No graded bets yet'}</span></h3>
+    <div class="sub2">Unders where the line sits above the player's last-10 average: bench players (under 24 min) with the line 15%+ above, or any assists line 10%+ above. One prop per player per game, FanDuel price at the scan (10:30 AM, 12:30 PM, 3 PM ET), 1u. ${cAvg != null ? `Line moved ${sg(cAvg)} pts in our favour on average by close (${clv.length} bets).` : ''}</div></div>`;
+  const tod = bs.filter(b => b.date >= today_ && !b.res);
+  h += `<details class="day" data-d="open" ${DOPEN.open !== false ? 'open' : ''}><summary><span class="obh">Today</span><span style="color:var(--muted)">${tod.length ? tod.length + ' open' : 'Scans 10:30 AM · 12:30 PM · 3 PM'}</span></summary>${tod.length ? `<table class="blt c4">${head}${tod.map(row).join('')}</table>` : ''}</details>`;
+  const days = [...new Set(bs.filter(b => b.res).map(b => b.date))].sort().reverse();
+  days.forEach(d => { const xs = bs.filter(b => b.date === d && b.res), s = st_(xs.filter(b => b.res !== 'void'));
+    h += `<details class="day" data-d="${d}" ${DOPEN[d] ? 'open' : ''}><summary><span class="obh">${d}</span><span class="${cls(s.u)}">${s.w}-${s.l}${s.p ? '-' + s.p : ''} · ${sg(s.u)}u</span></summary><table class="blt c4">${head}${xs.map(row).join('')}</table></details>`; });
+  return h;
+}
 function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === TAB));
   document.querySelectorAll('#master button').forEach(b => b.classList.toggle('on', b.dataset.m === MODEL));
@@ -737,6 +754,8 @@ function render() {
   const pb = document.getElementById('tposts'), tn = document.getElementById('tabs');
   if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
   if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
+  tn.style.display = MODEL === 'unders' ? 'none' : '';
+  if (MODEL === 'unders') { m.innerHTML = undersView(); m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; })); return; }
   m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; }); }
@@ -761,6 +780,7 @@ async function load() {
   try { const wa = await fetch('all.json?t=' + t).then(r => r.ok ? r.json() : null); if (wa) DA = wa; } catch (e) {}
   try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
   try { const wb = await fetch('bands.json?t=' + t).then(r => r.ok ? r.json() : null); if (wb) DB = wb; } catch (e) {}
+  try { const wu = await fetch('unders.json?t=' + t).then(r => r.ok ? r.json() : null); if (wu) DU = wu; } catch (e) {}
   D = pickD();
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}

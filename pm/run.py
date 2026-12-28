@@ -937,6 +937,11 @@ def main():
             allmodels.build(now)                     # +All tab
         except Exception:
             traceback.print_exc()
+        try:                                         # +Unders: NBA prop unders (SGO scans 10:30 / 12:30 / 3 PM)
+            from . import unders
+            log("unders:", unders.run(now))
+        except Exception:
+            traceback.print_exc()
         try:
             all_alerts.run(now)                      # ntfy: one +All alert for every newly locked play (any model)
         except Exception:

@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-28T14:55-05:00",
+ "model": "+Unders",
+ "rules": {
+  "bench": "bench (<24 min) and line 15%+ above last-10 avg",
+  "assists": "assists line 10%+ above last-10 avg",
+  "min_price": -160
+ },
+ "record": {
+  "w": 0,
+  "l": 0,
+  "p": 0,
+  "units": 0
+ },
+ "bets": [],
+ "objects": 0
+}
