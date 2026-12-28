@@ -12,7 +12,7 @@ from .util import am_to_prob
 OUT = os.path.join(C.DOCS, "all.json")
 SERIES = os.path.join(C.DATA, "all_clv.json")
 ATS = "https://raw.githubusercontent.com/michaelmoshier1-rgb/ats-tally/main/docs/nba.json"
-MODELS = ["Median", "NHL Totals"]   # ATS Tally removed Dec 27 (its own page keeps running)
+MODELS = ["Median", "Median CBB", "NHL Totals"]   # ATS Tally removed Dec 27 (its own page keeps running)
 
 
 def _load(p, d):
@@ -31,7 +31,7 @@ def dawgz_bets():
     out = []
     for b in _load(os.path.join(C.DOCS, "dawgz.json"), {}).get("bets", []):
         b = dict(b)
-        b["mname"] = "Median" if b.get("rule") == "median" else "Dawgz"
+        b["mname"] = {"median": "Median", "cbb": "Median CBB"}.get(b.get("rule"), "Dawgz")
         out.append(b)
     return out
 

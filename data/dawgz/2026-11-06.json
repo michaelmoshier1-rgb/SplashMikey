@@ -38,6 +38,44 @@
    "profit": -1.0,
    "clv": -0.0159,
    "close": 211.0
+  },
+  {
+   "key": "cbb|ncaab|401920685",
+   "date": "2026-11-06",
+   "sport": "ncaab",
+   "game": "401920685",
+   "start": "2026-11-06T20:00-05:00",
+   "side": "over",
+   "price": 260.0,
+   "ml_home": 260.0,
+   "ml_away": -325.0,
+   "player": "CONN @ MICH",
+   "pick": "MICH ML",
+   "team": "MICH",
+   "opp": "CONN",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png"
+   ],
+   "tv": null,
+   "elo": [
+    1820,
+    1734
+   ],
+   "elo_rank": [
+    1,
+    7
+   ],
+   "at": "2026-11-06T08:00-05:00",
+   "src": "cbb",
+   "market": "ml",
+   "rule": "cbb",
+   "backfill": true,
+   "price_src": "close",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0113,
+   "close": 260.0
   }
  ]
 }

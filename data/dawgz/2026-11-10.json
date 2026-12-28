@@ -36,6 +36,44 @@
    "profit": -1.0,
    "clv": -0.0042,
    "close": 276.0
+  },
+  {
+   "key": "cbb|ncaab|401909564",
+   "date": "2026-11-10",
+   "sport": "ncaab",
+   "game": "401909564",
+   "start": "2026-11-10T19:00-05:00",
+   "side": "under",
+   "price": 270.0,
+   "ml_home": -340.0,
+   "ml_away": 270.0,
+   "player": "MSU @ DUKE",
+   "pick": "MSU ML",
+   "team": "DUKE",
+   "opp": "MSU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+   ],
+   "tv": null,
+   "elo": [
+    1724,
+    1803
+   ],
+   "elo_rank": [
+    12,
+    1
+   ],
+   "at": "2026-11-10T08:00-05:00",
+   "src": "cbb",
+   "market": "ml",
+   "rule": "cbb",
+   "backfill": true,
+   "price_src": "close",
+   "res": "win",
+   "profit": 2.7,
+   "clv": -0.0111,
+   "close": 270.0
   }
  ],
  "locked_at": "2026-11-10T08:00-05:00"

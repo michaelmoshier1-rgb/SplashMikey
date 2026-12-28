@@ -112,6 +112,44 @@
    "profit": 3.1,
    "clv": 0.0377,
    "close": 241.0
+  },
+  {
+   "key": "cbb|ncaab|401921704",
+   "date": "2026-11-02",
+   "sport": "ncaab",
+   "game": "401921704",
+   "start": "2026-11-02T19:30-05:00",
+   "side": "under",
+   "price": 205.0,
+   "ml_home": -250.0,
+   "ml_away": 205.0,
+   "player": "PUR @ GONZ",
+   "pick": "PUR ML",
+   "team": "GONZ",
+   "opp": "PUR",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png"
+   ],
+   "tv": null,
+   "elo": [
+    1715,
+    1711
+   ],
+   "elo_rank": [
+    8,
+    10
+   ],
+   "at": "2026-11-02T08:00-05:00",
+   "src": "cbb",
+   "market": "ml",
+   "rule": "cbb",
+   "backfill": true,
+   "price_src": "close",
+   "res": "loss",
+   "profit": -1.0,
+   "clv": -0.0133,
+   "close": 205.0
   }
  ]
 }

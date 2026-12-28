@@ -72,6 +72,44 @@
    "profit": -1.0,
    "clv": -0.0603,
    "close": 281.0
+  },
+  {
+   "key": "cbb|ncaab|401911251",
+   "date": "2026-11-15",
+   "sport": "ncaab",
+   "game": "401911251",
+   "start": "2026-11-15T15:00-05:00",
+   "side": "under",
+   "price": 260.0,
+   "ml_home": -325.0,
+   "ml_away": 260.0,
+   "player": "HPU @ SLU",
+   "pick": "HPU ML",
+   "team": "SLU",
+   "opp": "HPU",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/2272.png"
+   ],
+   "tv": null,
+   "elo": [
+    1698,
+    1707
+   ],
+   "elo_rank": [
+    25,
+    21
+   ],
+   "at": "2026-11-15T08:00-05:00",
+   "src": "cbb",
+   "market": "ml",
+   "rule": "cbb",
+   "backfill": true,
+   "price_src": "close",
+   "res": "win",
+   "profit": 2.6,
+   "clv": -0.0113,
+   "close": 260.0
   }
  ],
  "locked_at": "2026-11-15T08:00-05:00"

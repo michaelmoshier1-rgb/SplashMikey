@@ -36,6 +36,44 @@
    "profit": 2.77,
    "clv": -0.0469,
    "close": 340.0
+  },
+  {
+   "key": "cbb|ncaab|401909566",
+   "date": "2026-11-17",
+   "sport": "ncaab",
+   "game": "401909566",
+   "start": "2026-11-17T19:00-05:00",
+   "side": "under",
+   "price": 350.0,
+   "ml_home": -455.0,
+   "ml_away": 350.0,
+   "player": "ILL @ DUKE",
+   "pick": "ILL ML",
+   "team": "DUKE",
+   "opp": "ILL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png"
+   ],
+   "tv": null,
+   "elo": [
+    1737,
+    1788
+   ],
+   "elo_rank": [
+    12,
+    3
+   ],
+   "at": "2026-11-17T08:00-05:00",
+   "src": "cbb",
+   "market": "ml",
+   "rule": "cbb",
+   "backfill": true,
+   "price_src": "close",
+   "res": "win",
+   "profit": 3.5,
+   "clv": -0.009,
+   "close": 350.0
   }
  ],
  "locked_at": "2026-11-17T08:00-05:00"

@@ -222,6 +222,52 @@ def pick_big(date, now=None):
     return out
 
 
+CBB_TOP, CBB_MIN_GAMES = 30, 8
+
+
+def cbb_ranks(cd):
+    """{team id: Elo rank} for NCAAB teams with 8+ games in Cukey's full ratings list (1 = best)."""
+    full = (cd.get("elo_all") or {}).get("ncaab") or {}
+    el = {k: e for k, (e, n) in full.items() if e is not None and (n or 0) >= CBB_MIN_GAMES}
+    return {k: i + 1 for i, k in enumerate(sorted(el, key=lambda k: -el[k]))}, el
+
+
+def pick_cbb(date, now=None):
+    """Median CBB: both teams in the NCAAB Elo top 30 and in the same half of it (1-15 or 16-30): the underdog at
+    +200 or longer, at the 8 AM line."""
+    cd = lines._get("docs/data.json") or {}
+    lock_t = f"{date}T{LOCK_HOUR:02d}:00-05:00"
+    rk, el = cbb_ranks(cd)
+    out = []
+    if not rk:
+        return out
+    half = CBB_TOP / 2
+    for g in games("ncaab", SEASON["ncaab"], date).values():
+        if (g.get("start") or "")[:10] != date or g.get("start") <= lock_t:
+            continue
+        h, a = str(g["home"]["id"]), str(g["away"]["id"])
+        if rk.get(h, 999) > CBB_TOP or rk.get(a, 999) > CBB_TOP or (rk[h] <= half) != (rk[a] <= half):
+            continue
+        ml = ml_at(g, lock_t)
+        if not ml or ml[0] is None or ml[1] is None:
+            continue
+        side = "home" if am_to_prob(ml[0]) < am_to_prob(ml[1]) else "away" if am_to_prob(ml[1]) < am_to_prob(ml[0]) else None
+        if not side:
+            continue
+        price = ml[0] if side == "home" else ml[1]
+        if price < BIG_MIN:
+            continue
+        team = g["home"] if side == "home" else g["away"]
+        out.append({"key": f"cbb|ncaab|{g['id']}", "date": date, "sport": "ncaab", "game": g["id"], "start": g["start"],
+                    "side": "over" if side == "home" else "under", "price": price, "ml_home": ml[0], "ml_away": ml[1],
+                    "player": f"{g['away'].get('abbr')} @ {g['home'].get('abbr')}", "pick": f"{team.get('abbr')} ML",
+                    "team": g["home"].get("abbr"), "opp": g["away"].get("abbr"), "home": side == "home",
+                    "logos": [team.get("logo")] if team.get("logo") else [], "tv": g.get("tv"),
+                    "elo": [round(el[h]), round(el[a])] if side == "home" else [round(el[a]), round(el[h])],
+                    "elo_rank": [rk[h], rk[a]] if side == "home" else [rk[a], rk[h]], "at": lock_t, "src": "cbb", "market": "ml"})
+    return out
+
+
 def notify(bets, title, tag="dog"):
     """ntfy push (repo secret NTFY_TOPIC)."""
     import urllib.request
@@ -330,7 +376,7 @@ def lock(date, now, v="dawgz"):
         return False
     have = {(b["sport"], str(b["game"])) for b in lk["bets"]}
     bets = []
-    for rule, picks in (("median", pick_big(date, now)),):   # Dec 27: only the Median rule (the Dawgz rule was retired)
+    for rule, picks in (("median", pick_big(date, now)), ("cbb", pick_cbb(date, now))):   # Median (pros) + Median CBB
         for b in picks:
             if (b["sport"], str(b["game"])) in have:
                 continue
