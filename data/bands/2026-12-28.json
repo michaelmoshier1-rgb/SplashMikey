@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-28",
+ "bets": [
+  {
+   "key": "bands|nba|401910210",
+   "date": "2026-12-28",
+   "sport": "nba",
+   "game": "401910210",
+   "start": "2026-12-28T22:30-05:00",
+   "side": "under",
+   "price": 179.0,
+   "ml_home": -215.0,
+   "ml_away": 179.0,
+   "player": "MIN @ DEN",
+   "pick": "MIN ML",
+   "team": "DEN",
+   "opp": "MIN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+   ],
+   "tv": "NBC",
+   "elo": [
+    1594,
+    1607
+   ],
+   "band_info": {
+    "rank": [
+     6,
+     8
+    ],
+    "teams": 30,
+    "band": [
+     3,
+     3
+    ]
+   },
+   "at": "2026-12-28T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "live_clv": -0.0141
+  }
+ ],
+ "locked_at": "2026-12-28T08:01-05:00"
+}

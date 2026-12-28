@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-28",
+ "bets": [
+  {
+   "key": "median|nba|401910209",
+   "date": "2026-12-28",
+   "sport": "nba",
+   "game": "401910209",
+   "start": "2026-12-28T21:00-05:00",
+   "side": "under",
+   "price": 314.0,
+   "ml_home": -398.0,
+   "ml_away": 314.0,
+   "player": "GS @ PHX",
+   "pick": "GS ML",
+   "team": "PHX",
+   "opp": "GS",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1415,
+    1497
+   ],
+   "elo_median": 1533.5,
+   "zone": "red",
+   "at": "2026-12-28T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0095
+  }
+ ],
+ "locked_at": "2026-12-28T08:01-05:00"
+}
