@@ -1,4 +1,5 @@
 """+Unders: NBA player-prop UNDERS where the line sits above the player's recent production (from Dec 28 2026).
+Shown on Bet Slip's +Unders tab (it reads docs/unders.json here); it runs in this repo because the odds key is a secret here.
 
 Rules (each player/game gets at most one bet: the qualifying market with the biggest gap):
   bench   player averaging under 24 minutes over his last 10 games, line 15%+ above his last-10 average (any market but steals)
