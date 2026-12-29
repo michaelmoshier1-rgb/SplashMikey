@@ -31,8 +31,8 @@ header{padding:14px 16px 2px;display:flex;justify-content:space-between;align-it
 button{-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
 nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;max-width:876px;margin:16px auto 12px;padding:3px;background:#121214;border:1px solid #1e1e21;border-radius:14px;box-sizing:border-box}
 @media (max-width:900px){nav{margin:16px 12px 12px}}
-nav#master{grid-template-columns:repeat(4,1fr);margin-bottom:8px}
-nav#master button{height:34px;font-size:14px;font-weight:600;letter-spacing:.2px}
+nav#master{grid-template-columns:repeat(5,1fr);margin-bottom:8px}
+nav#master button{height:34px;padding:0 2px;font-size:clamp(12px,3.4vw,14px);font-weight:600;letter-spacing:.2px}
 nav#master button.on{color:var(--gold)}
 nav#master+nav#tabs{margin-top:0}
 nav button{display:flex;align-items:center;justify-content:center;width:100%;height:30px;background:transparent;color:var(--muted);border:0;border-radius:9px;padding:0;font:500 13.5px/1 inherit;font-family:inherit;cursor:pointer;box-sizing:border-box}
@@ -170,7 +170,7 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
-<nav id="master"><button data-m="all">+All</button><button data-m="dawgz">+Median</button><button data-m="bands">+Bands</button><button data-m="unders">+Unders</button></nav>
+<nav id="master"><button data-m="all">+All</button><button data-m="dawgz">+Median</button><button data-m="bands">+Bands</button><button data-m="unders">+Unders</button><button data-m="early">+Early</button></nav>
 <nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="ulog" style="display:none">Bet log</button><button data-t="model">Model</button><button data-t="elo">Elo</button><button data-t="posts" id="tposts">Posts</button></nav>
 <main id="main"></main>
 <script>
@@ -187,10 +187,10 @@ details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-r
 const kept = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } };
 const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
-let DC = null, DZ = null, DM = null, DA = null, DB = null, DU = null, MODEL = kept('smp_model', 'all');
+let DC = null, DZ = null, DM = null, DA = null, DB = null, DU = null, DY = null, MODEL = kept('smp_model', 'all');
 if (MODEL === 'median') MODEL = 'dawgz';
 if (MODEL === 'over' || MODEL === 'claude') MODEL = 'all';   // +ClaudEV retired Dec 27            // +Overrate removed Dec 27
-function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) : MODEL === 'unders' ? (DU || empty) :  MODEL === 'median' ? (DM || empty) : DC; }
+function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) : MODEL === 'unders' ? (DU || empty) : MODEL === 'early' ? (DY || empty) : MODEL === 'median' ? (DM || empty) : DC; }
 let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
 if (!['plays', 'res', 'model', 'elo', 'posts'].includes(TAB)) TAB = 'plays';
@@ -286,7 +286,7 @@ function logRows(bs, units, noMin) {
     const cv = clvNow(b);
     const r = b.res || 'pending', g = r === 'win' || r === 'loss' || r === 'push';
     const gl = b.pick || (b.player || '').includes(' @ ');
-    const tag = b.uv ? '' : (b.mname ? `${LAB[b.sport]} · ${b.mname}` : gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`) + (b.stake ? ` · ${b.stake}u${b.final || b.res ? '' : ' · proj'}` : '');
+    const tag = b.uv ? '' : (b.mname ? `${LAB[b.sport]} · ${b.mname}` : gl ? LAB[b.sport] : `${LAB[b.sport]} · ${mlab(b.sport, b.market)}`) + (b.replay ? ' · replay' : '') + (b.stake ? ` · ${b.stake}u${b.final || b.res ? '' : ' · proj'}` : '');
     return `<tr class="bl ${g ? 'r-' + r : 'p'}"><td class="l"${b.uv ? ' style="vertical-align:middle"' : ''}>${tm(b.start)}${b.uv ? '' : `<span class="tv">${b.start && etd(b.start) > (D.card_day || ymd(new Date())) ? new Date(b.start).toLocaleDateString('en-US', {timeZone: 'America/New_York', weekday: 'short', month: 'numeric', day: 'numeric'}) : (b.tv || '&nbsp;')}</span>`}</td>
       <td class="bet l"><span class="bt">${(b.logos || []).map(u => `<img class="lg" src="${u}" alt="" onerror="this.remove()">`).join('')}${betText(b)}</span>${tag ? `<span class="tm2">${tag}</span>` : ''}</td><td>${am(b.price)}</td>${units || noMin ? '' : `<td class="mn">${b.min == null ? '—' : am(b.min)}</td>`}
       ${b.uv ? `<td style="color:var(--muted)">${am(undersMin(b))}</td>` : `<td class="${cv == null ? '' : cls(cv)}">${cv == null ? '—' : sg(cv * 100, 1) + '%'}</td>`}
@@ -311,13 +311,13 @@ function plays() {
   const bets = D.bets || [], last = [...new Set(bets.map(b => b.date))].sort().pop();
   const today_ = D.card_day || ymd(new Date());
   const bs = MODEL === 'all' ? bets.filter(b => (b.start ? etd(b.start) : b.date) === today_)   // +All: everything tipping off today; later games go to Pending
-    : (MODEL === 'dawgz' || MODEL === 'bands') ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
+    : (MODEL === 'dawgz' || MODEL === 'bands' || MODEL === 'early') ? bets.filter(b => b.date === today_ || (!b.res && b.date > today_))   // +Median: today's plus any locked for later games
     : last ? bets.filter(b => b.date === last) : [];   // the latest card stays up until the next one posts
   const s = stats(bs), g = s.w + s.l + s.pu;
   const dc = !bs.length ? '' : !g ? 'dpend' : s.u > 0.0001 ? 'dup' : s.u < -0.0001 ? 'ddn' : 'dpend';
   const rows = bs.slice().sort((a, b) => (a.start || '').localeCompare(b.start || ''));
-  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">${MODEL === 'all' ? 'Today' : 'Open Bets'}${MODEL === 'median' || MODEL === 'all' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'all' ? 'Nothing open' : (MODEL === 'dawgz' || MODEL === 'bands') ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
-    ${bs.length ? (MODEL !== 'claude' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>${UV ? 'Min' : 'CLV'}</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + (MODEL === 'all' ? pendingBox(bets, today_) : '') + clvTodayPanel();
+  return `<details class="day ${dc}" data-d="open" ${DOPEN.open ? 'open' : ''}><summary><span class="obh">${MODEL === 'all' ? 'Today' : 'Open Bets'}${MODEL === 'median' || MODEL === 'all' || MODEL === 'early' ? '' : `<span class="cdb" id="cdb">${cdText()}</span>`}</span><span class="${g ? cls(s.u) : ''}" style="${g ? '' : 'color:var(--muted)'}">${g ? `${s.w}-${s.l}${s.pu ? '-' + s.pu : ''} · ${sg(s.u)}u` : ''}${s.pend ? `<span style="color:var(--muted)">${g ? ' · ' : ''}${s.pend} open</span>` : ''}${!bs.length ? (MODEL === 'all' ? 'Nothing open' : MODEL === 'early' ? 'Waiting for new lines' : (MODEL === 'dawgz' || MODEL === 'bands') ? 'Locks at 8 AM' : 'Posts before 8 AM') : ''}</span></summary>
+    ${bs.length ? (MODEL !== 'claude' && MODEL !== 'early' ? `<table class="blt c4"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>${UV ? 'Min' : 'CLV'}</th></tr>${logRows(rows, false, true)}</table>` : `<table class="blt"><tr><th class="l">Tip</th><th class="l">Bet</th><th>Price</th><th>Min</th><th>CLV</th></tr>${logRows(rows)}</table>`) : ''}</details>` + (MODEL === 'all' ? pendingBox(bets, today_) : '') + clvTodayPanel();
 }
 
 function clvTodayPanel() {
@@ -562,8 +562,18 @@ function mbox(id, title, bs) {
     <span class="msr"><b style="color:${confCol(E.p)}">${E.p == null ? '—' : Math.round(E.p * 100) + '%'}${arr ? ' ' + arr : ''}</b><span class="msb2">CLV <span class="${cls(E.clv)}">${E.clv == null ? '—' : sg(E.clv * 100, 2) + '%'}</span></span></span></summary>
     ${confPanel(id, title, bs)}</details>`;
 }
+function earlyPanel() {          // +Early: live record vs its backtest and vs Bet Slip's bets over the same days
+  const pc = v => v == null ? '<span class="nil">—</span>' : `<span class="${cls(v)}">${sg(v * 100, 1)}%</span>`;
+  const row = (k, n, c, r) => `<tr><td class="l">${k}</td><td class="w">${n}</td><td>${pc(c)}</td><td>${pc(r)}</td></tr>`;
+  return (D.compare || []).map(t => `<div class="panel"><h3>${t.name}</h3><table class="spt"><tr><th class="l"></th><th>Bets</th><th>CLV</th><th>ROI</th></tr>
+    ${row('+Early', t.live.n, t.live.clv, t.live.roi)}${t.slip ? row('Bet Slip', t.slip.n, t.slip.clv, t.slip.roi) : ''}
+    ${row('Backtest', t.n.toLocaleString(), t.clv, t.roi)}</table></div>`).join('') +
+    `<div class="legend">+Early and Bet Slip cover the same games' dates, from Dec 8, at 1u a bet. +Early's first ${D.replayed || 0} bets are a replay: what these rules would have locked, at lines recorded at the time, predicting each game from earlier games only. (How long after open to bet was partly set from these same weeks, so live results matter more.) They're marked "replay" in the bet log; bets locked since ${D.live_from ? new Date(D.live_from).toLocaleString('en-US', {timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}) : 'launch'} are live. Backtest = 2025-26 and this season to Dec 28 at opening lines, so it overlaps the replay.</div>`;
+}
 function model() {
   const bets = D.bets || [];
+  if (MODEL === 'early') return earlyPanel() + mbox('all', 'Overall', bets) + ['ncaab', 'nhl'].filter(sp => bets.some(b => b.sport === sp)).map(sp => mbox(sp, LAB[sp], bets.filter(b => b.sport === sp))).join('') +
+    `<div class="legend">Confidence = the chance the true CLV (after vig) is above zero, from every bet with a closing line, replay included.</div>`;
   const sps = SPS.filter(sp => bets.some(b => b.sport === sp))
     .map(sp => [sp, confData(bets.filter(b => b.sport === sp)).p]).sort((a, b) => (b[1] == null ? -1 : b[1]) - (a[1] == null ? -1 : a[1])).map(x => x[0]);
   if (MODEL === 'all') {               // +All: one box per model, best confidence first
@@ -820,6 +830,7 @@ async function load() {
   try { const wa = await fetch('all.json?t=' + t).then(r => r.ok ? r.json() : null); if (wa) DA = wa; } catch (e) {}
   try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
   try { const wb = await fetch('bands.json?t=' + t).then(r => r.ok ? r.json() : null); if (wb) DB = wb; } catch (e) {}
+  try { const wy = await fetch('early.json?t=' + t).then(r => r.ok ? r.json() : null); if (wy) DY = wy; } catch (e) {}
   try { const wu = await fetch('unders.json?t=' + t).then(r => r.ok ? r.json() : null); if (wu) DU = wu; } catch (e) {}
   D = pickD();
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}

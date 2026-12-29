@@ -1,0 +1,37 @@
+name: early
+# +Early bets opening lines within minutes, so instead of a run per refresh this job stays up ~6 hours and checks Cukey
+# for a new line reading about once a minute. The hourly schedule only keeps the next job waiting (extras are dropped).
+# Reads Cukey, never writes to it.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pm/early.py", ".github/workflows/early.yml"]
+  schedule:
+    - cron: "37 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: early
+  cancel-in-progress: false
+jobs:
+  early:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy requests scikit-learn lightgbm
+      - run: git clone -q --depth 1 https://github.com/michaelmoshier1-rgb/cukey "$RUNNER_TEMP/cukey"
+      - name: Watch for opening lines
+        env:
+          TZ: America/New_York
+          CUKEY_DIR: ${{ runner.temp }}/cukey
+        run: |
+          git config user.name "splashmikey-bot"
+          git config user.email "splashmikey-bot@users.noreply.github.com"
+          python -m pm.early --loop 340
