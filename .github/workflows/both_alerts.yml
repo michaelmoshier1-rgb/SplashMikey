@@ -1,5 +1,5 @@
 name: both-alerts
-# The only phone alerts: plays Bet Slip's +Both tab locks. Stays up ~6 hours at a time; the hourly schedule keeps the next one waiting.
+# The only phone alerts: plays Bet Slip's +Both tab locks, and the ones that win. Stays up ~6 hours at a time; the hourly schedule keeps the next one waiting.
 on:
   workflow_dispatch:
   push:

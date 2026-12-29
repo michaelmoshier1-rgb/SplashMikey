@@ -1,7 +1,9 @@
 """The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Both tab locked a play, meaning +Early and
-Bet Slip both locked it on the same side. Title "Play Locked" / "Plays Locked"; body = the plays, one per line.
+Bet Slip both locked it on the same side ("Play Locked"), or a +Both play won ("Play Won"). Body = the plays, one per line.
+Tapping a win opens the Posts tab, where its winner post is ready to copy. Losses and pushes never alert.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
-Each play alerts once (data/both_alerted.json); started games and locks over 3 hours old never do."""
+Each lock and each win alerts once (data/both_alerted.json); started games, locks over 3 hours old and wins graded over 12 hours
+ago never do."""
 import json
 import os
 import subprocess
@@ -24,7 +26,8 @@ def text(b):
     else:
         n = b["line"] if b["side"] == "home" else -b["line"]
         what = f"{b[b['side']]} {'PK' if n == 0 else f'{n:+g}'}"
-    return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}) · {b['units']:g}u"
+    end = f"{b['profit']:+.1f}u" if b.get("result") == "win" else f"{b['units']:g}u"          # won: the units it paid
+    return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}) · {end}"
 
 
 def due(bets, seen, now):
@@ -38,9 +41,14 @@ def due(bets, seen, now):
     return sorted(out, key=lambda b: b["start"])
 
 
-def send(bets):
-    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": "Play Locked" if len(bets) == 1 else "Plays Locked",
-           "message": "\n".join(map(text, bets)), "click": PAGE, "priority": 4}
+def won(bets, seen, now):
+    return sorted([b for b in bets if b.get("result") == "win" and "win|" + b["key"] not in seen and b.get("graded_at")
+                   and (now - datetime.fromisoformat(b["graded_at"])).total_seconds() < 12 * 3600], key=lambda b: b["start"])
+
+
+def send(bets, win=False):
+    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked"),
+           "message": "\n".join(map(text, bets)), "click": PAGE + ("#posts" if win else ""), "priority": 4}
     urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
                                                   headers={"Content-Type": "application/json"}), timeout=15)
 
@@ -52,11 +60,15 @@ def loop(minutes):
     while time.time() < end:
         try:
             with urllib.request.urlopen(f"{SRC}?t={int(time.time())}", timeout=30) as r:
-                new = due((json.load(r).get("both") or {}).get("bets") or [], seen, datetime.now(ET))
-            if new:
-                send(new)
-                seen |= {b["key"] for b in new}
-                print("alert:", len(new), flush=True)
+                bets = (json.load(r).get("both") or {}).get("bets") or []
+            sent = 0
+            for new, win in ((due(bets, seen, datetime.now(ET)), False), (won(bets, seen, datetime.now(ET)), True)):
+                if new:
+                    send(new, win)
+                    seen |= {("win|" if win else "") + b["key"] for b in new}
+                    sent += len(new)
+                    print("won:" if win else "locked:", len(new), flush=True)
+            if sent:
                 save(SEEN, sorted(seen))
                 subprocess.run('git add data/both_alerted.json && git commit -qm "+Both alerts sent" && for i in 1 2 3; do '
                                'git pull -q --rebase -X theirs && git push -q && break; sleep 5; done', shell=True, cwd=ROOT, timeout=180)
