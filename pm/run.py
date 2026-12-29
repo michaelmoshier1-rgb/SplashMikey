@@ -942,11 +942,6 @@ def main():
             coaching.run(now)
         except Exception as e:
             print('coaching failed:', e)
-        try:                                         # +Unders: NBA prop unders (SGO scans 10:30 / 12:30 / 3 PM)
-            from . import unders
-            log("unders:", unders.run(now))
-        except Exception:
-            traceback.print_exc()
         try:
             all_alerts.run(now)                      # ntfy: one +All alert for every newly locked play (any model)
         except Exception:

@@ -12,7 +12,7 @@ class BudgetError(Exception):
 
 
 def fetch_events(league, api_key=None, **params):
-    """Returns (events, objects_used). api_key: use a specific key (e.g. +Unders' own) instead of SGO_API_KEY."""
+    """Returns (events, objects_used). api_key: use a specific key instead of SGO_API_KEY."""
     key = api_key or C.SGO_API_KEY
     if not key:
         raise BudgetError("SGO_API_KEY not set")

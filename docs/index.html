@@ -189,7 +189,7 @@ const keep = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
 let DOPEN = {}, TAB = kept('smp_tab', 'plays'), SPORT = kept('smp_sp', 'all'), VIEW = kept('smp_view', 'value'), RANGE = kept('smp_rng2', 'ALL'), Q = '';
 let DC = null, DZ = null, DM = null, DA = null, DB = null, MODEL = kept('smp_model', 'all');
 if (MODEL === 'median') MODEL = 'dawgz';
-if (MODEL === 'unders') MODEL = 'all';    // +Unders moved to Bet Slip Dec 28 (its scans still run in this repo: pm/unders.py)
+if (MODEL === 'unders') MODEL = 'all';    // +Unders removed Dec 28
 if (MODEL === 'over' || MODEL === 'claude') MODEL = 'all';   // +ClaudEV retired Dec 27            // +Overrate removed Dec 27
 function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) : MODEL === 'median' ? (DM || empty) : DC; }
 let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
