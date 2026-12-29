@@ -132,12 +132,14 @@
   "gp": 10,
   "locked_at": "2026-12-28T16:02-05:00",
   "units": 1.0,
-  "res": null,
-  "profit": null,
-  "actual": null,
-  "close_line": null,
-  "close_under": null,
-  "clv": null
+  "res": "win",
+  "profit": 0.962,
+  "actual": 2.0,
+  "close_line": 7.5,
+  "close_under": -110,
+  "clv": null,
+  "clv_tried": true,
+  "clv_pts": 0.0
  },
  "nba|VN2Y38rvZlwtTGKKauP6|CHARLES_BASSEY_1_NBA": {
   "key": "nba|VN2Y38rvZlwtTGKKauP6|CHARLES_BASSEY_1_NBA",
