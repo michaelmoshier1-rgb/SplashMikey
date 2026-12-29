@@ -1,6 +1,7 @@
-"""Phone alert (ntfy) when Bet Slip's +Early model locks a bet. Only +Early: Bet Slip's original model stays silent.
+"""The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Both tab locked a play, meaning +Early and
+Bet Slip both locked it on the same side. Title "Play Locked" / "Plays Locked"; body = the plays, one per line.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
-Each bet alerts once (data/early_alerted.json); replayed bets, started games and locks over an hour old never do."""
+Each play alerts once (data/both_alerted.json); started games and locks over 3 hours old never do."""
 import json
 import os
 import subprocess
@@ -9,12 +10,12 @@ import time
 import urllib.request
 from datetime import datetime
 
-from .util import ET, am_to_prob, load, save
+from .util import ET, load, save
 
 SRC = "https://raw.githubusercontent.com/michaelmoshier1-rgb/bet-slip/main/docs/early.json"
 PAGE = "https://michaelmoshier1-rgb.github.io/bet-slip/"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SEEN = os.path.join(ROOT, "data", "early_alerted.json")
+SEEN = os.path.join(ROOT, "data", "both_alerted.json")
 
 
 def text(b):
@@ -23,24 +24,22 @@ def text(b):
     else:
         n = b["line"] if b["side"] == "home" else -b["line"]
         what = f"{b[b['side']]} {'PK' if n == 0 else f'{n:+g}'}"
-    q = am_to_prob(b["price"]) + b["edge"]
-    worst = round(-100 * q / (1 - q)) if q >= 0.5 else round(100 * (1 - q) / q)
-    return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}) · {b.get('units', 1):g}u · min {worst:+d}"
+    return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}) · {b['units']:g}u"
 
 
 def due(bets, seen, now):
     out = []
     for b in bets:
-        if b["key"] in seen or b.get("replay") or b.get("result") != "pending":
+        if b["key"] in seen or b.get("result") != "pending":
             continue
         age = (now - datetime.fromisoformat(b["locked_at"])).total_seconds()
-        if datetime.fromisoformat(b["start"]) > now and age < 3600:
+        if datetime.fromisoformat(b["start"]) > now and age < 3 * 3600:
             out.append(b)
     return sorted(out, key=lambda b: b["start"])
 
 
 def send(bets):
-    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": f"+Early: {'Play' if len(bets) == 1 else 'Plays'} Locked",
+    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": "Play Locked" if len(bets) == 1 else "Plays Locked",
            "message": "\n".join(map(text, bets)), "click": PAGE, "priority": 4}
     urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
                                                   headers={"Content-Type": "application/json"}), timeout=15)
@@ -53,16 +52,16 @@ def loop(minutes):
     while time.time() < end:
         try:
             with urllib.request.urlopen(f"{SRC}?t={int(time.time())}", timeout=30) as r:
-                new = due(json.load(r)["bets"], seen, datetime.now(ET))
+                new = due((json.load(r).get("both") or {}).get("bets") or [], seen, datetime.now(ET))
             if new:
                 send(new)
                 seen |= {b["key"] for b in new}
                 print("alert:", len(new), flush=True)
                 save(SEEN, sorted(seen))
-                subprocess.run('git add data/early_alerted.json && git commit -qm "+Early alerts sent" && for i in 1 2 3; do '
+                subprocess.run('git add data/both_alerted.json && git commit -qm "+Both alerts sent" && for i in 1 2 3; do '
                                'git pull -q --rebase -X theirs && git push -q && break; sleep 5; done', shell=True, cwd=ROOT, timeout=180)
         except Exception as e:
-            print("early alerts:", e, flush=True)
+            print("both alerts:", e, flush=True)
         time.sleep(30)
 
 

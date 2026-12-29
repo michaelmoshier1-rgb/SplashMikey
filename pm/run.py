@@ -14,7 +14,7 @@ import time
 import traceback
 from datetime import datetime, timedelta, timezone
 
-from . import all_alerts, allmodels, bands, config as C, cukey_wins, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
+from . import allmodels, bands, config as C, dawgz, elo, factors, lines, live, nba_espn, nfl, nhl, sgo
 from .nba_model import Model as NBAModel, market_draws
 from .price import price, LADDER
 from .util import am_to_dec, am_to_prob, devig, load, logit, nickname, norm_name, now_et, save, to_et, ymd, ET
@@ -942,14 +942,7 @@ def main():
             coaching.run(now)
         except Exception as e:
             print('coaching failed:', e)
-        try:
-            all_alerts.run(now)                      # ntfy: one +All alert for every newly locked play (any model)
-        except Exception:
-            traceback.print_exc()
-        try:
-            cukey_wins.run(now)                      # ntfy: Cukey_ plays that win (no alerts for losses)
-        except Exception:
-            traceback.print_exc()
+        # Dec 29: no phone alerts from here (+All locks, Cukey_ wins). Only +Both locks alert: both_alerts.py
         log("live: +Dawgz / +All refreshed")
         return
     if "--lines" in sys.argv:                            # add the other sports' game lines to today's board
