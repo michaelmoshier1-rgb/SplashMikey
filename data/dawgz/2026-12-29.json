@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-29",
+ "bets": [
+  {
+   "key": "median|nba|401910213",
+   "date": "2026-12-29",
+   "sport": "nba",
+   "game": "401910213",
+   "start": "2026-12-29T19:00-05:00",
+   "side": "under",
+   "price": 226.0,
+   "ml_home": -277.0,
+   "ml_away": 226.0,
+   "player": "LAC @ IND",
+   "pick": "LAC ML",
+   "team": "IND",
+   "opp": "LAC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1313,
+    1501
+   ],
+   "elo_median": 1533.5,
+   "zone": "red",
+   "at": "2026-12-29T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0122
+  },
+  {
+   "key": "median|nba|401910217",
+   "date": "2026-12-29",
+   "sport": "nba",
+   "game": "401910217",
+   "start": "2026-12-29T22:00-05:00",
+   "side": "under",
+   "price": 206.0,
+   "ml_home": -251.0,
+   "ml_away": 206.0,
+   "player": "BKN @ POR",
+   "pick": "BKN ML",
+   "team": "POR",
+   "opp": "BKN",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1380,
+    1496
+   ],
+   "elo_median": 1533.5,
+   "zone": "red",
+   "at": "2026-12-29T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0131
+  }
+ ],
+ "locked_at": "2026-12-29T08:01-05:00"
+}
