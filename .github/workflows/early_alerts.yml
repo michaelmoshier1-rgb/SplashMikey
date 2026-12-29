@@ -1,0 +1,32 @@
+name: early-alerts
+# Phone alerts for Bet Slip's +Early model only. Stays up ~6 hours at a time; the hourly schedule keeps the next one waiting.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["pm/early_alerts.py", ".github/workflows/early_alerts.yml"]
+  schedule:
+    - cron: "42 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: early
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Watch +Early for new locks
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          git config user.name "splashmikey-bot"
+          git config user.email "splashmikey-bot@users.noreply.github.com"
+          python -m pm.early_alerts 340
