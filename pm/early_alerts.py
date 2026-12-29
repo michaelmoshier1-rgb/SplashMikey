@@ -25,7 +25,7 @@ def text(b):
         what = f"{b[b['side']]} {'PK' if n == 0 else f'{n:+g}'}"
     q = am_to_prob(b["price"]) + b["edge"]
     worst = round(-100 * q / (1 - q)) if q >= 0.5 else round(100 * (1 - q) / q)
-    return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}), min {worst:+d}"
+    return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}) · {b.get('units', 1):g}u · min {worst:+d}"
 
 
 def due(bets, seen, now):
