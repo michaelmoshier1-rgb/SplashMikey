@@ -192,6 +192,7 @@ if (MODEL === 'median') MODEL = 'dawgz';
 if (MODEL === 'unders') MODEL = 'all';    // +Unders removed Dec 28
 if (MODEL === 'over' || MODEL === 'claude') MODEL = 'all';   // +ClaudEV retired Dec 27            // +Overrate removed Dec 27
 function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) : MODEL === 'median' ? (DM || empty) : DC; }
+let DP = null;                       // Bet Slip's +Both plays: what the Posts tab and Cukey_ use (from Dec 29)
 let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
 if (!['plays', 'res', 'model', 'elo', 'posts'].includes(TAB)) TAB = 'plays';
@@ -646,6 +647,12 @@ const KICK = ['On to the next one. 🥒', 'Cukey nation eats tonight.', 'Stay tu
   'Never chase, always cash.', 'Cheers from the Cukey jar.', 'More where that came from.'];
 const CHEERS = [];                       // 25 openers x 20 closers = 500 lines, plus a rotating sign-off
 CLOSE.forEach(c => OPEN.forEach(o => CHEERS.push(t => `${o} ${c(t)}`)));
+function bothPlays(j) {               // +Both bets in this page's shape (spread line = home margin needed)
+  const nm = b => b.mkt === 'total' ? `${b.away_name}/${b.home_name} ${b.side === 'over' ? 'o' : 'u'}${b.line}` : (n => `${b.side === 'home' ? b.home_name : b.away_name} ${n === 0 ? 'PK' : (n > 0 ? '+' : '') + n}`)(b.side === 'home' ? b.line : -b.line);
+  return {bets: ((j && j.both && j.both.bets) || []).map(b => ({...b, res: ['win', 'loss', 'push'].includes(b.result) ? b.result : null, market: b.mkt, mname: '+Both',
+    play: `${nm(b)} (${b.price > 0 ? '+' : ''}${Math.round(b.price)})`}))};
+}
+function counts(w, b) { return b.start >= '2026-12-29' || shown(w, b); }   // every +Both play since Cukey_ switched to it, win or lose, written up or not
 function shown(w, b) {                 // was this play on Cukey_ Today's Plays that day? (posted by the 9 AM run before the game)
   return !!(w && w.written_at && !w.backfill && new Date(w.written_at) < new Date(b.start));
 }
@@ -653,9 +660,9 @@ function winPosts() {                   // graded WINS from Cukey_ plays, today'
   const W = (WU && WU.posts) || {}, out = [], used = new Set(), usedO = new Set(), usedC = new Set(), usedK = new Set();
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
   const today = et(Date.now() - 6 * 36e5), yday = et(Date.now() - 6 * 36e5 - 864e5);
-  ((DA && DA.bets) || []).filter(b => shown(W[b.key], b) && b.res === 'win' && [today, yday].includes(et(b.start)))
+  ((DP && DP.bets) || []).filter(b => counts(W[b.key], b) && b.res === 'win' && [today, yday].includes(et(b.start)))
     .sort((a, b) => b.start.localeCompare(a.start)).forEach(b => {
-      const parts = W[b.key].text.split(/\n\s*\n/), play = (parts[1] || '').trim();
+      const play = b.play;
       if (!play) return;
       const nick = play.replace(/\s+(ML|[+-]\d.*|[ou]\d.*)$/, '').replace(/\s+\(.*$/, '').trim();
       const tname = b.market === 'total' ? `the ${b.side === 'over' ? 'over' : 'under'} on ${nick}` : `the ${nick}`;
@@ -674,7 +681,7 @@ function winPosts() {                   // graded WINS from Cukey_ plays, today'
 }
 function recap(off = 1) {              // Cukey_ results for a day (plays with a write-up); off=1 yesterday, 0 today; days roll over at 6 AM ET
   const W = (WU && WU.posts) || {}, by = {};
-  ((DA && DA.bets) || []).forEach(b => { if (shown(W[b.key], b)) by[b.key] = b; });
+  ((DP && DP.bets) || []).forEach(b => { if (counts(W[b.key], b)) by[b.key] = b; });
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
   const day = et(Date.now() - 6 * 36e5 - off * 864e5);
   const ps = Object.values(by).filter(b => et(b.start) === day);
@@ -698,19 +705,19 @@ function postsTab() {
     ${R.text ? `<pre class="ptxt">${R.text}</pre><div class="pmeta">${R.pend ? R.pend + ' still pending · ' : ''}${[...R.text].length}/280</div>`
       : `<div class="ptxt" style="color:var(--muted)">${R.n ? 'Results not graded yet.' : 'No Cukey_ plays that day.'}</div>`}</div>`;
   const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'}), td = et(Date.now());
-  const none = !((DA && DA.bets) || []).some(b => et(b.start) === td);
+  const none = !((DP && DP.bets) || []).some(b => et(b.start) === td);
   const nbox = none ? `<div class="panel post"><div class="ph"><span>Today · no plays</span><button class="cpy" data-k="__none">Copy</button></div><pre class="ptxt">No Plays Today</pre></div>` : '';
   return tbox + rbox + winPosts() + nbox + postsList(none);
 }
 let RECAP = '', RECAP0 = '';
 function postsList(none) {
   const now = Date.now(), W = (WU && WU.posts) || {};
-  const open = ((DA && DA.bets) || []).filter(b => !b.res && new Date(b.start).getTime() > now).sort((a, b) => a.start.localeCompare(b.start));
+  const open = ((DP && DP.bets) || []).filter(b => b.result === 'pending' && new Date(b.start).getTime() > now).sort((a, b) => a.start.localeCompare(b.start));
   if (!open.length) return none ? '' : '<div class="emptymsg">No open plays right now. Write-ups post at 9 AM for every open play, and each one disappears at tip-off.</div>';
   return open.map(b => { const w = W[b.key];
-    return `<div class="panel post"><div class="ph"><span>${tm(b.start)} · ${b.mname}</span>${w ? `<button class="cpy" data-k="${b.key}">Copy</button>` : ''}</div>
+    return `<div class="panel post"><div class="ph"><span>${tm(b.start)} · ${b.mname} · ${b.units}u</span>${w ? `<button class="cpy" data-k="${b.key}">Copy</button>` : ''}</div>
       ${w ? `<pre class="ptxt" id="pt-${b.key.replace(/\W/g, '')}">${w.text.replace(/</g, '&lt;')}</pre><div class="pmeta">${w.text.length}/280</div>`
-          : `<div class="ptxt" style="color:var(--muted)">${betText(b)} · write-up posts at 9 AM on game day</div>`}</div>`; }).join('');
+          : `<div class="ptxt" style="color:var(--muted)">${b.play} · ${b.units}u · write-up posts at 9 AM on game day</div>`}</div>`; }).join('');
 }
 function bindPosts() {
   document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
@@ -776,6 +783,8 @@ async function load() {
   try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
   try { const wb = await fetch('bands.json?t=' + t).then(r => r.ok ? r.json() : null); if (wb) DB = wb; } catch (e) {}
   D = pickD();
+  for (const u of ['https://raw.githubusercontent.com/michaelmoshier1-rgb/bet-slip/main/docs/early.json', '../bet-slip/early.json'])
+    try { const r = await fetch(u + '?t=' + t); if (r.ok) { DP = bothPlays(await r.json()); break; } } catch (e) {}
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}
   if (!D) D = {board: [], bets: [], stats: {}, labels: {}, rules: {edge: .03, over_extra: .01, min_odds: -150, max_odds: 200, w: {nba: .25, nhl: .3}}};
