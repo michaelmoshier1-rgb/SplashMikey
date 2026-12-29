@@ -160,18 +160,12 @@ details.rfold>summary::-webkit-details-marker{display:none}
 details.rfold>summary::after{content:'›';color:var(--muted);font-size:20px;transition:transform .15s}
 details.rfold[open]>summary::after{transform:rotate(90deg)}
 details.rfold>.panel{margin:0;border:0;border-top:1px solid var(--line);border-radius:0}
-.post{padding:14px 16px}.post .ph{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;margin-bottom:10px}
-.post .ptxt{white-space:pre-wrap;word-break:break-word;font:15px/1.45 inherit;color:#f2f2f4;margin:0}
-.post .pmeta{color:var(--muted);font-size:11px;text-align:right;margin-top:8px}
-.cpy{appearance:none;-webkit-appearance:none;border:1px solid rgba(255,214,10,.4);background:rgba(255,214,10,.12);color:var(--gold);font:600 13px inherit;border-radius:999px;padding:6px 14px}
-.post.recap{border-color:rgba(255,214,10,.35)}
-.post.winpost{border:1.5px solid #30d158;box-shadow:0 0 0 1px rgba(48,209,88,.15)}
 </style>
 </head>
 <body>
 <header><img class="logo" src="logo.png?v=cev" alt="SplashMikey"><div class="meta" id="meta">Loading…</div></header>
 <nav id="master"><button data-m="all">+All</button><button data-m="dawgz">+Median</button><button data-m="bands">+Bands</button></nav>
-<nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button><button data-t="posts" id="tposts">Posts</button></nav>
+<nav id="tabs"><button data-t="plays">Plays</button><button data-t="res">Results</button><button data-t="model">Model</button><button data-t="elo">Elo</button></nav>
 <main id="main"></main>
 <script>
 /* SplashMikey Props: NBA and NHL player props.
@@ -192,10 +186,8 @@ if (MODEL === 'median') MODEL = 'dawgz';
 if (MODEL === 'unders') MODEL = 'all';    // +Unders removed Dec 28
 if (MODEL === 'over' || MODEL === 'claude') MODEL = 'all';   // +ClaudEV retired Dec 27            // +Overrate removed Dec 27
 function pickD() { const empty = {board: [], bets: [], stats: {}, labels: {}, scan_hours: [8]}; return MODEL === 'all' ? (DA || empty) : MODEL === 'dawgz' ? (DZ || empty) : MODEL === 'bands' ? (DB || empty) : MODEL === 'median' ? (DM || empty) : DC; }
-let DP = null;                       // Bet Slip's +Both plays: what the Posts tab and Cukey_ use (from Dec 29)
-let WU = null;                       // write-ups for open +All plays (docs/writeups.json)
 let D = null, N = null, E = null, ESP = kept('smp_esp', 'nba'), EQ = '';
-if (!['plays', 'res', 'model', 'elo', 'posts'].includes(TAB)) TAB = 'plays';
+if (!['plays', 'res', 'model', 'elo'].includes(TAB)) TAB = 'plays';
 const LAB = {nba: 'NBA', nhl: 'NHL', nfl: 'NFL', ncaaf: 'NCAAF', ncaab: 'NCAAB', epl: 'EPL', atp: 'ATP', wta: 'WTA'};
 const SPS = ['nba', 'nhl', 'ncaab', 'nfl', 'ncaaf', 'epl', 'atp', 'wta'];
 const BOOK = {fanduel: 'FanDuel', draftkings: 'DraftKings', kalshi: 'Kalshi', fanatics: 'Fanatics'};
@@ -612,122 +604,6 @@ function bindElo() {
   if (i) i.oninput = () => { EQ = i.value; const pos = i.selectionStart; render(); const j = document.getElementById('eq'); if (j) { j.focus(); j.setSelectionRange(pos, pos); } };
 }
 
-const WINTXT = {};
-const C = x => x.charAt(0).toUpperCase() + x.slice(1);
-const OPEN = ['Never a doubt.', 'Cukey always knows. 🥒', 'Pickled to perfection.', 'Dill with it.', 'Brine time. 🥒',
-  'Trust the pickle.', 'Called it this morning.', 'Data over vibes, every single time.', 'The pickle never panics. 🥒', 'Exactly how we drew it up.',
-  'Right side, right price.', 'Value found, value cashed.', "They doubted. We didn't. 🥒", 'Crunch time, and we crunched.', 'Another Cukey special.',
-  'Green on the board.', 'Edge in the morning, profit at night.', 'Cukey saw it before the market did. 🥒', 'Easy money.', 'Kosher dill, kosher win.',
-  'Big dill.', 'Sweet relish.', 'Stay salty, keep winning. 🥒', "The numbers don't lie.", 'In a pickle? Not us.'];
-const CLOSE = [
-  t => `Ticket cashed on ${t}, and it was never really in question.`,
-  t => `${C(t)} got cashed and counted before the final horn.`,
-  t => `Put ${t} in the win column and pour one out for the books.`,
-  t => `Another W courtesy of ${t}, right where the numbers said it would be.`,
-  t => `Green check next to ${t}, exactly what the board called for.`,
-  t => `${C(t)} paid the bills tonight and then some.`,
-  t => `${C(t)} got it done when it mattered most.`,
-  t => `${C(t)} came through, and the morning read looks a lot smarter now.`,
-  t => `${C(t)} delivered right on schedule, like we drew it up at 9 AM.`,
-  t => `We're collecting on ${t} and the market is still catching up.`,
-  t => `${C(t)} never let it get too scary down the stretch.`,
-  t => `Cash it: ${t} handled the job from start to finish.`,
-  t => `${C(t)} closed it out and the jar gets a little fuller.`,
-  t => `Bag secured with ${t}, no sweat, no stress.`,
-  t => `Pay the man. ${C(t)} hit and the morning post aged perfectly.`,
-  t => `${C(t)} rewarded everyone who trusted the pickle today.`,
-  t => `${C(t)} handled business while the public looked the other way.`,
-  t => `That's money on ${t}, and it's going straight into the jar.`,
-  t => `${C(t)} did exactly what the numbers said they would.`,
-  t => `One more in the jar thanks to ${t}, and we're not done yet.`];
-const KICK = ['On to the next one. 🥒', 'Cukey nation eats tonight.', 'Stay tuned for tomorrow’s card.', 'The jar keeps filling up.',
-  'Process over results, but the results are nice too.', 'See you at 9 AM.', 'Ride with the pickle.', 'Keep it crunchy. 🥒',
-  'Tail at your own risk, but you should.', 'Books hate this one trick.', 'Respect the brine.', 'Another day, another dill. 🥒',
-  'The model stays hot.', 'Bank it and move on.', 'Pickle up, folks.', 'That’s how we do it.', 'Lock in for tomorrow. 🥒',
-  'Never chase, always cash.', 'Cheers from the Cukey jar.', 'More where that came from.'];
-const CHEERS = [];                       // 25 openers x 20 closers = 500 lines, plus a rotating sign-off
-CLOSE.forEach(c => OPEN.forEach(o => CHEERS.push(t => `${o} ${c(t)}`)));
-function bothPlays(j) {               // +Both bets in this page's shape (spread line = home margin needed)
-  const nm = b => b.mkt === 'total' ? `${b.away_name}/${b.home_name} ${b.side === 'over' ? 'o' : 'u'}${b.line}` : (n => `${b.side === 'home' ? b.home_name : b.away_name} ${n === 0 ? 'PK' : (n > 0 ? '+' : '') + n}`)(b.side === 'home' ? b.line : -b.line);
-  return {bets: ((j && j.both && j.both.bets) || []).map(b => ({...b, res: ['win', 'loss', 'push'].includes(b.result) ? b.result : null, market: b.mkt, mname: '+Both',
-    play: `${nm(b)} (${b.price > 0 ? '+' : ''}${Math.round(b.price)})`}))};
-}
-function counts(w, b) { return b.start >= '2026-12-29' || shown(w, b); }   // every +Both play since Cukey_ switched to it, win or lose, written up or not
-function shown(w, b) {                 // was this play on Cukey_ Today's Plays that day? (posted by the 9 AM run before the game)
-  return !!(w && w.written_at && !w.backfill && new Date(w.written_at) < new Date(b.start));
-}
-function winPosts() {                   // graded WINS from Cukey_ plays, today's card + yesterday's (6 AM rollover)
-  const W = (WU && WU.posts) || {}, out = [], used = new Set(), usedO = new Set(), usedC = new Set(), usedK = new Set();
-  const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
-  const today = et(Date.now() - 6 * 36e5), yday = et(Date.now() - 6 * 36e5 - 864e5);
-  ((DP && DP.bets) || []).filter(b => counts(W[b.key], b) && b.res === 'win' && [today, yday].includes(et(b.start)))
-    .sort((a, b) => b.start.localeCompare(a.start)).forEach(b => {
-      const play = b.play;
-      if (!play) return;
-      const nick = play.replace(/\s+(ML|[+-]\d.*|[ou]\d.*)$/, '').replace(/\s+\(.*$/, '').trim();
-      const tname = b.market === 'total' ? `the ${b.side === 'over' ? 'over' : 'under'} on ${nick}` : `the ${nick}`;
-      let h = 0; for (const c of b.key) h = (h * 31 + c.charCodeAt(0)) >>> 0;
-      let i = h % CHEERS.length, tries = 0;      // no repeat line, and no repeat opener or closer, among today's posts
-      while ((used.has(i) || usedO.has(i % OPEN.length) || usedC.has(Math.floor(i / OPEN.length))) && tries++ < CHEERS.length) i = (i + 7) % CHEERS.length;
-      used.add(i); usedO.add(i % OPEN.length); usedC.add(Math.floor(i / OPEN.length));
-      let k = (h >>> 5) % KICK.length; while (usedK.has(k) && usedK.size < KICK.length) k = (k + 1) % KICK.length; usedK.add(k);
-      const u = (b.profit || 0), head = `${play} | +${u.toFixed(1)}u ✅\n——————\n`;
-      let txt = `${head}${CHEERS[i](tname)} ${KICK[k]}`;
-      if ([...txt].length > 280) txt = `${head}${CHEERS[i](tname)}`;
-      WINTXT[b.key] = [...txt].length <= 280 ? txt : txt.slice(0, 277) + '…';
-      out.push(`<div class="panel post winpost"><div class="ph"><span>Winner · ${b.sport.toUpperCase()} · ${b.mname || ''}</span><button class="cpy" data-k="__win|${b.key}">Copy</button></div><pre class="ptxt">${WINTXT[b.key]}</pre><div class="pmeta">${[...WINTXT[b.key]].length}/280</div></div>`);
-    });
-  return out.join('');
-}
-function recap(off = 1) {              // Cukey_ results for a day (plays with a write-up); off=1 yesterday, 0 today; days roll over at 6 AM ET
-  const W = (WU && WU.posts) || {}, by = {};
-  ((DP && DP.bets) || []).forEach(b => { if (counts(W[b.key], b)) by[b.key] = b; });
-  const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'});
-  const day = et(Date.now() - 6 * 36e5 - off * 864e5);
-  const ps = Object.values(by).filter(b => et(b.start) === day);
-  const g = ps.filter(b => b.res), pend = ps.length - g.length;
-  const u1 = x => (x > 0 ? '+' : x < 0 ? '-' : '') + Math.abs(x).toFixed(1) + 'u';
-  const em = x => x > 0.0001 ? '✅' : x < -0.0001 ? '❌' : '➖';
-  const tally = bs => ({w: bs.filter(b => b.res === 'win').length, l: bs.filter(b => b.res === 'loss').length,
-    p: bs.filter(b => b.res === 'push').length, u: bs.reduce((a, b) => a + (b.profit || 0), 0)});
-  const t = tally(g), wl = x => `${x.w}-${x.l}${x.p ? '-' + x.p : ''}`;
-  const sp = {}; g.forEach(b => (sp[b.sport] = sp[b.sport] || []).push(b));
-  const rows = Object.entries(sp).map(([k, bs]) => [k, tally(bs)]).sort((a, b) => b[1].u - a[1].u);
-  const lbl = new Date(day + 'T12:00:00').toLocaleDateString('en-US', {weekday: 'long', month: 'short', day: 'numeric'});
-  const text = g.length ? `${lbl}\n${wl(t)} | ${u1(t.u)} ${em(t.u)}\n———\n` + rows.map(([k, x]) => `${k.toUpperCase()}\n${wl(x)} | ${u1(x.u)} ${em(x.u)}`).join('\n\n') : '';
-  return {text, day, lbl, pend, n: ps.length};
-}
-function postsTab() {
-  const R = recap(1), T = recap(0); RECAP = R.text; RECAP0 = T.text;
-  const tbox = T.n && !T.pend && T.text ? `<div class="panel post recap"><div class="ph"><span>Today's results · ${T.lbl}</span><button class="cpy" data-k="__recap0">Copy</button></div>
-    <pre class="ptxt">${T.text}</pre><div class="pmeta">${[...T.text].length}/280</div></div>` : '';
-  const rbox = `<div class="panel post recap"><div class="ph"><span>Yesterday's results · ${R.lbl}</span>${R.text ? '<button class="cpy" data-k="__recap">Copy</button>' : ''}</div>
-    ${R.text ? `<pre class="ptxt">${R.text}</pre><div class="pmeta">${R.pend ? R.pend + ' still pending · ' : ''}${[...R.text].length}/280</div>`
-      : `<div class="ptxt" style="color:var(--muted)">${R.n ? 'Results not graded yet.' : 'No Cukey_ plays that day.'}</div>`}</div>`;
-  const et = d => new Date(d).toLocaleDateString('en-CA', {timeZone: 'America/New_York'}), td = et(Date.now());
-  const none = !((DP && DP.bets) || []).some(b => et(b.start) === td);
-  const nbox = none ? `<div class="panel post"><div class="ph"><span>Today · no plays</span><button class="cpy" data-k="__none">Copy</button></div><pre class="ptxt">No Plays Today</pre></div>` : '';
-  return tbox + rbox + winPosts() + nbox + postsList(none);
-}
-let RECAP = '', RECAP0 = '';
-function postsList(none) {
-  const now = Date.now(), W = (WU && WU.posts) || {};
-  const open = ((DP && DP.bets) || []).filter(b => b.result === 'pending' && new Date(b.start).getTime() > now).sort((a, b) => a.start.localeCompare(b.start));
-  if (!open.length) return none ? '' : '<div class="emptymsg">No open plays right now. Write-ups post at 9 AM for every open play, and each one disappears at tip-off.</div>';
-  return open.map(b => { const w = W[b.key];
-    return `<div class="panel post"><div class="ph"><span>${tm(b.start)} · ${b.mname} · ${b.units}u</span>${w ? `<button class="cpy" data-k="${b.key}">Copy</button>` : ''}</div>
-      ${w ? `<pre class="ptxt" id="pt-${b.key.replace(/\W/g, '')}">${w.text.replace(/</g, '&lt;')}</pre><div class="pmeta">${w.text.length}/280</div>`
-          : `<div class="ptxt" style="color:var(--muted)">${b.play} · ${b.units}u · write-up posts at 9 AM on game day</div>`}</div>`; }).join('');
-}
-function bindPosts() {
-  document.querySelectorAll('button.cpy').forEach(btn => btn.onclick = async () => {
-    const w = btn.dataset.k.startsWith('__win|') ? {text: WINTXT[btn.dataset.k.slice(6)]} : btn.dataset.k === '__none' ? {text: 'No Plays Today'} : btn.dataset.k === '__recap' ? {text: RECAP} : btn.dataset.k === '__recap0' ? {text: RECAP0} : ((WU && WU.posts) || {})[btn.dataset.k]; if (!w || !w.text) return;
-    try { await navigator.clipboard.writeText(w.text); }
-    catch (e) { const t = document.createElement('textarea'); t.value = w.text; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
-    btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = 'Copy'; }, 1500);
-  });
-}
-
 function fitBets(root) {   // a bet never gets cut off: shrink just that one until it fits
   root.querySelectorAll('td.bet .bt').forEach(el => {
     el.style.fontSize = '';
@@ -753,19 +629,16 @@ function render() {
     document.body.dataset.glow = !tg ? 'gold' : t.u > 0.0001 ? 'up' : t.u < -0.0001 ? 'down' : 'gold';
     const col = t.u > 0.0001 ? 'var(--green)' : t.u < -0.0001 ? 'var(--red)' : 'var(--gold)';
     document.getElementById('meta').innerHTML = `Updated <b>${tm(D.updated)}</b><br>Today's PnL <b>${t.w}-${t.l}${t.pu ? '-' + t.pu : ''}</b> <b style="color:${col}">${sg(t.u)}u</b>`; }
-  const pb = document.getElementById('tposts'), tn = document.getElementById('tabs');
-  if (pb) { pb.style.display = MODEL === 'all' ? '' : 'none'; tn.style.gridTemplateColumns = `repeat(${MODEL === 'all' ? 5 : 4},1fr)`; }
-  if (TAB === 'posts' && MODEL !== 'all') TAB = 'plays';
+  const tn = document.getElementById('tabs');
+  tn.style.gridTemplateColumns = 'repeat(4,1fr)';
   tn.style.display = '';
-  if (pb && MODEL !== 'all') pb.style.display = 'none';
-  m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : TAB === 'posts' ? postsTab() : plays();
+  m.innerHTML = TAB === 'res' ? results() : TAB === 'model' ? model() : TAB === 'elo' ? eloTab() : plays();
   if (TAB === 'plays') drawClvToday();
   if (TAB === 'res') { drawPL(); document.querySelectorAll('details.rfold').forEach(d => d.ontoggle = () => { RFOLD[d.dataset.f] = d.open; fitTables(d); }); fitTables(m); }
   m.querySelectorAll('[data-r2]').forEach(b => b.onclick = () => { RANGE = b.dataset.r2; keep('smp_rng2', RANGE); render(); });
   m.querySelectorAll('details.day[data-d]').forEach(d => d.addEventListener('toggle', () => { DOPEN[d.dataset.d] = d.open; }));
   if (TAB === 'model') drawModel();
   if (TAB === 'elo') bindElo();
-  if (TAB === 'posts') bindPosts();
   fitBets(m); m.querySelectorAll('details.day').forEach(d => d.addEventListener('toggle', () => fitBets(d)));
 
   m.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { SPORT = b.dataset.sp; keep('smp_sp', SPORT); render(); });
@@ -778,13 +651,10 @@ document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { TAB =
 async function load() {
   const t = Math.floor(Date.now() / 6e4);
   try { const x = await fetch('props.json?t=' + t).then(r => r.ok ? r.json() : null); if (x) DC = x; } catch (e) {}
-  try { const wj = await fetch('writeups.json?t=' + t).then(r => r.ok ? r.json() : null); if (wj) WU = wj; } catch (e) {}
   try { const wa = await fetch('all.json?t=' + t).then(r => r.ok ? r.json() : null); if (wa) DA = wa; } catch (e) {}
   try { const w = await fetch('dawgz.json?t=' + t).then(r => r.ok ? r.json() : null); if (w) DZ = w; } catch (e) {}
   try { const wb = await fetch('bands.json?t=' + t).then(r => r.ok ? r.json() : null); if (wb) DB = wb; } catch (e) {}
   D = pickD();
-  for (const u of ['https://raw.githubusercontent.com/michaelmoshier1-rgb/bet-slip/main/docs/early.json', '../bet-slip/early.json'])
-    try { const r = await fetch(u + '?t=' + t); if (r.ok) { DP = bothPlays(await r.json()); break; } } catch (e) {}
   try { const z = await fetch('elo.json?t=' + t).then(r => r.ok ? r.json() : null); if (z) E = z; } catch (e) {}
   try { const y = await fetch('notes.json?t=' + t).then(r => r.ok ? r.json() : null); if (y) N = y; } catch (e) {}
   if (!D) D = {board: [], bets: [], stats: {}, labels: {}, rules: {edge: .03, over_extra: .01, min_odds: -150, max_odds: 200, w: {nba: .25, nhl: .3}}};
