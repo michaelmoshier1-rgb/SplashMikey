@@ -1,0 +1,357 @@
+{
+ "_note": "Edit this file when a coach changes. prior = head-coaching record 2023-25 (wins, games); new HCs = [0,0].",
+ "teams": {
+  "ARI": {
+   "hc": "Mike LaFleur",
+   "oc": "Nathaniel Hackett",
+   "dc": "Terryl Austin (interim)",
+   "off_calls": "LaFleur",
+   "def_calls": "Austin",
+   "prior": [
+    0,
+    0
+   ]
+  },
+  "ATL": {
+   "hc": "Kevin Stefanski",
+   "oc": "Tommy Rees",
+   "dc": "Jeff Ulbrich",
+   "off_calls": "Rees",
+   "def_calls": "Ulbrich",
+   "prior": [
+    19,
+    51
+   ]
+  },
+  "BAL": {
+   "hc": "Jesse Minter",
+   "oc": "Declan Doyle",
+   "dc": "Anthony Weaver",
+   "off_calls": "Doyle",
+   "def_calls": "Minter",
+   "prior": [
+    0,
+    0
+   ]
+  },
+  "BUF": {
+   "hc": "Joe Brady",
+   "oc": "Pete Carmichael Jr.",
+   "dc": "Jim Leonhard",
+   "off_calls": "Brady",
+   "def_calls": "Leonhard",
+   "prior": [
+    0,
+    0
+   ]
+  },
+  "CAR": {
+   "hc": "Dave Canales",
+   "oc": "Brad Idzik",
+   "dc": "Todd Wash (interim)",
+   "off_calls": "Idzik",
+   "def_calls": "Wash",
+   "prior": [
+    13,
+    34
+   ]
+  },
+  "CHI": {
+   "hc": "Ben Johnson",
+   "oc": "Press Taylor",
+   "dc": "Dennis Allen",
+   "off_calls": "Johnson",
+   "def_calls": "Allen",
+   "prior": [
+    11,
+    17
+   ]
+  },
+  "CIN": {
+   "hc": "Zac Taylor",
+   "oc": "Dan Pitcher",
+   "dc": "Al Golden",
+   "off_calls": "Taylor",
+   "def_calls": "Golden",
+   "prior": [
+    24,
+    51
+   ]
+  },
+  "CLE": {
+   "hc": "Todd Monken",
+   "oc": "Travis Switzer",
+   "dc": "Mike Rutenberg",
+   "off_calls": "Monken",
+   "def_calls": "Rutenberg",
+   "prior": [
+    0,
+    0
+   ]
+  },
+  "DAL": {
+   "hc": "Brian Schottenheimer",
+   "oc": "Klayton Adams",
+   "dc": "Christian Parker",
+   "off_calls": "Schottenheimer",
+   "def_calls": "Mike Pettine",
+   "prior": [
+    7.5,
+    17
+   ]
+  },
+  "DEN": {
+   "hc": "Sean Payton",
+   "oc": "Davis Webb",
+   "dc": "Vance Joseph",
+   "off_calls": "Payton/Webb",
+   "def_calls": "Joseph",
+   "prior": [
+    32,
+    51
+   ]
+  },
+  "DET": {
+   "hc": "Dan Campbell",
+   "oc": "Drew Petzing",
+   "dc": "Kelvin Sheppard",
+   "off_calls": "Petzing",
+   "def_calls": "Sheppard",
+   "prior": [
+    36,
+    51
+   ]
+  },
+  "GB": {
+   "hc": "Matt LaFleur",
+   "oc": "Adam Stenavich",
+   "dc": "Jonathan Gannon",
+   "off_calls": "LaFleur",
+   "def_calls": "Gannon",
+   "prior": [
+    29.5,
+    51
+   ]
+  },
+  "HOU": {
+   "hc": "DeMeco Ryans",
+   "oc": "Nick Caley",
+   "dc": "Matt Burke",
+   "off_calls": "Caley",
+   "def_calls": "Ryans",
+   "prior": [
+    32,
+    51
+   ]
+  },
+  "IND": {
+   "hc": "Shane Steichen",
+   "oc": "Jim Bob Cooter",
+   "dc": "Lou Anarumo",
+   "off_calls": "Steichen",
+   "def_calls": "Anarumo",
+   "prior": [
+    25,
+    51
+   ]
+  },
+  "JAX": {
+   "hc": "Liam Coen",
+   "oc": "Grant Udinski",
+   "dc": "Anthony Campanile",
+   "off_calls": "Coen",
+   "def_calls": "Campanile",
+   "prior": [
+    13,
+    17
+   ]
+  },
+  "KC": {
+   "hc": "Andy Reid",
+   "oc": "Eric Bieniemy",
+   "dc": "Steve Spagnuolo",
+   "off_calls": "Reid",
+   "def_calls": "Spagnuolo",
+   "prior": [
+    32,
+    51
+   ]
+  },
+  "LV": {
+   "hc": "Klint Kubiak",
+   "oc": "Andrew Janocko",
+   "dc": "Rob Leonard",
+   "off_calls": "Kubiak",
+   "def_calls": "Leonard",
+   "prior": [
+    0,
+    0
+   ]
+  },
+  "LAC": {
+   "hc": "Jim Harbaugh",
+   "oc": "Shane Day (interim)",
+   "dc": "Chris O'Leary",
+   "off_calls": "Day",
+   "def_calls": "O'Leary",
+   "prior": [
+    22,
+    34
+   ]
+  },
+  "LAR": {
+   "hc": "Sean McVay",
+   "oc": "Nate Scheelhaase",
+   "dc": "Chris Shula",
+   "off_calls": "McVay",
+   "def_calls": "Shula",
+   "prior": [
+    32,
+    51
+   ]
+  },
+  "MIA": {
+   "hc": "Jeff Hafley",
+   "oc": "Bobby Slowik",
+   "dc": "Sean Duggan",
+   "off_calls": "Slowik",
+   "def_calls": "Hafley",
+   "prior": [
+    0,
+    0
+   ]
+  },
+  "MIN": {
+   "hc": "Kevin O'Connell",
+   "oc": "Wes Phillips",
+   "dc": "Brian Flores",
+   "off_calls": "O'Connell",
+   "def_calls": "Flores",
+   "prior": [
+    30,
+    51
+   ]
+  },
+  "NE": {
+   "hc": "Mike Vrabel",
+   "oc": "Josh McDaniels",
+   "dc": "Zak Kuhr",
+   "off_calls": "McDaniels",
+   "def_calls": "Kuhr",
+   "prior": [
+    20,
+    34
+   ]
+  },
+  "NO": {
+   "hc": "Kellen Moore",
+   "oc": "Doug Nussmeier",
+   "dc": "Brandon Staley",
+   "off_calls": "Moore",
+   "def_calls": "Staley",
+   "prior": [
+    6,
+    17
+   ]
+  },
+  "NYG": {
+   "hc": "John Harbaugh",
+   "oc": "Matt Nagy",
+   "dc": "Dennard Wilson",
+   "off_calls": "Nagy",
+   "def_calls": "Wilson",
+   "prior": [
+    33,
+    51
+   ]
+  },
+  "NYJ": {
+   "hc": "Aaron Glenn",
+   "oc": "Frank Reich",
+   "dc": "Brian Duker",
+   "off_calls": "Reich",
+   "def_calls": "Glenn",
+   "prior": [
+    3,
+    17
+   ]
+  },
+  "PHI": {
+   "hc": "Nick Sirianni",
+   "oc": "Sean Mannion",
+   "dc": "Vic Fangio",
+   "off_calls": "Mannion",
+   "def_calls": "Fangio",
+   "prior": [
+    36,
+    51
+   ]
+  },
+  "PIT": {
+   "hc": "Mike McCarthy",
+   "oc": "Brian Angelichio",
+   "dc": "Patrick Graham",
+   "off_calls": "McCarthy",
+   "def_calls": "Graham",
+   "prior": [
+    19,
+    34
+   ]
+  },
+  "SF": {
+   "hc": "Kyle Shanahan",
+   "oc": "Klay Kubiak",
+   "dc": "Raheem Morris",
+   "off_calls": "Shanahan",
+   "def_calls": "Morris",
+   "prior": [
+    30,
+    51
+   ]
+  },
+  "SEA": {
+   "hc": "Mike Macdonald",
+   "oc": "Brian Fleury",
+   "dc": "Aden Durde",
+   "off_calls": "Fleury",
+   "def_calls": "Macdonald",
+   "prior": [
+    24,
+    34
+   ]
+  },
+  "TB": {
+   "hc": "Todd Bowles",
+   "oc": "Zac Robinson",
+   "dc": "\u2014 (Bowles runs it)",
+   "off_calls": "Robinson",
+   "def_calls": "Bowles",
+   "prior": [
+    27,
+    51
+   ]
+  },
+  "TEN": {
+   "hc": "Robert Saleh",
+   "oc": "Brian Daboll",
+   "dc": "Gus Bradley",
+   "off_calls": "Daboll",
+   "def_calls": "Saleh",
+   "prior": [
+    7,
+    17
+   ]
+  },
+  "WSH": {
+   "hc": "Dan Quinn",
+   "oc": "David Blough",
+   "dc": "Daronte Jones",
+   "off_calls": "Blough",
+   "def_calls": "Jones",
+   "prior": [
+    17,
+    34
+   ]
+  }
+ }
+}

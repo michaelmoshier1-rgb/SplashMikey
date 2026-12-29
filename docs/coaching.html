@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>NFL Coaching Rankings</title>
+<link rel="icon" type="image/png" href="icon.png?v=cev">
+<style>
+:root{--bg:#000;--card:#121214;--card2:#1a1a1d;--line:#26262a;--text:#f2f2f4;--muted:#8a8a8e;--gold:#ffd60a;--green:#00c805;--red:#ff5000}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{padding:0 12px 40px;background:linear-gradient(to bottom,rgba(210,170,0,.30) 0,rgba(210,170,0,.12) 90px,rgba(0,0,0,0) 140px) no-repeat,#000;background-size:100% 140px,auto}
+.wrap{max-width:876px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:calc(env(safe-area-inset-top) + 16px) 4px 14px}
+h1{font-size:24px;font-weight:800;letter-spacing:-.3px}
+.sub{color:var(--muted);font-size:12px;margin-top:3px}
+.meta{color:var(--muted);font-size:12px;text-align:right;line-height:1.5}.meta b{color:var(--text);font-weight:600}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;padding:3px;background:var(--card);border:1px solid #1e1e21;border-radius:14px;margin-bottom:12px}
+.seg button{background:none;border:0;color:var(--muted);font:600 14px inherit;font-family:inherit;padding:9px 0;border-radius:11px;cursor:pointer}
+.seg button.on{background:#2a2a2e;color:var(--text)}
+.row{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px}
+.top{display:flex;align-items:center;gap:10px}
+.rk{width:26px;font-size:17px;font-weight:800;color:var(--muted);text-align:center;flex:none}
+.mv{width:30px;font-size:11px;font-weight:700;flex:none;text-align:left}
+.up{color:var(--green)}.dn{color:var(--red)}.eq{color:#4a4a4e}
+.lg{width:30px;height:30px;flex:none}
+.tm{flex:1;min-width:0}.tm b{font-size:16px;font-weight:700}.tm span{display:block;color:var(--muted);font-size:12px;margin-top:1px}
+.sc{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+.cell{background:var(--card2);border-radius:11px;padding:8px 9px;min-width:0}
+.cell .k{display:flex;justify-content:space-between;align-items:baseline;font-size:10px;font-weight:700;letter-spacing:.6px;color:var(--muted)}
+.cell .k i{font-style:normal;font-size:15px;letter-spacing:0;font-variant-numeric:tabular-nums}
+.cell .n{font-size:12.5px;font-weight:600;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell .x{font-size:10.5px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g{color:var(--green)}.r{color:var(--red)}.w{color:var(--text)}
+.note{color:var(--muted);font-size:12px;line-height:1.55;padding:10px 4px}
+.hl{outline:1.5px solid var(--gold)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>NFL Coaching Rankings</h1><div class="sub">HC 40% · OC 30% · DC 30% · 50 = league average</div></div><div class="meta" id="meta"></div></header>
+<div class="seg" id="seg"><button data-s="score" class="on">Overall</button><button data-s="hc_s">HC</button><button data-s="oc_s">OC</button><button data-s="dc_s">DC</button></div>
+<div id="list"></div>
+<div class="note" id="note"></div>
+</div>
+<script>
+let D = null, SORT = 'score';
+const col = v => v >= 55 ? 'g' : v <= 45 ? 'r' : 'w';
+const sg = v => (v > 0 ? '+' : '') + v.toFixed(1);
+const tm = s => { try { return new Date(s).toLocaleString([], {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}); } catch (e) { return s; } };
+function draw() {
+  const rows = D.rows.slice().sort((a, b) => b[SORT] - a[SORT] || b.score - a.score);
+  document.getElementById('list').innerHTML = rows.map((r, i) => {
+    const mv = r.move == null ? '' : r.move > 0 ? `<span class="up">▲${r.move}</span>` : r.move < 0 ? `<span class="dn">▼${-r.move}</span>` : '<span class="eq">–</span>';
+    const big = SORT === 'score' ? r.score.toFixed(0) : r[SORT];
+    const calls = (who, name) => who && !name.toLowerCase().includes(String(who).split('/')[0].toLowerCase().split(' ').pop()) ? `calls: ${who}` : '';
+    return `<div class="row"><div class="top"><div class="rk">${i + 1}</div><div class="mv">${SORT === 'score' ? mv : ''}</div>
+      <img class="lg" src="https://a.espncdn.com/i/teamlogos/nfl/500/${r.team.toLowerCase()}.png" alt="">
+      <div class="tm"><b>${r.team}</b><span>${r.record} this season</span></div><div class="sc ${col(+big)}">${big}</div></div>
+      <div class="trio">
+        <div class="cell ${SORT === 'hc_s' ? 'hl' : ''}"><div class="k">HC<i class="${col(r.hc_s)}">${r.hc_s}</i></div><div class="n">${r.hc}</div><div class="x">2023-25: ${r.prior}</div></div>
+        <div class="cell ${SORT === 'oc_s' ? 'hl' : ''}"><div class="k">OC<i class="${col(r.oc_s)}">${r.oc_s}</i></div><div class="n">${r.oc}</div><div class="x">${calls(r.off_calls, r.oc) || 'Off ' + sg(r.off) + ' pts/g'}</div></div>
+        <div class="cell ${SORT === 'dc_s' ? 'hl' : ''}"><div class="k">DC<i class="${col(r.dc_s)}">${r.dc_s}</i></div><div class="n">${r.dc}</div><div class="x">${calls(r.def_calls, r.dc) || 'Def ' + sg(r.dfn) + ' pts/g'}</div></div>
+      </div></div>`;
+  }).join('');
+  document.querySelectorAll('#seg button').forEach(b => b.classList.toggle('on', b.dataset.s === SORT));
+}
+document.querySelectorAll('#seg button').forEach(b => b.onclick = () => { SORT = b.dataset.s; draw(); });
+fetch('coaching.json?t=' + Date.now()).then(r => r.json()).then(d => {
+  D = d;
+  document.getElementById('meta').innerHTML = `Updated <b>${tm(d.updated)}</b><br>Games through <b>${d.through}</b>`;
+  document.getElementById('note').textContent = d.method + ' Arrows show movement over the last week. Off/Def = points per game better (+) or worse (−) than average after adjusting for opponents.';
+  draw();
+}).catch(() => { document.getElementById('list').innerHTML = '<div class="note">Could not load rankings.</div>'; });
+</script>
+</body>
+</html>
