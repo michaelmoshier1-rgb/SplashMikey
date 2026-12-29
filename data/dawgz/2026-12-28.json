@@ -32,7 +32,9 @@
    "rule": "median",
    "live_clv": 0.0134,
    "clv": 0.0134,
-   "close": 277.0
+   "close": 277.0,
+   "res": "loss",
+   "profit": -1.0
   }
  ],
  "locked_at": "2026-12-28T08:01-05:00"
