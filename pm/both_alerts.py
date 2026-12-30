@@ -1,6 +1,6 @@
 """The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Cukey tab (the plays on Cukey_: early.json ->
-bets, 3u and up) locked a play ("+Cukey Play Locked") or one of them won ("Play Won"), or its +CLV tab
-(early.json -> both) locked one ("⭐ +CLV Play Locked ⭐"). +CLV wins don't alert on their own (Mike, Dec 29). Body = the plays, one per line.
+bets, 3u and up) locked a play ("+Cukey Play Locked") or one of them won ("Play Won"), or its +VIP tab
+(early.json -> both) locked one ("⭐ +VIP Play Locked ⭐"). +VIP wins don't alert on their own (Mike, Dec 29). Body = the plays, one per line.
 Tapping a win opens the Posts tab, where its winner post is ready to copy. Losses and pushes never alert.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
 Each lock and each win alerts once (data/both_alerted.json); started games, locks over 3 hours old and wins graded over 12 hours
@@ -77,7 +77,7 @@ def sales(sent):
 
 
 def send(bets, win=False, tab="+Cukey"):
-    star = "⭐" if tab == "+CLV" else ""              # +CLV (VIP) locks stand out (Mike, Dec 30)
+    star = "⭐" if tab == "+VIP" else ""              # +VIP (VIP) locks stand out (Mike, Dec 30)
     title = ("" if win else tab + " ") + ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked")
     post({"title": f"{star} {title} {star}".strip(),
            "message": "\n".join(map(text, bets)), "click": PAGE + ("#posts" if win else ""), "priority": 4})
@@ -103,7 +103,7 @@ def loop(minutes):
             bets, clv = X.get("bets") or [], (X.get("both") or {}).get("bets") or []
             sent = 0
             now = datetime.now(ET)
-            for new, win, tab in ((due(bets, seen, now), False, "+Cukey"), (due(clv, seen, now), False, "+CLV"), (won(bets, seen, now), True, "")):
+            for new, win, tab in ((due(bets, seen, now), False, "+Cukey"), (due(clv, seen, now), False, "+VIP"), (won(bets, seen, now), True, "")):
                 if new:
                     send(new, win, tab)
                     seen |= {("win|" if win else "") + b["key"] for b in new}
