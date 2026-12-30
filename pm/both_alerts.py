@@ -1,5 +1,6 @@
-"""The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Both tab locked a play, meaning +Early and
-Bet Slip both locked it on the same side ("Play Locked"), or a +Both play won ("Play Won"). Body = the plays, one per line.
+"""The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Cukey tab (the plays on Cukey_: early.json ->
+bets, 3u and up) locked a play ("Play Locked"), or one of them won ("Play Won"). +CLV plays (early.json -> both) don't alert on
+their own (Mike, Dec 29; before that they were the only ones that did). Body = the plays, one per line.
 Tapping a win opens the Posts tab, where its winner post is ready to copy. Losses and pushes never alert.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
 Each lock and each win alerts once (data/both_alerted.json); started games, locks over 3 hours old and wins graded over 12 hours
@@ -60,7 +61,7 @@ def loop(minutes):
     while time.time() < end:
         try:
             with urllib.request.urlopen(f"{SRC}?t={int(time.time())}", timeout=30) as r:
-                bets = (json.load(r).get("both") or {}).get("bets") or []
+                bets = json.load(r).get("bets") or []
             sent = 0
             for new, win in ((due(bets, seen, datetime.now(ET)), False), (won(bets, seen, datetime.now(ET)), True)):
                 if new:
@@ -70,10 +71,10 @@ def loop(minutes):
                     print("won:" if win else "locked:", len(new), flush=True)
             if sent:
                 save(SEEN, sorted(seen))
-                subprocess.run('git add data/both_alerted.json && git commit -qm "+Both alerts sent" && for i in 1 2 3; do '
+                subprocess.run('git add data/both_alerted.json && git commit -qm "+Cukey alerts sent" && for i in 1 2 3; do '
                                'git pull -q --rebase -X theirs && git push -q && break; sleep 5; done', shell=True, cwd=ROOT, timeout=180)
         except Exception as e:
-            print("both alerts:", e, flush=True)
+            print("alerts:", e, flush=True)
         time.sleep(30)
 
 
