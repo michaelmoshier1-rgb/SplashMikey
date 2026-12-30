@@ -1,6 +1,6 @@
 """The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Cukey tab (the plays on Cukey_: early.json ->
-bets, 3u and up) locked a play ("Play Locked"), or one of them won ("Play Won"). +CLV plays (early.json -> both) don't alert on
-their own (Mike, Dec 29; before that they were the only ones that did). Body = the plays, one per line.
+bets, 3u and up) locked a play ("+Cukey Play Locked") or one of them won ("Play Won"), or its +CLV tab
+(early.json -> both) locked one ("+CLV Play Locked"). +CLV wins don't alert on their own (Mike, Dec 29). Body = the plays, one per line.
 Tapping a win opens the Posts tab, where its winner post is ready to copy. Losses and pushes never alert.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
 Each lock and each win alerts once (data/both_alerted.json); started games, locks over 3 hours old and wins graded over 12 hours
@@ -47,8 +47,8 @@ def won(bets, seen, now):
                    and (now - datetime.fromisoformat(b["graded_at"])).total_seconds() < 12 * 3600], key=lambda b: b["start"])
 
 
-def send(bets, win=False):
-    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked"),
+def send(bets, win=False, tab="+Cukey"):
+    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": ("" if win else tab + " ") + ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked"),
            "message": "\n".join(map(text, bets)), "click": PAGE + ("#posts" if win else ""), "priority": 4}
     urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
                                                   headers={"Content-Type": "application/json"}), timeout=15)
@@ -61,17 +61,19 @@ def loop(minutes):
     while time.time() < end:
         try:
             with urllib.request.urlopen(f"{SRC}?t={int(time.time())}", timeout=30) as r:
-                bets = json.load(r).get("bets") or []
+                X = json.load(r)
+            bets, clv = X.get("bets") or [], (X.get("both") or {}).get("bets") or []
             sent = 0
-            for new, win in ((due(bets, seen, datetime.now(ET)), False), (won(bets, seen, datetime.now(ET)), True)):
+            now = datetime.now(ET)
+            for new, win, tab in ((due(bets, seen, now), False, "+Cukey"), (due(clv, seen, now), False, "+CLV"), (won(bets, seen, now), True, "")):
                 if new:
-                    send(new, win)
+                    send(new, win, tab)
                     seen |= {("win|" if win else "") + b["key"] for b in new}
                     sent += len(new)
-                    print("won:" if win else "locked:", len(new), flush=True)
+                    print("won:" if win else tab + " locked:", len(new), flush=True)
             if sent:
                 save(SEEN, sorted(seen))
-                subprocess.run('git add data/both_alerted.json && git commit -qm "+Cukey alerts sent" && for i in 1 2 3; do '
+                subprocess.run('git add data/both_alerted.json && git commit -qm "Alerts sent" && for i in 1 2 3; do '
                                'git pull -q --rebase -X theirs && git push -q && break; sleep 5; done', shell=True, cwd=ROOT, timeout=180)
         except Exception as e:
             print("alerts:", e, flush=True)

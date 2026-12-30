@@ -1,5 +1,5 @@
 name: both-alerts
-# The only phone alerts: plays Bet Slip's +Cukey tab locks, and the ones that win. Stays up ~6 hours at a time; the hourly schedule keeps the next one waiting.
+# The only phone alerts: plays Bet Slip's +Cukey tab locks, the ones that win, and plays its +CLV tab locks. Stays up ~6 hours at a time; the hourly schedule keeps the next one waiting.
 on:
   workflow_dispatch:
   push:
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Watch +Cukey for new locks and wins
+      - name: Watch +Cukey and +CLV
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
