@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-30",
+ "bets": [
+  {
+   "key": "bands|nba|401910223",
+   "date": "2026-12-30",
+   "sport": "nba",
+   "game": "401910223",
+   "start": "2026-12-30T21:00-05:00",
+   "side": "under",
+   "price": 132.0,
+   "ml_home": -156.0,
+   "ml_away": 132.0,
+   "player": "PHI @ PHX",
+   "pick": "PHI ML",
+   "team": "PHX",
+   "opp": "PHI",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1546,
+    1504
+   ],
+   "band_info": {
+    "rank": [
+     19,
+     13
+    ],
+    "teams": 30,
+    "band": [
+     5,
+     5
+    ]
+   },
+   "at": "2026-12-30T08:00-05:00",
+   "src": "bands",
+   "rule": "bands",
+   "market": "ml",
+   "live_clv": -0.0167
+  }
+ ],
+ "locked_at": "2026-12-30T09:18-05:00"
+}
