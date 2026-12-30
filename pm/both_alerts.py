@@ -4,7 +4,11 @@ bets, 3u and up) locked a play ("+Cukey Play Locked") or one of them won ("Play 
 Tapping a win opens the Posts tab, where its winner post is ready to copy. Losses and pushes never alert.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
 Each lock and each win alerts once (data/both_alerted.json); started games, locks over 3 hours old and wins graded over 12 hours
-ago never do."""
+ago never do. Also sends the VIP purchases Whop reports: the Cloudflare Worker at SALES saves them, this picks them up and clears each one once
+ntfy has taken it (Mike, Dec 30). They are never logged or saved here."""
+import base64
+import hashlib
+import hmac
 import json
 import os
 import subprocess
@@ -17,6 +21,7 @@ from .util import ET, load, save
 
 SRC = "https://raw.githubusercontent.com/michaelmoshier1-rgb/bet-slip/main/docs/early.json"
 PAGE = "https://michaelmoshier1-rgb.github.io/bet-slip/"
+SALES = "https://sales.cukey.workers.dev"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SEEN = os.path.join(ROOT, "data", "both_alerted.json")
 
@@ -47,18 +52,49 @@ def won(bets, seen, now):
                    and (now - datetime.fromisoformat(b["graded_at"])).total_seconds() < 12 * 3600], key=lambda b: b["start"])
 
 
-def send(bets, win=False, tab="+Cukey"):
-    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), "title": ("" if win else tab + " ") + ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked"),
-           "message": "\n".join(map(text, bets)), "click": PAGE + ("#posts" if win else ""), "priority": 4}
+def post(msg):
+    msg = {"topic": os.environ["NTFY_TOPIC"].strip(), **msg}
     urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
                                                   headers={"Content-Type": "application/json"}), timeout=15)
+
+
+def ask(path, body=""):
+    ts = str(int(time.time()))
+    sign = hmac.new(os.environ["NTFY_TOPIC"].strip().encode(), f"{path}.{ts}.{body}".encode(), hashlib.sha256).digest()
+    req = urllib.request.Request(SALES + path, data=body.encode(), method="POST", headers={
+        "x-time": ts, "x-sign": base64.b64encode(sign).decode(), "Content-Type": "application/json", "User-Agent": "cukey-alerts"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return r.read()
+
+
+def sales(sent):
+    for s in json.loads(ask("/queue")):
+        if s["id"] not in sent:                      # sent already, only the clearing failed
+            post({"title": s["title"], "message": s["message"], "click": "https://whop.com/dashboard", "priority": 4})
+            sent.add(s["id"])
+        ask("/done", json.dumps({"id": s["id"]}))
+        sent.discard(s["id"])
+
+
+def send(bets, win=False, tab="+Cukey"):
+    post({"title": ("" if win else tab + " ") + ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked"),
+           "message": "\n".join(map(text, bets)), "click": PAGE + ("#posts" if win else ""), "priority": 4})
 
 
 def loop(minutes):
     if not os.environ.get("NTFY_TOPIC", "").strip():
         sys.exit("NTFY_TOPIC isn't set")
     end, seen = time.time() + minutes * 60, set(load(SEEN, []) or [])
+    sold, said = set(), None
     while time.time() < end:
+        try:
+            sales(sold)
+            err = "ok"
+        except Exception as e:
+            err = str(e)
+        if err != said:
+            print("purchases:", err, flush=True)
+            said = err
         try:
             with urllib.request.urlopen(f"{SRC}?t={int(time.time())}", timeout=30) as r:
                 X = json.load(r)
