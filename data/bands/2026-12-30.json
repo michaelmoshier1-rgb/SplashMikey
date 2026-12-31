@@ -39,7 +39,9 @@
    "src": "bands",
    "rule": "bands",
    "market": "ml",
-   "live_clv": -0.0312
+   "live_clv": -0.0312,
+   "clv": -0.0312,
+   "close": 140.0
   }
  ],
  "locked_at": "2026-12-30T09:18-05:00"
