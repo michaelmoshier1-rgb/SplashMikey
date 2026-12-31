@@ -41,7 +41,9 @@
    "market": "ml",
    "live_clv": -0.0312,
    "clv": -0.0312,
-   "close": 140.0
+   "close": 140.0,
+   "res": "loss",
+   "profit": -1.0
   }
  ],
  "locked_at": "2026-12-30T09:18-05:00"
