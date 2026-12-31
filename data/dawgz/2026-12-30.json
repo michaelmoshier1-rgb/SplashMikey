@@ -30,7 +30,9 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0108
+   "live_clv": -0.0108,
+   "clv": -0.0108,
+   "close": 237.0
   }
  ],
  "locked_at": "2026-12-30T09:18-05:00"
