@@ -1,0 +1,130 @@
+{
+ "date": "2027-01-01",
+ "bets": [
+  {
+   "key": "median|nba|401910236",
+   "date": "2027-01-01",
+   "sport": "nba",
+   "game": "401910236",
+   "start": "2027-01-01T19:30-05:00",
+   "side": "under",
+   "price": 212.0,
+   "ml_home": -258.0,
+   "ml_away": 212.0,
+   "player": "ORL @ DET",
+   "pick": "ORL ML",
+   "team": "DET",
+   "opp": "ORL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+   ],
+   "tv": "NBA TV",
+   "elo": [
+    1544,
+    1610
+   ],
+   "elo_median": 1531.5,
+   "zone": "green",
+   "at": "2027-01-01T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0127
+  },
+  {
+   "key": "median|nba|401910237",
+   "date": "2027-01-01",
+   "sport": "nba",
+   "game": "401910237",
+   "start": "2027-01-01T19:30-05:00",
+   "side": "under",
+   "price": 277.0,
+   "ml_home": -345.0,
+   "ml_away": 277.0,
+   "player": "LAC @ TOR",
+   "pick": "LAC ML",
+   "team": "TOR",
+   "opp": "LAC",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1302,
+    1442
+   ],
+   "elo_median": 1531.5,
+   "zone": "red",
+   "at": "2027-01-01T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0103
+  },
+  {
+   "key": "median|nba|401910238",
+   "date": "2027-01-01",
+   "sport": "nba",
+   "game": "401910238",
+   "start": "2027-01-01T20:00-05:00",
+   "side": "over",
+   "price": 446.0,
+   "ml_home": 446.0,
+   "ml_away": -610.0,
+   "player": "PHI @ MIL",
+   "pick": "MIL ML",
+   "team": "MIL",
+   "opp": "PHI",
+   "home": true,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+   ],
+   "tv": "NBA League Pass",
+   "elo": [
+    1228,
+    1530
+   ],
+   "elo_median": 1531.5,
+   "zone": "red",
+   "at": "2027-01-01T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0074
+  },
+  {
+   "key": "median|nba|401910239",
+   "date": "2027-01-01",
+   "sport": "nba",
+   "game": "401910239",
+   "start": "2027-01-01T20:30-05:00",
+   "side": "under",
+   "price": 585.0,
+   "ml_home": -850.0,
+   "ml_away": 585.0,
+   "player": "DAL @ HOU",
+   "pick": "DAL ML",
+   "team": "HOU",
+   "opp": "DAL",
+   "home": false,
+   "logos": [
+    "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+   ],
+   "tv": "NBA TV",
+   "elo": [
+    1589,
+    1628
+   ],
+   "elo_median": 1531.5,
+   "zone": "green",
+   "at": "2027-01-01T08:00-05:00",
+   "src": "median",
+   "market": "ml",
+   "rule": "median",
+   "live_clv": -0.0057
+  }
+ ],
+ "locked_at": "2027-01-01T08:01-05:00"
+}
