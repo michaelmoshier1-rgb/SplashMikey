@@ -30,7 +30,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0203
+   "live_clv": -0.0129
   },
   {
    "key": "median|nba|401910237",
@@ -61,7 +61,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0103
+   "live_clv": -0.0359
   },
   {
    "key": "median|nba|401910238",
@@ -92,7 +92,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0074
+   "live_clv": -0.0238
   },
   {
    "key": "median|nba|401910239",
@@ -123,7 +123,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": -0.0057
+   "live_clv": 0.0063
   }
  ],
  "locked_at": "2027-01-01T08:01-05:00"
