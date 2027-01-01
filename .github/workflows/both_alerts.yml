@@ -2,6 +2,10 @@ name: both-alerts
 # The only phone alerts: plays Bet Slip's +Cukey tab locks, the ones that win, and plays its +VIP tab locks. Stays up ~6 hours at a time; the hourly schedule keeps the next one waiting.
 on:
   workflow_dispatch:
+    inputs:
+      minutes:
+        description: How long to stay up
+        default: "340"
   push:
     branches: [main]
     paths: ["pm/both_alerts.py", ".github/workflows/both_alerts.yml"]
@@ -9,6 +13,7 @@ on:
     - cron: "42 * * * *"
 permissions:
   contents: write
+  actions: write      # so it can start the next one
 concurrency:
   group: early
   cancel-in-progress: ${{ github.event_name == 'push' }}
@@ -29,4 +34,12 @@ jobs:
         run: |
           git config user.name "splashmikey-bot"
           git config user.email "splashmikey-bot@users.noreply.github.com"
-          python -m pm.both_alerts 340
+          python -m pm.both_alerts ${{ inputs.minutes || 340 }}
+      - name: Start the next one
+        # GitHub's hourly timer can skip for hours (Jan 1: alerts and +Cukey were both down), so each run hands off to the next. The timer is only the backup
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ job.status }}" != "success" ]; then sleep 120; fi
+          for i in 1 2 3 4 5; do gh workflow run "both_alerts.yml" -R "${{ github.repository }}" --ref main && break; sleep 20; done
