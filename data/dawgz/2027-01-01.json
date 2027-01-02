@@ -32,7 +32,9 @@
    "rule": "median",
    "live_clv": -0.0129,
    "clv": -0.0129,
-   "close": 212.0
+   "close": 212.0,
+   "res": "loss",
+   "profit": -1.0
   },
   {
    "key": "median|nba|401910237",
