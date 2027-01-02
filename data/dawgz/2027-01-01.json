@@ -123,7 +123,7 @@
    "src": "median",
    "market": "ml",
    "rule": "median",
-   "live_clv": 0.0061
+   "live_clv": 0.0065
   }
  ],
  "locked_at": "2027-01-01T08:01-05:00"
