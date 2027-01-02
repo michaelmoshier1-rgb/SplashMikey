@@ -1,6 +1,7 @@
 """The only phone alert (ntfy) from any of Mike's betting sites: Bet Slip's +Cukey tab (the plays on Cukey_: early.json ->
 bets, 3u and up) locked a play ("+Cukey Play Locked") or one of them won ("Play Won"), or its +VIP tab
-(early.json -> both) locked one ("⭐ +VIP Play Locked ⭐"). +VIP wins don't alert on their own (Mike, Dec 29). Body = the plays, one per line.
+(early.json -> both) locked one ("⭐ +VIP Play Locked ⭐"). A play that's +VIP only ever
+alerts as +VIP, with the stars and its VIP size, for the lock and the win; the +Cukey copy stays quiet (Mike, Jan 1). Body = the plays, one per line.
 Tapping a win opens the Posts tab, where its winner post is ready to copy. Losses and pushes never alert.
 Lives here because this repo has the NTFY_TOPIC secret. Watches bet-slip's docs/early.json about twice a minute.
 Each lock and each win alerts once (data/both_alerted.json); started games, locks over 3 hours old and wins graded over 12 hours
@@ -34,6 +35,10 @@ def text(b):
         what = f"{b[b['side']]} {'PK' if n == 0 else f'{n:+g}'}"
     end = f"{b['profit']:+.1f}u" if b.get("result") == "win" else f"{b['units']:g}u"          # won: the units it paid
     return f"{b['sport'].upper()} · {what} ({b['price']:+.0f}) · {end}"
+
+
+def gid(b):
+    return b["key"].split("|", 1)[1]                  # sport|game|market: the same for a play's +Cukey and +VIP copies
 
 
 def due(bets, seen, now):
@@ -78,7 +83,7 @@ def sales(sent):
 
 def send(bets, win=False, tab="+Cukey"):
     star = "⭐" if tab == "+VIP" else ""              # +VIP (VIP) locks stand out (Mike, Dec 30)
-    title = ("" if win else tab + " ") + ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked")
+    title = (tab + " " if tab == "+VIP" or not win else "") + ("Play" if len(bets) == 1 else "Plays") + (" Won ✅" if win else " Locked")
     post({"title": f"{star} {title} {star}".strip(),
            "message": "\n".join(map(text, bets)), "click": PAGE + ("#posts" if win else ""), "priority": 4})
 
@@ -103,7 +108,11 @@ def loop(minutes):
             bets, clv = X.get("bets") or [], (X.get("both") or {}).get("bets") or []
             sent = 0
             now = datetime.now(ET)
-            for new, win, tab in ((due(bets, seen, now), False, "+Cukey"), (due(clv, seen, now), False, "+VIP"), (won(bets, seen, now), True, "")):
+            vip = {gid(b) for b in clv if b.get("result") != "void"}
+            told = {k[4:].split("|", 1)[1] for k in seen if k.startswith("win|")}              # wins already sent, under either name
+            free = [b for b in bets if gid(b) not in vip]
+            for new, win, tab in ((due(free, seen, now), False, "+Cukey"), (due(clv, seen, now), False, "+VIP"), (won(free, seen, now), True, "+Cukey"),
+                                  ([b for b in won(clv, seen, now) if gid(b) not in told], True, "+VIP")):
                 if new:
                     send(new, win, tab)
                     seen |= {("win|" if win else "") + b["key"] for b in new}
